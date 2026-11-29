@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-11-29T19:59:07.940Z",
+  "lastUpdated": "2026-11-29T20:45:57.438Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.6034098039215686,
+      "overallSentiment": -0.06325686274509805,
       "newsSentiment": 0.9538,
       "socialSentiment": -0.14357058823529412,
       "mentions": {
@@ -165,17 +165,17 @@
       ],
       "youtube": [
         {
-          "id": "2d9beddd67c00b84bcbab67ff2a9935658a1df7a8db838e24a995a98a074c5ac",
-          "authorName": "@Icarus-yc9em",
-          "commentText": "Happy Thanksgiving Troy",
-          "publishedAt": "2026-11-28T10:32:01Z",
-          "videoId": "2xDSaT8T4zA",
-          "videoTitle": "Happy Thanksgiving, Maine. ",
-          "commentId": "Ugy3JQ0GTG-UzR7PPAJ4AaABAg",
-          "sentiment": 1
+          "id": "6d457655881fc2d2348dca074da4cd9801af6b8d2a79da6e67b99f09af66fd65",
+          "authorName": "@LangelihleNgema",
+          "commentText": "Never mind the name Troy,are you related to Michael Jackson?",
+          "publishedAt": "2026-11-29T13:38:47Z",
+          "videoId": "jlDePiQZVoc",
+          "videoTitle": "EP.205 Troy on being married to a man for 7 years to accepting his calling and being with a woman. ",
+          "commentId": "UgzBA85b45tdZXgaUA14AaABAg",
+          "sentiment": -1
         }
       ],
-      "youtubeSentiment": 1
+      "youtubeSentiment": -1
     },
     {
       "id": "hannah-pingree",
@@ -256,15 +256,15 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": -0.16666666666666666,
+      "overallSentiment": -0.5833333333333334,
       "newsSentiment": null,
       "socialSentiment": -0.16666666666666666,
-      "youtubeSentiment": null,
+      "youtubeSentiment": -1,
       "mentions": {
         "news": 0,
         "social": 6,
-        "youtube": 0,
-        "total": 6
+        "youtube": 1,
+        "total": 7
       },
       "news": [],
       "social": [
@@ -317,20 +317,31 @@
           "sentiment": -0.3
         }
       ],
-      "youtube": []
+      "youtube": [
+        {
+          "id": "aa2c0aaa6af7a7314e58a67f79ab9326a3df7071e0cc74e16c876d676128757a",
+          "authorName": "@lori9507",
+          "commentText": "Thank God! A frigging arch?!? Vets and children on the streets. Go Chellie go!",
+          "publishedAt": "2026-11-29T16:40:50Z",
+          "videoId": "dChJURIZMp8",
+          "videoTitle": "11/25 Maine Rep. Chellie Pingree will get oversight authority over Trump with powerful new role",
+          "commentId": "UgxA7Nr_ncyYMNrYEaR4AaABAg",
+          "sentiment": -1
+        }
+      ]
     },
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.7666666666666666,
+      "overallSentiment": -0.65,
       "newsSentiment": -1,
       "socialSentiment": -0.3,
-      "youtubeSentiment": -1,
+      "youtubeSentiment": null,
       "mentions": {
         "news": 1,
         "social": 32,
-        "youtube": 1,
-        "total": 34
+        "youtube": 0,
+        "total": 33
       },
       "news": [
         {
@@ -601,18 +612,7 @@
           "sentiment": 0
         }
       ],
-      "youtube": [
-        {
-          "id": "94a41615d0610e64d2afce74821ec099a7f6cc60ef168a58068d82be8fb32f86",
-          "authorName": "@Frank-ss6ms",
-          "commentText": "Pete is explaining Pride and Honor associated with the names of Great Americans , Senator King is totally wrong and trying to increase racism and racial influence to appease the far left woke members of the Democratic Socialist Political Party",
-          "publishedAt": "2026-11-28T15:37:30Z",
-          "videoId": "X1TFfN8dp4c",
-          "videoTitle": "ANGUS KING CHALLENGES HEGSETH!",
-          "commentId": "UgyTD5-9wCxcAG-ApHh4AaABAg",
-          "sentiment": -1
-        }
-      ]
+      "youtube": []
     }
   ]
 }
