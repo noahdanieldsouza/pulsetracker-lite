@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-11-30T02:38:55.996Z",
+  "lastUpdated": "2026-11-30T12:22:18.720Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.01873333333333334,
+      "overallSentiment": 0.010525925925925902,
       "newsSentiment": 0.9538,
-      "socialSentiment": -0.010000000000000009,
+      "socialSentiment": 0.07777777777777778,
       "mentions": {
         "news": 1,
-        "social": 10,
+        "social": 9,
         "youtube": 1,
-        "total": 12
+        "total": 11
       },
       "news": [
         {
@@ -26,6 +26,22 @@
         }
       ],
       "social": [
+        {
+          "id": "eef8eadf45de999e0d2199c7f55da4b494ed6a764975ef8202331bb2a988f7d9",
+          "authorHandle": "sethcotlar.bsky.social",
+          "postText": "I mean, they nominated a logger named Troy Jackson to run against her, so this isn’t THAT surprising.",
+          "createdAt": "2026-11-30T07:10:27.164Z",
+          "uri": "at://did:plc:miczfsfixolk42l7343z3bpd/app.bsky.feed.post/3n3j6hfavs22j",
+          "sentiment": -0.3
+        },
+        {
+          "id": "e1134a4141c0393d1d9bf476e3bab103f8bb9e6f4c77668afa9ffed4cfb880c9",
+          "authorHandle": "im-just-sayin.bsky.social",
+          "postText": "I agree completely. You can read through my posts on here to verify that.\n\nI was hounded by many angry Dems claiming it was all a GOP psyop meant to save Susan Collins, and pushing Platner out of the race was giving up that seat and ensuring 6 more years of Collins.\n\nCongrats again to Troy Jackson.",
+          "createdAt": "2026-11-30T05:23:04.286Z",
+          "uri": "at://did:plc:c4yqslsahoo7o7bl5qndojpd/app.bsky.feed.post/3n3iyhetpuc23",
+          "sentiment": 0.1
+        },
         {
           "id": "1acc917b71b606bd41743ac2eb22418c5b9ebb23dabb4ccc6cc89935b1ab572c",
           "authorHandle": "jamelle33.bsky.social",
@@ -81,30 +97,6 @@
           "createdAt": "2026-11-29T19:30:37.342Z",
           "uri": "at://did:plc:vgpa562ktrs7c3qnwlise3c7/app.bsky.feed.post/3n3hxdyn3ec2k",
           "sentiment": 0.2
-        },
-        {
-          "id": "3bebe8a558be3f6d7f5d23aa285677de6962e976ee29f023a010cf48fb5d34c8",
-          "authorHandle": "pressherald.com",
-          "postText": "Troy Jackson should stand up for Maine lobstermen’s privacy | Opinion",
-          "createdAt": "2026-11-29T11:00:50+00:00",
-          "uri": "at://did:plc:d5o3s6f5eynrmd2r74voih2t/app.bsky.feed.post/3n3h2uh34hs26",
-          "sentiment": 0
-        },
-        {
-          "id": "6fcb51acbce901bbe029a3f9fed26e1fcaeae9cab6335351cb2d73e392666ba3",
-          "authorHandle": "robertmpayne.bsky.social",
-          "postText": "I gave money to Troy Jackson.",
-          "createdAt": "2026-11-29T05:54:57.741Z",
-          "uri": "at://did:plc:r56nqb5kh2mjqaddy62yu262/app.bsky.feed.post/3n3gjri74622o",
-          "sentiment": 0
-        },
-        {
-          "id": "4abf36a7bc2faef13b987c365f575fcae52bcdff613a04a30f5b3e851b224482",
-          "authorHandle": "mitchfriedfeld.bsky.social",
-          "postText": "Jon Ossoff: 40 in a couple of months\nAbdul E-S: 42\nJosh Turek: 48 in a few months\nAnnie Andrews: 46\nAmy Acton: 60\nMary Peltola: 53\nTroy Jackson: 68\nGina Hinojosa: 54 in a week\nJames Talarico: 37\n\nAnd lest we forget, AOC: 37.\n\nThis is what we need. I'm 76.",
-          "createdAt": "2026-11-29T04:17:17.766Z",
-          "uri": "at://did:plc:patpomhpic6gh643owp2bdfm/app.bsky.feed.post/3n3gectoses26",
-          "sentiment": -1
         }
       ],
       "youtube": [
@@ -141,26 +133,35 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": null,
+      "overallSentiment": 0,
       "newsSentiment": null,
-      "socialSentiment": null,
+      "socialSentiment": 0,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 0,
+        "social": 1,
         "youtube": 0,
-        "total": 0
+        "total": 1
       },
       "news": [],
-      "social": [],
+      "social": [
+        {
+          "id": "1e08213fe540d87d66c7dcddef959e0d58adf1bfa33cda0a0e89dc42a3325d27",
+          "authorHandle": "electricbluesfan.bsky.social",
+          "postText": "7/11 Trump's approval has never been lower, yet writing him off is risky.\n\nFour years ago, he was a pariah blamed for 2022 and facing potential charges. He stormed back 24 months later.\n\nThis year, he still ousted disloyal incumbents, while Maine's Paul LePage flipped a blue seat red.",
+          "createdAt": "2026-11-30T03:40:17.684Z",
+          "uri": "at://did:plc:g323nwoy6rzvxylyjmn243qu/app.bsky.feed.post/3n3isplvxls2z",
+          "sentiment": 0
+        }
+      ],
       "youtube": []
     },
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": -0.625,
+      "overallSentiment": -0.375,
       "newsSentiment": null,
-      "socialSentiment": -0.25,
+      "socialSentiment": 0.25,
       "youtubeSentiment": -1,
       "mentions": {
         "news": 0,
@@ -170,6 +171,14 @@
       },
       "news": [],
       "social": [
+        {
+          "id": "31380f6f0e88acebcd1dea6acefd15041f7284d113a47959a785266548b54b23",
+          "authorHandle": "officiallilsilver.bsky.social",
+          "postText": "Contribute to Chellie Pingree today!\n\nsecure.actblue.com/donate/cp-em...",
+          "createdAt": "2026-11-30T04:06:29.650Z",
+          "uri": "at://did:plc:onosb7hressea4vw5yyiajsk/app.bsky.feed.post/3n3iu6h2knc26",
+          "sentiment": 1
+        },
         {
           "id": "7d61b8531407cf0372aa181ba16a855555a4604e12648e6a1e0e19e6f5017917",
           "authorHandle": "luperamos1949.bsky.social",
@@ -193,14 +202,6 @@
           "createdAt": "2026-11-29T16:40:59.214Z",
           "uri": "at://did:plc:3nmoebyrw3m77vf5olv5lfho/app.bsky.feed.post/3n3hnunzbac2f",
           "sentiment": 0
-        },
-        {
-          "id": "6580db635c6db4b37f7e91284325c51fee219fc3d5ce736cd50429aea1197e38",
-          "authorHandle": "grrlscientist.bsky.social",
-          "postText": "Propublica reported about a White House staffer who left his laptop and notes exposed on the D.C. metro, revealing plans to overhaul the Smithsonian\n\nDemocrats Vow to Shield Smithsonian From Any Trump Overhaul\n\nwww.propublica.org/article/smit...",
-          "createdAt": "2026-11-29T09:37:14.865Z",
-          "uri": "at://did:plc:uvocbeom6pwjubwplhbwl4co/app.bsky.feed.post/3n3gw6xhqfc2b",
-          "sentiment": -1
         }
       ],
       "youtube": [
@@ -219,15 +220,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.735,
+      "overallSentiment": -0.7338709677419355,
       "newsSentiment": -1,
-      "socialSentiment": -0.47,
+      "socialSentiment": -0.46774193548387094,
       "youtubeSentiment": null,
       "mentions": {
         "news": 1,
-        "social": 30,
+        "social": 31,
         "youtube": 0,
-        "total": 31
+        "total": 32
       },
       "news": [
         {
@@ -241,6 +242,94 @@
         }
       ],
       "social": [
+        {
+          "id": "76b392c4b950fb0634ad450cb8697821069091ca4d12cac353ab59cb0a1f9cd2",
+          "authorHandle": "tashisonam.bsky.social",
+          "postText": "Update Kanada\n\nyoutu.be/Nm4wlpc9pWY?...",
+          "createdAt": "2026-11-30T12:15:13.196Z",
+          "uri": "at://did:plc:wjemuohsvx2sf5hi54hwlmbo/app.bsky.feed.post/3n3jpie65zs24",
+          "sentiment": -1
+        },
+        {
+          "id": "3d4621fa6b311452114a9555a63de4704be7470a41fde717f911e55a5f0d8943",
+          "authorHandle": "conifergirl.bsky.social",
+          "postText": "Vote Angus King out the next time he is up for re-election!",
+          "createdAt": "2026-11-30T11:58:24.164Z",
+          "uri": "at://did:plc:cukyh664zwfwfsi2qo7otdkl/app.bsky.feed.post/3n3jokbuxbj2c",
+          "sentiment": -1
+        },
+        {
+          "id": "89734dc485cfd54187e9fffdcf5ed6b6bdf810aeb3afe098c8b67c293f302d5a",
+          "authorHandle": "conifergirl.bsky.social",
+          "postText": "Angus King this is truly disgusting behavior, you ought to lose your job for being so ignorant and/or bloodthirsty. So gross to make a public appearance for an AIPAC puppet who opposes Medicare for All on behalf of his rich donors",
+          "createdAt": "2026-11-30T11:57:52.428Z",
+          "uri": "at://did:plc:cukyh664zwfwfsi2qo7otdkl/app.bsky.feed.post/3n3jojdmpur2c",
+          "sentiment": -1
+        },
+        {
+          "id": "d81d7617bc68f1e1bd09b1919960dd366eb4ac294d17f38cd3c54d5fdee2f99e",
+          "authorHandle": "unwashedrepublic3.bsky.social",
+          "postText": "#AngusKing showed up uninvited at an anti-Schumer protest today in Brunswick to tell the organizers he ‘knows people are looking for change, but believes #ChuckSchumer is the best choice’ for #MajorityLeader\n\nwww.rawstory.com/chuck-schume...",
+          "createdAt": "2026-11-30T07:52:58.184Z",
+          "uri": "at://did:plc:ihc76r435sjh72ykplbngeng/app.bsky.feed.post/3n3jatg3pes2y",
+          "sentiment": -1
+        },
+        {
+          "id": "d8b3f5efa5311378613fea00dace6ebe09204c497282c2344de1b2caf34f1a0e",
+          "authorHandle": "teeveeben.bsky.social",
+          "postText": "What a fucking asshole lol",
+          "createdAt": "2026-11-30T06:54:14.911Z",
+          "uri": "at://did:plc:h5zlvjui3ahdzcpx6frgjatr/app.bsky.feed.post/3n3j5kfzy2s25",
+          "sentiment": -1
+        },
+        {
+          "id": "41ab9206d0caa24ad7b6ae960b75de141327f8a0c7cbeb46c57ee040883f811a",
+          "authorHandle": "msvillage.bsky.social",
+          "postText": "www.rawstory.com/chuck-schume...\n\nSen. Angus King (I-ME), who caucuses with Senate Democrats, showed up “uninvited” Saturday to a protest against Senate Minority Leader Chuck Schumer (D-NY) and delivered an unwelcome message, independent journalist Nathan Bernard reported.",
+          "createdAt": "2026-11-30T06:42:49.662Z",
+          "uri": "at://did:plc:vboazwz4q62ewk6yzxeuuwwk/app.bsky.feed.post/3n3j4vyjxik2w",
+          "sentiment": 0
+        },
+        {
+          "id": "9a020085808b5639f111e7104e57de98903b74d44e13e7fb4f238f32dd7a8c19",
+          "authorHandle": "ydnar024.bsky.social",
+          "postText": "Schumer needs to go. He is a weak man who always gives in. The vote that made insurance premiums go sky high. He did it with Senators that weren't up for election.  \nCatherine Cortez Masto \nJohn Fetterman \nDick Durbin \nJeanne Shaheen \nMaggie Hassan \nAngus King \nTim Kaine\nJacky Rosen \n\nPrimary them!",
+          "createdAt": "2026-11-30T03:45:21.267Z",
+          "uri": "at://did:plc:pk47rqr3a3gv4sjc3ncqe5po/app.bsky.feed.post/3n3isyngmhq2t",
+          "sentiment": -1
+        },
+        {
+          "id": "ffbfe1be69eea3d9cade31fa96f111c2672f94e39079d735dc7ebd40f01108ae",
+          "authorHandle": "opinionated-terran.bsky.social",
+          "postText": "If you cant even get Angus King in on your schemes, you are cooked",
+          "createdAt": "2026-11-30T03:32:09.226Z",
+          "uri": "at://did:plc:setzqzeefo4xc34ice235edh/app.bsky.feed.post/3n3isb23gsk2x",
+          "sentiment": 1
+        },
+        {
+          "id": "3d9e2323017c65cb2124ad9b3c83a28f76cf60db7e9b8deecca42f5453004462",
+          "authorHandle": "justneedtosay.bsky.social",
+          "postText": "substack.com/@genxgirl199...",
+          "createdAt": "2026-11-30T03:03:59.147Z",
+          "uri": "at://did:plc:ucmenw4nvznclzezczyh63mn/app.bsky.feed.post/3n3iqoocc2k2s",
+          "sentiment": 0
+        },
+        {
+          "id": "5371fa42365ebeb8c7a91cf729c515db6ccbe14267d4d06057e2c1b9321584d9",
+          "authorHandle": "crystal4mvpharris.bsky.social",
+          "postText": "Senator King said I ain't got time for that.",
+          "createdAt": "2026-11-30T02:46:55.799Z",
+          "uri": "at://did:plc:baaeb2uyxddyprgl6sxjik7p/app.bsky.feed.post/3n3ipq6een22n",
+          "sentiment": 0
+        },
+        {
+          "id": "04bea76d5e56af62a8e3a0ef43b23ffd7cf9b0de6588c32457f55bed9a1f354f",
+          "authorHandle": "dotard777.bsky.social",
+          "postText": "Jackson has and will support.  Our Independent senator, Angus King, is firmly in the Schumer camp.  We will continue to work on him.",
+          "createdAt": "2026-11-30T02:42:49.431Z",
+          "uri": "at://did:plc:4wlrh3ufxnwqasqsum4djgd7/app.bsky.feed.post/3n3ipitfmzk2d",
+          "sentiment": 0
+        },
         {
           "id": "67c8ac016998dd003efb6cb918a1b63676fffb41be0586bb7b99025a29fed363",
           "authorHandle": "callyson.bsky.social",
@@ -400,86 +489,6 @@
           "createdAt": "2026-11-29T12:35:03.723Z",
           "uri": "at://did:plc:6566tpbrxjjurok6l4y5fghy/app.bsky.feed.post/3n3ha4w3gzs2i",
           "sentiment": -1
-        },
-        {
-          "id": "eb4466edcd104cf7384f9735eb9e1428bb5595f47a852ab19f1ab7174c23679b",
-          "authorHandle": "googeliart.bsky.social",
-          "postText": "Senator crashes anti-Schumer rally with unwelcome message amid Dem feud: report \n\nwww.rawstory.com/chuck-schume...",
-          "createdAt": "2026-11-29T12:14:10.608Z",
-          "uri": "at://did:plc:do46s3u6h22vzu6nogkm4rc7/app.bsky.feed.post/3n3h6xkzfw22v",
-          "sentiment": -0.5
-        },
-        {
-          "id": "e0be8ee5d8c45ef7b55104670f4b94aac0a6d87a105bc987850fa2185c9c5b29",
-          "authorHandle": "reanderthal.bsky.social",
-          "postText": "I don't think Schumer has anything on King, I just think King pulls for the status quo and the already-powerful as a matter of his own preference, and Chuck is their standard bearer.\n\nThank goodness Angus III did not come anywhere close to winning the nomination for governor!",
-          "createdAt": "2026-11-29T11:36:12.715Z",
-          "uri": "at://did:plc:d6jgogtbueqtyuuo547iouhv/app.bsky.feed.post/3n3h4tooaks24",
-          "sentiment": -0.5
-        },
-        {
-          "id": "87b9927ee0124434b7af28e041fb757bed54464bb8e7b0e03a7cd4138d4acfe9",
-          "authorHandle": "holdmybooks.bsky.social",
-          "postText": "🤔He declined to endorse in Collins vs. Jackson (I know he's an I who caucuses with Dems but still.).",
-          "createdAt": "2026-11-29T11:32:35.453Z",
-          "uri": "at://did:plc:mnmzpxebkmcg6rjchfgitc6c/app.bsky.feed.post/3n3h4n7hjx222",
-          "sentiment": -0.5
-        },
-        {
-          "id": "65f5b576e1e85916224e338f11d630d242463f0de233a398354c263763dc94e9",
-          "authorHandle": "dirleton.bsky.social",
-          "postText": "Edinburgh Castle (Scotland) reconstruction suggestion of 1445 siege by King James II of Scots with the Black Douglas against Lord Crichton supported by the Red Douglas, Earl of Angus. #EdinburghCastle #ScottishCastles #HistoryRebuilt",
-          "createdAt": "2026-11-29T08:17:26.083Z",
-          "uri": "at://did:plc:4rmxrxgnxzgqezienqgtegt7/app.bsky.feed.post/3n3grqajrgc2m",
-          "sentiment": 0
-        },
-        {
-          "id": "62e6907fdcd4125cfb7528f8e9e39578b98d30335eb2fdafc62d7eb2f7385fc2",
-          "authorHandle": "zg4ever.bsky.social",
-          "postText": "Senator crashes anti-Schumer rally with unwelcome message amid Dem feud: report www.rawstory.com/chuck-schume...",
-          "createdAt": "2026-11-29T08:16:02.264Z",
-          "uri": "at://did:plc:iszl3urrjybkykuamj2tz7ei/app.bsky.feed.post/3n3grnqlpys2g",
-          "sentiment": -0.5
-        },
-        {
-          "id": "033102a731616a879d7ad69bda46e92587a90c00edfcf664b18f0db136299ee4",
-          "authorHandle": "sharon43302.bsky.social",
-          "postText": "AIPAC protecting AIPAC. King is worried about losing out on the billionaire money. You know the  ones that financed Epstein and were clients. 70,000 Americans die because of no health care. They have been killing Americans to get as much of our money as they can for Israel.",
-          "createdAt": "2026-11-29T05:30:30.103Z",
-          "uri": "at://did:plc:w3imlslbeawahq57zunm3tls/app.bsky.feed.post/3n3gifqkdwk2i",
-          "sentiment": -1
-        },
-        {
-          "id": "219da10259a9cba2ec8b110a16fd15ca8f66427de46fb35766a600e43f92966a",
-          "authorHandle": "leftonmainst.bsky.social",
-          "postText": "www.rawstory.com/chuck-schume...",
-          "createdAt": "2026-11-29T04:51:52.398Z",
-          "uri": "at://did:plc:zdapcoh3f6wxrfaoe5tun6r7/app.bsky.feed.post/3n3ggao7iac2v",
-          "sentiment": 0
-        },
-        {
-          "id": "385b6be2b90da25ddde78e5ada7d62c59c9e416910b2d88c397b589dc9cb2ffa",
-          "authorHandle": "frankri504.bsky.social",
-          "postText": "Angus king of Maine is another old fool that needs to fuck off !\nStanding behind Schumer says it all .\n\nwww.rawstory.com/chuck-schume...",
-          "createdAt": "2026-11-29T03:49:00.589Z",
-          "uri": "at://did:plc:ondltw6nog3bzeonsworie4j/app.bsky.feed.post/3n3gcqb52xk26",
-          "sentiment": -1
-        },
-        {
-          "id": "d42b152fef72e0c46da0d2312fe3f243f84113f5618941f451c91850d70e65af",
-          "authorHandle": "andrewlevesque.bsky.social",
-          "postText": "www.rawstory.com/chuck-schume...\n🙄🙄 On Saturday, a protest was held in Brunswick to demand that King back Van Hollen for Senate majority leader. Earlier this week, a coalition of union members and other progressive leaders rallied at King’s office to deliver a letter signed by more than 1,800 …",
-          "createdAt": "2026-11-29T02:51:46.300Z",
-          "uri": "at://did:plc:vbljassbrgzig2nauh6mg5g6/app.bsky.feed.post/3n3g7jvwv4c2r",
-          "sentiment": -0.6
-        },
-        {
-          "id": "9fbac1027cba07242b54c2035a09c69ff1a319a69988c97596a7edf9223d893f",
-          "authorHandle": "fullslack.bsky.social",
-          "postText": "These boomers are more willing to call out the fascism in the Democratic Party by name than AOC, Zohran, & essentially every progressive in government. The base believes there’s fascism, so why don’t our politicians message against it?",
-          "createdAt": "2026-11-29T02:46:48.828Z",
-          "uri": "at://did:plc:q4kdx6fcdk4jllhog2lhjxwe/app.bsky.feed.post/3n3g7b2as3k2a",
-          "sentiment": 0
         }
       ],
       "youtube": []
