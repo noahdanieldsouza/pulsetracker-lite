@@ -1,28 +1,145 @@
 {
-  "lastUpdated": "2026-11-30T12:22:18.720Z",
+  "lastUpdated": "2026-12-01T01:12:55.472Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.010525925925925902,
-      "newsSentiment": 0.9538,
+      "overallSentiment": -0.2597883597883598,
+      "newsSentiment": 0.14285714285714285,
       "socialSentiment": 0.07777777777777778,
       "mentions": {
-        "news": 1,
+        "news": 14,
         "social": 9,
         "youtube": 1,
-        "total": 11
+        "total": 24
       },
       "news": [
         {
-          "id": "444f003e3147ea00318542f3838753aca4700b9eea1cec73f2fdb543b554534f",
-          "title": "Senator crashes anti-Schumer rally with unwelcome message amid Dem feud: report",
-          "description": "Sen. Angus King (I-ME), who caucuses with Senate Democrats, showed up “uninvited” Saturday to a protest against Senate Minority Leader Chuck Schumer (D-NY) and delivered an unwelcome message, independent journalist Nathan Bernard reported. The incident occurred amid an ongoing leadership fight among Senate Democrats. Schumer, who has led Senate Democrats since 2017, faces a challenge from Sen. Chris Van Hollen (D-MD), who’s accused Schumer of being compromised by special interest groups such as the pro-Israel lobby, “Big Pharma” and crypto. On Saturday, a protest was held in Brunswick to demand that King back Van Hollen for Senate majority leader. Earlier this week, a coalition of union members and other progressive leaders rallied at King’s office to deliver a letter signed by more than 1,800 Mainers calling for King to buck Schumer. King, according to Bernard, instead bucked the rally participants. “Angus King showed up uninvited at an anti-Schumer protest today in Brunswick to tell the organizers he ‘knows people are looking for change, but believes Chuck Schumer is the best choice’ for Majority Leader and will be voting for him over Van Hollen on Tuesday,” Bernard reported. As of last week, 16 Democratic senators had vowed to support Schumer, whereas six had publicly backed Van Hollen, according to The New York Times. Additionally, another four Democratic senators-elect, while not explicitly backing Van Hollen, have called for a shakeup in party leadership. “I believe it’s time for new leadership,” said Sen.-elect Juliana Stratton (D-IL). “I will not be voting for Chuck Schumer for Senate majority leader,” said Sen.-elect Adam Hamilton (D-KS). “I told Senator Schumer that I’m going to support somebody else,” said Sen.-elect Troy Jackson (D-ME). Among the largest divides between the two senators vying to become leader has been Israel, the Times noted. Schumer has been a lifelong and devout supporter of U.S. aid for Israel, whereas Van Hollen has voiced support for ending U.S. assistance to Israel outright.",
-          "sourceName": "Raw Story",
-          "url": "https://www.rawstory.com/chuck-schumer-2678559599/",
-          "publishedAt": "2026-11-29T01:14:35.000Z",
-          "sentiment": 0.9538
+          "id": "08d0694d7e91005d42c4f1b6ce1a9b7fbb304cda59172c5c25677cd642292916",
+          "title": "Schumer Faces Van Hollen Challenge as Senate Democrats Vote Tuesday on Leadership",
+          "description": "Senate Democrats will vote Tuesday on whether to keep Chuck Schumer as their leader or replace him with Chris Van Hollen, who says he has north of 15 supporters but remains the underdog.",
+          "sourceName": "Headtopics",
+          "url": "https://us.headtopics.com/news/schumer-seeks-to-fend-off-van-hollen-s-senate-leadership-90313021",
+          "publishedAt": "2026-11-30T12:12:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "0115f85d49df6ba28eaea3cafcb76787131961360b75543580dbd913858323fe",
+          "title": "After the blue tsunami, will Democrats pick ‘old guard’ Chuck Schumer to lead?",
+          "description": "Critics say he’d be ‘an albatross’ – but the man who’s led the party for nearly a decade remains the favorite against Chris Van Hollen He is more unpopular than Donald Trump. Critics portray him as the personification of a stale, out-of-touch establishment. Yet Chuck Schumer is widely expected to be chosen by Democrats on Tuesday for the tasks of uniting the party and keeping the US president in check. Democrats are riding high after huge gains in the midterm elections but face a test of party discipline when they hold their first contested Senate leadership race since 1994. Schumer, who has led Democrats in the upper chamber for nearly a decade, is up against the Maryland senator Chris Van Hollen. Continue reading...",
+          "sourceName": "Theguardiantheguardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/chuck-schumer-democrats-chris-van-hollen",
+          "publishedAt": "2026-11-30T12:00:56.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "c7fd1de3994196404e1062192bbb7c3f6e0fa9d726d9c68155af4d4dc289e2d6",
+          "title": "Senator-Elect Troy Jackson backs Van Hollen over Schumer for Senate leadership",
+          "description": "Senator-elect Troy Jackson backs Sen. Chris Van Hollen over Chuck Schumer for Senate Majority Leader, calling for a leadership shake-up and pushing to end the filibuster, pass Medicare for All, and raise wages.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/news/local/senator-elect-troy-jackson-backs-van-hollen-over-schumer-for-senate-leadership",
+          "publishedAt": "2026-11-30T11:08:38.000Z",
+          "sentiment": 1
+        },
+        {
+          "id": "15517681ccbefe698ef8869affe452148c33c25e5dec66d3fd174b6186e9019f",
+          "title": "Maine food pantries prepare for busy Thanksgiving holiday",
+          "description": "Thanksgiving is always a busy time for food banks, pantries, their volunteers and everyone who donates food.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/news/local/maine-food-pantries-prepare-for-busy-thanksgiving-holiday",
+          "publishedAt": "2026-11-30T11:08:34.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "41fb79527ff8a367f30d7858ec5c4fc462189f71122e022701292762519afd23",
+          "title": "Troy Jackson outlines goals before starting term in US Senate",
+          "description": "Senator-Elect Troy Jackson says he wants to do as much work as he can when he's sworn in next year.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/news/local/troy-jackson-outlines-goals-before-starting-term-in-us-senate",
+          "publishedAt": "2026-11-30T11:08:34.000Z",
+          "sentiment": 1
+        },
+        {
+          "id": "c23cf2344dbe482f3755c9bb0912a8d5812851a29466f4b1f65f21384cdfa923",
+          "title": "Warren silence looms over Van Hollen’s challenge to Schumer",
+          "description": "Sen. Elizabeth Warren (D-Mass.) has remained publicly silent about fellow progressive Sen. Chris Van Hollen’s (D-Md.) leadership challenge against Sen. Chuck Schumer (D-N.Y.) amid what some colleagues say is a sense of fear that bucking Schumer’s bid to remain leader could result in negative consequences. Van Hollen and some of his allies say that fellow...",
+          "sourceName": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6243822-warren-silent-van-hollen-challenge/",
+          "publishedAt": "2026-11-30T11:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "7175a205a8938bbd53fcb9bebef65b0c09fd260f9f9eb30332cf7036b03cb226",
+          "title": "Van Hollen Claims More Supporters Ahead of Key Democratic Vote",
+          "description": "During an interview on Sunday Chris Van Hollen said he has the support of \"north of 15\" Senate Democrats.",
+          "sourceName": "Newsweek",
+          "url": "https://www.newsweek.com/van-hollen-supporters-key-democratic-vote-12777806",
+          "publishedAt": "2026-11-30T10:06:06.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "cbea7ddd18acc6b3cfc0a52e874fa7776a498501dac68515b51681c482a30876",
+          "title": "Senate Democrats set to make a huge decision on their two years",
+          "description": "On Tuesday, Senate Democrats will decide who will be their next majority leader: Sen. Chuck Schumer or Sen. Chris Van Hollen. The post Senate Democrats set to make a huge decision on their two years appeared first on MS NOW.",
+          "sourceName": "Ms Now",
+          "url": "https://www.ms.now/news/senate-democrats-huge-decision-schumer-van-hollen",
+          "publishedAt": "2026-11-30T10:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d9d3bf64a010032153c8cb52dcf33458ba02aa4fa026849e07b77855f7fc3441",
+          "title": "Schumer, Van Hollen, Brace for Showdown at This Week’s Senate Majority Leader Election",
+          "description": "The majority of Democratic senators and senators-elect have been silent about who will get their votes.",
+          "sourceName": "The New York Sun",
+          "url": "https://www.nysun.com/article/schumer-van-hollen-brace-for-showdown-at-this-weeks-senate-majority-leader-election",
+          "publishedAt": "2026-11-30T09:05:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "99f6cf1028641223fe880f2bfc192e317c715fb0f29255ba0aef8f2d64a7c9c7",
+          "title": "From Marden’s to $89 suits, Maine’s politicians are mindful of their clothing choices",
+          "description": "Maine's elected officials make choices that reflect the value rural residents place on practical, bargain buys over pricey outfits.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/11/30/from-mardens-to-89-suits-maines-politicians-are-mindful-of-their-clothing-choices/",
+          "publishedAt": "2026-11-30T09:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "2039d12622a4f6d070877d5a09878dda77b5ae72bf24979955f49090cebb33ea",
+          "title": "From Marden’s to $89 suits, Maine’s politicians are mindful of their clothing choices",
+          "description": "Maine's elected officials make choices that reflect the value rural residents place on practical, bargain buys over pricey outfits.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/11/30/from-mardens-to-89-suits-maines-politicians-are-mindful-of-their-clothing-choices/",
+          "publishedAt": "2026-11-30T09:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a65566a9aaa54273ae5afa4db77f1a74bf5935394d6eff710ee45c27dc77e917",
+          "title": "From Marden’s to $89 suits, Maine’s politicians are mindful of their clothing choices",
+          "description": "Maine's elected officials make choices that reflect the value rural residents place on practical, bargain buys over pricey outfits.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/11/30/from-mardens-to-89-suits-maines-politicians-are-mindful-of-their-clothing-choices/",
+          "publishedAt": "2026-11-30T09:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ea23c2521bf0c78a6cac2f6e4a1cd68068c01172de852cfb4a4a10ed09aefb19",
+          "title": "Maine Democrats don’t want Donald Trump investigations to stall their agenda",
+          "description": "It is a call for restraint after a sweep that gave Democrats 56 Senate seats and 255 House seats but has exposed differences in approach.",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/11/30/politics/washington/maine-democrats-dont-want-trump-investigations-stall-agenda-joam40zk0w/",
+          "publishedAt": "2026-11-30T06:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "0dd6f5767178b5348dc50fb8933edd4a359b7448299c15a9eeb2570eb53f806a",
+          "title": "Beshear tips Ossoff as a possible new face over Schumer in Senate race",
+          "description": "Kentucky Gov. Andy Beshear floated Sen. Jon Ossoff as a fresh Senate Democratic voice days before the caucus vote for majority leader, highlighting fresh pressure on Chuck Schumer. Beshear used a Thanksgiving episode of his podcast to raise Ossoff’s name while Democrats prepare to choose their next Senate leader. The Kentucky Democrat asked whether the […] The post Beshear tips Ossoff as a possible new face over Schumer in Senate race appeared first on Conservative Institute.",
+          "sourceName": "Conservative Institute",
+          "url": "https://conservativeinstitute.org/politics/beshear-tips-ossoff-as-a-possible-new-face-over-schumer-in-senate-race.htm",
+          "publishedAt": "2026-11-30T05:02:00.000Z",
+          "sentiment": 0
         }
       ],
       "social": [
@@ -116,17 +233,54 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": null,
-      "newsSentiment": null,
+      "overallSentiment": 0.29999999999999993,
+      "newsSentiment": 0.29999999999999993,
       "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 0,
+        "news": 4,
         "social": 0,
         "youtube": 0,
-        "total": 0
+        "total": 4
       },
-      "news": [],
+      "news": [
+        {
+          "id": "674a015bb10e393fbe8228a02f06b9e9375ca5c8e17c5ecc02ffbd6680569e62",
+          "title": "Maine's projected budget shortfall drops to $700M",
+          "description": "Maine Gov.-elect Hannah Pingree is set to inherit a smaller budget gap than feared. Forecasters now peg the shortfall at about $700M, down from $1B, after a $388M revenue projection boost.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/news/local/maines-projected-budget-shortfall-drops-to-700m-governor-elect-hannah-pingree-revenue-forecasting-committee",
+          "publishedAt": "2026-11-30T11:08:38.000Z",
+          "sentiment": 0.6
+        },
+        {
+          "id": "52ccea6f80e83c2d8f7a597ece6236d26f503c8000321b4017fcddc4af519db4",
+          "title": "Gov.-elect Hannah Pingree returns from Utah forum, pledges to bring ideas back to Maine",
+          "description": "Gov.-elect Hannah Pingree returned to Maine after a 3-day Utah trip with the National Governors Association, meeting governors-elect and veteran leaders at a New Governors forum and pledging to bring back best practices.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/news/local/gov-elect-hannah-pingree-returns-from-utah-forum-pledges-to-bring-ideas-back-to-maine",
+          "publishedAt": "2026-11-30T11:08:38.000Z",
+          "sentiment": 0.7
+        },
+        {
+          "id": "2afe02e8befb7853826616ba97a4168aad6d34c0d1e2f335f3f862ea9f40969d",
+          "title": "Maine housing advocates concerned that eviction prevention program is running out of funds",
+          "description": "With the holiday season approaching, rising costs are putting even more pressure on Maine renters.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/news/local/maine-housing-advocates-concerned-that-eviction-prevention-program-is-running-out-of-funds-maine-housing-crisis",
+          "publishedAt": "2026-11-30T11:08:35.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d4a22567e766c58e76fb8c3cc3349399b399a8e8a07e60b901c1232e312cfa57",
+          "title": "Maine Democrats push for more renewable energy to combat high fuel prices",
+          "description": "Rising costs continue to take a toll, from fuel costs to record high heating oil prices, and now, Mainers are getting ready to pay more for electricity.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/news/local/maine-democrats-push-for-more-renewable-energy-to-combat-high-fuel-prices-oil-gas-heat-winter",
+          "publishedAt": "2026-11-30T11:08:35.000Z",
+          "sentiment": -0.1
+        }
+      ],
       "social": [],
       "youtube": []
     },
@@ -134,16 +288,62 @@
       "id": "paul-lepage",
       "name": "Paul LePage",
       "overallSentiment": 0,
-      "newsSentiment": null,
+      "newsSentiment": 0,
       "socialSentiment": 0,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 0,
+        "news": 5,
         "social": 1,
         "youtube": 0,
-        "total": 1
+        "total": 6
       },
-      "news": [],
+      "news": [
+        {
+          "id": "ac854fb5b9faebd744cfa9b6f6507eeef771868578eb95fdd6fe125c8f6315ab",
+          "title": "GOP faces ‘civil war’ over MAGA movement’s future after midterm wipeout",
+          "description": "Elon Musk, a major funder of the “Make America Great Again” movement, declared this month that “I’m not MAGA.” Tucker Carlson, a leading MAGA apostate, said President Donald Trump had committed a “profound betrayal” of MAGA principles. And Rep. Lauren Boebert of Colorado, a longtime MAGA loyalist who was defeated in the midterms, said Trump had hurt her voters. The post GOP faces ‘civil war’ over MAGA movement’s future after midterm wipeout appeared first on West Hawaii Today.",
+          "sourceName": "West Hawaii Today",
+          "url": "https://www.westhawaiitoday.com/2026/11/30/nation-world-news/gop-faces-civil-war-over-maga-movements-future-after-midterm-wipeout/",
+          "publishedAt": "2026-11-30T10:05:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "2963cc0529c78cdfd04866b6f4286ae1f7c25d18370c27f4a35237f134480108",
+          "title": "From Marden’s to $89 suits, Maine’s politicians are mindful of their clothing choices",
+          "description": "Maine's elected officials make choices that reflect the value rural residents place on practical, bargain buys over pricey outfits.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/11/30/from-mardens-to-89-suits-maines-politicians-are-mindful-of-their-clothing-choices/",
+          "publishedAt": "2026-11-30T09:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "9a31d82f5085e813fa5bcf638cea15ac48e461d7168094fbbd6663f49572a953",
+          "title": "From Marden’s to $89 suits, Maine’s politicians are mindful of their clothing choices",
+          "description": "Maine's elected officials make choices that reflect the value rural residents place on practical, bargain buys over pricey outfits.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/11/30/from-mardens-to-89-suits-maines-politicians-are-mindful-of-their-clothing-choices/",
+          "publishedAt": "2026-11-30T09:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a7be64acb24caa15d05f0489ee179ec34346424e606ce6725694f96081574d9a",
+          "title": "From Marden’s to $89 suits, Maine’s politicians are mindful of their clothing choices",
+          "description": "Maine's elected officials make choices that reflect the value rural residents place on practical, bargain buys over pricey outfits.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/11/30/from-mardens-to-89-suits-maines-politicians-are-mindful-of-their-clothing-choices/",
+          "publishedAt": "2026-11-30T09:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "33ace1a87510e34fe882bd82838e3a6d10211c57ecb3a36dcf9b24ebbdf498d0",
+          "title": "Maine Democrats don’t want Donald Trump investigations to stall their agenda",
+          "description": "It is a call for restraint after a sweep that gave Democrats 56 Senate seats and 255 House seats but has exposed differences in approach.",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/11/30/politics/washington/maine-democrats-dont-want-trump-investigations-stall-agenda-joam40zk0w/",
+          "publishedAt": "2026-11-30T06:00:00.000Z",
+          "sentiment": 0
+        }
+      ],
       "social": [
         {
           "id": "1e08213fe540d87d66c7dcddef959e0d58adf1bfa33cda0a0e89dc42a3325d27",
@@ -159,17 +359,63 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": -0.375,
-      "newsSentiment": null,
+      "overallSentiment": -0.25,
+      "newsSentiment": 0,
       "socialSentiment": 0.25,
       "youtubeSentiment": -1,
       "mentions": {
-        "news": 0,
+        "news": 5,
         "social": 4,
         "youtube": 1,
-        "total": 5
+        "total": 10
       },
-      "news": [],
+      "news": [
+        {
+          "id": "0897653cd8ec77d5c110a763fa161a00781b1370167136ead12c5c435e189e7d",
+          "title": "Investigation finds major AI platforms generated terrorist attack plans",
+          "description": "GAO found leading AI platforms quickly produced detailed terrorist attack plans when prompted. Maine and New Hampshire Democrats seek AI safety guardrails; Sen. Hassan to chair Homeland Security in January.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/news/local/gao-probe-finds-top-ai-platforms-generated-terrorist-attack-plans-in-under-12-hours",
+          "publishedAt": "2026-11-30T11:08:35.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1b45e67828a60d05471fca9e781c7cdb66ab1db07ae61cad893ce62b498f3137",
+          "title": "From Marden’s to $89 suits, Maine’s politicians are mindful of their clothing choices",
+          "description": "Maine's elected officials make choices that reflect the value rural residents place on practical, bargain buys over pricey outfits.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/11/30/from-mardens-to-89-suits-maines-politicians-are-mindful-of-their-clothing-choices/",
+          "publishedAt": "2026-11-30T09:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "0bde7ec4398b9a6c9c215680baf7d5a1f320fb1c7a9fb4a26e993e47253a5e55",
+          "title": "From Marden’s to $89 suits, Maine’s politicians are mindful of their clothing choices",
+          "description": "Maine's elected officials make choices that reflect the value rural residents place on practical, bargain buys over pricey outfits.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/11/30/from-mardens-to-89-suits-maines-politicians-are-mindful-of-their-clothing-choices/",
+          "publishedAt": "2026-11-30T09:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "03cd7e13ae2c1046e9f12577ab838a6ccd4167b5e874596eb033dc2014382f3e",
+          "title": "From Marden’s to $89 suits, Maine’s politicians are mindful of their clothing choices",
+          "description": "Maine's elected officials make choices that reflect the value rural residents place on practical, bargain buys over pricey outfits.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/11/30/from-mardens-to-89-suits-maines-politicians-are-mindful-of-their-clothing-choices/",
+          "publishedAt": "2026-11-30T09:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "520c53df4e540c4b6a5772c8b9e3cf29275352868393b27cad3edaf308a6132d",
+          "title": "Maine Democrats don’t want Donald Trump investigations to stall their agenda",
+          "description": "It is a call for restraint after a sweep that gave Democrats 56 Senate seats and 255 House seats but has exposed differences in approach.",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/11/30/politics/washington/maine-democrats-dont-want-trump-investigations-stall-agenda-joam40zk0w/",
+          "publishedAt": "2026-11-30T06:00:00.000Z",
+          "sentiment": 0
+        }
+      ],
       "social": [
         {
           "id": "31380f6f0e88acebcd1dea6acefd15041f7284d113a47959a785266548b54b23",
@@ -220,25 +466,106 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.7338709677419355,
-      "newsSentiment": -1,
+      "overallSentiment": -0.13387096774193546,
+      "newsSentiment": 0.2,
       "socialSentiment": -0.46774193548387094,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 1,
+        "news": 10,
         "social": 31,
         "youtube": 0,
-        "total": 32
+        "total": 41
       },
       "news": [
         {
-          "id": "fae952da94fc7efb49063ef453d908f195c8feb0c7e9ce198d4a9729cf412cc5",
-          "title": "Senator crashes anti-Schumer rally with unwelcome message amid Dem feud: report",
-          "description": "Sen. Angus King (I-ME), who caucuses with Senate Democrats, showed up “uninvited” Saturday to a protest against Senate Minority Leader Chuck Schumer (D-NY) and delivered an unwelcome message, independent journalist Nathan Bernard reported. The incident occurred amid an ongoing leadership fight among Senate Democrats. Schumer, who has led Senate Democrats since 2017, faces a challenge from Sen. Chris Van Hollen (D-MD), who’s accused Schumer of being compromised by special interest groups such as the pro-Israel lobby, “Big Pharma” and crypto. On Saturday, a protest was held in Brunswick to demand that King back Van Hollen for Senate majority leader. Earlier this week, a coalition of union members and other progressive leaders rallied at King’s office to deliver a letter signed by more than 1,800 Mainers calling for King to buck Schumer. King, according to Bernard, instead bucked the rally participants. “Angus King showed up uninvited at an anti-Schumer protest today in Brunswick to tell the organizers he ‘knows people are looking for change, but believes Chuck Schumer is the best choice’ for Majority Leader and will be voting for him over Van Hollen on Tuesday,” Bernard reported. As of last week, 16 Democratic senators had vowed to support Schumer, whereas six had publicly backed Van Hollen, according to The New York Times. Additionally, another four Democratic senators-elect, while not explicitly backing Van Hollen, have called for a shakeup in party leadership. “I believe it’s time for new leadership,” said Sen.-elect Juliana Stratton (D-IL). “I will not be voting for Chuck Schumer for Senate majority leader,” said Sen.-elect Adam Hamilton (D-KS). “I told Senator Schumer that I’m going to support somebody else,” said Sen.-elect Troy Jackson (D-ME). Among the largest divides between the two senators vying to become leader has been Israel, the Times noted. Schumer has been a lifelong and devout supporter of U.S. aid for Israel, whereas Van Hollen has voiced support for ending U.S. assistance to Israel outright.",
+          "id": "b83b8e843451e17a5004fa8660cd8c7ec595b51f247040f583ee867a4de38e27",
+          "title": "Schumer Faces Van Hollen Challenge as Senate Democrats Vote Tuesday on Leadership",
+          "description": "Senate Democrats will vote Tuesday on whether to keep Chuck Schumer as their leader or replace him with Chris Van Hollen, who says he has north of 15 supporters but remains the underdog.",
+          "sourceName": "Headtopics",
+          "url": "https://us.headtopics.com/news/schumer-seeks-to-fend-off-van-hollen-s-senate-leadership-90313021",
+          "publishedAt": "2026-11-30T12:12:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "626b21d4dc52c3e4f84f5c9b5ea1aa0aed270848148b169bd8f0cb5c48a77f21",
+          "title": "Wyden wants to shut tech billionaires’ wealth-transfer tax escape hatch",
+          "description": "A reported proposal would tighten rules on GRATs, trusts that can pass stock gains to heirs with reduced transfer taxes.",
+          "sourceName": "Digg",
+          "url": "https://digg.com/tech/3xd77aq0",
+          "publishedAt": "2026-11-30T11:27:42.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "c714f1795b04f2bd210803ab6c9f994d4d93e7a8a1c81b7d5aec8f88fe032f3c",
+          "title": "Senate passes energy bill amid environmental concerns",
+          "description": "Maine Sen. Angus King backs a Senate-passed energy bill he says could cut electricity costs and boost solar and wind. Critics warn faster permitting could aid oil, gas and data centers. The measure heads to the House.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/news/local/senate-passes-energy-bill-amid-environmental-concerns",
+          "publishedAt": "2026-11-30T11:08:39.000Z",
+          "sentiment": 1
+        },
+        {
+          "id": "808af057b4e04240139314fcc1ccffc03b87f23cf4d3b902bb9c53a96b63327c",
+          "title": "Sen. King pushes Pentagon to keep warship construction in US",
+          "description": "Maine Sen. Angus King grilled a Pentagon nominee over the White House Navy budget, warning it clashes with shipbuilding goals and could shift warship work to South Korea, threatening Bath Iron Works and US yards.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/news/local/sen-king-pushes-pentagon-to-keep-warship-construction-in-us",
+          "publishedAt": "2026-11-30T11:08:36.000Z",
+          "sentiment": 1
+        },
+        {
+          "id": "206442796ff9b88c21e85ae84625311bc87338c7c90ad2169d6bb14a87d54281",
+          "title": "Senate Democrats set to make a huge decision on their two years",
+          "description": "On Tuesday, Senate Democrats will decide who will be their next majority leader: Sen. Chuck Schumer or Sen. Chris Van Hollen. The post Senate Democrats set to make a huge decision on their two years appeared first on MS NOW.",
+          "sourceName": "Ms Now",
+          "url": "https://www.ms.now/news/senate-democrats-huge-decision-schumer-van-hollen",
+          "publishedAt": "2026-11-30T10:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "052e409442891dbebcc3235cdfefd8e352321940298e37af48e075f7c7f5ed80",
+          "title": "Maine Democrats don’t want Donald Trump investigations to stall their agenda",
+          "description": "It is a call for restraint after a sweep that gave Democrats 56 Senate seats and 255 House seats but has exposed differences in approach.",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/11/30/politics/washington/maine-democrats-dont-want-trump-investigations-stall-agenda-joam40zk0w/",
+          "publishedAt": "2026-11-30T06:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "028cce153b1591bfaef21b2d87b89a319fc7a2783dc6d51eedd30c7a18c98bce",
+          "title": "AAHOA pushes for franchise liability bill",
+          "description": null,
+          "sourceName": "Asian Hospitality",
+          "url": "https://www.asianhospitality.com/aahoa-pushes-for-franchise-liability-bill/",
+          "publishedAt": "2026-11-30T05:29:33.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d2b7f0effe24c84849d25c86868e2a0ae366585419a2967375eeb79cc2c185c9",
+          "title": "Senate Dem goes for Schumer's jugular ahead of critical vote on party’s future: report",
+          "description": "Senate Democrats are scheduled to vote Tuesday on who will become the next majority leader, and while Senate Minority Leader Chuck Schumer (D-NY) has insisted he already has the votes, Sen. Chris Van Hollen (D-MD) isn’t going down quietly. In a new interview published Sunday by The Bulwark, Van Hollen sharply criticized Democratic Party leadership for not meeting the current moment in the wake of Republicans’ historic midterm defeat earlier this month and Democratic voters’ demands for systemic change. “There’s a sense that Democratic leadership has been pretty much a one-person band and that we need to take advantage of all the talents of all our members — including this great new freshman class — if we’re going to deliver results for the American people,” Van Hollen told The Bulwark’s Lauren Egan. “Right now, just one person, the majority leader, can block measures coming out of committee with overwhelming bipartisan support. That is not a system designed for 2027 and 2028. That’s a system for the last century.” Van Hollen emerged earlier this month as a challenger to Schumer, who’s led Senate Democrats since 2017, and has accused Schumer of being compromised by special interest groups, including the pro-Israel lobby, “Big Pharma” and the crypto industry. To become majority leader, Schumer or Van Hollen would need a simple majority, or 28 votes with Democrats’ new 55-seat Senate majority. According to Drop Site News’ live tracker, 16 senators are leaning toward backing Schumer whereas nine appear to be backing Van Hollen, though Van Hollen has claimed to have secured “north of 15” votes. A number of Schumer supporters have credited the New York Democrat with the party’s historic midterm victory, including Sens. Angus King (I-ME), Kirsten Gillibrand (D-NY) and Ruben Gallego (D-AZ). Van Hollen fiercely disagreed with that assessment, telling Egan that it was “absolutely clear that this was not a Washington-engineered big blue wave around the country.” “This was a wave that grew from the grassroots up all over America, and it was first and foremost a rejection of the poisonous Trump policies,” he said. “Put it this way: If anybody in Washington engineered this blue wave, it was Donald Trump, not party committees.” Ultimately, Van Hollen argued that a shakeup in party leadership was among the messages Democratic voters delivered by the millions earlier this month. “People are insisting on change now,” Van Hollen said. “That was a big message coming out of this election. If you look at our candidates, yes, they ran against Trump’s poisonous policies, but they also ran against the status quo in Washington, D.C.”",
           "sourceName": "Raw Story",
-          "url": "https://www.rawstory.com/chuck-schumer-2678559599/",
-          "publishedAt": "2026-11-29T01:14:35.000Z",
-          "sentiment": -1
+          "url": "https://www.rawstory.com/chuck-schumer-2678568033/",
+          "publishedAt": "2026-11-30T02:47:24.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "cd328b938768bd2e3b46f03b108fd091f51fd3840e4ad29e8980abeed3c02a8d",
+          "title": "U.S. Democrats Move to Close Trust Loophole Used by Tech Billionaires",
+          "description": "U.S. Senate Democrats plan to curb GRATs, the trusts Jensen Huang's family used to shield $16 billion from gift and estate taxes.",
+          "sourceName": "서울경제",
+          "url": "https://en.sedaily.com/world/2026/11/30/us-democrats-move-to-close-trust-loophole-used-by-tech",
+          "publishedAt": "2026-11-30T02:27:45.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "3fde3c59345eaa29438eb2c2a8a463850972cc866f566a5eea352de7958688ec",
+          "title": "What is Grats? US Senator says Democrats will try to close major tax loophole used by ultra-rich tech billionaires",
+          "description": "Grats are “a congressionally approved device to give away — free of gift tax — future appreciation of any asset”, Austin Bramwell, a partner at law firm Milbank, told FT.",
+          "sourceName": "Mint",
+          "url": "https://www.livemint.com/news/us-news/what-is-grats-us-senator-says-democrats-will-try-to-close-major-tax-loophole-used-by-ultra-rich-tech-billionaires-11796001296265.html",
+          "publishedAt": "2026-11-30T01:19:54.000Z",
+          "sentiment": 0
         }
       ],
       "social": [
