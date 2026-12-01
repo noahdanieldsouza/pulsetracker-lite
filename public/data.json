@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-01T01:12:55.472Z",
+  "lastUpdated": "2026-12-01T02:50:18.623Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.2597883597883598,
+      "overallSentiment": 0.11031746031746031,
       "newsSentiment": 0.14285714285714285,
       "socialSentiment": 0.07777777777777778,
       "mentions": {
         "news": 14,
         "social": 9,
-        "youtube": 1,
-        "total": 24
+        "youtube": 0,
+        "total": 23
       },
       "news": [
         {
@@ -216,19 +216,8 @@
           "sentiment": 0.2
         }
       ],
-      "youtube": [
-        {
-          "id": "6d457655881fc2d2348dca074da4cd9801af6b8d2a79da6e67b99f09af66fd65",
-          "authorName": "@LangelihleNgema",
-          "commentText": "Never mind the name Troy,are you related to Michael Jackson?",
-          "publishedAt": "2026-11-29T13:38:47Z",
-          "videoId": "jlDePiQZVoc",
-          "videoTitle": "EP.205 Troy on being married to a man for 7 years to accepting his calling and being with a woman. ",
-          "commentId": "UgzBA85b45tdZXgaUA14AaABAg",
-          "sentiment": -1
-        }
-      ],
-      "youtubeSentiment": -1
+      "youtube": [],
+      "youtubeSentiment": null
     },
     {
       "id": "hannah-pingree",
@@ -359,15 +348,15 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": -0.25,
+      "overallSentiment": 0.125,
       "newsSentiment": 0,
       "socialSentiment": 0.25,
-      "youtubeSentiment": -1,
+      "youtubeSentiment": null,
       "mentions": {
         "news": 5,
         "social": 4,
-        "youtube": 1,
-        "total": 10
+        "youtube": 0,
+        "total": 9
       },
       "news": [
         {
@@ -450,18 +439,7 @@
           "sentiment": 0
         }
       ],
-      "youtube": [
-        {
-          "id": "aa2c0aaa6af7a7314e58a67f79ab9326a3df7071e0cc74e16c876d676128757a",
-          "authorName": "@lori9507",
-          "commentText": "Thank God! A frigging arch?!? Vets and children on the streets. Go Chellie go!",
-          "publishedAt": "2026-11-29T16:40:50Z",
-          "videoId": "dChJURIZMp8",
-          "videoTitle": "11/25 Maine Rep. Chellie Pingree will get oversight authority over Trump with powerful new role",
-          "commentId": "UgxA7Nr_ncyYMNrYEaR4AaABAg",
-          "sentiment": -1
-        }
-      ]
+      "youtube": []
     },
     {
       "id": "angus-king",
