@@ -1,136 +1,100 @@
 {
-  "lastUpdated": "2026-12-04T18:32:29.301Z",
+  "lastUpdated": "2026-12-04T20:23:26.706Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.06333333333333334,
-      "newsSentiment": 0,
+      "overallSentiment": 0.12183333333333334,
+      "newsSentiment": 0.11699999999999999,
       "socialSentiment": 0.12666666666666668,
       "mentions": {
-        "news": 13,
+        "news": 9,
         "social": 15,
         "youtube": 0,
-        "total": 28
+        "total": 24
       },
       "news": [
         {
-          "id": "65e2a8c8a96804b53f0bbcbed962ae4d29d118fd258c0a314c572030898037cf",
-          "title": "Warren declines to say if she voted for Schumer or Van Hollen in Senate leadership vote",
-          "description": "\"It’s all about moving forward now.\" Warren said. The post Warren declines to say if she voted for Schumer or Van Hollen in Senate leadership vote appeared first on Boston.com.",
-          "sourceName": "Boston",
-          "url": "https://www.boston.com/news/politics/2026/12/02/warren-declines-to-say-if-she-voted-for-schumer-or-van-hollen-in-senate-leadership-vote/",
-          "publishedAt": "2026-12-02T23:27:11.000Z",
-          "sentiment": -1
+          "id": "47f7547dd58f84856acf505eab2c4244bec58a911cf02310e5a3cf1258ab99cc",
+          "title": "Op-Ed: Passing Paid Leave Should Be a No Brainer for the Next Congress",
+          "description": "No one should have to fear that caring for a loved one will lead to financial ruin. By Wendy Chun-Hoon | December 2, 2026 The midterm elections sent a clear mandate to Congress: voters want change now. They want change that will make their lives more affordable and economically secure. Voters want to be able…",
+          "sourceName": "The Gilmer Mirror",
+          "url": "https://www.gilmermirror.com/2026/12/04/op-ed-passing-paid-leave-should-be-a-no-brainer-for-the-next-congress/",
+          "publishedAt": "2026-12-04T07:35:04.000Z",
+          "sentiment": 0.34
         },
         {
-          "id": "88c6568fb042c471f6dc118db544a486d75bcdd80b74bf4b7e5a7c0c058f9dd9",
-          "title": "Anne Carney and Shenna Bellows confirmed as Maine AG and secretary of state",
-          "description": "The Maine Legislature confirmed the state officers on Wednesday.",
+          "id": "8807cd27275405024392e54cb4bd6e6efde07dbe29b07efe4550429aa2e29450",
+          "title": "US must continue valuable leadership on global health",
+          "description": "“Sustained U.S. federal funding for global health programs, including immunizations and malaria prevention, is key to the economy and health of our state and our nation.”",
           "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/02/politics/state-politics/anne-carney-shenna-bellows-confirmed-maine-ag-secretary-of-state/",
-          "publishedAt": "2026-12-02T22:37:14.000Z",
-          "sentiment": 0
+          "url": "https://www.bangordailynews.com/2026/12/04/opinion/opinion-contributor/us-must-continue-valuable-leadership-on-global-health-joam40zk0w/",
+          "publishedAt": "2026-12-04T06:00:00.000Z",
+          "sentiment": 0.4767
         },
         {
-          "id": "0042acbf54e6711a79726946229457e514959a9a2b2b109fa209b73c3c974208",
-          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-          "description": "Top health and food officials for the Trump administration want to force changes to school lunches and unveiled their first proposed definition of ultraprocessed food.",
-          "sourceName": "Kamloops This Week",
-          "url": "https://www.castanetkamloops.net/news/World/639854/Trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-          "publishedAt": "2026-12-02T21:38:00.000Z",
-          "sentiment": 0
+          "id": "15a537d67215f25d6fa3e6ab42ce96ad3dc3049a67352c593b64d2e8546898ab",
+          "title": "Troy Jackson and Susan Collins aren’t working together on Senate transition",
+          "description": "Both Collins and Jackson assured a smooth transition after a bitter campaign, but neither they nor their teams have talked in recent weeks, according to multiple sources.",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/12/04/politics/washington/troy-jackson-susan-collins-senate-transition-joam40zk0w/",
+          "publishedAt": "2026-12-04T06:00:00.000Z",
+          "sentiment": -0.0387
         },
         {
-          "id": "598eed10f1f1844974e3c5d7b597e3687a424c1d092f5745f5b40a28c581fc98",
-          "title": "Jordan Wood to run for chair of Maine Democratic Party",
-          "description": "Democrat Jordan Wood says he’s running to become the next chair of the Maine Democratic Party.",
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/02/jordan-wood-run-chair-maine-democratic-party/",
-          "publishedAt": "2026-12-02T21:21:30.000Z",
-          "sentiment": 0
+          "id": "37f9c329414f794b19de6b9cbf65d03d1826cb31de391160e42ca8008bc32efd",
+          "title": "What Does Blue Shift Mean for U.S.-China Relations?",
+          "description": "While the Democratic victory in the U.S. midterm elections is unlikely to fundamentally alter Washington’s approach to China, a weakened but less politically constrained President Donald Trump could introduce new uncertainties and opportunities for U.S.-China relations.",
+          "sourceName": "China-us Focus",
+          "url": "https://www.chinausfocus.com/foreign-policy/what-does-blue-shift-mean-for-us-china-relations",
+          "publishedAt": "2026-12-04T03:04:00.000Z",
+          "sentiment": -0.1362
         },
         {
-          "id": "f8b58026994ea40eb7465f92439857e7825250557eb2135c0a0e249ec09768fc",
-          "title": "Senate Democrats choose Sen. Chuck Schumer as majority leader over Sen. Chris Van Hollen. Jon Stewart had a lot to say about it: ‘Game on’",
+          "id": "75173cffe45bfee69e8a45c8b05ec810892eea03fe16043a8390e812e5d4d4ce",
+          "title": "Troy Jackson and Susan Collins aren’t working together on Senate transition",
           "description": null,
-          "sourceName": "We Got This Covered",
-          "url": "https://wegotthiscovered.com/news/senate-democrats-choose-sen-chuck-schumer-as-majority-leader-over-sen-chris-van-hollen-jon-stewart-had-a-lot-to-say-about-it-game-on/",
-          "publishedAt": "2026-12-02T21:00:00.000Z",
+          "sourceName": "Newsbreak",
+          "url": "https://www.newsbreak.com/bangor-daily-news-1696700/5047163708004-troy-jackson-and-susan-collins-aren-t-working-together-on-senate-transition",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
           "sentiment": 0
         },
         {
-          "id": "29239404271070e85706ca646fd44a89ce1b846bd1d79c159f5e3b43f435feb6",
-          "title": "Dems project unity after Schumer re-elected Senate leader",
-          "description": "WASHINGTON—The incoming Senate Democratic majority elected current leader Chuck Schumer, D-N.Y., to be Majority Leader in the next Congress, in control of the agenda, patronage, choice committee assignments, and more. Schumer, who just turned 76, defeated Sen. Chris Van Hollen, D-Md., who will turn 68 next month, in a closed-door Democratic Caucus secret-ballot vote, 38-12. […]",
-          "sourceName": "People's World",
-          "url": "https://www.peoplesworld.org/article/dems-project-unity-after-schumer-re-elected-senate-leader/",
-          "publishedAt": "2026-12-02T20:27:06.000Z",
+          "id": "25aeca10a2f530d500fc3150a5819687f040bca5aafaea68a27fd0ddaf88c828",
+          "title": "Jackson urged to push for lifting lobster boat monitoring",
+          "description": "(The Center Square) — Maine Sen.-elect Troy Jackson is being urged by a conservative legal group to push for overturning a federal rule requiring GPS monitors on lobster boats. Jackson, an Allagash Democrat who rode […] Continue reading with a Black Chronicle subscription. Purchase The Black Chronicle Newspaper Subscription – Now with the All-New TBC Magazine! or The Black Chronicle Newspaper Subscription – Now with the All-New TBC Magazine!! to unlock this article and all subscriber content. Already subscribed? log in. The post Jackson urged to push for lifting lobster boat monitoring appeared first on The Black Chronicle.",
+          "sourceName": "The Black Chronicle",
+          "url": "https://blackchronicle.com/northeast/maine/jackson-urged-to-push-for-lifting-lobster-boat-monitoring/",
+          "publishedAt": "2026-12-03T23:44:59.000Z",
+          "sentiment": 0.3348
+        },
+        {
+          "id": "bbe805f3ec3519d60580660347804dc6cc272ee6473ce65d7913f5c247bfffa6",
+          "title": "Chuck Schumer reveals Senate Democratic leadership team: Who's doing what",
+          "description": "Chuck Schumer reveals Senate Democratic leadership team: Who's doing what Newsweek . 16 Saat Önce Chuck Schumer reveals Senate Democratic leadership team: Who's",
+          "sourceName": "Bundle",
+          "url": "https://www.bundle.app/en/breaking-news/chuck-schumer-reveals-senate-democratic-leadership-team-whos-doing-what-F5F6DB5A-14B5-5D4E-8A24-C378E62EBE88",
+          "publishedAt": "2026-12-03T23:03:45.000Z",
           "sentiment": 0
         },
         {
-          "id": "7eacbdf55b23e22bb05f295453103a0d7cbd7b6796867a4dfdbadc6dcad1a353",
-          "title": "Lead azide detonation in Iowa shows no toxic plume, says independent University of Iowa team (World)",
-          "description": "The detonation of 5 tons (4.54 metric tons) of dangerous lead azide did not spread a toxic plume of lead dust across southeastern Iowa as many had feared, according to the first set of findings released by a team outside of the federal government. The University of Iowa researchers found that lea...",
-          "sourceName": "Castanet",
-          "url": "https://www.castanet.net/news/World/639798/Lead-azide-detonation-in-Iowa-shows-no-toxic-plume-says-independent-University-of-Iowa-team",
-          "publishedAt": "2026-12-02T18:04:48.000Z",
-          "sentiment": 0
+          "id": "8450f09046556ba1b7d904a38359feda348e28b1155f3570d2d103e10b5aa0bc",
+          "title": "Chuck Schumer Reveals Senate Democratic Leadership Team: Who's Doing What",
+          "description": "Schumer touted the Democrats' \"largest and most diverse leadership team ever.\"",
+          "sourceName": "Newsweek",
+          "url": "https://www.newsweek.com/chuck-schumer-reveals-senate-democratic-leadership-team-whos-doing-what-12792286",
+          "publishedAt": "2026-12-03T23:03:45.000Z",
+          "sentiment": -0.0516
         },
         {
-          "id": "6cfe8a36ed719382c7dfb2d996b47cda6aced07c92166f16e8ed7c76349a855e",
-          "title": "Lead azide detonation in Iowa shows no toxic plume, says independent University of Iowa team",
-          "description": "The detonation of 5 tons (4.54 metric tons) of dangerous lead azide did not spread a toxic plume of lead dust across southeastern Iowa as many had feared, according to the first set of findings released by a team outside of the federal government.",
-          "sourceName": "Kamloops This Week",
-          "url": "https://www.castanetkamloops.net/news/World/639798/Lead-azide-detonation-in-Iowa-shows-no-toxic-plume-says-independent-University-of-Iowa-team",
-          "publishedAt": "2026-12-02T17:21:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "6dd57da8cfb655c28a8ccf434781923ad4864762ad8a1ded00a530e383127d5a",
-          "title": "Why does the US give aid to Israel? How it started and how it works",
-          "description": "Why does the US give aid to Israel? How it started and how it works Submitted by Daniel Tester on Tue, 12/01/2026 - 10:33 Washington gives billions to its closest Middle East ally on the understanding that the funds will pay for American weapons A protester holds a sign reading \"End US Aid to Israel\" during a pro-Palestinian demonstration in Orlando, Florida, on 11 May 2024 (AFP) The US has been the biggest provider of aid to Israel since the state was created in 1948. But amid heavy Republican Party defeats in the midterms, President Donald Trump said that this could soon change. Israel receives over $3bn from the US every year, despite being one of the world’s wealthiest nations, but is facing growing international isolation over its genocide in Gaza, occupation of the West Bank and war on Iran. Jared Kushner, special envoy for peace missions, warned in November that Israel risks becoming a “pariah” on the world stage. In the US, aid has emerged as a campaign issue. Over Thanksgiving, a 30-second advert broadcast during Saturday Night Live directed viewers to the advocacy group No More For Israel (NBC has since pulled the promo). But Trump’s remarks have been downplayed by US Ambassador to Israel Mike Huckabee, who said last week that he's \"not certain that there will be a cessation on an abrupt basis by the end of this year\". No formal plan for slashing aid has been announced. And lawmakers in Washington have meanwhile drafted measures that could integrate the US and Israeli militaries even further. Here’s everything you need to know about US aid to Israel. What’s the history behind US aid to Israel? The US was the first country to informally recognise Israel after it was founded in 1948, in the aftermath of the Holocaust and the Palestinian Nakba. During the 1950s, its assistance was largely economic, including loans and food aid under Washington's broader post-war aid programmes. But by the late 1960s, Washington had become a major arms supplier to Israel. Large-scale military aid began in earnest in 1971 when the US signed off on $545m in military loans following the 1967 Arab-Israeli war. Much of this was down to Cold War tensions, with Washington viewing Israel as an essential strategic bulwark against the USSR and communist influence in the Middle East. Following the 1973 Arab-Israeli war, Congress approved a further $2.2bn in emergency military assistance. Non-military aid was phased out from the 1990s, as Israel’s tech sector drove its economic growth, making it the 14th richest country by GDP per capita today. But military aid remained steadfast, with Israel viewed by Washington as an important ally against US regional adversaries, including Iran, Hamas, Hezbollah and Ansar Allah, better known as the Houthis. Military aid to Israel has been bolstered by decades of bipartisan support in the US Congress, lobbied by powerful pro-Israel organisations including Aipac (American Israel Public Affairs Committee) and Cufi (Christians United for Israel). Christian Zionist evangelicals, many of whom back not only Israel but also its occupation and settlement of Palestine as a fulfilment of biblical prophecies, are a powerful force within US politics and the Republican Party in particular. Trump administration members who identify as Christian Zionists include Secretary of War Pete Hegseth and Huckabee. In 2016, US President Barack Obama signed off on a Memorandum of Understanding (MoU) with Israeli Prime Minister Benjamin Netanyahu, through which Washington pledged $38bn for 2019-2028, equating to $3.8bn per annum - then the largest bilateral foreign aid commitment in US history. “America’s commitment to Israel’s security is unshakeable,\" Obama said, adding: \"The continued supply of the world’s most advanced weapons technology will ensure that Israel has the ability to defend itself from all manner of threats.” How much does the US give Israel each year? Since Israel was founded in 1948, it has received at least $174bn in foreign aid from the US (not adjusted for inflation), more than Washington has given to any other state. Of its current annual $3.8bn aid package, over 99 percent goes toward Israel’s military: the US provides $3.3bn in Foreign Military Financing (FMF), with another $500m ringfenced for missile defence programmes. FMF is a mechanism through which the US awards countries grants that can only be spent on weapons and equipment made by US manufacturers. Israel, for example, has used it to buy F-35 fighter jets, Apache helicopters and precision-guided bombs, among others. The separate $500m missile defence allocation supports systems such as Iron Dome, David's Sling and Arrow, which US companies have helped develop and produce. Congress also approved approximately $14.1bn in additional security assistance for Israel in April 2024, following the Hamas-led attack of 7 October 2023 and during Israel's subsequent genocide in Gaza. How is US aid to Israel agreed? Since the 1990s, US aid to Israel has been pledged in Memorandums of Understanding: diplomatic agreements between states that are non-binding but rarely broken. Congress must formally sign off on this aid each year in its annual budget, meaning that lawmakers could, in theory, vote to reduce or withhold assistance, although it never has. Unlike other states, Israel is allowed to spend around a quarter of its US military aid on weapons made in Israel, rather than the US, although that is being phased out to reach zero by 2028. It is also the only country to receive its FMF in a single lump sum at the start of each year, and can place orders with US defence manufacturers before it has received funds and based only on a pledge (this latter privilege also applies to Egypt). Israel is also one of a few countries that can buy weapons directly from licensed US manufacturers without the US government formally acting as an intermediary. The stipulation that Israel must buy American also subsidises the US arms industry, and has been cited as a reason to maintain US exports to Israel. “If we decide we don’t want to be a partner to Israel, we’re going to put a lot of Americans out of work,” Huckabee said on 28 November. How does US aid to Israel compare? In 2025, Israel was the second largest recipient of US foreign aid after Ukraine, which was given $18bn that year amid its defence of Russia’s invasion. Money earmarked for Israel in 2025 accounted for around 18 percent of all US military aid - or more than 60 percent if Ukraine is excluded. This continued access has underpinned Israel as one of the most powerful militaries in the Middle East, something Washington has sought to guarantee since the 1960s. US law encourages the sale of military hardware to Israel through the policy of Qualitative Military Edge (QME), which demands that Israel's armed forces will always be qualitatively superior to regional rivals which can marshal larger numbers. Under the Naval Vessel Transfers Act, passed in 2008 and expanded by Obama in 2013, the US is required to ensure that all arms exports to other regional states will not harm Israel’s “ability to counter and defeat any credible conventional military threat from any individual state or possible coalition of states or from non-state actors”. Why is there opposition to US aid to Israel? Israel is facing heavy scrutiny over its genocide in Gaza, which has killed at least 74,000 Palestinians and injured a further 176,000 since October 2023. It is now accused of genocide at the International Court of Justice, while Netanyahu’s arrest for alleged war crimes and crimes against humanity has been sought by the International Criminal Court. Public perceptions of Israel have shifted. A May 2026 poll by the Pew Research Centre found that 62 percent of Americans view the Israeli government negatively, up from 42 percent in 2022. A separate poll in August 2025 by Quinnipiac University found that 60 percent of Americans oppose sending further US military aid to Israel. In July, during the House debate on annual State Department spending, 103 Democrats and one Republican backed an amendment to eliminate $3.3bn in annual military aid to Israel. The measure was defeated by 314 votes to 104. The issue then featured prominently in November’s US midterms, with progressive Democrats including Abdul El-Sayed in Michigan and Troy Jackson in Maine, who both won Senate seats, campaigning against aid to Israel. Historically, libertarian Republicans such as Rand Paul have rejected all foreign aid, including to Israel. They are now joined by a growing number of right-wing politicians who have cast unwavering US support as a betrayal of Trump’s “America First” agenda - not least amid a spiralling cost-of-living crisis in the US. They include Marjorie Taylor Greene, the former far-right Republican representative for Georgia's 14th congressional district, who introduced an amendment to slash the annual $500m of support for Israel’s aerial defences in July 2025. Now Trump has said he will end military aid from 2027, although no further details have been provided. “Now, as far as paying Israel, Bibi Netanyahu and I have made a deal that we give Israel $4 billion a year, and we made a deal months ago that we're stopping,” Trump told Fox News on 3 November. “We've already agreed that by the end of this year we won't be paying Israel. Now we'll help Israel if they need it.” If it goes through, then it would mark a major departure for Trump, who criticised his Democrat predecessor Joe Biden for what he deemed a lack of support for Israel (US military aid to Israel rose under Biden). How would US aid cuts affect Israel? The US accounts for 68 percent of Israel’s major arms imports, according to the Stockholm International Peace Research Institute. Slashing military aid would reduce its ability to make these purchases, and potentially damage its ability to continue its wars in Iran, Gaza and Lebanon. But Israel has already pre-ordered billions of dollars worth of US military hardware based on funds it has yet to receive under FMF terms. Manufacturing for these orders has begun: cutting aid ahead of the expiry of Obama’s MoU in 2028 would create headaches for Washington as to who would foot the bill. Meanwhile, bipartisan lawmakers have drafted legislation to deepen ties with Israel as part of the National Defence Authorization Act. This would write military cooperation with Israel into US law, establishing a new Pentagon-led programme for joint defence research, technology development and weapons production, while also helping Israeli-developed systems enter US military programmes. The legislation is opposed by some Democrats, emboldened by the majority the party will hold in Congress from January and led by progressive Maryland Senator Chris Van Hollen. Even before Trump’s comments about aid after the midterm defeats, Washington had shown signs that it was reconsidering Israel’s regional military superiority. In November 2025, Trump said that the US would sell F-35 warplanes to Saudi Arabia amid a Washington visit by Saudi Crown Prince Mohammed bin Salman - bucking a years-long policy in which Israel had been the only Middle Eastern country permitted to buy the cutting-edge US jet. And this week he said that he would sell Turkey F-35 warplanes, claiming that Ankara has agreed to “get rid of” its Russian defence systems that hamstrung the transaction. What has Israel said about all this? Netanyahu has sought to present Trump’s comments as a boon for Israel. “The move by PM Netanyahu and President Trump from aid to partnership shows the strength and sophistication of our relationship, and its ability to adapt and stand strong over time,” Netanyahu said in a statement posted on X. “US military aid to Israel has always been a cross-the-aisle agreement.” Netanyahu had weeks earlier received Trump’s endorsement for re-election in October’s election in Israel, which resulted in no majority and has left Netanyahu fighting for his political future. But Israeli media has reported that defence and finance officials in Israel were taken aback by Trump’s comments. “We did not expect this announcement, certainly not today,” a senior, unnamed defence official told Israel’s Kan public broadcaster. “We will study the implications of the decision, which has yet to reach professional officials.\" Occupation Explainers Post Date Override 0 Update Date Mon, 05/04/2020 - 21:29 Update Date Override",
-          "sourceName": "Middleeasteye Net",
-          "url": "https://www.middleeasteye.net/explainers/how-much-why-aid-us-israel",
-          "publishedAt": "2026-12-02T16:15:21.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "75be5651e48d9003e6117e0cf049a13947cebcd1362fa52702849f5b24a81f65",
-          "title": "New Jersey man kills 2 children and a police officer, then dies in gunfight, authorities say (World)",
-          "description": "A New Jersey man killed two children and a police officer before being shot dead by other law enforcement officials in an eruption of violence that spanned three towns in the southern part of the state late Tuesday and early Wednesday, authorities said. The man, identified as 40-year-old Landy Ac...",
-          "sourceName": "Castanet",
-          "url": "https://www.castanet.net/news/World/639764/New-Jersey-man-kills-2-children-and-a-police-officer-then-dies-in-gunfight-authorities-say",
-          "publishedAt": "2026-12-02T15:35:11.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "9df1c5715b3bd3a91c2a2eef13b08688814aee8df740c85f98a49a29e5e4c516",
-          "title": "New Jersey man kills 2 children and a police officer, then dies in gunfight, authorities say",
-          "description": "A New Jersey man killed two children and a police officer before being shot dead by other law enforcement officials in an eruption of violence that spanned three towns in the southern part of the state late Tuesday and early Wednesday, authorities said.",
-          "sourceName": "Kamloops This Week",
-          "url": "https://www.castanetkamloops.net/news/World/639764/New-Jersey-man-kills-2-children-and-a-police-officer-then-dies-in-gunfight-authorities-say",
-          "publishedAt": "2026-12-02T15:24:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "492a3ec549568a98558589a3134df4333b54827daf2c4ae101c94173c9ba45cb",
-          "title": "Jennifer Welch suggests a Democratic 'coup' to take back party after Schumer elected Senate leader",
-          "description": "Far-left podcaster Jennifer Welch said Democrats may need a \"coup of the party\" after Sen. Chuck Schumer, D-N.Y., won the Senate majority leader vote Tuesday.",
-          "sourceName": "Fox News",
-          "url": "https://www.foxnews.com/media/jennifer-welch-suggests-democratic-coup-take-back-party-after-schumer-elected-senate-leader",
-          "publishedAt": "2026-12-02T14:46:25.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "8d0ea2bc40de5f0fad96db0498115b66fec528f7619e853ad2e4858e21ec2f0e",
-          "title": "Jordan Wood launches bid to become Maine Democratic Party Chairman",
-          "description": "The two-time congressional candidate has the support of Senator-elect Troy Jackson, the outgoing state party chairman, and former rivals.",
-          "sourceName": "Newscentermaine",
-          "url": "https://www.newscentermaine.com/article/news/politics/jordan-wood-launches-bid-to-become-maine-democratic-party-chairman/97-7954293a-b50b-462e-ad66-5c1faee646a2",
-          "publishedAt": "2026-12-02T14:44:53.000Z",
-          "sentiment": 1
+          "id": "2d3ea3b26a07b3765a65f1ed63a8afe80cfb896dca24cf56465738fbc4679417",
+          "title": "Jackson urged to push for lifting lobster boat monitoring",
+          "description": "(The Center Square) — Maine Sen.-elect Troy Jackson is being urged by a conservative legal group to push for overturning a federal rule requiring GPS monitors on lobster boats.",
+          "sourceName": "Thecentersquare",
+          "url": "https://www.thecentersquare.com/maine/article_1d8030c2-05ca-4fcf-b611-dd47974b5c1e.html",
+          "publishedAt": "2026-12-03T21:22:00.000Z",
+          "sentiment": 0.128
         }
       ],
       "social": [
@@ -261,153 +225,17 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0.15,
-      "newsSentiment": 0,
+      "overallSentiment": 0.3,
+      "newsSentiment": null,
       "socialSentiment": 0.3,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 15,
+        "news": 0,
         "social": 1,
         "youtube": 0,
-        "total": 16
+        "total": 1
       },
-      "news": [
-        {
-          "id": "96de0a80690158acc066a6dbc0edc3966ec1b2df672dbe141c3d7b1f0f26e326",
-          "title": "Maine lawmakers propose $50M in emergency heating relief",
-          "description": "With heating oil prices surging and winter approaching, Governor Janet Mills and bipartisan legislative leaders have introduced emergency legislation aimed at getting relief to Mainers who are struggling.",
-          "sourceName": "Wgme Television",
-          "url": "https://wgme.com/news/local/maine-lawmakers-propose-50m-in-emergency-heating-relief-energy-economy-prices",
-          "publishedAt": "2026-12-03T01:41:03.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "db7f79cfbaa592a1a943be47cb402357a8cefd1c26c9c76f5726dc744f270302",
-          "title": "Mills seeking $925.9M in cuts from Maine budget",
-          "description": "(The Center Square) — As Maine lawmakers returned to Augusta for a new session, Gov. Janet Mills is seeking close to $1 billion in cuts to the state budget to",
-          "sourceName": "Thecentersquare",
-          "url": "https://www.thecentersquare.com/maine/article_97e9e80d-6a22-461c-8301-12d142a3d1d5.html",
-          "publishedAt": "2026-12-02T23:33:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "b6945eb42c85cabd36e1454ff82b7e6866efaeed5b16ccca89e1f13726fa33fb",
-          "title": "Lawmakers begin session likely to be dominated by affordability and budget concerns",
-          "description": "Outgoing Gov. Janet Mills performed one of the final official acts of her 8-year tenure by swearing in lawmakers. And for the first time in Maine history, women will make up one-half of the Senate.",
-          "sourceName": "Maine Public",
-          "url": "https://www.mainepublic.org/politics/2026-12-02/lawmakers-begin-session-likely-to-be-dominated-by-affordability-and-budget-concerns",
-          "publishedAt": "2026-12-02T23:30:39.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "16e045e28b05efeab05e393cbfd71e00c12d28a18ce5d64ce9be496f85b0effa",
-          "title": "Anne Carney and Shenna Bellows confirmed as Maine AG and secretary of state",
-          "description": "The Maine Legislature confirmed the state officers on Wednesday.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/02/politics/state-politics/anne-carney-shenna-bellows-confirmed-maine-ag-secretary-of-state/",
-          "publishedAt": "2026-12-02T22:37:14.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "7e815901d6a5a998162100a3bced5c30760749fbff2de586f72440798ceb516a",
-          "title": "Head of York County Community College tapped to lead statewide system",
-          "description": "Trustees unanimously voted for Michael Fischer to be the next president of the statewide 7-college system.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/02/head-of-york-county-community-college-tapped-to-lead-statewide-system/",
-          "publishedAt": "2026-12-02T20:07:53.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "20d93c3a76a453efe3a0460af16f8f0211f105b42253910fdf09df7dc56f53a7",
-          "title": "Head of York County Community College tapped to lead statewide system",
-          "description": "Trustees unanimously voted for Michael Fischer to be the next president of the statewide 7-college system.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/02/head-of-york-county-community-college-tapped-to-lead-statewide-system/",
-          "publishedAt": "2026-12-02T20:07:53.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "cf1a74aa074ff213856b560f397930a156461d9666f4b9bf09a41a03afa004c5",
-          "title": "Head of York County Community College tapped to lead statewide system",
-          "description": "Trustees unanimously voted for Michael Fischer to be the next president of the statewide 7-college system.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/02/head-of-york-county-community-college-tapped-to-lead-statewide-system/",
-          "publishedAt": "2026-12-02T20:07:53.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "6ff160a1dea06e4c97dbdd8b6cb8b880c1112dd73ea3bec42401956dda900925",
-          "title": "Gov. Mills introduces heating oil assistance bill in state legislature",
-          "description": "Gov. Janet Mills and legislative leadership are sponsoring a bill that would help Mainers get some heating relief this winter.",
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/02/gov-mills-introduces-heating-oil-assistance-bill-state-legislature/",
-          "publishedAt": "2026-12-02T19:52:43.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "695d46952af3cebee9c15531b493a1fc8840f59527589d845fec6f60e1877c49",
-          "title": "Interim commissioner appointed to lead Maine DOT",
-          "description": "An interim commissioner has been appointed to lead the Maine Department of Transportation following the retirement of Dale Doughty.",
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/02/interim-commissioner-appointed-lead-maine-dot/",
-          "publishedAt": "2026-12-02T19:32:35.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "7b9eb40163abaebb6fa86c888ffcfc333c3c4a059e2d68f3bc2b5d35e1ec728c",
-          "title": "In a first, all 4 Wabanaki Nations seat representatives in Maine Legislature",
-          "description": "The Mi'kmaq Nation now has representation, while the Penobscot Nation filled its seat for the first time since 2015.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/02/in-a-first-all-4-wabanaki-nations-seat-representatives-in-maine-legislature/",
-          "publishedAt": "2026-12-02T19:01:32.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "ac8d6a06d27ec74539290fac7dc90940a937ae702ba3e2571ff1217acd76469e",
-          "title": "In a first, all 4 Wabanaki Nations seat representatives in Maine Legislature",
-          "description": "The Mi'kmaq Nation now has representation, while the Penobscot Nation filled its seat for the first time since 2015.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/02/in-a-first-all-4-wabanaki-nations-seat-representatives-in-maine-legislature/",
-          "publishedAt": "2026-12-02T19:01:32.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "00bb746df2fc51fad7c720748a5015f8678b1519afff748cd4889fac1ab6cb6a",
-          "title": "In a first, all 4 Wabanaki Nations seat representatives in Maine Legislature",
-          "description": "The Mi'kmaq Nation now has representation, while the Penobscot Nation filled its seat for the first time since 2015.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/02/in-a-first-all-4-wabanaki-nations-seat-representatives-in-maine-legislature/",
-          "publishedAt": "2026-12-02T19:01:32.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "6ee6d3967a6981ae5734040165eb5c8a79529b28f0e62c55d7015589676eeefc",
-          "title": "Gov. Mills introduces bill to put an additional $30 million in low-income heating oil relief",
-          "description": "The first bill of the 133rd Legislature would require Efficiency Maine to transfer money to the Home Energy Assistance Program and the Low-Income Assistance Program to assist with the cost of heating oil this winter.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/first-day-new-legislature-gov-mills-introduces-emergency-heating-oil-bill/74589270",
-          "publishedAt": "2026-12-02T16:46:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "f450cb4e4ab07b40eea31ab32aa8dff0783a50e778b4c7db18474af239bb60c6",
-          "title": "Janet Mills calls for steep cuts to help close $1 billion budget gap",
-          "description": "A memo from Mills' budget office outlines specific target reductions for each agency, with the steeper cuts in departments with larger program budgets.",
-          "sourceName": "Maine Public",
-          "url": "https://www.mainepublic.org/politics/2026-12-02/janet-mills-calls-for-steep-cuts-to-help-close-1-billion-budget-gap",
-          "publishedAt": "2026-12-02T15:58:34.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "a853f40a53c56c89a3bc81ba87b895b945008778fb9f4b38e391e1ad1d97e12e",
-          "title": "Mills Orders 17 Maine Agencies to Propose $925.9 Million in Cuts by Dec. 11",
-          "description": "Gov. Janet Mills has directed 17 state agencies to propose $925.9 million in spending reductions over the next two fiscal years, with plans due Dec. 11, according to reports on a memo her budget office sent to agency leaders Monday. The Department of Health and Human Services has a target of more than $231.5 million […] The post Mills Orders 17 Maine Agencies to Propose $925.9 Million in Cuts by Dec. 11 appeared first on News Pub.",
-          "sourceName": "News Pub",
-          "url": "https://newspub.live/northeast/maine/mills-orders-17-maine-agencies-to-propose-925-9-million-in-cuts-by-dec-11/",
-          "publishedAt": "2026-12-02T14:55:05.000Z",
-          "sentiment": 0
-        }
-      ],
+      "news": [],
       "social": [
         {
           "id": "dfabbb23bb6c1cb21044dc3a9846f52e038d211b807d67958674350f12e98c56",
@@ -428,55 +256,46 @@
       "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 5,
+        "news": 4,
         "social": 0,
         "youtube": 0,
-        "total": 5
+        "total": 4
       },
       "news": [
         {
-          "id": "c848e516b4cc1ff3d6d7f5dd7512344cf67989026b7d5c3c7bf88e977cbf96c4",
-          "title": "Ronald Brownstein: The GOP's Trump trap is even worse after the midterms",
-          "description": "The biggest question facing Republicans is what comes next after President Donald Trump. Ironically, the lawmakers who survived the midterms may be the least equipped to answer it. While Republicans need to develop a vision that can reach beyond ...",
-          "sourceName": "Arcamax",
-          "url": "https://www.arcamax.com/opeds/s-4357042",
-          "publishedAt": "2026-12-03T00:00:00.000Z",
+          "id": "dfb93c15e19f5816c199c96c23406b631c9531abc1c10218f198d913f1bbc4bc",
+          "title": "US must continue valuable leadership on global health",
+          "description": "“Sustained U.S. federal funding for global health programs, including immunizations and malaria prevention, is key to the economy and health of our state and our nation.”",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/12/04/opinion/opinion-contributor/us-must-continue-valuable-leadership-on-global-health-joam40zk0w/",
+          "publishedAt": "2026-12-04T06:00:00.000Z",
           "sentiment": 0
         },
         {
-          "id": "91fa158af15feb3ce7359908ca7683102cf8953256eb1c7c39698a01ba520caa",
-          "title": "In a first, all 4 Wabanaki Nations seat representatives in Maine Legislature",
-          "description": "The Mi'kmaq Nation now has representation, while the Penobscot Nation filled its seat for the first time since 2015.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/02/in-a-first-all-4-wabanaki-nations-seat-representatives-in-maine-legislature/",
-          "publishedAt": "2026-12-02T19:01:32.000Z",
+          "id": "bb10f521d15b8303df1932772a8133702b8244a9b6667c4f4cad4d3ff7d5647c",
+          "title": "Elon Musk gave super PACs $486 million to back Republican candidates during US midterm elections",
+          "description": "The $486 million that Musk donated to candidates and committees ensures his status as the largest contributor of the cycle.",
+          "sourceName": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/elon-musk-gave-super-pacs-486-million-to-back-republican-candidates-during-us-midterm-elections-101796356258045.html",
+          "publishedAt": "2026-12-04T04:05:15.000Z",
           "sentiment": 0
         },
         {
-          "id": "de1ea2dc54f4fe86b3e8ea2ae1fb570c8c11ef50afc632fb855dcb9b85257bdf",
-          "title": "In a first, all 4 Wabanaki Nations seat representatives in Maine Legislature",
-          "description": "The Mi'kmaq Nation now has representation, while the Penobscot Nation filled its seat for the first time since 2015.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/02/in-a-first-all-4-wabanaki-nations-seat-representatives-in-maine-legislature/",
-          "publishedAt": "2026-12-02T19:01:32.000Z",
+          "id": "7963b131a11d9d38c102a992c0a0a7edcf095f03cefb2f3a519c317ce79d4033",
+          "title": "Musk gave record $629 million to super PACs in US midterm elections",
+          "description": "He spent an additional US$41 million (S$53.08 million) to support Republican candidates in the final days before voters went to the polls.",
+          "sourceName": "Straitstimes",
+          "url": "https://www.straitstimes.com/world/united-states/musk-gave-record-629-million-to-super-pacs-in-us-midterm-elections",
+          "publishedAt": "2026-12-04T02:43:00.000Z",
           "sentiment": 0
         },
         {
-          "id": "7d8c4911a5625419dc08e15b8ebe270859f13db529ff369c75351369a7ae5fe8",
-          "title": "In a first, all 4 Wabanaki Nations seat representatives in Maine Legislature",
-          "description": "The Mi'kmaq Nation now has representation, while the Penobscot Nation filled its seat for the first time since 2015.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/02/in-a-first-all-4-wabanaki-nations-seat-representatives-in-maine-legislature/",
-          "publishedAt": "2026-12-02T19:01:32.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "4c05d0a6d63b7edd221b3e75ae2e787f9102cc52cceca455aaf729371586526a",
-          "title": "GOP divisions after midterm blowout spill into RNC chair race",
-          "description": "Intraparty tensions after the GOP’s midterm wipeout are threatening Joe Gruters’s post at the helm of the Republican National Committee (RNC) as the party looks to quickly pick up the pieces before 2028. RNC co-chair KC Crosbie launched a surprise challenge for leadership just days after the midterms, questioning whether the party did enough to [...]",
-          "sourceName": "Wfla",
-          "url": "https://www.wfla.com/news/national/gop-divisions-after-midterm-blowout-spill-into-rnc-chair-race/",
-          "publishedAt": "2026-12-02T17:54:42.000Z",
+          "id": "42f8c7e6fd779c803f0e70a93b4c7719f791d93c7d5d74e70ae40a7c4a298920",
+          "title": "Penobscot Nation representative sworn in to fill Maine Legislature seat vacant since 2015",
+          "description": "Air Force veteran James Sappier was sworn in as the Penobscot Nation’s tribal representative.",
+          "sourceName": "Wabi",
+          "url": "https://www.wabi.tv/2026/12/03/penobscot-nation-representative-sworn-fill-maine-legislature-seat-vacant-since-2015/",
+          "publishedAt": "2026-12-03T23:32:05.000Z",
           "sentiment": 0
         }
       ],
@@ -486,54 +305,17 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.10249999999999998,
-      "newsSentiment": 0.32499999999999996,
+      "overallSentiment": -0.12,
+      "newsSentiment": null,
       "socialSentiment": -0.12,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 4,
+        "news": 0,
         "social": 5,
         "youtube": 0,
-        "total": 9
+        "total": 5
       },
-      "news": [
-        {
-          "id": "9e62c1ec31e41f073674d805a1adfff3c48b0dd55def0dcfbaf6d40ee300b24b",
-          "title": "The MAHA movement isn’t giving up yet",
-          "description": "In 2024, the Make America Healthy Again movement was a political force. Robert F. Kennedy Jr.’s presidential elevated its national profile, and his appointment as the Department of Health and Human Services secretary — after dropping out and endorsing Donald …",
-          "sourceName": "Gnn Hd",
-          "url": "https://gnnhd.tv/news/57110/the-maha-movement-isnt-giving-up-yet",
-          "publishedAt": "2026-12-03T02:01:15.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "0181c344b3a79fecde3dcb169ef50216aea75e12b44454b278f51b072520004d",
-          "title": "Pingree warns 31,000 Mainers could lose Medicaid under work reporting rule",
-          "description": "Rep. Chellie Pingree warns the “Big Beautiful Bill” could cause a Jan. 1 Medicaid coverage cliff, risking coverage for 5M Americans and 31,000 Mainers. Lawmakers seek to repeal work reporting rules before Dec. 11.",
-          "sourceName": "Wgme Television",
-          "url": "https://wgme.com/newsletter-daily/pingree-warns-31000-mainers-could-lose-medicaid-under-work-reporting-rule",
-          "publishedAt": "2026-12-03T01:18:22.000Z",
-          "sentiment": 0.7
-        },
-        {
-          "id": "735b77647367f3acde62c615442645fc478fe1a59ce358b1f259ee8a261f4ab8",
-          "title": "Maine split: Golden votes for Bipartisan American Affordability and Jobs Act while Pingree votes against it",
-          "description": "Maine's representatives in the U.S. House were split on the Bipartisan American Affordability and Jobs Act, a sweeping overhaul of the federal permitting system for major energy and infrastructure projects.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/maine-votes-baaja-house-jared-golden-chellie-pingree/74594500",
-          "publishedAt": "2026-12-03T00:29:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "a4c66eb04434f024a69161324465fead25e3276674c9a96fc6778f6af840c8c3",
-          "title": "Congresswoman Pingree joins Democratic colleagues to urge repeal of Medicaid work requirements",
-          "description": "In a letter to Congressional leaders, Pingree and others said that the work requirements passed under the 2025 Big Beautiful Bill will result in the loss of health coverage for millions of Americans.",
-          "sourceName": "Maine Public",
-          "url": "https://www.mainepublic.org/politics/2026-12-02/congresswoman-pingree-joins-democratic-colleagues-to-urge-repeal-of-medicaid-work-requirements",
-          "publishedAt": "2026-12-02T22:01:25.000Z",
-          "sentiment": 0.6
-        }
-      ],
+      "news": [],
       "social": [
         {
           "id": "eb645f00a5dd4f7e313b94b106adf6cf37d332175408762e9ac8735b25508849",
@@ -581,8 +363,8 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": 0.08888888888888889,
-      "newsSentiment": 0,
+      "overallSentiment": 0.005555555555555564,
+      "newsSentiment": -0.16666666666666666,
       "socialSentiment": 0.17777777777777778,
       "youtubeSentiment": null,
       "mentions": {
@@ -593,57 +375,57 @@
       },
       "news": [
         {
-          "id": "3e003cb6b8b538f0b3b45be44eeb23bb37680f9371adba04281c59fc8c7192ca",
-          "title": "Maine split: Golden votes for Bipartisan American Affordability and Jobs Act while Pingree votes against it",
-          "description": "Maine's representatives in the U.S. House were split on the Bipartisan American Affordability and Jobs Act, a sweeping overhaul of the federal permitting system for major energy and infrastructure projects.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/maine-votes-baaja-house-jared-golden-chellie-pingree/74594500",
-          "publishedAt": "2026-12-03T00:29:00.000Z",
+          "id": "9afe1910d7695faef3516dffcdcf9c640c76e8023c5015d40803aebd96227e78",
+          "title": "US must continue valuable leadership on global health",
+          "description": "“Sustained U.S. federal funding for global health programs, including immunizations and malaria prevention, is key to the economy and health of our state and our nation.”",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/12/04/opinion/opinion-contributor/us-must-continue-valuable-leadership-on-global-health-joam40zk0w/",
+          "publishedAt": "2026-12-04T06:00:00.000Z",
+          "sentiment": -1
+        },
+        {
+          "id": "31c5b5ae64c3fed07ce61fea5ca165305f3d023d240007e8e041a91e938c0010",
+          "title": "Troy Jackson and Susan Collins aren’t working together on Senate transition",
+          "description": "Both Collins and Jackson assured a smooth transition after a bitter campaign, but neither they nor their teams have talked in recent weeks, according to multiple sources.",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/12/04/politics/washington/troy-jackson-susan-collins-senate-transition-joam40zk0w/",
+          "publishedAt": "2026-12-04T06:00:00.000Z",
           "sentiment": 0
         },
         {
-          "id": "bc865896ea9b90cf2d925911f227a329ec4a3f869c4ec0ccd207ec2a55f48a90",
-          "title": "Four Departing Lawmakers Mount a Last-Ditch Bid for a Legacy: Cheap Insulin",
-          "description": "The hope is to attach a $35 cap to a health care package that is still being negotiated, then hook that to a government funding bill.",
-          "sourceName": "The Washington Sun",
-          "url": "https://www.washingtonsun.com/congress/departing-lawmakers-shaheen-collins-millermeeks-degette-insulin-healthcare-package",
-          "publishedAt": "2026-12-02T23:34:50.000Z",
+          "id": "de3957492963d982141870377f9158f7b901b510eff08eb0d72448c75653105b",
+          "title": "Evening Networks Skip MASSIVE Bipartisan Win Unleashing U.S. Energy",
+          "description": "Evening Networks Skip MASSIVE Bipartisan Win Unleashing U.S. Energy Screenshot via NewsNation/Snapstream On Thursday afternoon, President Trump signed into law the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), which will serve as a generationally-defining overhaul of federal permits and environmental reviews for major energy projects. The BAAJA’s passage will speed up approvals of pipelines using oil, gas, and so-called renewable energies, but it was not of any interest to the flagship evening newscasts of ABC, CBS, and NBC. The bill passed the House on Tuesday with 46 Democrats in support. Back on November 19, the bill secured approval in the Senate, with support from 14 Democrats and Democratic-caucusing independent Angus King (ME). During the signing ceremony, Trump said that the BAAJA will go down in history for having an impact in line with the post-World War II creation of the Interstate Highway System. Here’s more on the bill from Jeff Mordock at The Washington Times: President Trump on Thursday signed into law a bill that dramatically overhauls the nation’s federal permitting process, delivering what his administration says will unlock up to $1.5 trillion in investment, accelerate energy production and lower electricity costs for American families. (....) The measure establishes stricter deadlines to complete federal environmental reviews, reduces the time opponents have to bring lawsuits challenging approved projects and restricts the government’s ability to revoke previously issued permits. The White House Council of Economic Advisers estimates the measure will result in $82 billion to $164 billion in additional economic output each year. For the average household, that will translate into wage increases of $306 to $637 and electric bill reductions of $178 to $251. The measure also addresses growing concerns that the proliferation of data centers is driving up electricity bills by requiring developers to shoulder the costs of additional power generation and transmission infrastructure needed to operate their facilities. The “Big Three” networks were certainly aware of the story, as each had stories on their respective websites, segments on their free streaming shows (ABC News Live, CBS News 24/7, and NBC News NOW), and repeated mentions over the last two years on their Sunday morning political talk shows. At NBC, they dedicated a news brief to the matter early Wednesday on a little-watched overnight show (Early Today) after the permitting reform measure secured final passage. In contrast, the Fox Business Network, Fox News Channel, Newsmax, Newsmax2, and NewsNation each carried at least a portion of the President’s remarks. As mentioned, the network evening newscasts had other priorities. On ABC’s World News Tonight, the CBS Evening News, and NBC Nightly News had full reports hypin a crocodile attack at a Mexican resort instead of a topic that, while not the most enticing or even scintillating topic, has the potential to reshape the American energy landscape and lower costs. Curtis Houck Thu, 12/03/2026 - 19:43 Marketing Timing Regular Search Engine Title Bipartisan Energy Bill Signed by Trump Speeds US Pipeline Approvals CNS Commentary Off Media Images Image",
+          "sourceName": "Newsbusters",
+          "url": "https://www.newsbusters.org/blogs/nb/curtis-houck/2026/12/03/evening-networks-skip-massive-bipartisan-win-unleashing-us-energy",
+          "publishedAt": "2026-12-04T00:43:00.000Z",
           "sentiment": 0
         },
         {
-          "id": "0e1065e905eba1348bcba866b0374a3c34a9aa492651f950040e4716b763ae08",
-          "title": "US Senate Rejects Bid To Permanently Bar Fixed-Stay Rule For International Students",
-          "description": "(MENAFN - IANS) Washington, Dec 3 (IANS) The US Senate has rejected, 46-52, a bid to take up a resolution that would have barred the Department of Homeland Security from reimposing fixed admission ...",
-          "sourceName": "Menafn",
-          "url": "https://menafn.com/1112058080/US-Senate-Rejects-Bid-To-Permanently-Bar-Fixed-Stay-Rule-For-International-Students",
-          "publishedAt": "2026-12-02T22:15:24.000Z",
+          "id": "692e8cdad3c46e93c3f02d2fa55cffbfb39959edd961ec4cbe903d6439f5aaed",
+          "title": "Evening Networks Skip MASSIVE Bipartisan Win Unleashing U.S. Energy",
+          "description": "Evening Networks Skip MASSIVE Bipartisan Win Unleashing U.S. Energy Screenshot via NewsNation/Snapstream On Thursday afternoon, President Trump signed into law the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), which will serve as a generationally-defining overhaul of federal permits and environmental reviews for major energy projects. The BAAJA’s passage will speed up approvals of pipelines using oil, gas, and so-called renewable energies, but it was not of any interest to the flagship evening newscasts of ABC, CBS, and NBC. The bill passed the House on Tuesday with 46 Democrats in support. Back on November 19, the bill secured approval in the Senate, with support from 14 Democrats and Democratic-caucusing independent Angus King (ME). During the signing ceremony, Trump said that the BAAJA will go down in history for having an impact in line with the post-World War II creation of the Interstate Highway System. Here’s more on the bill from Jeff Mordock at The Washington Times: President Trump on Thursday signed into law a bill that dramatically overhauls the nation’s federal permitting process, delivering what his administration says will unlock up to $1.5 trillion in investment, accelerate energy production and lower electricity costs for American families. (....) The measure establishes stricter deadlines to complete federal environmental reviews, reduces the time opponents have to bring lawsuits challenging approved projects and restricts the government’s ability to revoke previously issued permits. The White House Council of Economic Advisers estimates the measure will result in $82 billion to $164 billion in additional economic output each year. For the average household, that will translate into wage increases of $306 to $637 and electric bill reductions of $178 to $251. The measure also addresses growing concerns that the proliferation of data centers is driving up electricity bills by requiring developers to shoulder the costs of additional power generation and transmission infrastructure needed to operate their facilities. The “Big Three” networks were certainly aware of the story, as each had stories on their respective websites, segments on their free streaming shows (ABC News Live, CBS News 24/7, and NBC News NOW), and repeated mentions over the last two years on their Sunday morning political talk shows. At NBC, they dedicated a news brief to the matter early Wednesday on a little-watched overnight show (Early Today) after the permitting reform measure secured final passage. In contrast, the Fox Business Network, Fox News Channel, Newsmax, Newsmax2, and NewsNation each carried at least a portion of the President’s remarks. As mentioned, the network evening newscasts had other priorities. On ABC’s World News Tonight, the CBS Evening News, and NBC Nightly News had full reports hypin a crocodile attack at a Mexican resort instead of a topic that, while not the most enticing or even scintillating topic, has the potential to reshape the American energy landscape and lower costs. Curtis Houck Thu, 12/03/2026 - 19:43 Marketing Timing Regular Search Engine Title Bipartisan Energy Bill Signed by Trump Speeds US Pipeline Approvals CNS Commentary Off Media Images Image",
+          "sourceName": "News Busters",
+          "url": "https://newsbusters.org/blogs/nb/curtis-houck/2026/12/03/evening-networks-skip-massive-bipartisan-win-unleashing-us-energy",
+          "publishedAt": "2026-12-04T00:43:00.000Z",
           "sentiment": 0
         },
         {
-          "id": "cb1d73ef0eed2c7d3fcc47f0218599642a2cb10b4607b5bf8c195ce8e56f8524",
-          "title": "Dems project unity after Schumer re-elected Senate leader",
-          "description": "WASHINGTON—The incoming Senate Democratic majority elected current leader Chuck Schumer, D-N.Y., to be Majority Leader in the next Congress, in control of the agenda, patronage, choice committee assignments, and more. Schumer, who just turned 76, defeated Sen. Chris Van Hollen, D-Md., who will turn 68 next month, in a closed-door Democratic Caucus secret-ballot vote, 38-12. […]",
-          "sourceName": "People's World",
-          "url": "https://www.peoplesworld.org/article/dems-project-unity-after-schumer-re-elected-senate-leader/",
-          "publishedAt": "2026-12-02T20:27:06.000Z",
+          "id": "57d2ce55409d1b5fd73d6323f8cef316d5d9658e3f71d6fb3315af2977b0a84a",
+          "title": "Chuck Schumer reveals Senate Democratic leadership team: Who's doing what",
+          "description": "Chuck Schumer reveals Senate Democratic leadership team: Who's doing what Newsweek . 16 Saat Önce Chuck Schumer reveals Senate Democratic leadership team: Who's",
+          "sourceName": "Bundle",
+          "url": "https://www.bundle.app/en/breaking-news/chuck-schumer-reveals-senate-democratic-leadership-team-whos-doing-what-F5F6DB5A-14B5-5D4E-8A24-C378E62EBE88",
+          "publishedAt": "2026-12-03T23:03:45.000Z",
           "sentiment": 0
         },
         {
-          "id": "5555de8fb5d664153dc3c99533e965db0339a67d52c6efa7a2a2fbae7e7b16a8",
-          "title": "Exclusive: Sen. Heinrich reacts to BAAJA passage, pushing past opposition from friends and changes to the bill he’s already planning",
-          "description": "Column by Pat Davis, New Mexico Political Report & The New Mexico News – Love it or hate it, no one can deny that passing a massive rewrite of dozens of federal laws impacting how nearly every major department in the federal government executes its authority is a legislative victory no one saw coming in […] The post Exclusive: Sen. Heinrich reacts to BAAJA passage, pushing past opposition from friends and changes to the bill he’s already planning appeared first on The Paper..",
-          "sourceName": "Abqnews",
-          "url": "https://abq.news/2026/12/exclusive-sen-heinrich-reacts-to-baaja-passage-pushing-past-opposition-from-friends-and-changes-to-the-bill-hes-already-planning/",
-          "publishedAt": "2026-12-02T20:25:41.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "9387d60b863edd7ff63e5a2974bdfd63984b369cee0c3c4945ddbf4d1a8fdb8c",
-          "title": "Congress sends BAAJA to Trump as Democrats, unions split",
-          "description": "WASHINGTON—The so-called Bipartisan American Affordability and Jobs Act (BAAJA) of 2026 is headed to President Donald Trump’s desk after the House passed it 249-176 on Dec. 1. The lame-duck vote capped a fight that exposed strategic divides within the labor movement and the Democratic Party over jobs, the environment, and the power of and tech […]",
-          "sourceName": "People's World",
-          "url": "https://www.peoplesworld.org/article/congress-sends-baaja-to-trump-as-democrats-unions-split/",
-          "publishedAt": "2026-12-02T18:37:46.000Z",
+          "id": "f5b47fcbeb7a15072a4ed78119dc92a1b2be93c00287f3b7650dfdad86da3068",
+          "title": "Chuck Schumer Reveals Senate Democratic Leadership Team: Who's Doing What",
+          "description": "Schumer touted the Democrats' \"largest and most diverse leadership team ever.\"",
+          "sourceName": "Newsweek",
+          "url": "https://www.newsweek.com/chuck-schumer-reveals-senate-democratic-leadership-team-whos-doing-what-12792286",
+          "publishedAt": "2026-12-03T23:03:45.000Z",
           "sentiment": 0
         }
       ],
