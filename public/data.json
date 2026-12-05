@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-05T09:40:37.484Z",
+  "lastUpdated": "2026-12-05T18:28:26.130Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.0085,
+      "overallSentiment": -0.06422727272727274,
       "newsSentiment": 0.11699999999999999,
-      "socialSentiment": -0.09999999999999999,
+      "socialSentiment": -0.24545454545454548,
       "mentions": {
         "news": 9,
-        "social": 17,
+        "social": 11,
         "youtube": 0,
-        "total": 26
+        "total": 20
       },
       "news": [
         {
@@ -99,6 +99,30 @@
       ],
       "social": [
         {
+          "id": "68c97cdc5becd044286f92a3eace6eb1de0c395dd895482357502086fd5eef6e",
+          "authorHandle": "iwantmycountry26.bsky.social",
+          "postText": "substack.com/@troyjackson....",
+          "createdAt": "2026-12-05T14:24:27.371Z",
+          "uri": "at://did:plc:u6wpahdxudi2unba3go2nbsv/app.bsky.feed.post/3n3wj22gljs2e",
+          "sentiment": 0
+        },
+        {
+          "id": "37957fb5067327acd68d9cfe9b064a1410401b43d28bd4d0f20b575218f44b88",
+          "authorHandle": "outsidemoneybot.bsky.social",
+          "postText": "The Maine Standard, post-general report (Oct 15 to Nov 23): raised $459K, spent $3.2M ($3.1M in independent expenditures), $1K cash on hand.\n\nIndependent expenditures: $3.1M against Troy Jackson (ME).\n\nhttps://docquery.fec.gov/cgi-bin/forms/C00961342/2058384/",
+          "createdAt": "2026-12-05T11:47:56.521118Z",
+          "uri": "at://did:plc:qs2uvpgbtdlitpgxlko4nsn4/app.bsky.feed.post/3n3wac6zj2t2z",
+          "sentiment": -1
+        },
+        {
+          "id": "82a5db293c82b02d2c2fa890fd3f2121e868e37f04d07d0e8981bcda2b5557b5",
+          "authorHandle": "maryhilt.bsky.social",
+          "postText": "It took a news article from the BDN to get Susan Collins' staff to finally have a meeting with Troy Jackson's on Monday.\n\nI wonder if it would have happened otherwise? \nwww.bangordailynews.com/2026/12/04/p...",
+          "createdAt": "2026-12-05T09:46:38.120Z",
+          "uri": "at://did:plc:glewjojbdh7652lmyyzu4rrb/app.bsky.feed.post/3n3vzjbfg422e",
+          "sentiment": 0
+        },
+        {
           "id": "6527d6fdd7f7d79314f3a9546e126e1778584d04021b771dcabd6874bb9a8842",
           "authorHandle": "maquoit.bsky.social",
           "postText": "An aura of civility Sen. Susan Collins wrapped herself in for years was all just an act that the press went along with. She offered to a Politico reporter that Troy Jackson fathered children with his second cousin,as if it was a relevant issue. His partner & his kids were mercilessly ridiculed.",
@@ -161,78 +185,6 @@
           "createdAt": "2026-12-04T18:40:45.943Z",
           "uri": "at://did:plc:kvityvfmxlhrepqg5kugljtd/app.bsky.feed.post/3n3ugvh4yx22l",
           "sentiment": 0
-        },
-        {
-          "id": "11d697eb6788ae093b09008389a60ae6507056edb4df3a53e504589cafbafc91",
-          "authorHandle": "jillpiggott.bsky.social",
-          "postText": "Collins got $28.6 million more in outside spending than Jackson. In total spending (campaigns + outside groups), 57.1% benefitted Collins; 42.9% benefitted Jackson, per VoteLog. \n\nAnd she still lost. \nvotelog.org/investigations/maine-senate-general-money",
-          "createdAt": "2026-12-04T17:57:49.028Z",
-          "uri": "at://did:plc:qoewv4sal6ftjn3gwcrzyn4g/app.bsky.feed.post/3n3ueinljm22e",
-          "sentiment": 0
-        },
-        {
-          "id": "6e7d2636b0275efe6181568cd11a6d96847b88f7341523c4576bb41634046e1a",
-          "authorHandle": "thelaborforce.bsky.social",
-          "postText": "The Labor Force is hosting a live conversation between Amazon worker leaders, Senator-elect Troy Jackson, and other newly elected leaders about what it will take to build safer, more just, and more humane workplaces. All are welcome–RSVP here to grab your spot: tinyurl.com/amzfloor",
-          "createdAt": "2026-12-04T17:23:01.948Z",
-          "uri": "at://did:plc:7v7x3gajxqsbdx6tdcskzmkb/app.bsky.feed.post/3n3uckheof62p",
-          "sentiment": 1
-        },
-        {
-          "id": "d16aa86f313e3dc64e5ca9a23eb453ba5ed48c29795dacd57f3e85f0288b1642",
-          "authorHandle": "pressherald.com",
-          "postText": "Troy Jackson spent twice as much as Susan Collins in closing days of Maine’s Senate race",
-          "createdAt": "2026-12-04T16:40:26+00:00",
-          "uri": "at://did:plc:d5o3s6f5eynrmd2r74voih2t/app.bsky.feed.post/3n3ua6boa6r2m",
-          "sentiment": 0
-        },
-        {
-          "id": "d2759e473764006a80f98a29bfd8f05ff183e2c8ba3029876b530c70d012e6fe",
-          "authorHandle": "mainelife.bsky.social",
-          "postText": "Troy Jackson spent twice as much as Susan Collins in closing days of Maine’s Senate race. \nOver the course of the campaign, Jackson outraised Collins by $6 million, allowing him to spend more than $32 million to the incumbent's more than $27 million.\nwww.pressherald.com/2026/12/04/t...",
-          "createdAt": "2026-12-04T16:25:17.839Z",
-          "uri": "at://did:plc:acepmujux4hz6gajktloqzhf/app.bsky.feed.post/3n3u7d7klo22h",
-          "sentiment": 0
-        },
-        {
-          "id": "f8ae4366ccc1489553467ddedb1cb9a6e7eff8ba0381f71b3d24d61e29571dde",
-          "authorHandle": "gonebabygone.bsky.social",
-          "postText": "This is why you do not, in fact, gotta hand it to Tucker on Israel-Palestine, Troy Jackson has the exact same position on it as Platner but Tucker is dissatisfied with him specifically because he's not a rapist",
-          "createdAt": "2026-12-04T15:16:45.606Z",
-          "uri": "at://did:plc:spz7xtxwn7tareapqzouydsh/app.bsky.feed.post/3n3u3int65k2g",
-          "sentiment": -1
-        },
-        {
-          "id": "be4d7ee973da8a855453aacf4739d0adf0def696c10840b54aa46feaf0e597d2",
-          "authorHandle": "dirgemcgirk.bsky.social",
-          "postText": "Chris Van Hollen\nBernie Sanders\nJeff Merkley\nElissa Slotkin\nPeter Welch\t\nEd Markey\nAbdul El-Sayed\nPeggy Flanagan\nTroy Jackson\nAdam Hamilton\n\nThis is it. All the rest are domestic enemies of the constitution, the American people and humanity in general.",
-          "createdAt": "2026-12-04T13:31:44.754Z",
-          "uri": "at://did:plc:wxgt4ubobeaqusfdch7khqiz/app.bsky.feed.post/3n3tvmvo5mc2f",
-          "sentiment": 1
-        },
-        {
-          "id": "374ac0604fd97520c016fadbb72bfd7b6e6ec36f144a272f21fccab29a47fc58",
-          "authorHandle": "bangordailynews.bsky.social",
-          "postText": "There has been no contact between the Collins and Jackson teams with just a month to go before the Democrat is sworn into the Senate seat. www.bangordailynews.com/2026/12/04/p...",
-          "createdAt": "2026-12-04T12:45:25.472Z",
-          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n3tt22xdyp2r",
-          "sentiment": 0
-        },
-        {
-          "id": "cb8f5ad5dfddb39c2f6b9361a2e7928ef620ae6d5f8f14cd9fde6eedc8cb0403",
-          "authorHandle": "outsidemoneybot.bsky.social",
-          "postText": "Cffe PAC, post-general report (Oct 15 to Nov 23): raised $18.8M, spent $28.6M ($22.9M in independent expenditures), $236K cash on hand.\n\nIndependent expenditures: $4.1M for Troy Jackson (ME); $3.1M for Sherrod Brown (OH), plus 37 more.\n\nhttps://docquery.fec.gov/cgi-bin/forms/C00744920/2056239/",
-          "createdAt": "2026-12-04T12:18:13.935249Z",
-          "uri": "at://did:plc:qs2uvpgbtdlitpgxlko4nsn4/app.bsky.feed.post/3n3trjgsyel27",
-          "sentiment": 0
-        },
-        {
-          "id": "c811fc8aa7cd50e1084d4a780a32fee33132aa9ae2f05e3756e4076830baaffb",
-          "authorHandle": "outsidemoneybot.bsky.social",
-          "postText": "Stronger Maine, post-general report (Oct 15 to Nov 23): raised $2.5M, spent $3.8M ($2.2M in independent expenditures), $376K cash on hand.\n\nIndependent expenditures: $1.3M for Susan M. Collins (ME); $929K against Troy Dale Jackson (ME).\n\nhttps://docquery.fec.gov/cgi-bin/forms/C00922294/2055247/",
-          "createdAt": "2026-12-04T11:48:33.540662Z",
-          "uri": "at://did:plc:qs2uvpgbtdlitpgxlko4nsn4/app.bsky.feed.post/3n3tpuennau2m",
-          "sentiment": -1
         }
       ],
       "youtube": [],
@@ -321,18 +273,74 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.19048571428571426,
+      "overallSentiment": 0.20000800000000002,
       "newsSentiment": null,
-      "socialSentiment": 0.19048571428571426,
+      "socialSentiment": 0.20000800000000002,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 21,
+        "social": 25,
         "youtube": 0,
-        "total": 21
+        "total": 25
       },
       "news": [],
       "social": [
+        {
+          "id": "e31d7418f6869ab122e4e22310e23c78d05262f9a055421b90ce2801abbf013d",
+          "authorHandle": "googeliart.bsky.social",
+          "postText": "Potential MAGA plot uncovered as lawmakers zero in on $345 million mystery gift www.rawstory.com/trump-park-m...",
+          "createdAt": "2026-12-05T18:11:43.196Z",
+          "uri": "at://did:plc:do46s3u6h22vzu6nogkm4rc7/app.bsky.feed.post/3n3wvqgkvvs2o",
+          "sentiment": 0
+        },
+        {
+          "id": "7db6f5a2eec5b44c2b97086adf80989480ef219dd47ddccd30454aef7110cfa3",
+          "authorHandle": "melrosedistrict.bsky.social",
+          "postText": "Democrats Demand Trump Admin Explain $345M Donation to National Park Service After President Used Similar Funds for His Ballroom share.google/xEWaxOLDcQOd...",
+          "createdAt": "2026-12-05T17:21:12.446Z",
+          "uri": "at://did:plc:lvx7uf5ejx6xmnxlm25thxvd/app.bsky.feed.post/3n3wsw47r4c2w",
+          "sentiment": 0
+        },
+        {
+          "id": "50007f973800945b995e3e1b64757850ef4d19e7a585797a3f6fc12255bd4175",
+          "authorHandle": "zzac-hary.bsky.social",
+          "postText": "www.aol.com/articles/dem...\n\nThoroughly corrupt potus.",
+          "createdAt": "2026-12-05T16:15:34.001Z",
+          "uri": "at://did:plc:hgmdqnormts6qsey7vct55t3/app.bsky.feed.post/3n3wpaqaa7c2e",
+          "sentiment": 0
+        },
+        {
+          "id": "5f15920776629e314035764dcbede229d1121c3cc3b89d1584d5cf188b93af30",
+          "authorHandle": "missymissyprissy.bsky.social",
+          "postText": "people.com/democrats-de...",
+          "createdAt": "2026-12-05T15:37:58.545Z",
+          "uri": "at://did:plc:q745moib4e2bhdptibioc5xl/app.bsky.feed.post/3n3wn5jb3jk2g",
+          "sentiment": 0
+        },
+        {
+          "id": "272c6410696fb9ea8ec24c522f766f1c01746bead64f8c0a08abc34f1074ee80",
+          "authorHandle": "sg1954.bsky.social",
+          "postText": "3. Second: someone gave the National Park Service $345 million in September, and nobody will say who. The agency had expected about $50 million. Sen. Jeff Merkley and Rep. Chellie Pingree, top Democrats on Interior spending, want the donor's name from Doug Burgum and Russ Vought by Dec. 11.",
+          "createdAt": "2026-12-05T14:22:32.235Z",
+          "uri": "at://did:plc:klpscxolozwe7ujgebhhj5dr/app.bsky.feed.post/3n3wiwmn3vd2y",
+          "sentiment": 1
+        },
+        {
+          "id": "30335b2a16ec2084af299bc5a28322c144242ea4eaf2f2c7c5012831f0123427",
+          "authorHandle": "rteefact.bsky.social",
+          "postText": "www.rawstory.com/trump-park-m...",
+          "createdAt": "2026-12-05T12:26:16.858Z",
+          "uri": "at://did:plc:l7aufjzmk3xj7hossjyshb4b/app.bsky.feed.post/3n3wcgqfcgk2k",
+          "sentiment": 0
+        },
+        {
+          "id": "3917082145f738074442c21b849fe694537b4e3e3fb07415dd9087c538b62d5b",
+          "authorHandle": "conmcin.bsky.social",
+          "postText": "Being a fraudster is nothing new to Trump. Public records proves he’s been one all his adult life. \n\napple.news/Ag0a2JmQzS0W...",
+          "createdAt": "2026-12-05T10:15:12.770Z",
+          "uri": "at://did:plc:seqoig73fnmyossllx5forgo/app.bsky.feed.post/3n3w34emgx22e",
+          "sentiment": 0
+        },
         {
           "id": "9e19e2ba0b677ec356057bc5bea266a63bfbf1f1a0b0271c0f729ba994708ae0",
           "authorHandle": "hockeyeeyore.bsky.social",
@@ -476,30 +484,6 @@
           "createdAt": "2026-12-04T21:36:31.973Z",
           "uri": "at://did:plc:5yvxi7ifij4pizlopvfpcovz/app.bsky.feed.post/3n3uqpqlvoc2b",
           "sentiment": 0.4404
-        },
-        {
-          "id": "eb645f00a5dd4f7e313b94b106adf6cf37d332175408762e9ac8735b25508849",
-          "authorHandle": "laurenmeidasa.bsky.social",
-          "postText": "Sen. Jeff Merkley and Rep. Chellie Pingree press Trump administration on national parks donation\n\nwww.nbcnews.com/politics/tru...",
-          "createdAt": "2026-12-04T18:07:00.621Z",
-          "uri": "at://did:plc:f6vzq5ful3a3x2mq4hc5qkvi/app.bsky.feed.post/3n3uez3moqc2n",
-          "sentiment": 0
-        },
-        {
-          "id": "79dd9103de6c5031ba4a8bd35bf1021d4a9894a5d5facae66c8b7487cb3da59e",
-          "authorHandle": "alternet.org.web.brid.gy",
-          "postText": "",
-          "createdAt": "2026-12-04T16:42:39.000Z",
-          "uri": "at://did:plc:x4tgjoxsmxh33oxbjm3czyrv/app.bsky.feed.post/3n3uehuop2ky2",
-          "sentiment": 0
-        },
-        {
-          "id": "2a6c60ef11c60ab263d44cea2587f2175346dabf0d22636cdfcc428576884f6b",
-          "authorHandle": "banmarnj.bsky.social",
-          "postText": "Sen. Jeff Merkley and Rep. Chellie Pingree press Trump administration on national parks donation",
-          "createdAt": "2026-12-04T16:23:02.321Z",
-          "uri": "at://did:plc:y5xpslr2bnzbnbyzkexm4ork/app.bsky.feed.post/3n3u776cuvc2e",
-          "sentiment": 0
         }
       ],
       "youtube": []
@@ -507,15 +491,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": 0.06666666666666667,
+      "overallSentiment": -0.18333333333333335,
       "newsSentiment": -0.16666666666666666,
-      "socialSentiment": 0.3,
+      "socialSentiment": -0.2,
       "youtubeSentiment": null,
       "mentions": {
         "news": 6,
-        "social": 7,
+        "social": 5,
         "youtube": 0,
-        "total": 13
+        "total": 11
       },
       "news": [
         {
@@ -575,60 +559,44 @@
       ],
       "social": [
         {
+          "id": "a740f5a5830ecbdb559ba5f7fd8e97da17e39b9ed5233c0ef307d59203a06562",
+          "authorHandle": "webrant.bsky.social",
+          "postText": "These are the Dems who voted for it who all own this.\n\nAlong with the climate killing data centers BAAJA will build.\n\nbsky.app/profile/aaro...",
+          "createdAt": "2026-12-05T17:21:39.934Z",
+          "uri": "at://did:plc:timiwni3hj3wxgjz3honwdkj/app.bsky.feed.post/3n3wswwh6gs2f",
+          "sentiment": -1
+        },
+        {
+          "id": "59fae6ef8cb620f0565ca518e42aa2388c5afaeab9ad25f25f75e90c1390ec9f",
+          "authorHandle": "queenelizabeth697.bsky.social",
+          "postText": "Tim Kaine – Virginia\nAngus King – Maine (Independent, caucuses with Democrats)\nAmy Klobuchar – Minnesota\nJacky Rosen – Nevada\nJeanne Shaheen – New Hampshire\nMark Warner – Virginia\nThe vote was 59–36. Technically, nine were Democrats and Angus King was an independent. ￼",
+          "createdAt": "2026-12-05T16:46:21.300Z",
+          "uri": "at://did:plc:gaeeqvb4z2omasytghvr4x4h/app.bsky.feed.post/3n3wqxrx2ds2l",
+          "sentiment": 0
+        },
+        {
+          "id": "4132f3608d688907109e595111b7c3db21160ffa0fed8633865029d7307fe15a",
+          "authorHandle": "fiddledidi.bsky.social",
+          "postText": "@bsky.app Please verify that this is an official account of a US Senator @senangusking.bsky.social",
+          "createdAt": "2026-12-05T14:19:09.447Z",
+          "uri": "at://did:plc:lqkl6wiknpehrqf6wx7chlu4/app.bsky.feed.post/3n3wiqladu22p",
+          "sentiment": 0
+        },
+        {
+          "id": "1072e8f71799679a714067a995e736e950da37e2c77274e6c18ea0813a68b789",
+          "authorHandle": "anitafellows4.bsky.social",
+          "postText": " Catherine Cortez Masto (NV)\n•  John Fetterman (PA)\n•  Ruben Gallego (AZ)\n•  Kirsten Gillibrand (NY)\n•  Mazie Hirono (HI)\n•  Mark Kelly (AZ)\n•  Angus King (ME)\n•  Jack Reed (RI)\n•  Jacky Rosen (NV)\n•  Brian Schatz (HI)\n•  Mark Warner (VA)\n•  Sheldon Whitehouse (RI)",
+          "createdAt": "2026-12-05T13:00:51.941Z",
+          "uri": "at://did:plc:7c3fh7fygw66ryoozm5x6ceh/app.bsky.feed.post/3n3weellnnk2b",
+          "sentiment": 0
+        },
+        {
           "id": "cd681b97a705cd79aaf0e28293081341dfdbf58eb08c707fe88dd3f7b8893563",
           "authorHandle": "glsmd.bsky.social",
           "postText": "Catherine Cortez Masto (Nevada)\nChris Coons (Delaware)\nDick Durbin (Illinois)\nMazie Hirono (Hawaii)\nTim Kaine (Virginia)\nAngus King (Maine)\nAmy Klobuchar (Minnesota)\nJacky Rosen (Nevada)\nMark Warner (Virginia)\nJeanne Shaheen (New Hampshire",
           "createdAt": "2026-12-04T20:47:56.951Z",
           "uri": "at://did:plc:545j3jvhcoa26c4433kfitaj/app.bsky.feed.post/3n3unyumhjk2k",
           "sentiment": 0
-        },
-        {
-          "id": "4ce14ecbc7a184581bc9ba165fb977489e9e4c4fcbc01eb33af1aa7959bb24d4",
-          "authorHandle": "midnightravens.bsky.social",
-          "postText": "Why? The 10 who voted to confirm \nCatherine Masto (Nevada)\nChris Coons (Delaware)\nDick Durbin (Illinois)\nMazie Hirono (Hawaii)\nTim Kaine (Virginia)\nAngus King (Maine)\nAmy Klobuchar (Minnesota)\nJacky Rosen (Nevada)\nMark Warner (Virginia)\nJeanne Shaheen (New Hampshire)\n\nnewrepublic.com/post/218457/...",
-          "createdAt": "2026-12-04T17:57:45.787Z",
-          "uri": "at://did:plc:yko76skrmbpsqrhlwkylzlr6/app.bsky.feed.post/3n3ueikijn22u",
-          "sentiment": -0.1
-        },
-        {
-          "id": "2ef61ca97ac19c40095942c12082cc4c7799abefb72234850630cd6fd5f9dcd3",
-          "authorHandle": "dirleton.bsky.social",
-          "postText": "Dunaverty Castle, Kintyre (Scotland) overlap of cutout of my old watercolour reconstruction. King Robert The Bruce fled here 1306. An English force was sent to capture Bruce but he escaped by boat with help of Angus Og. #DunavertyCastle #ScottishCoastalCastles #HistoryRebuilt",
-          "createdAt": "2026-12-04T17:22:57.526Z",
-          "uri": "at://did:plc:4rmxrxgnxzgqezienqgtegt7/app.bsky.feed.post/3n3uckcxscc2d",
-          "sentiment": 0
-        },
-        {
-          "id": "a06ac3247655c75890972344e4afbaa4b126f4e0af57fe4aaebc030937886f0f",
-          "authorHandle": "beachblond52.bsky.social",
-          "postText": "#ProudBlue #RU #GTS\nThis is not surprising, Jackson and his transition team are forming a staff in Washington and Maine while Collins’ team is sending constituent service cases to Senator Angus King. Collins is a sore loser. \nAs a Mainer, I believe she never put our need before her own or DJT.",
-          "createdAt": "2026-12-04T16:57:43.905Z",
-          "uri": "at://did:plc:p7kwdof4qtn7rprbaful22y4/app.bsky.feed.post/3n3ub57hsqk2v",
-          "sentiment": 0.7
-        },
-        {
-          "id": "efb90341789c7c0ca0e30d7b6e541b9f8f19c953388aa04157db506eafbcb3a8",
-          "authorHandle": "railpassengers.org",
-          "postText": "Senator Angus King (I-ME) is joining the chorus of elected officials who are pushing back on Amtrak's change to its firearms/checked baggage rules.",
-          "createdAt": "2026-12-04T15:06:32.000Z",
-          "uri": "at://did:plc:ndey2qop2ht4b4jgth7kejeg/app.bsky.feed.post/3n3u2wgmurv2p",
-          "sentiment": 0.6
-        },
-        {
-          "id": "b83d9da22399c21fa141f397568f9406fdfd2dcd0f3486e70cd7184edc34edc2",
-          "authorHandle": "alnadem.bsky.social",
-          "postText": "Thanks, Angus King! #MEpolitics",
-          "createdAt": "2026-12-04T13:43:03.839Z",
-          "uri": "at://did:plc:ljli5knqzpzidifziobsfyw4/app.bsky.feed.post/3n3twb4ihcs2w",
-          "sentiment": 1
-        },
-        {
-          "id": "c781a5930a50179088161a133407103802aeb6fa0f472589b21abf9239f91ab6",
-          "authorHandle": "anitafellows4.bsky.social",
-          "postText": "Catherine Cortez Masto (NV)\n•  John Fetterman (PA)\n•  Ruben Gallego (AZ)\n•  Kirsten Gillibrand (NY)\n•  Mazie Hirono (HI)\n•  Mark Kelly (AZ)\n•  Angus King (ME)\n•  Jack Reed (RI)\n•  Jacky Rosen (NV)\n•  Brian Schatz (HI)\n•  Mark Warner (VA)\n•  Sheldon Whitehouse (RI)",
-          "createdAt": "2026-12-04T12:45:36.354Z",
-          "uri": "at://did:plc:7c3fh7fygw66ryoozm5x6ceh/app.bsky.feed.post/3n3tt2f53ec2o",
-          "sentiment": -0.1
         }
       ],
       "youtube": []
