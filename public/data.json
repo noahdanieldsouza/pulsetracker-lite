@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-04T21:04:19.272Z",
+  "lastUpdated": "2026-12-05T01:22:07.556Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.12183333333333334,
+      "overallSentiment": 0.11683333333333333,
       "newsSentiment": 0.11699999999999999,
-      "socialSentiment": 0.12666666666666668,
+      "socialSentiment": 0.11666666666666667,
       "mentions": {
         "news": 9,
-        "social": 15,
+        "social": 18,
         "youtube": 0,
-        "total": 24
+        "total": 27
       },
       "news": [
         {
@@ -98,6 +98,38 @@
         }
       ],
       "social": [
+        {
+          "id": "f48c123709409e05541e69c7d4b695bd5fbe8f78315019ac4e4826aea2d72daa",
+          "authorHandle": "bangordailynews.bsky.social",
+          "postText": "The meeting, the first since Jackson upset the five-term Republican on Election Day, comes after the BDN reported that the teams had not yet connected.",
+          "createdAt": "2026-12-05T01:05:23.567Z",
+          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n3v4fa22ej2f",
+          "sentiment": 0
+        },
+        {
+          "id": "a8b80a3dfd91a8d27845403b15e1ed571c28d27cbd1932c0f277aec22fc64d0a",
+          "authorHandle": "collinswatch.bsky.social",
+          "postText": "Wow: Troy Jackson's team says they contacted Susan Collins's staff Monday to work on the transition...but hadn't heard back as of today.\n\nBDN's original story yesterday painted a picture of both sides being too swamped to meet. But it seemed to be sourced to Collins's team. Imagine that! #MEpolitics",
+          "createdAt": "2026-12-04T23:17:28.095Z",
+          "uri": "at://did:plc:kvityvfmxlhrepqg5kugljtd/app.bsky.feed.post/3n3uwea64c22u",
+          "sentiment": 0.3
+        },
+        {
+          "id": "c14320c6187834ec7c2ddea82ef2330b3b221db66be881457086159c25cfe18c",
+          "authorHandle": "my-random-name.bsky.social",
+          "postText": "Here’s a list of people who knew the best candidate. Note the absence of Patty and Maria.",
+          "createdAt": "2026-12-04T20:59:33.762Z",
+          "uri": "at://did:plc:zj5kfeu2vgl6t4jokjjroszo/app.bsky.feed.post/3n3uonn5jx225",
+          "sentiment": 0
+        },
+        {
+          "id": "52a43dda71bd005361de51323407a2b1095674aa48f68d8b8854f03d762eed42",
+          "authorHandle": "collinswatch.bsky.social",
+          "postText": "Troy Jackson establishes a leadership PAC.\n\nA key but little-discussed wrinkle of Susan Collins's loss: She was a major source of $$$ for the Maine GOP and its candidates. That's a hole that isn't likely to be filled anytime soon. #MEpolitics",
+          "createdAt": "2026-12-04T18:40:45.943Z",
+          "uri": "at://did:plc:kvityvfmxlhrepqg5kugljtd/app.bsky.feed.post/3n3ugvh4yx22l",
+          "sentiment": 0
+        },
         {
           "id": "11d697eb6788ae093b09008389a60ae6507056edb4df3a53e504589cafbafc91",
           "authorHandle": "jillpiggott.bsky.social",
@@ -209,14 +241,6 @@
           "createdAt": "2026-12-04T02:39:04.543Z",
           "uri": "at://did:plc:54blq35yjjlsprwhyfzmhp56/app.bsky.feed.post/3n3sr5srrp22d",
           "sentiment": 0.3
-        },
-        {
-          "id": "2e71a5078cae12951f731a720d9b37f3709d3761dc3d1c9ff1d5361c6ba996c1",
-          "authorHandle": "fishbowl-news.bsky.social",
-          "postText": "Sen.-elect Troy Jackson: \"I will fight to abolish ICE.\" Fellow Democrat James Talarico, asked about abolishing ICE: \"No, and I never have.\" Same party, opposite answers. Which one speaks for Democrats? Follow THE FISHBOWL. Opinion and satire.",
-          "createdAt": "2026-12-03T21:06:31.553088980Z",
-          "uri": "at://did:plc:c4gqhc65lzrkbmqjc6whzqcz/app.bsky.feed.post/3n3s6lbgmym2q",
-          "sentiment": 0.1
         }
       ],
       "youtube": [],
@@ -225,27 +249,18 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0.3,
+      "overallSentiment": null,
       "newsSentiment": null,
-      "socialSentiment": 0.3,
+      "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 1,
+        "social": 0,
         "youtube": 0,
-        "total": 1
+        "total": 0
       },
       "news": [],
-      "social": [
-        {
-          "id": "dfabbb23bb6c1cb21044dc3a9846f52e038d211b807d67958674350f12e98c56",
-          "authorHandle": "mainebeacon.bsky.social",
-          "postText": "Gov-elect Pingree says she will craft her own budget with a focus on addressing Maine’s affordability crisis after outgoing Gov Mills directed state agencies to identify more than $925 million in potential spending cuts, with public education and health and human services expected to bear the brunt.",
-          "createdAt": "2026-12-03T20:25:12.330Z",
-          "uri": "at://did:plc:ggqaeyc7plzhmywyejshclwy/app.bsky.feed.post/3n3s4bbqtrs22",
-          "sentiment": 0.3
-        }
-      ],
+      "social": [],
       "youtube": []
     },
     {
@@ -305,18 +320,98 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": -0.12,
+      "overallSentiment": 0.2307846153846154,
       "newsSentiment": null,
-      "socialSentiment": -0.12,
+      "socialSentiment": 0.2307846153846154,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 5,
+        "social": 13,
         "youtube": 0,
-        "total": 5
+        "total": 13
       },
       "news": [],
       "social": [
+        {
+          "id": "75f60632419403d8673e24169f0930f29bec50c267926870c212a02352f6a680",
+          "authorHandle": "servelan.newsie.social.ap.brid.gy",
+          "postText": "Dems Probe Mystery $345M Donation to Park Service - Joe.My.God.\n\nwww.joemygod.com/2026/12/dems…",
+          "createdAt": "2026-12-05T00:03:36.000Z",
+          "uri": "at://did:plc:uybkf2awme34ko4lfkezerad/app.bsky.feed.post/3n3uyx7pbarg2",
+          "sentiment": 0
+        },
+        {
+          "id": "dcff6db0dcae44b75b874dd916cbd59b93109b093fef0d431c1e9f7025a0fa79",
+          "authorHandle": "joemygod.bsky.social",
+          "postText": "Dems Probe Mystery $345M Donation to Park Service...",
+          "createdAt": "2026-12-04T23:31:08Z",
+          "uri": "at://did:plc:p6aunumlgdhzsajylailxkvp/app.bsky.feed.post/3n3ux4oefjy25",
+          "sentiment": 0
+        },
+        {
+          "id": "3ff50b2f77b85248b0ae0ba94e13cee88177debda6ca77fe59e78f848a4e5c2e",
+          "authorHandle": "thechimesofbigben.bsky.social",
+          "postText": "www.rawstory.com/trump-park-m...",
+          "createdAt": "2026-12-04T22:07:01.274Z",
+          "uri": "at://did:plc:wz3folw4emj5chuv4xvdn3y4/app.bsky.feed.post/3n3usgb5qgk22",
+          "sentiment": 0
+        },
+        {
+          "id": "e09177ed3dd96f9d0851d363d2fea0ccc9729c5f9c81a0c4a7b46ee77005d80e",
+          "authorHandle": "amalia22.mastodon.social.ap.brid.gy",
+          "postText": "Potential MAGA plot uncovered as lawmakers zero in on $345 million mystery gift - Raw Story\nwww.rawstory.com/trump-park-m…",
+          "createdAt": "2026-12-04T22:04:57.000Z",
+          "uri": "at://did:plc:uiv7petmywo5zjcmburvucbp/app.bsky.feed.post/3n3uscm6hid42",
+          "sentiment": 0.4404
+        },
+        {
+          "id": "1039efb77e5343b63aff454c3395c79db5225a6aa86f21732073f1668c4e0787",
+          "authorHandle": "lundr.bsky.social",
+          "postText": "Potential MAGA plot uncovered as lawmakers zero in on $345 million mystery gift www.rawstory.com/trump-park-m...",
+          "createdAt": "2026-12-04T22:04:18.054Z",
+          "uri": "at://did:plc:5vp5ndgvtkf4pky23mrbmy52/app.bsky.feed.post/3n3usbfinvk2i",
+          "sentiment": 0.4404
+        },
+        {
+          "id": "1024610c2a79102bee9cc36e280e5d8d0bec591b2d15b67aaa691819cb7a6210",
+          "authorHandle": "whitehousewatchdog.bsky.social",
+          "postText": "Sen. Jeff Merkley and Rep. Chellie Pingree seek clarity on the mysterious $345 million Park Service donation, suspecting it may support President Trump's building initiatives.",
+          "createdAt": "2026-12-04T21:52:03.672Z",
+          "uri": "at://did:plc:chkh3qo3cdvmsycdvtoirih6/app.bsky.feed.post/3n3urljauu42u",
+          "sentiment": 0.5719
+        },
+        {
+          "id": "265d94876f7b4fa14aaf6b1146331fc967ef4ccd669c35ab119f4d896a6b35c0",
+          "authorHandle": "rosesbloom24.bsky.social",
+          "postText": "Sen. Jeff Merkley (D-Oregon) and Rep. Chellie Pingree (D-Maine), ranking members of their respective chambers’ Subcommittees on Interior, Environment and Related Agencies, are demanding to know if the White House intends to use the funds to bankroll further construction on federal property. (cont.)",
+          "createdAt": "2026-12-04T21:42:00.413Z",
+          "uri": "at://did:plc:pvcxicdndphhuiqczyzu43dw/app.bsky.feed.post/3n3uqzkgmui2r",
+          "sentiment": 0.2263
+        },
+        {
+          "id": "0a85dc07a702ab465d740909f724cf9b53b5d16866c717cdc4427ef92863bd65",
+          "authorHandle": "googeliart.bsky.social",
+          "postText": "🚨Potential MAGA plot uncovered as lawmakers zero in on $345 million mystery gift www.rawstory.com/trump-park-m...",
+          "createdAt": "2026-12-04T21:39:57.918Z",
+          "uri": "at://did:plc:do46s3u6h22vzu6nogkm4rc7/app.bsky.feed.post/3n3uqvuysuc2l",
+          "sentiment": 0.4404
+        },
+        {
+          "id": "3f7ddb7a7a4c819e17b1c514cb8abd685cc94889540805e4ad555dac4c88507f",
+          "authorHandle": "5newmanl.bsky.social",
+          "postText": "Potential MAGA plot uncovered as lawmakers zero in on $345 million mystery gift www.rawstory.com/trump-park-m...",
+          "createdAt": "2026-12-04T21:39:25.467Z",
+          "uri": "at://did:plc:yok3ji5ojov7fh7ptw52itpn/app.bsky.feed.post/3n3uquw2igk2i",
+          "sentiment": 0.4404
+        },
+        {
+          "id": "9814525b2a2bad193da1a106db78dd015ff4dd5b2c8995532d19198fb9dd2d71",
+          "authorHandle": "sunshinelaughter.bsky.social",
+          "postText": "Potential MAGA plot uncovered as lawmakers zero in on $345 million mystery gift www.rawstory.com/trump-park-m...",
+          "createdAt": "2026-12-04T21:36:31.973Z",
+          "uri": "at://did:plc:5yvxi7ifij4pizlopvfpcovz/app.bsky.feed.post/3n3uqpqlvoc2b",
+          "sentiment": 0.4404
+        },
         {
           "id": "eb645f00a5dd4f7e313b94b106adf6cf37d332175408762e9ac8735b25508849",
           "authorHandle": "laurenmeidasa.bsky.social",
@@ -340,22 +435,6 @@
           "createdAt": "2026-12-04T16:23:02.321Z",
           "uri": "at://did:plc:y5xpslr2bnzbnbyzkexm4ork/app.bsky.feed.post/3n3u776cuvc2e",
           "sentiment": 0
-        },
-        {
-          "id": "064a26ef81d02095ac5449f3adc584d56ac73a023ef8f915128e6c9aaf7ba691",
-          "authorHandle": "osagecomesbackhome.bsky.social",
-          "postText": "Democrats Vow to Shield Smithsonian From Any Trump Overhaul www.propublica.org/article/smit...",
-          "createdAt": "2026-12-04T00:44:06.454Z",
-          "uri": "at://did:plc:axk27tc565b2dsjwrtjwd4az/app.bsky.feed.post/3n3skqaanrk2r",
-          "sentiment": -0.3
-        },
-        {
-          "id": "71f312d73ed46c94d6dee0ff9696cfdba75780eaefe279576342fcbd97613764",
-          "authorHandle": "notfromoff.bsky.social",
-          "postText": "Democrats Vow to Shield Smithsonian From Any Trump Overhaul www.propublica.org/article/smit...",
-          "createdAt": "2026-12-03T21:45:54.620Z",
-          "uri": "at://did:plc:ngqnqe6w7jnxp6oco42vrshx/app.bsky.feed.post/3n3sarlprn22n",
-          "sentiment": -0.3
         }
       ],
       "youtube": []
@@ -363,15 +442,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": 0.005555555555555564,
+      "overallSentiment": 0.06666666666666667,
       "newsSentiment": -0.16666666666666666,
-      "socialSentiment": 0.17777777777777778,
+      "socialSentiment": 0.3,
       "youtubeSentiment": null,
       "mentions": {
         "news": 6,
-        "social": 9,
+        "social": 7,
         "youtube": 0,
-        "total": 15
+        "total": 13
       },
       "news": [
         {
@@ -431,6 +510,14 @@
       ],
       "social": [
         {
+          "id": "cd681b97a705cd79aaf0e28293081341dfdbf58eb08c707fe88dd3f7b8893563",
+          "authorHandle": "glsmd.bsky.social",
+          "postText": "Catherine Cortez Masto (Nevada)\nChris Coons (Delaware)\nDick Durbin (Illinois)\nMazie Hirono (Hawaii)\nTim Kaine (Virginia)\nAngus King (Maine)\nAmy Klobuchar (Minnesota)\nJacky Rosen (Nevada)\nMark Warner (Virginia)\nJeanne Shaheen (New Hampshire",
+          "createdAt": "2026-12-04T20:47:56.951Z",
+          "uri": "at://did:plc:545j3jvhcoa26c4433kfitaj/app.bsky.feed.post/3n3unyumhjk2k",
+          "sentiment": 0
+        },
+        {
           "id": "4ce14ecbc7a184581bc9ba165fb977489e9e4c4fcbc01eb33af1aa7959bb24d4",
           "authorHandle": "midnightravens.bsky.social",
           "postText": "Why? The 10 who voted to confirm \nCatherine Masto (Nevada)\nChris Coons (Delaware)\nDick Durbin (Illinois)\nMazie Hirono (Hawaii)\nTim Kaine (Virginia)\nAngus King (Maine)\nAmy Klobuchar (Minnesota)\nJacky Rosen (Nevada)\nMark Warner (Virginia)\nJeanne Shaheen (New Hampshire)\n\nnewrepublic.com/post/218457/...",
@@ -477,30 +564,6 @@
           "createdAt": "2026-12-04T12:45:36.354Z",
           "uri": "at://did:plc:7c3fh7fygw66ryoozm5x6ceh/app.bsky.feed.post/3n3tt2f53ec2o",
           "sentiment": -0.1
-        },
-        {
-          "id": "3da078f6238e52da3d373ad9fc1e3070f301dc1163e5f773bf275e76311d5fd1",
-          "authorHandle": "dirkvdberg68.bsky.social",
-          "postText": "There is another independent, Angus King, who caucuses with the Democrats. Yet I don't see his name in a leadershiprole.",
-          "createdAt": "2026-12-03T21:13:50.838Z",
-          "uri": "at://did:plc:xta6l3iotipyezggpejinf7q/app.bsky.feed.post/3n3s6yb2lcc2n",
-          "sentiment": -0.3
-        },
-        {
-          "id": "23dbdeae4c6bcb25e1a11b194c30f07b44cae329ac48538e1ff4d6e944092a89",
-          "authorHandle": "blindmellojelly.bsky.social",
-          "postText": "Angus King caucuses with the Democrats too, but he ain't always all up in the videos, all on the records, dancing.\nSanders can chair the Sitchomuhphuknassdown committee",
-          "createdAt": "2026-12-03T21:02:55.874Z",
-          "uri": "at://did:plc:2i54cg6ihxnh5r7ezrmcjksj/app.bsky.feed.post/3n3s6eqgnzc2h",
-          "sentiment": -0.2
-        },
-        {
-          "id": "2ae0c89fbe6e34beee5c3ee27f80117df7249dd05a8f511c209c6cdad6fcda8c",
-          "authorHandle": "jellykelly.bsky.social",
-          "postText": "Yet again the CD player in my car doesn't have yearly wrapped I can share\n\nPretty sure my top listens were the following soundtracks:\n\nAngus \nAladdin \nThe Lion King\nChicago",
-          "createdAt": "2026-12-03T18:41:30.012Z",
-          "uri": "at://did:plc:zbd2kixkfyympsidk7rbvp2h/app.bsky.feed.post/3n3rwhtopfs2f",
-          "sentiment": 0
         }
       ],
       "youtube": []
