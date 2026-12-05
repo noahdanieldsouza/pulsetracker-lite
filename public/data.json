@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T19:56:03.286Z",
+  "lastUpdated": "2026-12-05T20:46:33.957Z",
   "windowHours": 24,
   "politicians": [
     {
@@ -537,15 +537,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.1,
+      "overallSentiment": -0.39999999999999997,
       "newsSentiment": 0,
       "socialSentiment": -0.2,
-      "youtubeSentiment": null,
+      "youtubeSentiment": -1,
       "mentions": {
         "news": 4,
         "social": 5,
-        "youtube": 0,
-        "total": 9
+        "youtube": 2,
+        "total": 11
       },
       "news": [
         {
@@ -627,7 +627,28 @@
           "sentiment": 0
         }
       ],
-      "youtube": []
+      "youtube": [
+        {
+          "id": "95b15608b4de55c43b56d7edac4b528d1780aa302ab0269960640cb13fd22034",
+          "authorName": "@Hydrasteeth",
+          "commentText": "Congratulations Angus King for winning the award for the MOST USELESS AND CLUELESS SENATOR.  This is a truly prestigious and well deserved achievement.  Congratulations Angus",
+          "publishedAt": "2026-12-05T14:23:13Z",
+          "videoId": "je8WS682xcw",
+          "videoTitle": "Angus King Corners Trump&#39;s Nominee Over Iran War, Drug Boat Strikes &amp; Secret Legal Opinion | US NEWS",
+          "commentId": "UgxMXGpWd845tydAITZ4AaABAg",
+          "sentiment": -1
+        },
+        {
+          "id": "599cd828e8e6af8a6ca580a97309d6c5fa8f9a08a60a3f5728cce8e71cbdd7ff",
+          "authorName": "@WilliamH.aikens",
+          "commentText": "Senator king great job in searching for legal support for drug traffickers combining",
+          "publishedAt": "2026-12-05T10:17:35Z",
+          "videoId": "je8WS682xcw",
+          "videoTitle": "Angus King Corners Trump&#39;s Nominee Over Iran War, Drug Boat Strikes &amp; Secret Legal Opinion | US NEWS",
+          "commentId": "Ugxbce83E8mnaRbXdMF4AaABAg",
+          "sentiment": -1
+        }
+      ]
     }
   ]
 }
