@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-06T23:28:11.532Z",
+  "lastUpdated": "2026-12-07T04:31:38.984Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.2066666666666667,
+      "overallSentiment": 0.34,
       "newsSentiment": null,
-      "socialSentiment": 0.2066666666666667,
+      "socialSentiment": 0.34,
       "mentions": {
         "news": 0,
         "social": 15,
@@ -16,6 +16,30 @@
       },
       "news": [],
       "social": [
+        {
+          "id": "ed1b698ab9e4a40db2d3f483eb9edf8a3bc390674bd77427400250e88246a986",
+          "authorHandle": "misterorange21.bsky.social",
+          "postText": "📽️ EVERY NIGHT IS MOVIE NIGHT 🍿 (340/365)  \n\n#NowShowing\nTHE FRIGHTENERS (1996)\n\nAnother one of my all-time favorites, and honestly, it’s my favorite Michael J Fox movie. 🧡🤘\n#FilmSky",
+          "createdAt": "2026-12-07T03:36:45.920Z",
+          "uri": "at://did:plc:ihhwwlkpieqtyoqkj5ah77gh/app.bsky.feed.post/3n42frq6wms2i",
+          "sentiment": 0
+        },
+        {
+          "id": "bb2ddf57834acca0755b057f88e5e21147e7323dcfa5e0d6094eaad97f909fe2",
+          "authorHandle": "mack2114.bsky.social",
+          "postText": "After being handily chosen by his peers to keep leading Senate Democrats, Schumer said he’d step aside in two years.\n\nSchumer put a clock on his leadership. Will that satisfy progressives?\n\nwww.usatoday.com/story/news/p...",
+          "createdAt": "2026-12-07T02:42:24.054Z",
+          "uri": "at://did:plc:mc4t6qtktt2h4tvnslrkzban/app.bsky.feed.post/3n42cqjgjq223",
+          "sentiment": 0
+        },
+        {
+          "id": "8208a53a8eef2f415a80f2e342acef2f3dff7b262d6571df307748c813931275",
+          "authorHandle": "andyghk.leftis.best",
+          "postText": "Make that argument! Go ahead—make the argument! Make the argument that actually OpenAI or Nvidia is the reason Troy Jackson won in Maine, or whatever it is you’re materially claiming, because you’re playing in nonspecific bullshit and I have receipts. \n\n“Living in reality” no, you’re not, though!",
+          "createdAt": "2026-12-07T00:50:00.002Z",
+          "uri": "at://did:plc:5s53zjxdelcvmw6tq7lgqm4m/app.bsky.feed.post/3n424hjsdik2v",
+          "sentiment": -1
+        },
         {
           "id": "515d2e0823dffb84bb375579bd0c66d8db7bdde2bf6bd7733c019ee413043eec",
           "authorHandle": "crose2u.bsky.social",
@@ -111,30 +135,6 @@
           "createdAt": "2026-12-06T12:47:52.920Z",
           "uri": "at://did:plc:a2n54obiznvmksdjsnz7uatp/app.bsky.feed.post/3n3yu4bupy22c",
           "sentiment": -0.6
-        },
-        {
-          "id": "5458d75b3f46c77ed3d350a640c54ffb64abe94c122c7836642089020848fc36",
-          "authorHandle": "tidypony.bsky.social",
-          "postText": "Unbelievably lucky.\n\nMiracle-level lucky; million-dollar-lottery-ticket-that-you-find-on-the1sidewalk lucky.\n\nThat’s Troy Jackson lucky. 🍀",
-          "createdAt": "2026-12-06T03:41:25.897Z",
-          "uri": "at://did:plc:3omaln6sysgaprlf56kn2fcb/app.bsky.feed.post/3n3xvl5q6tc2d",
-          "sentiment": -1
-        },
-        {
-          "id": "89d29e24dfb11a4795cc22d2b36056ff2c60b620e02b20b7cebb144973020ec0",
-          "authorHandle": "ralphhhenson.bsky.social",
-          "postText": "Troy Jackson didn't win, Susan Collins lost.\n\nYour cats are gonna starve.",
-          "createdAt": "2026-12-06T02:58:01.476Z",
-          "uri": "at://did:plc:yc5acjhf7uupshefweeir74v/app.bsky.feed.post/3n3xt5jxjxs2u",
-          "sentiment": -1
-        },
-        {
-          "id": "8747f9754da2231cfc75aeb05f28ba3c8c659e074511171a3b5d3a10376ed31b",
-          "authorHandle": "nberlat.bsky.social",
-          "postText": "right that's why troy jackson lost. brilliant analysis.",
-          "createdAt": "2026-12-06T02:42:40.177Z",
-          "uri": "at://did:plc:htdsafwakqmzvuk2oivijzn6/app.bsky.feed.post/3n3xsc3dpw227",
-          "sentiment": -1
         }
       ],
       "youtube": [],
@@ -143,15 +143,15 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": -0.19999999999999998,
+      "overallSentiment": -0.09999999999999999,
       "newsSentiment": -0.19999999999999998,
-      "socialSentiment": null,
+      "socialSentiment": 0,
       "youtubeSentiment": null,
       "mentions": {
         "news": 3,
-        "social": 0,
+        "social": 1,
         "youtube": 0,
-        "total": 3
+        "total": 4
       },
       "news": [
         {
@@ -182,41 +182,41 @@
           "sentiment": 0
         }
       ],
-      "social": [],
-      "youtube": []
-    },
-    {
-      "id": "paul-lepage",
-      "name": "Paul LePage",
-      "overallSentiment": 0,
-      "newsSentiment": null,
-      "socialSentiment": 0,
-      "youtubeSentiment": null,
-      "mentions": {
-        "news": 0,
-        "social": 1,
-        "youtube": 0,
-        "total": 1
-      },
-      "news": [],
       "social": [
         {
-          "id": "572a99293b3b195463a8640603ebd65bd92420aec75ea5fd28051ca5bfcbe2de",
-          "authorHandle": "rayanselmo.bsky.social",
-          "postText": "And only one New England Republican in the House, Paul LePage.",
-          "createdAt": "2026-12-06T03:22:35.602Z",
-          "uri": "at://did:plc:hxnuzpppyxaxc7wjzm7ltuwk/app.bsky.feed.post/3n3xujhsd4k2s",
+          "id": "e6b88569e8170db1d5ea992bdff25827923cd7b30489aebb8bced3d65b0596aa",
+          "authorHandle": "purpletonyc.bsky.social",
+          "postText": "www.wmtw.com/article/tota...",
+          "createdAt": "2026-12-07T04:13:39.590Z",
+          "uri": "at://did:plc:hz734gll5qjprx6ygagb427o/app.bsky.feed.post/3n42htpckvk2t",
           "sentiment": 0
         }
       ],
       "youtube": []
     },
     {
+      "id": "paul-lepage",
+      "name": "Paul LePage",
+      "overallSentiment": null,
+      "newsSentiment": null,
+      "socialSentiment": null,
+      "youtubeSentiment": null,
+      "mentions": {
+        "news": 0,
+        "social": 0,
+        "youtube": 0,
+        "total": 0
+      },
+      "news": [],
+      "social": [],
+      "youtube": []
+    },
+    {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": -0.1,
+      "overallSentiment": -0.12000000000000002,
       "newsSentiment": null,
-      "socialSentiment": -0.1,
+      "socialSentiment": -0.12000000000000002,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
@@ -226,6 +226,14 @@
       },
       "news": [],
       "social": [
+        {
+          "id": "a314749cb13403af59b823dcce53380c0ea0fb2cdbf0c7715e2b94dcd5421f18",
+          "authorHandle": "grams2.bsky.social",
+          "postText": "people.com/democrats-de...\nMore hanky-panky! DJT has no respect for the government and no knowledge of how the government actually works. He spends from the treasury as though it’s his personal bank account and the AG has shown he’s just another spineless YES man! 😡🤡",
+          "createdAt": "2026-12-07T01:34:38.510Z",
+          "uri": "at://did:plc:dcv6ajwrfzzm43vn62qyxep6/app.bsky.feed.post/3n426xeaapc2a",
+          "sentiment": -0.1
+        },
         {
           "id": "14d3d824501defe1d200c6bef1d956c5fe40ef394e5562c84f08f2d432823d18",
           "authorHandle": "ramaxe.bsky.social",
@@ -257,14 +265,6 @@
           "createdAt": "2026-12-06T05:05:49.338Z",
           "uri": "at://did:plc:y52hu7mf3jodfkwjsp56s2bg/app.bsky.feed.post/3n3y2c2m5gk2f",
           "sentiment": 0.5
-        },
-        {
-          "id": "d11efb67754ebc80c853237e63de662b32ebeeeaa8ed9458d5c85b360760f371",
-          "authorHandle": "iamlauriew.bsky.social",
-          "postText": "www.instagram.com/p/DgdSTTMod4...",
-          "createdAt": "2026-12-06T01:51:22.129Z",
-          "uri": "at://did:plc:6fk3qxlhseqmf2x2cpmyaitv/app.bsky.feed.post/3n3xpgdv5o22y",
-          "sentiment": 0
         }
       ],
       "youtube": []
@@ -272,15 +272,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.7730158730158729,
+      "overallSentiment": -0.7230769230769231,
       "newsSentiment": -0.7,
-      "socialSentiment": -0.6190476190476191,
+      "socialSentiment": -0.46923076923076923,
       "youtubeSentiment": -1,
       "mentions": {
         "news": 1,
-        "social": 21,
+        "social": 13,
         "youtube": 1,
-        "total": 23
+        "total": 15
       },
       "news": [
         {
@@ -294,6 +294,14 @@
         }
       ],
       "social": [
+        {
+          "id": "f52f9d004b88847414cead5fb2f5a92191b0dbcea14efd3ac08471a382d023bd",
+          "authorHandle": "elitegrifters.bsky.social",
+          "postText": "Ed Markey just got reelected.\n\nHe was endorsed by the Sunrise Movement.",
+          "createdAt": "2026-12-06T23:41:39.017Z",
+          "uri": "at://did:plc:6mgiqkco2khv7hzmf6hixvdy/app.bsky.feed.post/3n3zyncsbbs22",
+          "sentiment": -0.1
+        },
         {
           "id": "ca980f9947c08e4b7485a898baddad3e9abf6ebd68b8b31ca8ceb3aa21501517",
           "authorHandle": "lupitamofongo.bsky.social",
@@ -389,78 +397,6 @@
           "createdAt": "2026-12-06T04:38:30.726Z",
           "uri": "at://did:plc:in4ke2ml63zlbsl2kdqfvhnv/app.bsky.feed.post/3n3xyr7vofk2t",
           "sentiment": 0
-        },
-        {
-          "id": "e71e854e59a55d6c9937a1f35263d155fcfb7f8691eae439b4b104f6afb11ea6",
-          "authorHandle": "gregglade.bsky.social",
-          "postText": "Kind of funny.\nAngus King and Maggie Hassan are the only US Senators who vote with the Democrats more consistently than Fetterman.\nthefightscore.com",
-          "createdAt": "2026-12-06T04:09:53.261Z",
-          "uri": "at://did:plc:gngfbxrvror5t4fpadw6y3jz/app.bsky.feed.post/3n3xx5zyrj22q",
-          "sentiment": 1
-        },
-        {
-          "id": "4583d095300c14e1b8e27e410c185946605016ad3357c1c03fb740482e92f6c0",
-          "authorHandle": "benevolent9.bsky.social",
-          "postText": "Pro-Schumer senator brushes off constituents’ fury with baffling message: report www.rawstory.com/chuck-schume...",
-          "createdAt": "2026-12-06T03:49:21.921Z",
-          "uri": "at://did:plc:f7kvjhz7werrrbczm4lkmhtd/app.bsky.feed.post/3n3xvzdpb222u",
-          "sentiment": -1
-        },
-        {
-          "id": "e432fdcb2d5bb8bbdfc5d684e8d5ba61d3bca0ab0c5e9213e684ba20c370c9e8",
-          "authorHandle": "spotandmae.bsky.social",
-          "postText": "Angus King 😂😂😂 ... continues to aid and abet GOP authoritarians and Mr. Trump",
-          "createdAt": "2026-12-06T03:09:45.682Z",
-          "uri": "at://did:plc:zfzi7qwcqzvn6t4waxofnumz/app.bsky.feed.post/3n3xtsjk75c2z",
-          "sentiment": -1
-        },
-        {
-          "id": "4d5cf48f3664cd1528400172b7b169842832cd6e6a46e9c0ea6bb4b316972c4d",
-          "authorHandle": "5newmanl.bsky.social",
-          "postText": "Pro-Schumer senator brushes off constituents’ fury with baffling message: report www.rawstory.com/chuck-schume...",
-          "createdAt": "2026-12-06T03:09:14.866Z",
-          "uri": "at://did:plc:yok3ji5ojov7fh7ptw52itpn/app.bsky.feed.post/3n3xtrm5sek2w",
-          "sentiment": -1
-        },
-        {
-          "id": "5f6a0e1593c27ffe670b52613517d1d006a474e555a3ab9d60e9147d1282a83c",
-          "authorHandle": "rawilliams.bsky.social",
-          "postText": "Pro-Schumer senator brushes off constituents’ fury with baffling message: report www.rawstory.com/chuck-schume...",
-          "createdAt": "2026-12-06T02:55:53.278Z",
-          "uri": "at://did:plc:5emkn5oqlsvrftp4xa3a6yvn/app.bsky.feed.post/3n3xszppamc2e",
-          "sentiment": -1
-        },
-        {
-          "id": "4c68dbf5f538573078ec6adbf10c1594daf4893a4e6662e820f89077a79ec7d0",
-          "authorHandle": "rawstory.com",
-          "postText": "A senator who stuck with Sen. Chuck Schumer (D-NY) over the objections of voters back home is now telling them he can't quite figure out why they're so upset.",
-          "createdAt": "2026-12-06T02:30:17Z",
-          "uri": "at://did:plc:4fjlxgdpuqxfqnzvvbj56q5f/app.bsky.feed.post/3n3xrlxhamu2c",
-          "sentiment": -1
-        },
-        {
-          "id": "35e953b4041e200abffd1339441c890750db59fef08b478412b9a0a6212359a8",
-          "authorHandle": "cdlane.bsky.social",
-          "postText": "www.rawstory.com/chuck-schume...\n\nFucking retire already",
-          "createdAt": "2026-12-06T01:47:21.086Z",
-          "uri": "at://did:plc:gzwlwbdlgg7iv4renfd22zj4/app.bsky.feed.post/3n3xp75z53k2m",
-          "sentiment": -1
-        },
-        {
-          "id": "48e0e41aebb6d2fa2840bf853bf2069276c677c93191fede9250aadacc25530f",
-          "authorHandle": "moneill16.bsky.social",
-          "postText": "Pro-Schumer senator brushes off constituents’ fury with baffling message: report www.rawstory.com/chuck-schume...",
-          "createdAt": "2026-12-06T00:19:45.475Z",
-          "uri": "at://did:plc:cp66lbpblxexg42x6zt7inxb/app.bsky.feed.post/3n3xkcjulik2y",
-          "sentiment": -1
-        },
-        {
-          "id": "86bc89cfa6b8d71d35bbb88cc4576dd0d9cde1d41b7c6bd05e9699e864d3f5e2",
-          "authorHandle": "khankso.bsky.social",
-          "postText": "Pro-Schumer senator brushes off constituents’ fury with baffling message: report www.rawstory.com/chuck-schume...",
-          "createdAt": "2026-12-06T00:02:47.751Z",
-          "uri": "at://did:plc:6juaewkxomflsweig3sklore/app.bsky.feed.post/3n3xje7c4fk2i",
-          "sentiment": -1
         }
       ],
       "youtube": [
