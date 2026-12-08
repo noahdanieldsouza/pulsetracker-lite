@@ -1,20 +1,48 @@
 {
-  "lastUpdated": "2026-12-07T16:16:00.502Z",
+  "lastUpdated": "2026-12-08T01:23:27.862Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.3071428571428571,
-      "newsSentiment": null,
+      "overallSentiment": 0.15357142857142855,
+      "newsSentiment": 0,
       "socialSentiment": 0.3071428571428571,
       "mentions": {
-        "news": 0,
+        "news": 3,
         "social": 14,
         "youtube": 0,
-        "total": 14
+        "total": 17
       },
-      "news": [],
+      "news": [
+        {
+          "id": "9228ee0829fee90fe732a0b34506b5414fb3afbdc0052178b64bdaa6a64f4acb",
+          "title": "Conservative Guest on CNN: Oh Please, Schumer Didn't Retire Willingly",
+          "description": "Sen. Chuck Schumer (D-NY) is politically gone. The aging Senate Democrat leader announced Sunday that this will be his last...",
+          "sourceName": "Townhall",
+          "url": "https://townhall.com/news/mattvespa/2026/12/07/conservative-guest-on-cnn-oh-please-schumer-didnt-retire-willingly-n2687579",
+          "publishedAt": "2026-12-07T11:50:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b340afc08b317f4cef0728d1bd361096c9d3a074a3e1c394b2f67f3c8af1b83a",
+          "title": "50 Years of Healthcare Fights: A History Lesson",
+          "description": "Host Dan Weissmann speaks with Ian Coss, host of \"The Big Dig\" podcast, whose latest season, “Mitt & Ted: A Healthcare Story,” explores how Massachusetts’ healthcare overhaul shaped the Affordable Care Act and hinted at the next big reimagining of American healthcare.",
+          "sourceName": "Kffhealthnews Org",
+          "url": "https://kffhealthnews.org/podcast/50-years-healthcare-fights-history-lesson-romneycare-obamacare/",
+          "publishedAt": "2026-12-07T10:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d7f1719b69d08ccd843c0f6434ec146fd71cd4ef05421f76102be82432ed98d0",
+          "title": "Chuck Schumer’s retirement is the end of an era for US pro-Israel Jewish Democrats",
+          "description": "The NY senator's announcement that he'll retire in 2028 comes as the love affair he personified between Democrats and pro-Israel Jews is giving way to a more complex relationship",
+          "sourceName": "The Times Of Israel",
+          "url": "https://www.timesofisrael.com/chuck-schumers-retirement-is-the-end-of-an-era-for-us-pro-israel-jewish-democrats/",
+          "publishedAt": "2026-12-07T04:54:56.000Z",
+          "sentiment": 0
+        }
+      ],
       "social": [
         {
           "id": "50a95825243225f4777bc867f8f83c5e2820d9e0e0439abc8fa00791b600710d",
@@ -135,42 +163,24 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": -0.15,
-      "newsSentiment": -0.19999999999999998,
+      "overallSentiment": -0.05,
+      "newsSentiment": 0,
       "socialSentiment": -0.1,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 3,
+        "news": 1,
         "social": 2,
         "youtube": 0,
-        "total": 5
+        "total": 3
       },
       "news": [
         {
-          "id": "f3e4bdf18149b47e519acf72d965fadb082476ab134fc9ae307f36604f963cf7",
-          "title": "Appalled by Augusta decision to cut school week | Letters",
-          "description": "Something needs to be done for Maine's public schools, and fast.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/05/appalled-by-augusta-decision-to-cut-school-week-letters/",
-          "publishedAt": "2026-12-06T03:34:46.000Z",
-          "sentiment": -0.3
-        },
-        {
-          "id": "5460979947153ce7e129fd46c6e673b9fe2c0c7de37d04d7386cf2c50b999ccf",
-          "title": "Appalled by Augusta decision to cut school week | Letters",
-          "description": "Something needs to be done for Maine's public schools, and fast.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/05/appalled-by-augusta-decision-to-cut-school-week-letters/",
-          "publishedAt": "2026-12-06T03:34:46.000Z",
-          "sentiment": -0.3
-        },
-        {
-          "id": "eeb3e39b76e284eaa8079b880ba7dec644b0637a48452d5b3513d48eb200e519",
-          "title": "Maura Healey tapped to lead Democratic Governors Association in 2028, giving her national role amid presidential election",
-          "description": "Governor Maura Healey was elected vice chair of the Democratic Governors Association on Saturday and ticketed to lead the group in 2028.",
-          "sourceName": "The Boston Globe",
-          "url": "https://www.bostonglobe.com/2026/12/05/metro/healey-elected-dga-chair-elect/",
-          "publishedAt": "2026-12-05T23:46:13.000Z",
+          "id": "13a3267dd08c1103468e9d982604c20b488a72285dc557f5b991fe2fa15ee90c",
+          "title": "Maine Democrats and Republicans need each other to pass these big ideas",
+          "description": "Gov.-elect Hannah Pingree wants higher taxes for out-of-state homeowners, and a top Republican is willing to talk about a trade.",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/12/07/politics/state-politics/maine-democrats-republicans-need-each-other-joam40zk0w/",
+          "publishedAt": "2026-12-07T06:00:00.000Z",
           "sentiment": 0
         }
       ],
@@ -197,34 +207,198 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": null,
-      "newsSentiment": null,
+      "overallSentiment": -0.20000000000000004,
+      "newsSentiment": -0.20000000000000004,
       "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 0,
+        "news": 3,
         "social": 0,
         "youtube": 0,
-        "total": 0
+        "total": 3
       },
-      "news": [],
+      "news": [
+        {
+          "id": "860f9aa5b6e4a8e6573d821d34352bf172c2ea73007ddfb95203662aae7471fa",
+          "title": "How a federal law to fast-track energy permits could hurt Maine",
+          "description": "Environmental, historic preservation and tribal groups in the state say they feel betrayed by the sweeping changes.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/07/how-federal-permit-reform-threatens-maines-environment-tribes/",
+          "publishedAt": "2026-12-07T05:00:00.000Z",
+          "sentiment": -0.2
+        },
+        {
+          "id": "7c8da05b90f3f53f5ac844204f501db38bff33d2aaf15f4474ce3881f2e65f12",
+          "title": "How a federal law to fast-track energy permits could hurt Maine",
+          "description": "Environmental, historic preservation and tribal groups in the state say they feel betrayed by the sweeping changes.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/07/how-federal-permit-reform-threatens-maines-environment-tribes/",
+          "publishedAt": "2026-12-07T05:00:00.000Z",
+          "sentiment": -0.2
+        },
+        {
+          "id": "39008c04d815ee332c0f29e73a0b21caf4285fd0f994274461b9b967b0f39cdd",
+          "title": "How a federal law to fast-track energy permits could hurt Maine",
+          "description": "Environmental, historic preservation and tribal groups in the state say they feel betrayed by the sweeping changes.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/07/how-federal-permit-reform-threatens-maines-environment-tribes/",
+          "publishedAt": "2026-12-07T05:00:00.000Z",
+          "sentiment": -0.2
+        }
+      ],
       "social": [],
       "youtube": []
     },
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": -0.019999999999999997,
-      "newsSentiment": null,
+      "overallSentiment": -0.009999999999999998,
+      "newsSentiment": 0,
       "socialSentiment": -0.019999999999999997,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 0,
+        "news": 15,
         "social": 5,
         "youtube": 0,
-        "total": 5
+        "total": 20
       },
-      "news": [],
+      "news": [
+        {
+          "id": "8c582061cfc412ddc64f0dd3e4cbfa252b919280b0c9c8cc5b0cb91048206732",
+          "title": "White House reportedly eyes TikTok settlement money for Trump’s pet projects",
+          "description": "The funds from the TikTok settlement were supposed to be used to compensate victims and redress harm. Team Trump apparently has a different plan. The post White House reportedly eyes TikTok settlement money for Trump’s pet projects appeared first on MS NOW.",
+          "sourceName": "Ms Now",
+          "url": "https://www.ms.now/rachel-maddow-show/maddowblog/trump-tiktok-settlement-money-white-house-projects-arch",
+          "publishedAt": "2026-12-07T13:10:08.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "e474f93bd595bc6bbdb73fd26b1f2efdacbad0074fc88414adc06e814fc739d3",
+          "title": "Missouri man dies of tick-borne meat allergy after eating a cheesesteak",
+          "description": "This female lone star tick, or Amblyomma americanum, was collected in Maryland. Lone star ticks can transmit the pathogens that cause diseases such as ehrlichiosis and Southern tick-associated rash illness, or STARI. Bites from juvenile lone star ticks have been associated with alpha-gal syndrome, which causes a rare allergy to a component of red meat. Credit: NIAID (Photo by: IMAGE POINT FR/NIH/NIAID/BSIP //Universal Images Group via Getty Images)",
+          "sourceName": "Nbc 4 New York",
+          "url": "https://www.nbcnewyork.com/news/national-international/missouri-man-dies-of-tick-borne-meat-allergy-after-eating-a-cheesesteak/6580546/",
+          "publishedAt": "2026-12-07T13:07:49.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "735d9443dce09b69a19fc8c6314af01d38c5e0cc9971b765f526ae69b32ccbee",
+          "title": "Missouri man dies of tick-borne meat allergy after eating a cheesesteak",
+          "description": "This female lone star tick, or Amblyomma americanum, was collected in Maryland. Lone star ticks can transmit the pathogens that cause diseases such as ehrlichiosis and Southern tick-associated rash illness, or STARI. Bites from juvenile lone star ticks have been associated with alpha-gal syndrome, which causes a rare allergy to a component of red meat. Credit: NIAID (Photo by: IMAGE POINT FR/NIH/NIAID/BSIP //Universal Images Group via Getty Images)",
+          "sourceName": "Nbc10 Philadelphia",
+          "url": "https://www.nbcphiladelphia.com/news/national-international/missouri-man-dies-of-tick-borne-meat-allergy-after-eating-a-cheesesteak/4508579/",
+          "publishedAt": "2026-12-07T13:07:49.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "054fe869010054e77f575ee0b438904f15961fb8e29a2969c3b1830c39e2322b",
+          "title": "White House tapping $300 million TikTok settlement to fund Trump's arch and other projects",
+          "description": "A White House official confirmed that cash from a settlement over TikTok’s alleged violations of children’s privacy is being used for construction of the…",
+          "sourceName": "Nbc10 Philadelphia",
+          "url": "https://www.nbcphiladelphia.com/news/national-international/white-house-tapping-300-million-tiktok-settlement-to-fund-trumps-arch-and-other-projects/4508597/",
+          "publishedAt": "2026-12-07T13:07:49.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "4e62e0a3d95ca57a2747575c4044931b37c747813c3f7848175ad82d64a79ba2",
+          "title": "White House tapping $300 million TikTok settlement to fund Trump's arch and other projects",
+          "description": "A model of President Donald Trump’s proposed triumphal arch to commemorate the country’s 250th anniversary is displayed at a public meeting of the Commission of Fine Arts at the National Building Museum on April 16, 2026, in Washington, D.C.",
+          "sourceName": "Nbc 4 New York",
+          "url": "https://www.nbcnewyork.com/news/national-international/white-house-tapping-300-million-tiktok-settlement-to-fund-trumps-arch-and-other-projects/6580580/",
+          "publishedAt": "2026-12-07T13:07:49.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d0dc1a6e2ef5ea05a50e825bb6e4358766c5bee11aaf07d068e4bf7b390d00f9",
+          "title": "Visa-processing slowdown under Trump frustrates foreign artists: ‘a chilling effect on international culture’",
+          "description": "Foreign artists have had to cancel shows as visas are issued late or not at all, and US venues are left in the lurch Dana Ruh, an electronic musician who lives in Berlin, released her first album on the American record label Underground Quality and feels a “very strong bond to the history of the music in the States”, she said. So she was excited when in the summer of 2025 she received offers to again perform in the country. That September, her sponsor petitioned the federal government for an artist’s visa. Continue reading...",
+          "sourceName": "Theguardiantheguardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-visa-processing-slowdown-foreign-artists",
+          "publishedAt": "2026-12-07T13:00:25.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a4d13a2c60c992a52417c5423435a711a50d1e9c1302396560ac9a10a3cac763",
+          "title": "White House tapping $300 million TikTok settlement to fund Trump's arch and other projects",
+          "description": "A model of President Donald Trump’s proposed triumphal arch to commemorate the country’s 250th anniversary is displayed at a public meeting of the Commission of Fine Arts at the National Building Museum on April 16, 2026, in Washington, D.C.",
+          "sourceName": "Nbc 5 Dallas",
+          "url": "https://www.nbcdfw.com/news/national-international/white-house-tapping-300-million-tiktok-settlement-to-fund-trumps-arch-and-other-projects/4115207/",
+          "publishedAt": "2026-12-07T12:07:49.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "61ee52eb95a50538f8c4688b601d15a02aac580c8af1b4126d9b89ea7d80451f",
+          "title": "TikTok's $300M Settlement Named the US Treasurer, So Why Did Trump Officials Send It to a Park Account?",
+          "description": "TikTok's $300 million settlement was directed to a National Park Service account despite naming the US Treasury. Lawmakers want answers about the money.",
+          "sourceName": "International Business Times",
+          "url": "https://www.ibtimes.co.uk/tiktok-300m-settlement-treasury-park-service-account-1837092",
+          "publishedAt": "2026-12-07T11:21:56.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "5e332a08d298095c33bf71570c0b7cbe7b1e748df15f0d51c042e0fe2e005ca5",
+          "title": "Trump Administration Reportedly Redirects $300 Million TikTok Settlement To Fund D.C. Makeover",
+          "description": "The Trump administration has reportedly directed money from the $300 million paid by TikTok to settle a federal lawsuit over alleged violations of children’s privacy laws to help fund President Donald Trump’s construction projects in Washington, D.C., including his planned triumphal arch, as the administration faces legal challenges and mounting scrutiny over its efforts to fund these projects without approval from Congress. Key factsThe Washington Post and the New York Times reported on Sunday that money from TikTok’s settlement with the federal government was being directed towards Trump’s makeover projects in the national capital. Citing unnamed sources, the Washington Post reported Vice President JD Vance and White House budget chief Russell Vought were engaged in discussions about using the settlement money after Trump instructed senior administration officials to identify funding sources for his construction projects. The report added that the $300 million payout from TikTok was deposited into an Interior Department account managed by the Treasury Department, with another $100 million from the social media platform expected to go into the same account once the remaining terms of the settlement are fulfilled. A DOJ spokesperson confirmed to the New York Times that TikTok had agreed during settlement negotiations to pay the money into a National Park Service account used to collect anonymous donations from the public. The DOJ also told the Times that it had prepared an internal memo outlining why these transfers were legal, but declined to release the document or share any more details about what it said. A White House official told CNN that the use of the funds was “thoroughly vetted and found to be legal by the Department of Justice.”Forbes has reached out to TikTok for comment on the reports. Big number$747 million. That is the total amount the National Park Service donations account received in fiscal year 2026, according to the Times. This is significantly higher than the $100 million it received annually before Trump’s second term began. What do we know about the TikTok settlement? In August, the Justice Department announced it had reached a $400 million settlement with TikTok and its parent company, ByteDance, over a 2024 lawsuit filed by the Biden administration alleging violations of the Children’s Online Privacy Protection Act. Under the terms of the settlement, TikTok was required to pay $300 million to the federal government immediately. The company would need to pay an additional $100 million if a federal court agreed to scrap a 2019 privacy settlement involving Musical.ly, a video-sharing platform that ByteDance acquired and later merged with TikTok. In its announcement, the DOJ described the settlement as “one of the largest recoveries” in a case involving the children’s online privacy law. However, a federal judge rejected the Justice Department’s request to scrap the 2019 settlement in September, although the DOJ plans to appeal. In his August order dismissing the 2024 lawsuit, U.S. District Judge George Wu said he wanted to examine the circumstances of the settlement “so suddenly reached by the parties,” but concluded he lacked the authority to do so. Wu later rejected the request to scrap the 2019 settlement in September, although the DOJ has indicated it plans to appeal that ruling. How have Democrats reacted? On Friday, Sen. Jeff Merkley, D-Ore., and Rep. Chellie Pingree, D-Maine, wrote to Interior Secretary Doug Burgum and Vought demanding an explanation for the $345 million deposited into the National Park Service’s donations account in September. The letter noted that “neither the identity of the donor(s) nor the planned use of the funding has been disclosed publicly or to Congress.” The letter warned that “Private donations do not give a free pass to any administration to plan and construct public projects in secrecy or without the proper Congressional authorization or scrutiny.” In a statement shared with the Times, Sen. Patty Murray, D-Wash., who is expected to take over as chair of the Senate Appropriations Committee in January, accused Trump of “stealing” the money that should be under Congress’ control.",
+          "sourceName": "Forbes Middle East",
+          "url": "https://www.forbesmiddleeast.com/innovation/technology/trump-administration-reportedly-redirects-$300-million-tiktok-settlement-to-fund-dc-makeover",
+          "publishedAt": "2026-12-07T11:03:08.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "56220be1bdc0d964bcef24e36371b68da7375f37b036609077f36aaeb7628db1",
+          "title": "Shocking Cash Source for Trump’s Vanity Project Is Exposed",
+          "description": "The Trump administration plans to tap a $300 million payment from TikTok’s children’s privacy settlement to help fund the president’s 250-foot vanity arch. The money is already in an Interior Department account, The Washington Post reported Sunday—and now Donald Trump, 80, wants to use it for the monument near Arlington National Cemetery and other construction projects in Washington, D.C. His administration has yet to disclose how much the controversial monument itself will cost. But the plan comes despite a February 2025 memo from then-Attorney General Pam Bondi saying settlements should be used “first and foremost, to compensate victims, redress harm, or punish and deter unlawful conduct.” Read more at The Daily Beast.",
+          "sourceName": "The Daily Beast",
+          "url": "https://www.thedailybeast.com/cash-source-for-trumps-vanity-arch-project-revealed-as-coming-from-tiktok-settlement",
+          "publishedAt": "2026-12-07T10:04:28.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "2cbc893356536d20f8f0ced659a757d59a2cea01551893b32318c2f71cc7615b",
+          "title": "White House tapping $300 million TikTok settlement to fund Trump's arch and other projects",
+          "description": "A model of President Donald Trump’s proposed triumphal arch to commemorate the country’s 250th anniversary is displayed at a public meeting of the Commission of Fine Arts at the National Building Museum on April 16, 2026, in Washington, D.C.",
+          "sourceName": "Nbc Bay Area",
+          "url": "https://www.nbcbayarea.com/news/national-international/white-house-tapping-300-million-tiktok-settlement-to-fund-trumps-arch-and-other-projects/4187218/",
+          "publishedAt": "2026-12-07T09:32:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "14e4b72d1282e06bd755a5848a765c18a71daac3212bc5fbfa8a033dfc6e7aca",
+          "title": "White House tapping $300 million TikTok settlement to fund Trump's arch and other projects",
+          "description": "A model of President Donald Trump’s proposed triumphal arch to commemorate the country’s 250th anniversary is displayed at a public meeting of the Commission of Fine Arts at the National Building Museum on April 16, 2026, in Washington, D.C.",
+          "sourceName": "Necn",
+          "url": "https://www.nbcboston.com/news/national-international/white-house-tapping-300-million-tiktok-settlement-to-fund-trumps-arch-and-other-projects/4060494/",
+          "publishedAt": "2026-12-07T07:32:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1ba02b3bac6ca2dac665888b8c6ef6dd17d0232031a333cbbfa60a99840dd800",
+          "title": "How a federal law to fast-track energy permits could hurt Maine",
+          "description": "Environmental, historic preservation and tribal groups in the state say they feel betrayed by the sweeping changes.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/07/how-federal-permit-reform-threatens-maines-environment-tribes/",
+          "publishedAt": "2026-12-07T05:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "07e3358c16ff8d182f499f8a3fdabb02376fd572e814e301b1c8137df9a7ada1",
+          "title": "How a federal law to fast-track energy permits could hurt Maine",
+          "description": "Environmental, historic preservation and tribal groups in the state say they feel betrayed by the sweeping changes.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/07/how-federal-permit-reform-threatens-maines-environment-tribes/",
+          "publishedAt": "2026-12-07T05:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "19ee52abf84ead039134be0e9e29b0840acb03173c553b216e92d6910396d7f8",
+          "title": "How a federal law to fast-track energy permits could hurt Maine",
+          "description": "Environmental, historic preservation and tribal groups in the state say they feel betrayed by the sweeping changes.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/07/how-federal-permit-reform-threatens-maines-environment-tribes/",
+          "publishedAt": "2026-12-07T05:00:00.000Z",
+          "sentiment": 0
+        }
+      ],
       "social": [
         {
           "id": "d032bba7e35cf26eb9f3ee8de95a55c0a851e4a7db4fb077b5cd6ae267065aa2",
@@ -272,25 +446,88 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.6074074074074074,
-      "newsSentiment": -0.7,
+      "overallSentiment": -0.5032407407407408,
+      "newsSentiment": -0.38749999999999996,
       "socialSentiment": -0.12222222222222223,
       "youtubeSentiment": -1,
       "mentions": {
-        "news": 1,
+        "news": 8,
         "social": 9,
         "youtube": 1,
-        "total": 11
+        "total": 18
       },
       "news": [
         {
-          "id": "95e92581c4e13f8fb545b6993bb4d51d64090c5de81db12b6cb78bc57226e3e8",
-          "title": "Pro-Schumer senator brushes off constituents’ fury with baffling message: report",
-          "description": "A senator who stuck with Sen. Chuck Schumer (D-NY) over the objections of voters back home is now telling them he can’t quite figure out why they’re so upset. Sen. Angus King (I-ME), who caucuses with Democrats, made the admission in a letter to a Maine constituent that independent journalist Nathan Bernard shared online. “I am well aware that there are many in Maine, like you, who disagree with me on this (although I have to admit I’m surprised and a little puzzled by the vehemence of some),” King wrote. Senate Democrats chose their leader for the incoming majority Tuesday, and Schumer prevailed over Sen. Chris Van Hollen (D-MD) in the closed-door contest. King had committed to Schumer weeks earlier. That stance angered progressives in Maine. In the days before the vote, union members and activists gathered at King’s office with a petition from more than 1,800 Mainers pressing him to back Van Hollen. King later showed up uninvited at an anti-Schumer protest in Brunswick to defend his pick, Bernard reported. In the letter, King credited Schumer with recruiting several of the candidates who flipped Republican seats, among them Senators-elect Roy Cooper, Sherrod Brown and Mary Peltola. He also pointed to the more than $400 million Schumer raised for Democrats. King also tried to defuse anger over Israel, one of the sharpest dividing lines in the race. Van Hollen has pushed to restrict U.S. military aid to Israel, while Schumer has described fighting for that aid as part of his job as leader. King argued that Schumer has been “consistently opposed to the Netanyahu government” and “never said a single word to me about my multiple votes to defund offensive weapons for the Israeli military.” Bernard framed the letter as King telling furious voters that Schumer is what’s “best for Maine and the country” despite the New York Democrat’s strong pro-Israel record. King made clear the outcry hadn’t swayed him, writing that “in the end, I have to do what I have always done.” “I concluded that the next two years are too important to leave all this in the hands of someone new to the job,” he wrote. Schumer’s favorability trails even President Donald Trump’s. A Pew Research Center survey in mid-November found 22% of Americans viewed the senator favorably, compared with 33% for the president.",
-          "sourceName": "Raw Story",
-          "url": "https://www.rawstory.com/chuck-schumer-2678634072/",
-          "publishedAt": "2026-12-05T21:53:49.000Z",
+          "id": "5bb93bd11aea8bcc22091fecd8ed383cd00f1d6c5da0ce14c198e7d47b81522e",
+          "title": "Democrats vow to break up Supreme Court’s ‘MAGA majority’",
+          "description": "Senate Democrats, feeling emboldened by what they say is a political mandate for big changes in Washington, are turning their sights on the Supreme Court and vowing to break what they say is an unacceptable “MAGA majority” on the high court. Senate Democrats will control 56 Senate seats next year and plan to start laying…",
+          "sourceName": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6260672-democrats-target-maga-majority/",
+          "publishedAt": "2026-12-07T11:00:00.000Z",
+          "sentiment": -0.1
+        },
+        {
+          "id": "e166c861d88ce87aff7f263cb9dbb25815055608e15b65dfa537c1cbefe0e878",
+          "title": "Change must begin at the Democratic Party’s core | Letter",
+          "description": "I feel so sad, even sick about Chuck Schumer’s re-election to serve as the U.S. Senate majority leader. The Democrats who voted for Schumer, including Sen. Angus King, voted for their own political interests, not the will of the people who were the true leaders of the crushing blue wave that landed in November. Schumer […]",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/07/change-must-begin-at-the-democratic-partys-core-letter/",
+          "publishedAt": "2026-12-07T09:50:00.000Z",
           "sentiment": -0.7
+        },
+        {
+          "id": "2b56cc83063198697ce8507623a075cad187648a01b880bb391e707745aea2b5",
+          "title": "Change must begin at the Democratic Party’s core | Letter",
+          "description": "I feel so sad, even sick about Chuck Schumer’s re-election to serve as the U.S. Senate majority leader. The Democrats who voted for Schumer, including Sen. Angus King, voted for their own political interests, not the will of the people who were the true leaders of the crushing blue wave that landed in November. Schumer […]",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/07/change-must-begin-at-the-democratic-partys-core-letter/",
+          "publishedAt": "2026-12-07T09:50:00.000Z",
+          "sentiment": -0.7
+        },
+        {
+          "id": "b6699f2e0b51ba61e0970c5348ae16a7c0c2fcd9db6d25d22ccd5defa120e56b",
+          "title": "Angus King needs to remember what matters to voters | Letter",
+          "description": "With three votes he has taken since the last month’s election, Sen. Angus King has offered us a masterclass in how to foster cynicism towards government. Sen. King voted to elect Chuck Schumer to continue as Senate majority leader rather than Chris Van Hollen. Van Hollen was promising a progressive agenda and changes in Senate […]",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/07/angus-king-needs-to-remember-what-matters-to-voters-letter/",
+          "publishedAt": "2026-12-07T09:47:00.000Z",
+          "sentiment": -0.8
+        },
+        {
+          "id": "9106977d3d5b07acaf190b5b562cb5c06d7a27344d00afe5f8f632f8d8416ce3",
+          "title": "Angus King needs to remember what matters to voters | Letter",
+          "description": "With three votes he has taken since the last month’s election, Sen. Angus King has offered us a masterclass in how to foster cynicism towards government. Sen. King voted to elect Chuck Schumer to continue as Senate majority leader rather than Chris Van Hollen. Van Hollen was promising a progressive agenda and changes in Senate […]",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/07/angus-king-needs-to-remember-what-matters-to-voters-letter/",
+          "publishedAt": "2026-12-07T09:47:00.000Z",
+          "sentiment": -0.8
+        },
+        {
+          "id": "0560fee455bbec8a21177428d886ffa645311f0c5d80fed39952114bce382120",
+          "title": "How a federal law to fast-track energy permits could hurt Maine",
+          "description": "Environmental, historic preservation and tribal groups in the state say they feel betrayed by the sweeping changes.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/07/how-federal-permit-reform-threatens-maines-environment-tribes/",
+          "publishedAt": "2026-12-07T05:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "eecaf36dfcf102d5fc2d30f6f44ce80abffa1adf485b3512f1c2677936136a0b",
+          "title": "How a federal law to fast-track energy permits could hurt Maine",
+          "description": "Environmental, historic preservation and tribal groups in the state say they feel betrayed by the sweeping changes.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/07/how-federal-permit-reform-threatens-maines-environment-tribes/",
+          "publishedAt": "2026-12-07T05:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "705ab9c4a19910579442e96ba4d0199c1c478a81a73a0775ff618c7d2400cc79",
+          "title": "How a federal law to fast-track energy permits could hurt Maine",
+          "description": "Environmental, historic preservation and tribal groups in the state say they feel betrayed by the sweeping changes.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/07/how-federal-permit-reform-threatens-maines-environment-tribes/",
+          "publishedAt": "2026-12-07T05:00:00.000Z",
+          "sentiment": 0
         }
       ],
       "social": [
