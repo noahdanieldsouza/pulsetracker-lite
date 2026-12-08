@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-08T23:11:19.162Z",
+  "lastUpdated": "2026-12-08T23:40:56.735Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.16999999999999993,
+      "overallSentiment": -0.22000000000000006,
       "newsSentiment": -0.10000000000000002,
       "socialSentiment": 0.4399999999999999,
       "mentions": {
         "news": 4,
         "social": 15,
-        "youtube": 0,
-        "total": 19
+        "youtube": 2,
+        "total": 21
       },
       "news": [
         {
@@ -174,8 +174,29 @@
           "sentiment": 0.6
         }
       ],
-      "youtube": [],
-      "youtubeSentiment": null
+      "youtube": [
+        {
+          "id": "7d760d25fcc289d800c215fc9c7eba09a099bf3953bc5489e0d0fc908c1664f3",
+          "authorName": "@RisingTidesAC",
+          "commentText": "Numbers Don&#39;t Lie!<br><br>Troy Jackson (D)<br>U.S. Senator-elect for Maine<br>This incoming Senator is supported by JStreet.<br>Israel Lobby Total $171,969<br><br>Susan Collins (R)<br>Current U.S. Senator for Maine<br>Israel Lobby Total $4,613,803",
+          "publishedAt": "2026-12-08T22:36:02Z",
+          "videoId": "4SUt9-QHS-w",
+          "videoTitle": "This Debate Was A DISASTER",
+          "commentId": "UgxkFJEjFtUm7LGUJrd4AaABAg",
+          "sentiment": -1
+        },
+        {
+          "id": "dae9d88258a0039c2fdc6ee30b07c7d48df1d323d3e7ea312e9264057d5267d5",
+          "authorName": "@sollyhoosen3003",
+          "commentText": "Troy Jackson must grow some balls.Step up or fck- OUT!There is NO PLACE for cowards and fence-sitters in the war against Gen*cide!!!",
+          "publishedAt": "2026-12-08T20:57:37Z",
+          "videoId": "4SUt9-QHS-w",
+          "videoTitle": "This Debate Was A DISASTER",
+          "commentId": "UgxTHQ80oa-JTvuBsFd4AaABAg",
+          "sentiment": -1
+        }
+      ],
+      "youtubeSentiment": -1
     },
     {
       "id": "hannah-pingree",
@@ -682,15 +703,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.5476190476190476,
+      "overallSentiment": -0.32142857142857145,
       "newsSentiment": 0,
       "socialSentiment": -0.6428571428571429,
-      "youtubeSentiment": -1,
+      "youtubeSentiment": null,
       "mentions": {
         "news": 5,
         "social": 14,
-        "youtube": 1,
-        "total": 20
+        "youtube": 0,
+        "total": 19
       },
       "news": [
         {
@@ -853,18 +874,7 @@
           "sentiment": -1
         }
       ],
-      "youtube": [
-        {
-          "id": "39de40560271605e0319453ff8f6cf2aa5146abece73f85b611feceab70bc4bb",
-          "authorName": "@johnvaldez5019",
-          "commentText": "angus king, other corporate congress individuals, the only question here is...why the fkn question, legal, constitutional, these actions...killing...is wrong,  PERIOD, AMERICANS have to listen to corporate people discussing garbage, making stupid...STUPID A FREEDOM OF SPEECH, remember 2015, breaking news, for AMERICANS, the PEDOPHILE announcing his run for president, don&#39;t you fkn AMERICANS THINK, why is them and us a reality, QUIT THE LISTENING TO CORPORATE COLLEGE DEGREE MEDIA, CONGRESS PULL THE WOOL OVER YOUR EYES, let&#39;s get back to being NEIGHBORS!!!✌️🙋‍♂️❤️‍🔥",
-          "publishedAt": "2026-12-07T13:45:02Z",
-          "videoId": "je8WS682xcw",
-          "videoTitle": "Angus King Corners Trump&#39;s Nominee Over Iran War, Drug Boat Strikes &amp; Secret Legal Opinion | US NEWS",
-          "commentId": "UgzjoZKlSHZ5Avw-w0x4AaABAg",
-          "sentiment": -1
-        }
-      ]
+      "youtube": []
     }
   ]
 }
