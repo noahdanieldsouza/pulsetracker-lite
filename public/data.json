@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-10T22:15:57.027Z",
+  "lastUpdated": "2026-12-11T05:23:56.503Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.41794871794871796,
-      "newsSentiment": 0,
+      "overallSentiment": 0.40961538461538466,
+      "newsSentiment": -0.025,
       "socialSentiment": 0.4538461538461538,
       "mentions": {
         "news": 4,
@@ -16,39 +16,39 @@
       },
       "news": [
         {
-          "id": "448de1ba3e59a34f2a58510e2a2c15d48f5f32b56af5075114c36be25ce1ea9b",
-          "title": "A Caucus of Our Own",
-          "description": null,
-          "sourceName": "Jacobin",
-          "url": "https://jacobin.com/2026/12/a-caucus-of-our-own",
-          "publishedAt": "2026-12-09T14:13:01.000Z",
+          "id": "b255b415288ef5d44d92f187f0d2bee3060e59dfaed14e50311b8d79f02914d2",
+          "title": "5 Democrats who could fill AOC's 2028 presidential void",
+          "description": "Rep. Alexandria Ocasio-Cortez’s (D-N.Y.) decision to pursue a Senate office over a White House bid in 2028 had left a wide-open lane for a progressive to run for the party’s presidential nomination. Progressives have expressed disappointment that Ocasio-Cortez is choosing the Senate over the presidential race, and some have asked for her to reconsider. It’s also...",
+          "sourceName": "The Hill",
+          "url": "https://thehill.com/homenews/campaign/6269620-khanna-el-sayed-van-hollen-turner-fain/",
+          "publishedAt": "2026-12-10T11:00:00.000Z",
+          "sentiment": -0.1
+        },
+        {
+          "id": "e485c57eaf5a50ea372150760e794181022e83aebd4bbf3999eaf995e6e6f829",
+          "title": "Maine Legislature is drowning in bills. Is it time for limits? Rooks",
+          "description": "Maine lawmakers face a flood of bills every session. Columnist Douglas Rooks argues limits would improve the legislative process.",
+          "sourceName": "Portsmouth Herald",
+          "url": "https://www.seacoastonline.com/story/opinion/columns/2026/12/10/maine-legislature-is-drowning-in-bills-is-it-time-for-limits-rooks/93162602007/",
+          "publishedAt": "2026-12-10T10:02:08.000Z",
           "sentiment": 0
         },
         {
-          "id": "aab022eec1566240c0f0cfa37b940997deb8d2acd7a899c45ef521e935e90fb2",
-          "title": "List of Democrats Flocking To Endorse AOC for Senate in First 24 Hours",
-          "description": "High-profile endorsements from across the Democratic Party signal broad support for AOC's bid to succeed Chuck Schumer.",
-          "sourceName": "Newsweek",
-          "url": "https://www.newsweek.com/list-democrats-endorse-aoc-senate-alexandria-ocasio-cortez-12806987",
-          "publishedAt": "2026-12-09T09:11:14.000Z",
+          "id": "3f35556929f6acda7b04029e6bf854091e6b93e5e056e0c1e6a8ae589b3922ab",
+          "title": "A chance for Maine to stem the flood of legislation | Douglas Rooks",
+          "description": "A proposal to limit first-session filings by state legislators would get the newly convened Legislature off on the right foot.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/10/a-chance-for-maine-to-stem-the-flood-of-legislation-douglas-rooks/",
+          "publishedAt": "2026-12-10T09:00:00.000Z",
           "sentiment": 0
         },
         {
-          "id": "a91c5ef79e6a01d49dbbc53b3f8b2c25654abc1e87ec00a62a7fdb2a99a6e44c",
-          "title": "With All But a Lock on the Open 2028 New York Senate Seat, a Progressive AOC Looks To Move Democratic Mountain to Her",
-          "description": "‘Woke One’ may have been ‘crazy, ‘ but Ocasio-Cortez still has her sights on reinventing her party and America.",
-          "sourceName": "The New York Sun",
-          "url": "https://www.nysun.com/article/with-all-but-a-lock-on-the-open-2028-new-york-senate-seat-a-progressive-aoc-looks-to-move-democratic-mountain-to-her",
-          "publishedAt": "2026-12-09T09:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "b48e45f31b6baf5f07afdfd2d2638d295a3791d7104ba42c6092a2c350d33a3d",
-          "title": "Sliding doors moment arrives for generational star Alexandria Ocasio-Cortez",
-          "description": "Congresswoman decides to run for Chuck Schumer’s senate seat rather than make a presidential run",
-          "sourceName": "The Irish Times",
-          "url": "https://www.irishtimes.com/world/us/2026/12/09/sliding-doors-moment-arrives-for-generational-star-alexandria-ocasio-cortez/",
-          "publishedAt": "2026-12-09T07:19:46.000Z",
+          "id": "9d92c16d0c3114ce9084164c3b385789c96e890aa729b102f113932c4830b47b",
+          "title": "A chance for Maine to stem the flood of legislation | Douglas Rooks",
+          "description": "A proposal to limit first-session filings by state legislators would get the newly convened Legislature off on the right foot.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/10/a-chance-for-maine-to-stem-the-flood-of-legislation-douglas-rooks/",
+          "publishedAt": "2026-12-10T09:00:00.000Z",
           "sentiment": 0
         }
       ],
@@ -175,52 +175,34 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": -0.125,
-      "newsSentiment": -0.25,
+      "overallSentiment": 0.17500000000000002,
+      "newsSentiment": 0.35000000000000003,
       "socialSentiment": 0,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 4,
+        "news": 2,
         "social": 1,
         "youtube": 0,
-        "total": 5
+        "total": 3
       },
       "news": [
         {
-          "id": "04389d8b795e206ac461c2c04d719fac38609c4047cd6612b8ce0145ffb1e194",
-          "title": "Hollis voters overwhelmingly approve 6-month data center moratorium",
-          "description": "Hollis, Maine voters approved a six-month moratorium on large data centers in a 98-1 special town meeting vote. The ban takes effect immediately, giving officials 180 days to craft rules for facilities over 2,500 sq ft.",
-          "sourceName": "Wgme Television",
-          "url": "https://wgme.com/news/local/hollis-voters-overwhelmingly-approve-6-month-data-center-moratorium",
-          "publishedAt": "2026-12-09T11:13:59.000Z",
-          "sentiment": -1
+          "id": "a92e7909ce6479e794307bc096632edde1535c46e8387ab39cbff548fa161462",
+          "title": "'Ask us anything': Developers of proposed data center in Jay to host open house",
+          "description": "Developers planning to turn part of the former Androscoggin Mill in Jay into a data center are holding an open house Thursday from 4 to 8 p.m. They say they are ready to answer any questions residents have about electricity and water usage, job creation and noise pollution.",
+          "sourceName": "Wmtw",
+          "url": "https://www.wmtw.com/article/ask-us-anything-developers-of-proposed-data-center-in-jay-to-host-open-house/74662740",
+          "publishedAt": "2026-12-10T14:51:00.000Z",
+          "sentiment": -0.1
         },
         {
-          "id": "8b95a835c9702767e2b9e683b0745dc3521b53d987ba600361da7933410a7c5c",
-          "title": "Banning flavored tobacco was a top issue in Maine. What happened?",
-          "description": "A flavored tobacco ban proposal failed in 2023 and 2024, and doesn't appear to be high on the priority list of public health advocates.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/09/banning-flavored-tobacco-was-a-top-issue-in-maine-what-happened/",
-          "publishedAt": "2026-12-09T09:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "35b380328c3884ad55924768e915d3a0ee01ee5cd54042e562cd3df55d17a5bc",
-          "title": "Banning flavored tobacco was a top issue in Maine. What happened?",
-          "description": "A flavored tobacco ban proposal failed in 2023 and 2024, and doesn't appear to be high on the priority list of public health advocates.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/09/banning-flavored-tobacco-was-a-top-issue-in-maine-what-happened/",
-          "publishedAt": "2026-12-09T09:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "7307fb30b19c0fad9f31aedae24d4edcab84bb1af5eb6939814dcf9165998202",
-          "title": "Banning flavored tobacco was a top issue in Maine. What happened?",
-          "description": "A flavored tobacco ban proposal failed in 2023 and 2024, and doesn't appear to be high on the priority list of public health advocates.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/09/banning-flavored-tobacco-was-a-top-issue-in-maine-what-happened/",
-          "publishedAt": "2026-12-09T09:00:00.000Z",
-          "sentiment": 0
+          "id": "a0d95a44c5ea2b2cd7b247e099e5aa3f9b8feea209867520e3e00df924f71ce2",
+          "title": "How North Haven’s Housing Crisis Prepared Hannah Pingree To Tackle Maine’s",
+          "description": "From running a nonprofit to leading a state agency, the governor-elect has years of experience addressing the housing shortage.",
+          "sourceName": "Midcoast Villager",
+          "url": "https://www.midcoastvillager.com/news/how-north-haven-s-housing-crisis-prepared-hannah-pingree-to-tackle-maine-s/article_3852f3a5-3281-4800-b968-6c05d774215c.html",
+          "publishedAt": "2026-12-10T14:41:00.000Z",
+          "sentiment": 0.8
         }
       ],
       "social": [
@@ -238,34 +220,342 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": null,
-      "newsSentiment": null,
+      "overallSentiment": 0,
+      "newsSentiment": 0,
       "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 0,
+        "news": 1,
         "social": 0,
         "youtube": 0,
-        "total": 0
+        "total": 1
       },
-      "news": [],
+      "news": [
+        {
+          "id": "2371a9dc9811b797b0d0088e99c5255efde6851921f5fa2bf67587bf98f82868",
+          "title": "After 167 Years, An AI Researcher Says He Solved Math's Most Famous Problem",
+          "description": "\"What I saw during the course of progress so amazed me that I believe it is one dawn across science of something far greater.\" ( Published Thursday, December 10th, 2026 @ 11:38 am )",
+          "sourceName": "Encnow",
+          "url": "https://www.beaufortcountynow.com/post/99427/after-167-years-an-ai-researcher-says-he-solved-math-s-most-famous-problem.html",
+          "publishedAt": "2026-12-10T16:38:08.000Z",
+          "sentiment": 0
+        }
+      ],
       "social": [],
       "youtube": []
     },
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.5,
-      "newsSentiment": null,
+      "overallSentiment": 0.25,
+      "newsSentiment": 0,
       "socialSentiment": 0.5,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 0,
+        "news": 33,
         "social": 4,
         "youtube": 0,
-        "total": 4
+        "total": 37
       },
-      "news": [],
+      "news": [
+        {
+          "id": "f2e6cbc686884a8d6405713796930c5a58d7aaf3ea552b032fde01ef48ba0aad",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "President Donald Trump's plan to use $300 million from a TikTok legal settlement for construction projects in Washington has sparked outrage. Critics argue the secret transfer to a National Park Service account is illegal. Trump has launched projects like a…",
+          "sourceName": "Times Argus",
+          "url": "https://www.timesargus.com/ap/state/trump-s-plan-to-fund-dc-projects-with-tiktok-settlement-shortchanges-national-parks-advocates-say/article_8959bc41-339e-53b6-b318-2dd0f2cbf46a.html",
+          "publishedAt": "2026-12-10T17:17:13.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "f591f83d223f250ef2c12a24dcdd25755af9d1152abb472860d561b7717e1792",
+          "title": "Advocates say Trump's plan to fund D.C. projects with TikTok settlement shortchanges national parks",
+          "description": "President Donald Trump's plan to tap $300 million from a TikTok legal settlement with the Justice Department to pay for his construction projects in Washington has outraged critics who say the secret transfer of money to a National Park Service account is illegal and comes as a parks maintenance backlog …",
+          "sourceName": "The Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/10/advocates-say-trumps-plan-fund-dc-projects-tiktok-settlement/",
+          "publishedAt": "2026-12-10T17:17:13.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1fedb01c0ae27f5292e2960d8f3adf960fcdee4396ac1962aa09d943787a4cfc",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "Critics say the secret transfer of money to a National Park Service account is illegal and comes as a parks maintenance backlog has ballooned.",
+          "sourceName": "Mor Tv",
+          "url": "https://www.mor-tv.com/article/trumps-dc-projects-tiktok-settlement-national-parks/74665166",
+          "publishedAt": "2026-12-10T17:14:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "40b6dc3ba4bda8ad0a0bbc220fc9e32cb4d1e37c09e1c27464a2799fa87656e6",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "Critics say the secret transfer of money to a National Park Service account is illegal and comes as a parks maintenance backlog has ballooned.",
+          "sourceName": "Wmur",
+          "url": "https://www.wmur.com/article/trumps-dc-projects-tiktok-settlement-national-parks/74665166",
+          "publishedAt": "2026-12-10T17:14:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "917b08a10db4faa87085d1c254bd6b6dbdcc154ac3dc0d914990c72bd9d1b61b",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "Critics say the secret transfer of money to a National Park Service account is illegal and comes as a parks maintenance backlog has ballooned.",
+          "sourceName": "Wisn 12 News",
+          "url": "https://www.wisn.com/article/trumps-dc-projects-tiktok-settlement-national-parks/74665166",
+          "publishedAt": "2026-12-10T17:14:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "e1b8946bb99ab05c45df8bd2132e2d0546cebb86e9cbffd4f7a99de8aac4c076",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "Critics say the secret transfer of money to a National Park Service account is illegal and comes as a parks maintenance backlog has ballooned.",
+          "sourceName": "Kcra",
+          "url": "https://www.kcra.com/article/trumps-dc-projects-tiktok-settlement-national-parks/74665166",
+          "publishedAt": "2026-12-10T17:14:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ca93fdbb6bbb015a119e349a6cc8bfbd156e5c7dbae12dd71c3047db637d5b47",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "Critics say the secret transfer of money to a National Park Service account is illegal and comes as a parks maintenance backlog has ballooned.",
+          "sourceName": "Koco News Channel Five",
+          "url": "https://www.koco.com/article/trumps-dc-projects-tiktok-settlement-national-parks/74665166",
+          "publishedAt": "2026-12-10T17:14:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "abd7bcfcf02e5d511bb4d7723c0de1d5e539256df1ef19329bb454656a730628",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "Critics say the secret transfer of money to a National Park Service account is illegal and comes as a parks maintenance backlog has ballooned.",
+          "sourceName": "Wcvb",
+          "url": "https://www.wcvb.com/article/trumps-dc-projects-tiktok-settlement-national-parks/74665166",
+          "publishedAt": "2026-12-10T17:14:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "f63a8c8049e8de50937d0711a337c096f36cf0e4fd4f31c128e6a12ca3fbde8b",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "Critics say the secret transfer of money to a National Park Service account is illegal and comes as a parks maintenance backlog has ballooned.",
+          "sourceName": "Wvtm13",
+          "url": "https://www.wvtm13.com/article/trumps-dc-projects-tiktok-settlement-national-parks/74665166",
+          "publishedAt": "2026-12-10T17:14:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "9714d9f99be328f23cadf219be499069a97b1776a61b995a1d522ee80cdfaa3e",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "\"Donald Trump told Americans over and over that private donors would pay for his makeover of Washington. He lied\"",
+          "sourceName": "The Sentinel",
+          "url": "https://sentinelcolorado.com/nation-world/nation/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-shortchanges-national-parks-advocates-say/",
+          "publishedAt": "2026-12-10T14:08:47.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "65acff766350702182505bdde537d2d3a9fb5ab07f9292250801ffaaefd362da",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "President Donald Trump's plan to use $300 million from a TikTok legal settlement for construction projects in Washington has sparked outrage. Critics argue the secret transfer to a National Park Service account is illegal. Trump has launched projects like a triumphal arch and White House ballroom without congressional approval. Meanwhile, the maintenance backlog at national parks has doubled to over $24 billion. Money from the TikTok settlement over violations of children's privacy was deposited into a park service account. Critics say the money should address park maintenance, not Trump's projects. Trump defends his actions, claiming they avoid a taxpayer burden. The post Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say appeared first on KOB 4.",
+          "sourceName": "Kob 4",
+          "url": "https://www.kob.com/ap-top-news/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-shortchanges-national-parks-advocates-say/",
+          "publishedAt": "2026-12-10T13:34:37.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "30dbe8191fc5704d031f927f99bcae86cb546cd698b6ccd2a1a46366dc940ae7",
+          "title": "Trump's plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "WASHINGTON (AP) — President Donald Trump's plan to tap $300 million from a TikTok legal settlement with the Justice Department to pay for his construc...",
+          "sourceName": "Tnledger",
+          "url": "http://www.nashvilleledger.com/editorial/Article.aspx?id=211107",
+          "publishedAt": "2026-12-10T13:10:46.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "3247ffeec6c981f5f0cf979877672294500f1eb769439358ece5c55a0f626e62",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "Greeley Tribune",
+          "url": "https://www.greeleytribune.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T12:50:52.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "cd290118ac6a4b5950cea8824e60f478122ecc60dfe0b1f11e28f8712d12b8e1",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "Boulder Daily Camera",
+          "url": "https://www.dailycamera.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T12:50:52.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "444179c1a81b39bf06727946c314ccf9648dbbc2244fe932e9f5f88d884e2c36",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "Loveland Reporter-herald",
+          "url": "https://www.reporterherald.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T12:50:52.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "821de08658bf2a9a7c5148a69d09ab33ade8f678cf82bb712ed3f8fdf428f10c",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "The News Herald",
+          "url": "https://www.thenewsherald.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T12:50:52.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "3362340b91d3174368dfe6f6a617a60663d9365c9983bf1791d634dcda4da8bb",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "Boston Herald",
+          "url": "https://www.bostonherald.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T12:50:52.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a62fbd4b598bbb66363b6acaf2533993c97ae3b30104d6375796482d3e3bfe60",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "Fortmorgantimes",
+          "url": "https://www.fortmorgantimes.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T12:50:52.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "e44cd46e8150af4d62b48431a6222e11366665c79ca913ecbe00dad3fc8ce007",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "Troy Record",
+          "url": "https://www.troyrecord.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T12:50:52.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "9885b3379b37594e037582fc392e8d8a59138409f125f74127a20f71fb2b6240",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "Longmont Times Call",
+          "url": "https://www.timescall.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T12:50:52.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "c48668c3a66e585c80a94117cccbdbea760303e6993f255d602d7542401545f3",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "Canon City Daily Record",
+          "url": "https://www.canoncitydailyrecord.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T12:50:52.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "f5cd8750719233e1f87db087e0a6125a327add1adfe49d5a9a04cb0ce05d6b27",
+          "title": "Trump officials have until Friday to come clean on his endless thirst",
+          "description": "At the Kennedy Center Honors this past week, Trump was asked why money that TikTok paid our government to settle charges about illegally harvesting children’s personal data should be used to pay for the 250-foot triumphal arch monstrosity he wants to build to block out the view of the Arlington National Cemetery for veterans (aka “suckers and losers”). His answer was that he’s “entitled to use it for the enhancement of Washington.” He isn’t, and the reason he isn’t is older than our country itself. The settlement with TikTok directs the first $300 million to be paid “to the Treasurer of the United States,” but instead of that happening per the law and the settlement, the money ended up in a National Park Service “donations” account that Trump’s been using to pay for his vanity reinventions of Washington DC. People make these donations at national parks and in their wills, etc., and usually around $100 million is taken in during a normal year. But in fiscal 2026, the New York Times found $747 million in the account. In the month of September alone, $345 million showed up there. When Senator Jeff Merkley and Congresswoman Chellie Pingree demanded to know who gave all that money and what it’s for — including whether any of it came from foreign governments — the Trump regime has stonewalled them. A Justice Department spokesperson, though, perhaps accidentally, mentioned that TikTok’s money isn’t the first to end up there. There’s a phrase to identify this: “slush fund.” And it violates the Appropriations Clause of the Constitution, which in Article I, Section 9 is pretty emphatic that the president can only spend money that Congress has appropriated and only for the things they designated: “No Money shall be drawn from the Treasury, but in Consequence of Appropriations made by Law; and a regular Statement and Account of the Receipts and Expenditures of all public Money shall be published from time to time.” — When the banksters almost destroyed our economy in the last year of George W. Bush’s administration, Obama’s Justice Department hit some of them with fines and set the fines up to go to housing and community groups. Pointing to the quote above from the Constitution, Republicans screamed to high heaven that Obama had created an illegal “slush fund.” — When Trump came into office, AG Jeff Sessions officially banned “slush funds” in 2017, declaring that settlement money should go “first to the victims and then to the American people.” Pam Bondi put that ban back into effect on her first day as Trump’s attorney general. House Republicans are still drafting a bill they titled the Stop Settlement Slush Funds Act. — And in 2014 the Republican House successfully sued the Obama administration for giving ACA money that Congress hadn’t appropriated to low-income people for healthcare. The federal judge in the case ruled that: “Paying out reimbursement without an appropriation [from Congress] violates the Constitution. Congress authorized reduced cost-sharing but did not appropriate monies for it, in the fiscal year 2014 budget or since. Congress is the only source for such an appropriation, and no public money can be spent without one.” But with Trump, everything’s negotiable, even the plain language of the Constitution. The DOJ now says they’ve produced an internal memo written in September by Associate Attorney General Stanley Woodward that says any agency that can legally accept gifts can take settlement payments that otherwise should have gone into the Treasury. If this holds up (the DOJ is still refusing to show us that memo), that could turn the roughly $15 billion a year that is typically collected in settlements into a slush fund that Trump could use to do just about anything, all in defiance of Congress and the Constitution. The men who gathered in Philadelphia in 1787 to write our Constitution were very, very familiar with this little slush fund trick, which is why they specifically outlawed it in Article I, Section 9. Back during the reign of Charles I, he created his very own slush fund by shaking down wealthy people with “forced loans” and so-called “benevolences,” even throwing the men who refused to cough up the money into jail. Parliament answered in 1628 with the Petition of Right, demanding: “…that no man hereafter be compelled to make or yield any gift, loan, benevolence, tax or such like charge, without common consent by Act of Parliament.” While Charles signed the law, he also completely ignored it, ruling for eleven more years without calling a Parliament, and ran his court with money extracted from shippers until the country went to war with itself and he went to the scaffold in 1649. That’s why Article I, Section 9 both says that money can only be spent when it’s appropriated by Congress and that there will be a “regular Statement and Account of the Receipts and Expenditures of all public Money.” As James Madison explained in Federalist 58: “This power over the purse may, in fact, be regarded as the most complete and effectual weapon with which any constitution can arm the immediate representatives of the people [Congress], for obtaining a redress of every grievance, and for carrying into effect every just and salutary measure.” And this isn’t a new issue. The 1849 Congress (including one-term Illinois Congressman Abraham Lincoln) put a law (“Custodians of Money”) onto the books that’s still there: it requires any official who receives money for the government from any source to deposit it in the Treasury. Trump has been working toward this corruption of the Constitution for years. — When Congress refused to give him the $5.7 billion he wanted for his border wall, he simply took that money from a fund to maintain the housing of our troops. A federal appeals court ruled in 2020 that he’d violated the Appropriations Clause of the Constitution (Art I, Section 9) but the Supreme Court never ruled on it as he’d left office by the time they got around to it. — According to the Government Accountability Office (GAO) his Interior Department also broke that law (violated the Constitution) when, in 2019, they raided park fees to keep things going during a government shutdown. — Similarly, last year he paid troops during another shutdown with R&D money Congress had appropriated exclusively for research and development. — He also tried to create a $1.776 billion fund to pay off his January 6th mob out of the Treasury’s Judgement Fund and give himself $10 billion until Judge Leonie Brinkema blocked it. A scheme like that doesn’t just elevate the president to emperor status; it also could corrupt law enforcement if the president wants more and more judgement money for his personal projects and thus directs the DOJ/FBI to arrest and fine more and more people. It’d be like one of those notorious speed traps in small towns in the Old South before they were outlawed by the Supreme Court and capped out by state legislatures. Federal judges have twice blocked Trump’s arch, the second one finding that it likely violates laws requiring Congress to authorize monuments in the capital. What the six corrupt Republicans on the Supreme Court will do about this unauthorized monument paid for with unappropriated funds is anybody’s guess these days, given how easily they twist or altogether ignore the Constitution; time will tell. This Friday is the deadline for Interior Secretary Doug Burgum and budget director Russell Vought to come clean to Merkley and Pingree, and you can bet that regardless of how that turns out this will be on the list of things a new Democratic Congress will be investigating come January the same way Republicans did when they went after Obama’s ACA fund. Keep an eye on this: it could signal how serious Congress and the courts are about restraining Trump’s seemingly endless lust for power.",
+          "sourceName": "Alternet.org",
+          "url": "https://www.alternet.org/alternet-exclusives/trump-slush-fund/",
+          "publishedAt": "2026-12-10T11:48:51.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "76dcb0170a5a03b56394da15bc02cb41e0e057ae8bfe525c18a3d485d1e4fa2e",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "News-herald",
+          "url": "https://www.news-herald.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T07:56:19.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "dfb3d119f883dba064d27173308e4117edce3c13c2fb60c5cd2fcb801df89b8a",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "Daily Press",
+          "url": "https://www.dailypress.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T07:50:52.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b2735c303ce97ba5d2265e80997118e1431ea23c281d542173ef9dd13d89eaa9",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "Scranton Times-tribune",
+          "url": "https://www.thetimes-tribune.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T07:50:52.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "8831063037b5f7607ded6c9040536eeffca116a016f03ef76b57d0936adcd4da",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "Daily Local",
+          "url": "https://www.dailylocal.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T07:50:52.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d9141b35ac1397e785e03942167d1cb7d628e583900233fd99b97aed314ded90",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "Standardspeaker",
+          "url": "https://www.standardspeaker.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T07:50:52.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "8dbf29c9eaa2e77891ce3ff6e67904dc9ed7023a1d5f9f8d3e1be25f4571d663",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "The Morning Sun",
+          "url": "https://www.themorningsun.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T07:50:52.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "4437ecdd989e4faa4df7b909262198bdbf2f032bf44e672c705eef06ab639d77",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "The maintenance backlog at national parks has doubled to over $24 billion.",
+          "sourceName": "Pottstown",
+          "url": "https://www.pottsmerc.com/2026/12/10/trump-dc-projects-tiktok-national-parks/",
+          "publishedAt": "2026-12-10T07:50:52.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "3ba9a90af208f996803d810a632671e209ef3c2e1232e6e899851aebaaddf4f6",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "President Donald Trump's plan to use $300 million from a TikTok legal settlement for construction projects in Washington has sparked outrage",
+          "sourceName": "Abc News",
+          "url": "https://abcnews.com/US/wireStory/trumps-plan-fund-dc-projects-tiktok-settlement-shortchanges-138807652",
+          "publishedAt": "2026-12-10T07:13:33.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "67c5b8bf161f6a7fb0d0fe895549dd224b0861eda4eeb2096543aea61ba74023",
+          "title": "House Republicans Pass “The Nancy Pelosi” Stock-Buying Ban 296-126, and Nancy Pelosi, Whose Family Wealth Is Estimated at $220 Million-Plus, Votes No",
+          "description": "CBNC Chart showing Nancy Pelosi’s annual salary as a congressman and net worth upon retirement By Bash Harvey CBNC News House Republicans delivered the stock-trading ban that voters in both parties have demanded for years on Wednesday evening, passing Rep. Bryan Steil’s (REP-WI) Stop Insider Trading Act 296 to 126, and when the clerk closed […] The post House Republicans Pass “The Nancy Pelosi” Stock-Buying Ban 296-126, and Nancy Pelosi, Whose Family Wealth Is Estimated at $220 Million-Plus, Votes No appeared first on CBNC.",
+          "sourceName": "Cbnc",
+          "url": "https://cbnc.com/house-passes-stop-insider-trading-act-296-126-democrats-vote-no/",
+          "publishedAt": "2026-12-10T06:44:06.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "9f360ec3de3fce51d587fe50f5cde54458b329d3a3028210fa818409231faba0",
+          "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+          "description": "President Donald Trump’s plan to tap $300 million from a TikTok legal settlement with the Justice Department to pay for his construction projects in Washington has outraged critics who say the secret transfer of money to a National Park S…",
+          "sourceName": "Chicago Tribune",
+          "url": "https://www.chicagotribune.com/2026/12/10/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-shortchanges-national-parks-advocates-say-2/",
+          "publishedAt": "2026-12-10T06:19:38.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "9769b9030f6fd533740f74adb19cc4f59867502abd0a2b2e3c4498d399619c57",
+          "title": "Trump's plan to fund DC projects with TikTok settlement shortchanges national parks advocates say",
+          "description": "Washington, Dec 10 (AP) President Donald Trump's plan to tap $300 million from a TikTok legal settlement with the Justice",
+          "sourceName": "The Week",
+          "url": "https://www.theweek.in/wire-updates/international/2026/12/10/trump-s-plan-to-fund-dc-projects-with-tiktok-settlement-shortchanges-national-parks-advocates-say.html",
+          "publishedAt": "2026-12-10T05:30:04.000Z",
+          "sentiment": 0
+        }
+      ],
       "social": [
         {
           "id": "3028b968377aea3253a9e23e71b12f3a7a20210aeb96263f5d1fff71607e72ab",
@@ -305,33 +595,312 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": 0,
-      "newsSentiment": 0,
+      "overallSentiment": -0.22575757575757568,
+      "newsSentiment": -0.45151515151515137,
       "socialSentiment": 0,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 2,
+        "news": 33,
         "social": 6,
         "youtube": 0,
-        "total": 8
+        "total": 39
       },
       "news": [
         {
-          "id": "168c7bc7107f8b0f193ff6a67738b0ff8e9e76b618d68c051bfc481f0e293dc8",
-          "title": "How Trump’s distaste for wind farms led to a generational policy overhaul",
-          "description": "A sweeping overhaul to speed up approvals for pipelines, highways, airports and other infrastructure projects that became law on Thursday was made possible in large part by President Donald Trump’s long-standing hostility to wind farms.",
-          "sourceName": "The News Herald",
-          "url": "https://www.thenewsherald.com/2026/12/09/how-trumps-distaste-for-wind-farms-led-to-a-generational-policy-overhaul/",
-          "publishedAt": "2026-12-09T10:16:46.000Z",
+          "id": "acd70db6af31fc9b4c83c4ac5f3238c92d10ac43695a6ea2d369f0e7cfbbe4ac",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "News-herald",
+          "url": "https://www.news-herald.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T17:20:42.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "ac96111524022bd0706fca66fad4e97eea7da55b2fef86a31147b1e39998fb41",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "The Morning Sun",
+          "url": "https://www.themorningsun.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T17:20:39.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "e38b456793804b5668e005c46fc923223c488a349cc68314e2d1fa08bce57edf",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Oneida Dispatch",
+          "url": "https://www.oneidadispatch.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T17:20:32.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "ced0ef97c0b2626b6746967f92838f13844b181bf586f72208e8a58cad33944b",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Trentonian",
+          "url": "https://www.trentonian.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T17:20:32.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "b7703971660243623726163c36d6e68df2425c07650c68916b7b6c0432bcb348",
+          "title": "Fetterman says abolishing the filibuster is dangerous",
+          "description": "Sen. John Fetterman (D-PA) warned on Wednesday against ending the filibuster as congressional support for removing the Senate tradition surges. Fetterman argued on Hannity on Fox News that removing the filibuster, which requires 60 votes to end debate on the Senate floor and push a bill forward to a final vote, weakens bipartisanship. “Abolish the […]",
+          "sourceName": "Denver Gazette",
+          "url": "https://www.denvergazette.com/2026/12/10/fetterman-says-abolishing-the-filibuster-is-dangerous/",
+          "publishedAt": "2026-12-10T17:15:45.000Z",
           "sentiment": 0
         },
         {
-          "id": "b0cc3170f1cc0fc6db32df5f2fbed2e11233896123c196ce4f5d22a034b84d48",
-          "title": "To save his billions, Nvidia CEO Jensen Huang reportedly followed a ‘tax trick’ that a finance lawyer says, ‘Lets him get away with tax murder’",
-          "description": "Jensen Huang moved significant amounts of Nvidia shares into limited liability companies in March 2025. His estate-planning strategy aims to transfer wealth to his heirs while minimizing tax liabilities. The Huangs utilized grantor retained annuity trusts since 2016 to achieve this. Recent filings have clarified the ownership structure of the trusts overseeing these shares. Lawmakers are now looking into the regulations surrounding such trusts due to rising popularity.",
-          "sourceName": "The Times Of India",
-          "url": "https://timesofindia.indiatimes.com/technology/tech-news/to-save-his-billions-nvidia-ceo-jensen-huang-reportedly-followed-a-tax-trick-that-a-finance-lawyer-says-lets-him-get-away-with-tax-murder/articleshow/136586781.cms",
-          "publishedAt": "2026-12-09T09:08:07.000Z",
+          "id": "09589b2e3cd41339a3b421de95c1d1a16edd416062aa89fc8d22fa5d61bc4856",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Saratogian",
+          "url": "https://www.saratogian.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T17:14:38.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "c3d338b30b1b8c082eda00cb06dfc8277dd65380ecd97557d68b5102441de05b",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Daily Local",
+          "url": "https://www.dailylocal.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T17:14:38.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "3e7750494a48878a70aebc896bd4f37c2e0d91c4cf0d0bfba75d502b32f18ca4",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Scranton Times-tribune",
+          "url": "https://www.thetimes-tribune.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T17:14:38.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "1e72dbe12fd390d922b297a273269dd0416b1411ab36d6f152467e5d7cc596cf",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Pottstown",
+          "url": "https://www.pottsmerc.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T17:14:38.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "77765e549e2e8f233159f854fb221414e4fab08856a758a2a3de2699ba8c2653",
+          "title": "Maine Senators Announce Nominees to U.S. Military Service Academies",
+          "description": "U.S. Sens. Susan Collins, R-Maine, and Angus King, I-Maine, announced their nominees to the U.S. military service academies on Wednesday, Dec. 2. To be considered for an appointment to a service academy, applicants must be nominated by an authorized nominating source, such as a member of Congress. Admission to the U.S. Coast Guard Academy, also a federal service academy, does not require a congressional nomination.",
+          "sourceName": "The Lincoln County News",
+          "url": "https://lcnme.com/370839/announcements/maine-senators-announce-nominees-to-u-s-military-service-academies/",
+          "publishedAt": "2026-12-10T16:35:49.000Z",
+          "sentiment": 0.1
+        },
+        {
+          "id": "fedf93dce8ead07106f47af596f4d91fcc69ee4a0e55fcb5319262b723a60fe6",
+          "title": "Classified briefing prompts lawmakers to back faster shift to quantum-resistant encryption",
+          "description": "Representatives from both parties signaled support for accelerating federal encryption upgrades after meeting behind closed doors with OpenAI and Anthropic. Some pressed for a briefing from administration cyber officials.",
+          "sourceName": "Nextgov",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/classified-briefing-prompts-lawmakers-back-faster-shift-quantum-resistant-encryption/417702/",
+          "publishedAt": "2026-12-10T16:10:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "001b1c21dfa4552990842ef852f7e921b922ae31a5d1c8ca6443a224661759fd",
+          "title": "Bill Cassidy gives farewell speech to U.S. Senate",
+          "description": "U.S. Senator Bill Cassidy delivered his farewell address to the Senate on Wednesday, reflecting on his legislative legacy and his decision to vote for the impeachment of President Trump.",
+          "sourceName": "Klfy.com",
+          "url": "https://www.klfy.com/louisiana/bill-cassidy-gives-farewell-speech-to-u-s-senate/",
+          "publishedAt": "2026-12-10T15:25:41.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "0222b02df9c87d71708f054253a87f975b36a3ab4ec987a1a2a4f3ffd1e47de8",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Estes Park Trail-gazette",
+          "url": "https://www.eptrail.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T15:20:37.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "796716e23433ecb2211ed812d69f4e8c9494c0f94a152c158ce24bd4a47100c9",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "San Bernardino Sun",
+          "url": "https://www.sbsun.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:21:16.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "64b4910bfcd8241231cb2eebdc09b732c5a527c7909c47f2a1c2e85173a9e20b",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Press Enterprise",
+          "url": "https://www.pressenterprise.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:20:55.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "11ac3795832857da031b0adbbd62f053ea4229a63baef1d0b6e4374538b80a89",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Redlands Daily Facts",
+          "url": "https://www.redlandsdailyfacts.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:20:52.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "83dde400581c5275043246e2b9a3a5d025820589b0d9e6e24277a9314f813543",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Inland Valley Daily Bulletin",
+          "url": "https://www.dailybulletin.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:20:45.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "dfc939690962d3fcbf930b86507e62c8c7ed3da8223c60a20d239a07c0b1c8c4",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "The Press Democrat",
+          "url": "https://www.pressdemocrat.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:20:39.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "7e625a6d3292fd9f9fc632b7cc17676c9941cf2ca5baef6f240d7c8b00d5df75",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Paradise Post",
+          "url": "https://www.paradisepost.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:20:28.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "43d58f462380a5c4a4961b9cac3b0b08d97562a3b7cf27bc1248db012f158997",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "The San Diego Union-tribune",
+          "url": "https://www.sandiegouniontribune.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:14:38.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "4af08e416f5da1ade9c9dd303326380010adca5ecedd8a4bf398e51fe58ad1bd",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Daily Democrat",
+          "url": "https://www.dailydemocrat.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:14:38.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "a4a596d07949fa07a11a9a3512dd997f0410d2d382e28e779f6636f4b6c305b3",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Times Herald Online",
+          "url": "https://www.timesheraldonline.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:14:38.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "daad97c426050fae3a6e8d692142a0761fe4f61a11ad823aef5a2588f51e6541",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "The Mendocino Beacon",
+          "url": "https://www.mendocinobeacon.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:14:38.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "30fb73093c622c3c1889e22be49229d0378ffb0014f27ec73716a5bab469137a",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Lake County Record-bee",
+          "url": "https://www.record-bee.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:14:38.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "250676e2f6be14e3509b9673e1f190c292ea8fd9d34340ab9255523f31c9e8ce",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "The Reporter",
+          "url": "https://www.thereporter.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:14:38.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "31b2441cd8b1444e3ac2b6fae09933647bbc21d2563e3003c7f29d39d643e4e0",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Marin Independent Journal",
+          "url": "https://www.marinij.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:14:38.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "f187d0b684303c5566e64e57a1fe4a9e35e0d6c08d1f41384694ce8b7aa30bad",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Monterey Herald",
+          "url": "https://www.montereyherald.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:14:38.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "7ad27544fa5e4e723f3b8d8549c4279fd60ca3ea9153b719f01b116192a5169c",
+          "title": "2026-12-10T14:14:38+00:00",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Los Angeles Daily News",
+          "url": "https://www.dailynews.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:14:38.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "d61cf664bb7839b4c936efdebddec5535f64c0596f3c764d8fd9e0b84c69cb41",
+          "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+          "description": "Sen. Angus King called the report “meaningless” during Frank’s confirmation hearing for a promotion.",
+          "sourceName": "Ukiah Daily Journal",
+          "url": "https://www.ukiahdailyjournal.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+          "publishedAt": "2026-12-10T14:14:38.000Z",
+          "sentiment": -0.6
+        },
+        {
+          "id": "432cde7a77c32f8ba603f3cc20207df1d5cabe4756aa632c8ea63b4dfcb05a77",
+          "title": "The Latest: Trump's plan to fund DC projects with TikTok settlement outrages critics",
+          "description": "President Donald Trump's plan to tap $300 million from a TikTok legal settlement with the Justice Department to pay for his construction projects in Washington has outraged critics who say the secret transfer of money to a National Park Service account is illegal and comes as a parks maintenance backlog has ballooned.",
+          "sourceName": "Newsday",
+          "url": "https://www.newsday.com/news/nation/president-donald-trump-congress-democrats-i63261",
+          "publishedAt": "2026-12-10T13:34:34.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "3df82eb435d4c8e165ba7c3df487660ef275bec050c2e6c4f492855f602eff60",
+          "title": "The Latest: Trump’s plan to fund DC projects with TikTok settlement outrages critics",
+          "description": "President Donald Trump’s plan to tap $300 million from a TikTok legal settlement with the Justice Department to pay for his construction projects in Washington has outraged critics who say the secret transfer of money to a National Park Service account is illegal and comes as a parks maintenance backlog has ballooned. The Trump administration […]",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/12/10/nation/the-latest-trumps-plan-to-fund-dc-projects-with-tiktok-settlement-outrages-critics/",
+          "publishedAt": "2026-12-10T13:22:26.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d7d9e7314301bcdcfc544796370d126e89185f853812402a51033ddf6e9b5911",
+          "title": "Fetterman warns abolishing filibuster is ‘the most dangerous thing that we can do’",
+          "description": "Centrist Sen. John Fetterman (D-Pa.) is warning Democratic colleagues that abolishing the filibuster after they take control of the Senate next year is “the most dangerous thing that we can do.” “Abolish the filibuster, that’s the most dangerous thing that we can do because we turn us into a majority-driven” institution,” he said in a…",
+          "sourceName": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6270916-john-fetterman-warns-senate-filibuster-abolition/",
+          "publishedAt": "2026-12-10T13:06:06.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b2ce54cdc1707a4bb85ac5a3a76b61dddcdec62199fba93bf59ea171b7dd28cc",
+          "title": "‘We’ve got so many balls in the air.’ Congress scrambles to avoid a government shutdown that neither side wants.",
+          "description": "The House and Senate must pass legislation to fund the federal government before a Friday night deadline.",
+          "sourceName": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/10/nation/government-shutdown-congress/",
+          "publishedAt": "2026-12-10T10:42:05.000Z",
           "sentiment": 0
         }
       ],
