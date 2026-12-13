@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-13T03:58:27.525Z",
+  "lastUpdated": "2026-12-13T04:46:54.665Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.045238095238095244,
+      "overallSentiment": 0.1880952380952381,
       "newsSentiment": -0.25,
       "socialSentiment": 0.11428571428571428,
       "mentions": {
         "news": 8,
         "social": 7,
-        "youtube": 2,
-        "total": 17
+        "youtube": 1,
+        "total": 16
       },
       "news": [
         {
@@ -148,27 +148,17 @@
       ],
       "youtube": [
         {
-          "id": "9403018928e3f6d10b964746ce9a65661a923bea22121584243a146e22a7ff7e",
-          "authorName": "@butterfieldestates3346",
-          "commentText": "Remember, Senator Collins brought on average 350 million dollars per year to Maine.  Jackson needs to produce or Maine will be paying the price with your wallet",
-          "publishedAt": "2026-12-11T23:13:31Z",
-          "videoId": "ybYY50rpcmQ",
-          "videoTitle": "FULL INTERVIEW: Maine Senator-Elect Troy Jackson prepares for new role on Capitol Hill",
-          "commentId": "UgzWGOA81AJLyljAzKd4AaABAg",
-          "sentiment": -1
-        },
-        {
-          "id": "e4519c1a286a8b63ea65c4c25cd7a9e384ab4886a98c1fe1aad03bc513ffd120",
-          "authorName": "@jwstevenson7",
-          "commentText": "Great message Troy!",
-          "publishedAt": "2026-12-11T06:19:18Z",
-          "videoId": "STXl23guXxs",
-          "videoTitle": "Troy Jackson on Building Trust Through Faith and Community | Democracy Forum 2026",
-          "commentId": "UgwQ_FhPtUfol3z4wXZ4AaABAg",
-          "sentiment": 1
+          "id": "b89b79f7f5879dcb099a66b2ee5d5c843e1eb9107965f43c530b58ed2175aec0",
+          "authorName": "@FranciscoBirrueta",
+          "commentText": "Trump is ruined our country  Troy Jackson has to work for us  not for the wealthiest Americans affordability  tariffs taxes  that  trump is charging us Trump  raised our taxes tariffs  is why the cost of living is so bad gas ⛽⛽ tariffs taxes Iran war  corruption   🎉😂❤",
+          "publishedAt": "2026-12-13T01:37:32Z",
+          "videoId": "KyKgWBbyTtc",
+          "videoTitle": "Senator-Elect Troy Jackson discusses what he will do differently on Capitol Hill",
+          "commentId": "UgwRd_l6H6WlzNdcZ694AaABAg",
+          "sentiment": 0.7
         }
       ],
-      "youtubeSentiment": 0
+      "youtubeSentiment": 0.7
     },
     {
       "id": "hannah-pingree",
@@ -378,15 +368,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.25,
+      "overallSentiment": -0.125,
       "newsSentiment": 0,
       "socialSentiment": -0.25,
-      "youtubeSentiment": -0.5,
+      "youtubeSentiment": null,
       "mentions": {
         "news": 4,
         "social": 8,
-        "youtube": 2,
-        "total": 14
+        "youtube": 0,
+        "total": 12
       },
       "news": [
         {
@@ -492,28 +482,7 @@
           "sentiment": -1
         }
       ],
-      "youtube": [
-        {
-          "id": "b98f70b59009b515d68115ecf73536a60c6c7053b45bcdf5efe28444665d2dc2",
-          "authorName": "@scottcampbell2585",
-          "commentText": "Thirty years in office Senator king? When are politicians going to realize what the problem is in Washington DC. Career politicians.",
-          "publishedAt": "2026-12-11T20:58:07Z",
-          "videoId": "DRzw1G9rLvw",
-          "videoTitle": "King to General: &#39;Was This Covered Up Because It Was Embarrassing?&#39;",
-          "commentId": "UgxVOtwA60l6as5H0PB4AaABAg",
-          "sentiment": -0.5
-        },
-        {
-          "id": "672e3bc23753b99946972e0800f4bc661990c52cb9642a7623c7a83e6f983f58",
-          "authorName": "@bradsillasen1972",
-          "commentText": "Why isn&#39;t King president?",
-          "publishedAt": "2026-12-11T18:47:55Z",
-          "videoId": "hCqReJ9W4MQ",
-          "videoTitle": "&#39;When Was CENTCOM Notified?&#39;: Sparks Fly As King Presses Top Trump Pentagon Nom Over Iran War Memo",
-          "commentId": "UgygDPv8Y1r3tD_uA9d4AaABAg",
-          "sentiment": -0.5
-        }
-      ]
+      "youtube": []
     }
   ]
 }
