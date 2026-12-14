@@ -1,93 +1,20 @@
 {
-  "lastUpdated": "2026-12-14T00:08:50.275Z",
+  "lastUpdated": "2026-12-14T03:22:43.654Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.32575757575757575,
-      "newsSentiment": -0.25,
+      "overallSentiment": 0.6136363636363635,
+      "newsSentiment": null,
       "socialSentiment": 0.5272727272727272,
       "mentions": {
-        "news": 8,
+        "news": 0,
         "social": 11,
         "youtube": 1,
-        "total": 20
+        "total": 12
       },
-      "news": [
-        {
-          "id": "0e5326ffcfdfb887d0e454fd5908f80c5d99e690fa5537e6ddd02c5a5e999cd3",
-          "title": "Congress Gets Younger: How the Average Age Will Change in New Term",
-          "description": "A wave of millennials and Gen Z lawmakers joins Congress in January. The median senator will still be over 62, and the oldest 93.",
-          "sourceName": "Newsweek",
-          "url": "https://www.newsweek.com/congress-gets-younger-how-the-average-age-will-change-in-new-term-12818386",
-          "publishedAt": "2026-12-12T14:20:13.000Z",
-          "sentiment": -1
-        },
-        {
-          "id": "61191c2938d38ead8a7598320a80f1944381cdc022d36a2e86bb00dbaa5f9fae",
-          "title": "Nvidia’s $2.7 Trillion Meltdown Is Flashing a Warning That Retirement Investors Can’t Ignore",
-          "description": "Nvidia has shed roughly $2.7 trillion since October, and most 401(k) holders owned it through index funds they assumed were diversified. Here is how to check.",
-          "sourceName": "Wgme Television",
-          "url": "https://wgme.com/money/investing/nvidia-meltdown-retirement-investor-warning",
-          "publishedAt": "2026-12-12T13:02:28.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "2e1476451e2eaa8a4ef9d795ac205d1030c3261975ac39c9c4f951fc61b53753",
-          "title": "Cathie Wood Ditches $4.7M in Two Stocks Most Retirees Still Hold Without a Second Thought",
-          "description": "ARK Invest sold $4.7 million in Nvidia and Palantir through ARKF on December 9. Here is why the sale matters for retirement investors who still hold both.",
-          "sourceName": "Wgme Television",
-          "url": "https://wgme.com/money/investing/cathie-wood-sells-nvidia-palantir",
-          "publishedAt": "2026-12-12T13:02:17.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "53b8c81cfa3f601924ff67f66a3065f3067598c9ed69b568eacd9131afe8b97f",
-          "title": "Janet Mills says Maine is on the right path as she ends her political career",
-          "description": "In a wide-ranging and at-times animated interview, the outgoing governor discussed her legacy, her future and what lies ahead for the Pine Tree State.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/12/on-her-way-out-of-office-gov-janet-mills-talks-about-maines-future/",
-          "publishedAt": "2026-12-12T09:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "705791a9575402efcb4d2ef051474f64328c42c0be041e39142fa3a5d8557d2c",
-          "title": "Janet Mills says Maine is on the right path as she ends her political career",
-          "description": "In a wide-ranging and at-times animated interview, the outgoing governor discussed her legacy, her future and what lies ahead for the Pine Tree State.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/12/on-her-way-out-of-office-gov-janet-mills-talks-about-maines-future/",
-          "publishedAt": "2026-12-12T09:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "daada98e9aa9b50a709be57e34d4622e3a8aa4261f71e3b8eb97d7c092588b91",
-          "title": "Janet Mills says Maine is on the right path as she ends her political career",
-          "description": "In a wide-ranging and at-times animated interview, the outgoing governor discussed her legacy, her future and what lies ahead for the Pine Tree State.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/12/on-her-way-out-of-office-gov-janet-mills-talks-about-maines-future/",
-          "publishedAt": "2026-12-12T09:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "50758a3de49d6e2d164a394a5ce79502a91f77ce3fc09408712832505e9ec250",
-          "title": "Janet Mills won’t say Troy Jackson will be a good senator in her final interview with the BDN",
-          "description": "Mills is finishing her final term on the heels of a chaotic year that included her abandoning a U.S. Senate campaign in April.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/12/politics/state-politics/janet-mills-final-bangor-daily-news-interview-joam40zk0w/",
-          "publishedAt": "2026-12-12T06:00:00.000Z",
-          "sentiment": -1
-        },
-        {
-          "id": "69099ac47423e1d0eccba9ca571a82f96ff505204a48701215c2844bfe381403",
-          "title": "Read Gov. Janet Mills’ full final interview with the BDN",
-          "description": "The outgoing governor sat down with BDN Politics editor Michael Shepherd at the State House on Thursday.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/12/politics/state-politics/gov-janet-mills-final-bdn-interview-transcript-joam40zk0w/",
-          "publishedAt": "2026-12-12T06:00:00.000Z",
-          "sentiment": 0
-        }
-      ],
+      "news": [],
       "social": [
         {
           "id": "8a720083c00009f7a5c28795554aaf0fd7479dd2fb6a73d93efbe773ee27777c",
@@ -195,78 +122,42 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0,
-      "newsSentiment": 0,
+      "overallSentiment": -0.06666666666666667,
+      "newsSentiment": -0.06666666666666667,
       "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 7,
+        "news": 3,
         "social": 0,
         "youtube": 0,
-        "total": 7
+        "total": 3
       },
       "news": [
         {
-          "id": "25a89c4b2439a0c7f08ad47124cadc0a939091f3e704f8f428b301722c04dffd",
-          "title": "Cut the deal allowing Maine to tax rich people from away | Steve Collins",
-          "description": "Lawmakers should agree to let voters decide a couple of key constitutional questions.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/12/cut-the-deal-allowing-maine-to-tax-rich-people-from-away-steve-collins/",
-          "publishedAt": "2026-12-12T09:17:00.000Z",
-          "sentiment": 0
+          "id": "57f34bd1edf3539fa6931f2b61445f122dc211b1d940dc15b751da16d5954a45",
+          "title": "Home heating oil prices fall again in Maine",
+          "description": "The price of home heating oil in Maine dropped for the fifth consecutive week. The average price per gallon is now $5.09, according to the Maine Department of Energy Resources. That’s 17 cents less than last week’s average and the lowest price since mid-August. Still, prices are 46% higher than this time last year, when […] The post Home heating oil prices fall again in Maine appeared first on News Pub.",
+          "sourceName": "News Pub",
+          "url": "https://newspub.live/northeast/maine/home-heating-oil-prices-fall-again-in-maine/",
+          "publishedAt": "2026-12-13T13:05:04.000Z",
+          "sentiment": -0.1
         },
         {
-          "id": "8889680907e608a641872e8341e63c8f2b959c995e5ef4f53e98fc2438e702f9",
-          "title": "Cut the deal allowing Maine to tax rich people from away | Steve Collins",
-          "description": "Lawmakers should agree to let voters decide a couple of key constitutional questions.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/12/cut-the-deal-allowing-maine-to-tax-rich-people-from-away-steve-collins/",
-          "publishedAt": "2026-12-12T09:17:00.000Z",
-          "sentiment": 0
+          "id": "a20f747b41e083413e2347841b38cc0992615984a363d1971dd5e814e88eba5c",
+          "title": "Home heating oil prices fall again in Maine",
+          "description": "Still, prices are 46% higher than this time last year, when Mainers were paying about $3.50 a gallon.",
+          "sourceName": "Maine Public",
+          "url": "https://www.mainepublic.org/business-and-economy/2026-12-13/home-heating-oil-prices-fall-again-in-maine",
+          "publishedAt": "2026-12-13T12:00:16.000Z",
+          "sentiment": -0.1
         },
         {
-          "id": "c684b4e1f51c8927ce2d25b9eb902850a5ee1a9d7075fe50d1475b4cbf7c8b20",
-          "title": "Janet Mills says Maine is on the right path as she ends her political career",
-          "description": "In a wide-ranging and at-times animated interview, the outgoing governor discussed her legacy, her future and what lies ahead for the Pine Tree State.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/12/on-her-way-out-of-office-gov-janet-mills-talks-about-maines-future/",
-          "publishedAt": "2026-12-12T09:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "76d7324af51d8beb5bfd3ed4f6d2e4ccef89896c876570f9758b1fe673e80082",
-          "title": "Janet Mills says Maine is on the right path as she ends her political career",
-          "description": "In a wide-ranging and at-times animated interview, the outgoing governor discussed her legacy, her future and what lies ahead for the Pine Tree State.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/12/on-her-way-out-of-office-gov-janet-mills-talks-about-maines-future/",
-          "publishedAt": "2026-12-12T09:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "2f155a0a0beb7f59c0f9eada8d52662e9409aa2f9947c0664e7d4ad74fd2bd6f",
-          "title": "Janet Mills says Maine is on the right path as she ends her political career",
-          "description": "In a wide-ranging and at-times animated interview, the outgoing governor discussed her legacy, her future and what lies ahead for the Pine Tree State.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/12/on-her-way-out-of-office-gov-janet-mills-talks-about-maines-future/",
-          "publishedAt": "2026-12-12T09:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "ffd87ca67bc5e0c935b60404231b1436cbff5e67506e56cf0f4aee6788258f2c",
-          "title": "Janet Mills won’t say Troy Jackson will be a good senator in her final interview with the BDN",
-          "description": "Mills is finishing her final term on the heels of a chaotic year that included her abandoning a U.S. Senate campaign in April.",
+          "id": "a76ecb3770ce7e563019fce0be8eba42ff018c12d42c8b4f4277f486ef65eb15",
+          "title": "Proposed Jay data center would power AI company backed by Google and Blackstone",
+          "description": "Developers of what could be Maine’s first AI data center encountered a mostly friendly crowd at Thursday's open house.",
           "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/12/politics/state-politics/janet-mills-final-bangor-daily-news-interview-joam40zk0w/",
-          "publishedAt": "2026-12-12T06:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "09365c2f8a4ada5a929eca2fa6df9cbea9772cd0cf16a4a5eafb4a5d93a731ca",
-          "title": "Read Gov. Janet Mills’ full final interview with the BDN",
-          "description": "The outgoing governor sat down with BDN Politics editor Michael Shepherd at the State House on Thursday.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/12/politics/state-politics/gov-janet-mills-final-bdn-interview-transcript-joam40zk0w/",
-          "publishedAt": "2026-12-12T06:00:00.000Z",
+          "url": "https://www.bangordailynews.com/2026/12/13/mainefocus/mainefocus-environment/jay-data-center-ai-company-joam40zk0w/",
+          "publishedAt": "2026-12-13T06:00:00.000Z",
           "sentiment": 0
         }
       ],
@@ -277,62 +168,16 @@
       "id": "paul-lepage",
       "name": "Paul LePage",
       "overallSentiment": 0,
-      "newsSentiment": 0,
+      "newsSentiment": null,
       "socialSentiment": 0,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 5,
+        "news": 0,
         "social": 1,
         "youtube": 0,
-        "total": 6
+        "total": 1
       },
-      "news": [
-        {
-          "id": "1a912357ace2360464728f6743a59d62026c5d66333feb5ae418c7fe6184f15a",
-          "title": "Congress Gets Younger: How the Average Age Will Change in New Term",
-          "description": "A wave of millennials and Gen Z lawmakers joins Congress in January. The median senator will still be over 62, and the oldest 93.",
-          "sourceName": "Newsweek",
-          "url": "https://www.newsweek.com/congress-gets-younger-how-the-average-age-will-change-in-new-term-12818386",
-          "publishedAt": "2026-12-12T14:20:13.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "69685acee642cb8a589da6b819868f6d3abcb9814fbb3a6b1674238da915c1ed",
-          "title": "Janet Mills says Maine is on the right path as she ends her political career",
-          "description": "In a wide-ranging and at-times animated interview, the outgoing governor discussed her legacy, her future and what lies ahead for the Pine Tree State.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/12/on-her-way-out-of-office-gov-janet-mills-talks-about-maines-future/",
-          "publishedAt": "2026-12-12T09:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "9428e9b5a924902c4dd4fca6f602796bfb07bb20d0a034488cdf86794c560b87",
-          "title": "Janet Mills says Maine is on the right path as she ends her political career",
-          "description": "In a wide-ranging and at-times animated interview, the outgoing governor discussed her legacy, her future and what lies ahead for the Pine Tree State.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/12/on-her-way-out-of-office-gov-janet-mills-talks-about-maines-future/",
-          "publishedAt": "2026-12-12T09:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "21894bb1290abcc508b02dc7c68dfb24e83ff22aa23356baf5a15fac5a02b0a1",
-          "title": "Janet Mills says Maine is on the right path as she ends her political career",
-          "description": "In a wide-ranging and at-times animated interview, the outgoing governor discussed her legacy, her future and what lies ahead for the Pine Tree State.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/12/on-her-way-out-of-office-gov-janet-mills-talks-about-maines-future/",
-          "publishedAt": "2026-12-12T09:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "a9ebb2d2bbf228db59ae8e6285781559d6391cb20dc1444b1c3c86936080f54e",
-          "title": "Janet Mills won’t say Troy Jackson will be a good senator in her final interview with the BDN",
-          "description": "Mills is finishing her final term on the heels of a chaotic year that included her abandoning a U.S. Senate campaign in April.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/12/politics/state-politics/janet-mills-final-bangor-daily-news-interview-joam40zk0w/",
-          "publishedAt": "2026-12-12T06:00:00.000Z",
-          "sentiment": 0
-        }
-      ],
+      "news": [],
       "social": [
         {
           "id": "48e18d5a2453b712d9a01b218b5ca927b0541fbccc671ab7d73751e415f1cc6d",
@@ -353,28 +198,19 @@
       "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 2,
+        "news": 1,
         "social": 0,
         "youtube": 0,
-        "total": 2
+        "total": 1
       },
       "news": [
         {
-          "id": "aaf0a3a622eca519fcc5a76ccf43c1823f60819c04592b5e9c1983fb810466c2",
-          "title": "Trump Ballroom Faces ‘Day 1’ Threat: List of Democrats Who Want to Stop It",
-          "description": "Trump “won’t be able to finish that before the new Congress is sworn in,” Rep. Jared Huffman said Friday.",
-          "sourceName": "Newsweek",
-          "url": "https://www.newsweek.com/trump-ballroom-faces-day-1-threat-list-of-democrats-who-want-to-stop-it-12819029",
-          "publishedAt": "2026-12-12T11:06:46.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "f12ee82959b5b783ec1a4ada6f65143e262d23f9a82bb5a441f47f6a2a401fc9",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "Calley Means spent months championing the Trump administration’s embrace of the Make America Healthy Again movement.",
-          "sourceName": "Lake County Record-bee",
-          "url": "https://www.record-bee.com/2026/12/12/in-a-post-election-haze-mahas-path-snarled-by-varying-priorities-and-identities/",
-          "publishedAt": "2026-12-12T06:08:34.000Z",
+          "id": "2cf33193f2a6f0d2d7c353a7b2da0ddf0c1d4fe177895376039bcbc517191a81",
+          "title": "An accidental slip ties Trump to a crime that got an old king beheaded",
+          "description": "At the Kennedy Center Honors this month, Trump was asked why money that TikTok paid our government to settle charges about illegally harvesting children’s personal data should be used to pay for the 250-foot triumphal arch monstrosity he wants to build to block out the view of the Arlington National Cemetery for veterans (aka “suckers and losers”). His answer was that he’s “entitled to use it for the enhancement of Washington.” He isn’t, and the reason he isn’t is older than our country itself. The settlement with TikTok directs the first $300 million to be paid “to the Treasurer of the United States,” but instead of that happening per the law and the settlement, the money ended up in a National Park Service “donations” account that Trump’s been using to pay for his vanity reinventions of Washington, D.C. People make these donations at national parks and in their wills, etc., and usually around $100 million is taken in during a normal year. But in fiscal 2026, the New York Times found $747 million in the account. In the month of September alone, $345 million showed up there. When Senator Jeff Merkley and Congresswoman Chellie Pingree demanded to know who gave all that money and what it’s for — including whether any of it came from foreign governments — the Trump regime stonewalled them. A Justice Department spokesperson, though, perhaps accidentally, mentioned that TikTok’s money isn’t the first to end up there. There’s a phrase to identify this: “slush fund.” And it violates the Appropriations Clause of the Constitution, which in Article I, Section 9 is pretty emphatic that the president can only spend money that Congress has appropriated and only for the things they designated: “No Money shall be drawn from the Treasury, but in Consequence of Appropriations made by Law; and a regular Statement and Account of the Receipts and Expenditures of all public Money shall be published from time to time.” — When the banksters almost destroyed our economy in the last year of George W. Bush’s administration, Obama’s Justice Department hit some of them with fines and set the fines up to go to housing and community groups. Pointing to the quote above from the Constitution, Republicans screamed to high heaven that Obama had created an illegal “slush fund.” — When Trump came into office, AG Jeff Sessions officially banned “slush funds” in 2017, declaring that settlement money should go “first to the victims and then to the American people.” Pam Bondi put that ban back into effect on her first day as Trump’s attorney general. House Republicans are still drafting a bill they titled the Stop Settlement Slush Funds Act. — And in 2014 the Republican House successfully sued the Obama administration for giving ACA money that Congress hadn’t appropriated to low-income people for healthcare. The federal judge in the case ruled that: “Paying out reimbursement without an appropriation [from Congress] violates the Constitution. Congress authorized reduced cost-sharing but did not appropriate monies for it, in the fiscal year 2014 budget or since. Congress is the only source for such an appropriation, and no public money can be spent without one.” But with Trump, everything’s negotiable, even the plain language of the Constitution. The DOJ now says it's produced an internal memo written in September by Associate Attorney General Stanley Woodward that says any agency that can legally accept gifts can take settlement payments that otherwise should have gone into the Treasury. If this holds up (the DOJ is still refusing to show us that memo), that could turn the roughly $15 billion a year that is typically collected in settlements into a slush fund that Trump could use to do just about anything, all in defiance of Congress and the Constitution. The men who gathered in Philadelphia in 1787 to write our Constitution were very, very familiar with this little slush fund trick, which is why they specifically outlawed it in Article I, Section 9. Back during the reign of Charles I, he created his very own slush fund by shaking down wealthy people with “forced loans” and so-called “benevolences,” even throwing the men who refused to cough up the money into jail. Parliament answered in 1628 with the Petition of Right, demanding: “…that no man hereafter be compelled to make or yield any gift, loan, benevolence, tax or such like charge, without common consent by Act of Parliament.” While Charles signed the law, he also completely ignored it, ruling for 11 more years without calling a Parliament, and ran his court with money extracted from shippers until the country went to war with itself and he went to the scaffold in 1649. That’s why Article I, Section 9 both says that money can only be spent when it’s appropriated by Congress and that there will be a “regular Statement and Account of the Receipts and Expenditures of all public Money.” As James Madison explained in Federalist 58: This power over the purse may, in fact, be regarded as the most complete and effectual weapon with which any constitution can arm the immediate representatives of the people [Congress], for obtaining a redress of every grievance, and for carrying into effect every just and salutary measure. And this isn’t a new issue. The 1849 Congress (including one-term Illinois Congressman Abraham Lincoln) put a law (“Custodians of Money”) onto the books that’s still there: it requires any official who receives money for the government from any source to deposit it in the Treasury. Trump has been working toward this corruption of the Constitution for years. — When Congress refused to give him the $5.7 billion he wanted for his border wall, he simply took that money from a fund to maintain the housing of our troops. A federal appeals court ruled in 2020 that he’d violated the Appropriations Clause of the Constitution (Art I, Section 9) but the Supreme Court never ruled on it as he’d left office by the time they got around to it. — According to the Government Accountability Office (GAO) his Interior Department also broke that law (violated the Constitution) when, in 2019, they raided park fees to keep things going during a government shutdown. — Similarly, last year he paid troops during another shutdown with R&D money Congress had appropriated exclusively for research and development. — He also tried to create a $1.776 billion fund to pay off his January 6th mob out of the Treasury’s Judgement Fund and give himself $10 billion until Judge Leonie Brinkema blocked it. A scheme like that doesn’t just elevate the president to emperor status; it also could corrupt law enforcement if the president wants more and more judgement money for his personal projects and thus directs the DOJ/FBI to arrest and fine more and more people. It’d be like one of those notorious speed traps in small towns in the Old South before they were outlawed by the Supreme Court and capped out by state legislatures. Federal judges have twice blocked Trump’s arch, the second one finding that it likely violates laws requiring Congress to authorize monuments in the capital. What the six corrupt Republicans on the Supreme Court will do about this unauthorized monument paid for with unappropriated funds is anybody’s guess these days, given how easily they twist or altogether ignore the Constitution; time will tell.",
+          "sourceName": "Raw Story",
+          "url": "https://www.rawstory.com/raw-investigates/trump-slush-fund/",
+          "publishedAt": "2026-12-13T11:30:01.000Z",
           "sentiment": 0
         }
       ],
@@ -384,54 +220,17 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.125,
-      "newsSentiment": 0,
+      "overallSentiment": -0.25,
+      "newsSentiment": null,
       "socialSentiment": -0.25,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 4,
+        "news": 0,
         "social": 4,
         "youtube": 0,
-        "total": 8
+        "total": 4
       },
-      "news": [
-        {
-          "id": "5c446d9dc2650191c4bc10f4daf3e032e5bac879c47fadee9689de9bd7ba97ec",
-          "title": "Congress Gets Younger: How the Average Age Will Change in New Term",
-          "description": "A wave of millennials and Gen Z lawmakers joins Congress in January. The median senator will still be over 62, and the oldest 93.",
-          "sourceName": "Newsweek",
-          "url": "https://www.newsweek.com/congress-gets-younger-how-the-average-age-will-change-in-new-term-12818386",
-          "publishedAt": "2026-12-12T14:20:13.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "9fcf0a70a037fd5cdbf6af0f6877125038bb5c658def8c3cf5cb78fd1b1bd29e",
-          "title": "Jeffries calls to 'protect women's sports' in NCAA bill, despite past votes against trans athlete restriction",
-          "description": "House Democrat Leader Hakeem Jeffries urged Congress to protect women's sports Friday, a day after helping block the Protect College Sports Act.",
-          "sourceName": "Fox News",
-          "url": "https://www.foxnews.com/outkick-sports/jeffries-calls-protect-womens-sports-ncaa-bill-despite-past-votes-against-trans-athlete-restriction",
-          "publishedAt": "2026-12-12T14:15:58.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "0a8f71bd880a08f120d3b3d301d65ded0e18cc0af58cac4cd1fb4dda86f34318",
-          "title": "Army inquiry lists 43 wounded in Kuwait strike",
-          "description": "AP Staff/Dubai An Iranian drone strike that killed six US soldiers in Kuwait wounded at least 43 American troops, a figure the military withheld from lawmakers in a redacted investigation report. The unredacted Army report puts the number of wounded at 43, more than nine months after the March 1 attack on a US military facility at Port Shuaiba. The Army has yet to announce the figure […] The article Army inquiry lists 43 wounded in Kuwait strike appeared first on Arabian Post.",
-          "sourceName": "Arabian Post",
-          "url": "https://thearabianpost.com/army-inquiry-lists-43-wounded-in-kuwait-strike/",
-          "publishedAt": "2026-12-12T07:02:06.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "5cc42ba2b9d40e86cdb776e310734bde5b80b5059400943bf8d1538fdaa61e62",
-          "title": "Army Inquiry Lists 43 Wounded In Kuwait Strike Arabian Post",
-          "description": "(MENAFN - The Arabian Post) clearfix\"> AP Staff/DubaiAn Iranian drone strike that killed six US soldiers in Kuwait wounded at least 43 American troops, a figure the military withheld from lawmakers ...",
-          "sourceName": "Menafn",
-          "url": "https://menafn.com/1112104360/Army-Inquiry-Lists-43-Wounded-In-Kuwait-Strike-Arabian-Post",
-          "publishedAt": "2026-12-12T04:07:06.000Z",
-          "sentiment": 0
-        }
-      ],
+      "news": [],
       "social": [
         {
           "id": "1032cf7ed3b2a14e623c64b4be5d32e6d23ab4888ea5c354bc5a548ea746bbb8",
