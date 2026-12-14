@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-14T03:22:43.654Z",
+  "lastUpdated": "2026-12-14T03:55:05.998Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.6136363636363635,
+      "overallSentiment": 0.5272727272727272,
       "newsSentiment": null,
       "socialSentiment": 0.5272727272727272,
       "mentions": {
         "news": 0,
         "social": 11,
-        "youtube": 1,
-        "total": 12
+        "youtube": 0,
+        "total": 11
       },
       "news": [],
       "social": [
@@ -105,19 +105,8 @@
           "sentiment": 0.8
         }
       ],
-      "youtube": [
-        {
-          "id": "b89b79f7f5879dcb099a66b2ee5d5c843e1eb9107965f43c530b58ed2175aec0",
-          "authorName": "@FranciscoBirrueta",
-          "commentText": "Trump is ruined our country  Troy Jackson has to work for us  not for the wealthiest Americans affordability  tariffs taxes  that  trump is charging us Trump  raised our taxes tariffs  is why the cost of living is so bad gas ⛽⛽ tariffs taxes Iran war  corruption   🎉😂❤",
-          "publishedAt": "2026-12-13T01:37:32Z",
-          "videoId": "KyKgWBbyTtc",
-          "videoTitle": "Senator-Elect Troy Jackson discusses what he will do differently on Capitol Hill",
-          "commentId": "UgwRd_l6H6WlzNdcZ694AaABAg",
-          "sentiment": 0.7
-        }
-      ],
-      "youtubeSentiment": 0.7
+      "youtube": [],
+      "youtubeSentiment": null
     },
     {
       "id": "hannah-pingree",
