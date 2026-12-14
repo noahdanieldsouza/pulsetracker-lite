@@ -1,21 +1,45 @@
 {
-  "lastUpdated": "2026-12-14T03:55:05.998Z",
+  "lastUpdated": "2026-12-14T14:08:22.957Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.5272727272727272,
+      "overallSentiment": 0.38461538461538464,
       "newsSentiment": null,
-      "socialSentiment": 0.5272727272727272,
+      "socialSentiment": 0.38461538461538464,
       "mentions": {
         "news": 0,
-        "social": 11,
+        "social": 13,
         "youtube": 0,
-        "total": 11
+        "total": 13
       },
       "news": [],
       "social": [
+        {
+          "id": "5550d8e4dfaf6be50ce8c76050cf519b0518883a52a16bbda60ed71d394ac12b",
+          "authorHandle": "flicker098.bsky.social",
+          "postText": "substack.com/@themainewon...",
+          "createdAt": "2026-12-14T13:27:51.914Z",
+          "uri": "at://did:plc:uk6dh5vup47nfvzy6xz7a4td/app.bsky.feed.post/3n4n235g7kk2r",
+          "sentiment": 0
+        },
+        {
+          "id": "3080b6d5bf7ee964865978a16781abad21689a1ae2fac5168625f2c5a7c161e8",
+          "authorHandle": "momporns.top",
+          "postText": "",
+          "createdAt": "2026-12-14T08:46:28Z",
+          "uri": "at://did:plc:aqbnlpvw6tk6yxvgtggm25bl/app.bsky.feed.post/3n4mkdxrhj622",
+          "sentiment": 0
+        },
+        {
+          "id": "2c19bede1fbf099ff58fcdab57994de77bdb15dc5a295d944384631e8f6f347c",
+          "authorHandle": "jonbduncan.bsky.social",
+          "postText": "substack.com/@troyjackson...",
+          "createdAt": "2026-12-14T02:43:40.282Z",
+          "uri": "at://did:plc:op2qenzdjuh6hetet577e4h2/app.bsky.feed.post/3n4lw3ae44c2y",
+          "sentiment": 0
+        },
         {
           "id": "8a720083c00009f7a5c28795554aaf0fd7479dd2fb6a73d93efbe773ee27777c",
           "authorHandle": "dillo.media",
@@ -95,14 +119,6 @@
           "createdAt": "2026-12-13T17:13:16.703Z",
           "uri": "at://did:plc:6udzmxohn3fy2dm6jfbi276e/app.bsky.feed.post/3n4kw7c7cc225",
           "sentiment": 1
-        },
-        {
-          "id": "582df7e5c5212a1170670469efd0b6f111a6cbc2aab895105389f4f1bda09b4a",
-          "authorHandle": "thegranmanator58.bsky.social",
-          "postText": "During Bidens term, accountability took a back seat. A large portion of the blue wave was because of El Sayed in Michigan, Maine's Troy Jackson and more, brought  the promise for accountability, out front. This is the Dems last  chance to produce. Trust is hard to gain but easy to lose.",
-          "createdAt": "2026-12-13T05:19:39.181Z",
-          "uri": "at://did:plc:66yolgvz6s77cb5qohrfdlzb/app.bsky.feed.post/3n4jodaeok32b",
-          "sentiment": 0.8
         }
       ],
       "youtube": [],
@@ -156,9 +172,9 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": 0,
+      "overallSentiment": -1,
       "newsSentiment": null,
-      "socialSentiment": 0,
+      "socialSentiment": -1,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
@@ -169,12 +185,12 @@
       "news": [],
       "social": [
         {
-          "id": "48e18d5a2453b712d9a01b218b5ca927b0541fbccc671ab7d73751e415f1cc6d",
-          "authorHandle": "carmenaresearch.bsky.social",
-          "postText": "Maine District 2 RCV\n\nDistrictwide – 97.8% reported:\n🔴 Paul LePage – 170,890 (50.8%)\n🔵 Matthew Dunlap – 165,432 (49.2%)\n\nResults per NBC\n\n#Maine #Midterms #Midterms2026\n\nSee realtime results for Maine District 2 RCV on our election dashboard!",
-          "createdAt": "2026-12-13T08:07:03.332Z",
-          "uri": "at://did:plc:ixs4qrzolcgfofqo6bejim6a/app.bsky.feed.post/3n4jxol4otw2j",
-          "sentiment": 0
+          "id": "a7a5c37fd15e90008a68269b0b30ab46140e0d5866d054050201f898a5c90a84",
+          "authorHandle": "ianmnoone.bsky.social",
+          "postText": "They are located in the poorest county in the state along a remote section of Rte. 1, far from healthcare and far from any kind of meaningful oversight. They are also cronies of corrupt former governor and incoming CD-2 Rep, Paul LePage",
+          "createdAt": "2026-12-14T12:51:31.176Z",
+          "uri": "at://did:plc:iahcuv3lofyao452siza4vdq/app.bsky.feed.post/3n4my25pem22q",
+          "sentiment": -1
         }
       ],
       "youtube": []
@@ -182,15 +198,15 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0,
+      "overallSentiment": 0.14722222222222223,
       "newsSentiment": 0,
-      "socialSentiment": null,
+      "socialSentiment": 0.29444444444444445,
       "youtubeSentiment": null,
       "mentions": {
         "news": 1,
-        "social": 0,
+        "social": 18,
         "youtube": 0,
-        "total": 1
+        "total": 19
       },
       "news": [
         {
@@ -203,21 +219,166 @@
           "sentiment": 0
         }
       ],
-      "social": [],
+      "social": [
+        {
+          "id": "ba73373edaf095c630afbd6bb3286a61d6d5063824fa289e38a18c6733019ae3",
+          "authorHandle": "ceciliavfx.bsky.social",
+          "postText": "www.theguardian.com/us-news/2026...\n\nkeep his grubby hands off our history",
+          "createdAt": "2026-12-14T13:55:40.886Z",
+          "uri": "at://did:plc:64bxwpiyytcnkazn6etana7a/app.bsky.feed.post/3n4n3mv36zk24",
+          "sentiment": 0
+        },
+        {
+          "id": "4c5e6e0c7fd856b0edf49cbb16f05784cd4cd259f6c1005aabd89a6710ee4de0",
+          "authorHandle": "carpenter22.bsky.social",
+          "postText": "www.theguardian.com/us-news/2026...\nTrump’s Washington takeover is threatening the Smithsonian – this Democrat could get in his way",
+          "createdAt": "2026-12-14T13:46:47.422Z",
+          "uri": "at://did:plc:yxapxhsxxcfsg2dvhrakxipc/app.bsky.feed.post/3n4n34yd54c2j",
+          "sentiment": 0.7
+        },
+        {
+          "id": "1167ed94d2dc9dd7cb9c637c018d9ca1a0f0951d3bdec7df2ce2e93ed60aa64b",
+          "authorHandle": "robodomer.bsky.social",
+          "postText": "www.theguardian.com/us-news/2026...",
+          "createdAt": "2026-12-14T13:31:06.341Z",
+          "uri": "at://did:plc:zpluqui6bevzp3i5zylca6g7/app.bsky.feed.post/3n4n2awtnoc2j",
+          "sentiment": 0
+        },
+        {
+          "id": "620a460778b8f648b2c0c9133c7975f732dfc29ba7a7c969008c6cb775f657d6",
+          "authorHandle": "gastropoda.bsky.social",
+          "postText": "At least @pingree.house.gov is making noise about saving the Smithsonian from the ego-mad heathen in chief www.theguardian.com/us-news/2026...",
+          "createdAt": "2026-12-14T13:27:34.861Z",
+          "uri": "at://did:plc:sifkx4dbnoudkdejiwh3argp/app.bsky.feed.post/3n4n22n5t7k2k",
+          "sentiment": 0.8
+        },
+        {
+          "id": "3bbc7216c3e29c419995974df4f31b9c3b672547eedac87a67bcbe2ffc0c5b6f",
+          "authorHandle": "groku.bsky.social",
+          "postText": "www.theguardian.com/us-news/2026...",
+          "createdAt": "2026-12-14T13:20:58.767Z",
+          "uri": "at://did:plc:4lb7pbkmimkhynsjt73mk4zt/app.bsky.feed.post/3n4mzotfznc22",
+          "sentiment": 0
+        },
+        {
+          "id": "abf5b7f250fd7877349f52fe52ebd04e25b5e8dfe49663386db5aa2c84959d71",
+          "authorHandle": "carceralabolition.bsky.social",
+          "postText": "Trump’s Washington takeover is threatening the Smithsonian – this Democrat could get in his way\n\nChellie Pingree says new Congress will stop White House from using funding to bully museums into altering exhibits\nwww.theguardian.com/us-news/2026...",
+          "createdAt": "2026-12-14T12:56:18.915Z",
+          "uri": "at://did:plc:y52hu7mf3jodfkwjsp56s2bg/app.bsky.feed.post/3n4mycq4joc2x",
+          "sentiment": 0.7
+        },
+        {
+          "id": "5f9db01e22d3bf7e8d7ce41606c94cd9189b9a9d3d39bc39268e0912ca3d1dd0",
+          "authorHandle": "suelibrarian.bsky.social",
+          "postText": "\"Historians and critics have likened Trump’s campaign to rewrite museum narratives to the tactics of authoritarian regimes. Pingree agrees... 'They’ve been doing that all along, trying to cover up anything in our past they find uncomfortable.'\"\nwww.theguardian.com/us-news/2026...",
+          "createdAt": "2026-12-14T12:45:53.304Z",
+          "uri": "at://did:plc:7mvmauzoitiyoyipfucvkddr/app.bsky.feed.post/3n4mxq3ifgk2j",
+          "sentiment": 0.8
+        },
+        {
+          "id": "bfb3516570a124ad1314fd42e5767e94edd2540d040c9d87c290da4453379e80",
+          "authorHandle": "lilyandpop.bsky.social",
+          "postText": "www.theguardian.com/us-news/2026...\nTrump is drunk on power and Chellie thinks New Dems will stop it. There’s Hope.",
+          "createdAt": "2026-12-14T12:43:33.142Z",
+          "uri": "at://did:plc:azncucjynvcd2ie7uqkglmr3/app.bsky.feed.post/3n4mxlvt3fs2d",
+          "sentiment": 0.9
+        },
+        {
+          "id": "cfaa0dbafe584cf1c5abc319b5a32da393a3365235ef4ad509a88239ef28d96b",
+          "authorHandle": "anna26458.bsky.social",
+          "postText": "www.theguardian.com/us-news/2026...",
+          "createdAt": "2026-12-14T12:33:45.777Z",
+          "uri": "at://did:plc:ru55eyk6bq5uyrq7ggvckgs2/app.bsky.feed.post/3n4mx2fnww226",
+          "sentiment": 0
+        },
+        {
+          "id": "9bffd66359cc18aea5bbef74be9e97e1fbfaf20eadbf85ce6c3c5cbfc11e825a",
+          "authorHandle": "oldredsubby.sfba.social.ap.brid.gy",
+          "postText": "Trump’s Washington takeover is threatening the Smithsonian – this Democrat could get in his way www.theguardian.com/us-news/2026…",
+          "createdAt": "2026-12-14T12:26:03.000Z",
+          "uri": "at://did:plc:hyt7cjkpcbrxl6t2jyr45r3n/app.bsky.feed.post/3n4mwmw6a5px2",
+          "sentiment": 0
+        },
+        {
+          "id": "06e0145d86482b76581217c5c2801dfae2c0c90990b6a5dfbd156eb37853b8dc",
+          "authorHandle": "toddy37.bsky.social",
+          "postText": "Trump’s Washington takeover is threatening the Smithsonian – this Democrat could get in his way",
+          "createdAt": "2026-12-14T12:24:24.000Z",
+          "uri": "at://did:plc:2r6nikbqzyyhhsjc55jw2x4u/app.bsky.feed.post/3n4mwjoumvv2p",
+          "sentiment": 0
+        },
+        {
+          "id": "ec34b47926d9227e6985f98bb31f95e74e65281a29b5aa68059fa71dbb94d3c2",
+          "authorHandle": "karolinegould.bsky.social",
+          "postText": "Trump’s Washington takeover is threatening the Smithsonian – this Democrat could get in his way www.theguardian.com/us-news/2026...\nSTOP THE DICTATOR EVERYWHERE. His bullying fascism is destroying our educational system from pre-school through graduate school & annhilating our culture.",
+          "createdAt": "2026-12-14T12:10:58.130Z",
+          "uri": "at://did:plc:nn2jlnisfdse5gpcdvgtj4tx/app.bsky.feed.post/3n4mvrneq3s2v",
+          "sentiment": 0.7
+        },
+        {
+          "id": "57537f6ba94d459702bde0b17c54fc8701c188c17d8ead270fb75596f1520c75",
+          "authorHandle": "moomomo42.bsky.social",
+          "postText": "www.theguardian.com/us-news/2026...",
+          "createdAt": "2026-12-14T11:40:38.102Z",
+          "uri": "at://did:plc:cl62lx6erufumuy6zi4awzhu/app.bsky.feed.post/3n4mu3fntzk2d",
+          "sentiment": 0
+        },
+        {
+          "id": "a871b0e8840b4a5c65dcbb1c28fcc80f7ca0dd9d01cc48bd115a69bf30284bef",
+          "authorHandle": "trumpwatch.skyfleet.blue",
+          "postText": "Trump’s Washington takeover is threatening the Smithsonian – this Democrat could get in his way\n#Trump",
+          "createdAt": "2026-12-14T11:33:00.199Z",
+          "uri": "at://did:plc:sq6w6264xndxwnfxp6be3pwr/app.bsky.feed.post/3ushkqhrmwnrp",
+          "sentiment": 0
+        },
+        {
+          "id": "a9864644b02af73b7c4d420b5024c21e0ef5aa9f541a44145451180297d7b8d0",
+          "authorHandle": "theguardian.com",
+          "postText": "Trump’s Washington takeover is threatening the Smithsonian – this Democrat could get in his way",
+          "createdAt": "2026-12-14T11:28:27.044Z",
+          "uri": "at://did:plc:vovinwhtulbsx4mwfw26r5ni/app.bsky.feed.post/3n4mtfmpkt52e",
+          "sentiment": 0
+        },
+        {
+          "id": "93d1ea98554e6e22d329338ca740d2917840b9e61ab14f7548280f4223f61238",
+          "authorHandle": "laciuraraffaele.bsky.social",
+          "postText": "Trump’s Washington takeover is threatening the Smithsonian – this Democrat could get in his way\nwww.theguardian.com/us-news/2026...",
+          "createdAt": "2026-12-14T11:06:06.426Z",
+          "uri": "at://did:plc:izdo23j2fb75hmqqwetb7xcu/app.bsky.feed.post/3n4ms5nxcwk2t",
+          "sentiment": 0
+        },
+        {
+          "id": "bf5bbc5b551a006c263c04e656cfaeb3daa2c2f2933e33e7700aad7d59fd07db",
+          "authorHandle": "news-flows-ir.bsky.social",
+          "postText": "Trump’s Washington takeover is threatening the Smithsonian – this Democrat could get in his way\n\nChellie Pingree says new Congress will stop White House from using funding to bully museums into altering exhibitsOscar Wilde wrote that one should always have something sensational to read in the...",
+          "createdAt": "2026-12-14T11:00:20.000000Z",
+          "uri": "at://did:plc:vzmnljt7otfbbgrmachtefxh/app.bsky.feed.post/3n4mtuexmuk2o",
+          "sentiment": 0.7
+        },
+        {
+          "id": "028a4b8f2edbc4e45439488766565a40bd42ae84b0e43abc20ec0d94d50d0608",
+          "authorHandle": "congressedits.bsky.social",
+          "postText": "Chellie Pingree\nEdited on Sunday, Dec 13, 2026 at 22:35 EST\n\n#ChelliePingree #Congress #Wikipedia\n",
+          "createdAt": "2026-12-14T03:40:19Z",
+          "uri": "at://did:plc:7rcr53jnsjdvdtlgpcnckzzp/app.bsky.feed.post/3n4lzal4wet2o",
+          "sentiment": 0
+        }
+      ],
       "youtube": []
     },
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.25,
+      "overallSentiment": 0,
       "newsSentiment": null,
-      "socialSentiment": -0.25,
+      "socialSentiment": 0,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 4,
+        "social": 2,
         "youtube": 0,
-        "total": 4
+        "total": 2
       },
       "news": [],
       "social": [
@@ -236,22 +397,6 @@
           "createdAt": "2026-12-13T16:06:27.542Z",
           "uri": "at://did:plc:qsnuephkmovdh2u4c2u336qr/app.bsky.feed.post/3n4kshsrgy22y",
           "sentiment": 1
-        },
-        {
-          "id": "924bd735be08985fe83104919be02decac0b5022dc5887bec36e0cf28cf7b117",
-          "authorHandle": "perfidy.press",
-          "postText": "There are 2 independents, Bernie and Angus King. Only one voted. Who didn't?",
-          "createdAt": "2026-12-13T01:52:09.177Z",
-          "uri": "at://did:plc:ahghc7cbl453pbo7vwhvm4ng/app.bsky.feed.post/3n4jcq6y6y22y",
-          "sentiment": 0
-        },
-        {
-          "id": "464d4fe022d1bddfd616ae6e0854b3e7b70ab44da176ad8f99eb959cd7a2fd63",
-          "authorHandle": "collinswatch.bsky.social",
-          "postText": "Less than five hours after Angus King's team posted this video, King voted for a govt funding bill that sent Trump billions of dollars -- with no language constraining Trump's illegal, deadly and costly wag-the-dog war of choice with Iran. #MEpolitics",
-          "createdAt": "2026-12-13T01:23:54.400Z",
-          "uri": "at://did:plc:kvityvfmxlhrepqg5kugljtd/app.bsky.feed.post/3n4jb5oppcs24",
-          "sentiment": -1
         }
       ],
       "youtube": []
