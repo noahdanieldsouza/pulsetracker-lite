@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-13T08:34:23.114Z",
+  "lastUpdated": "2026-12-14T00:08:50.275Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.13888888888888887,
+      "overallSentiment": 0.32575757575757575,
       "newsSentiment": -0.25,
-      "socialSentiment": -0.03333333333333333,
+      "socialSentiment": 0.5272727272727272,
       "mentions": {
         "news": 8,
-        "social": 6,
+        "social": 11,
         "youtube": 1,
-        "total": 15
+        "total": 20
       },
       "news": [
         {
@@ -90,52 +90,92 @@
       ],
       "social": [
         {
+          "id": "8a720083c00009f7a5c28795554aaf0fd7479dd2fb6a73d93efbe773ee27777c",
+          "authorHandle": "dillo.media",
+          "postText": "slightly more personable than Troy Jackson isn't gonna cut it in afraid",
+          "createdAt": "2026-12-14T00:00:47.917Z",
+          "uri": "at://did:plc:yr6tximkbhfbrzmk3s6az3fe/app.bsky.feed.post/3n4lmxyp3yc2h",
+          "sentiment": -1
+        },
+        {
+          "id": "3b49b71752781e84d2d7244ffef2d4c1e93376cb9501f257a043716ce4c05ed0",
+          "authorHandle": "lwtroy88.bsky.social",
+          "postText": "LOVE TROY ❤️JACKSON",
+          "createdAt": "2026-12-13T22:38:20.513Z",
+          "uri": "at://did:plc:d5ueu3z2suqq7bctovhflssb/app.bsky.feed.post/3n4liekibs22d",
+          "sentiment": 1
+        },
+        {
+          "id": "edca89f1a4603b7388e3621c07b7de1ea2c5b16efbb4cb92e15cf9e5795b51f5",
+          "authorHandle": "gibba1960.bsky.social",
+          "postText": "Incoming Maine Sen. Troy Jackson the former logger who unseated Susan Collins—just posted that full-time workers shouldn't need second jobs and vowed to back union organizing. \nMy kinda guy!",
+          "createdAt": "2026-12-13T22:37:33.244Z",
+          "uri": "at://did:plc:ant4hwpt3sxyyxsm6zm6ixla/app.bsky.feed.post/3n4lid5fqns25",
+          "sentiment": 1
+        },
+        {
+          "id": "26603280578cf4a6f43c2b4211e1f55778165262aa714dec3097a37abdcff22e",
+          "authorHandle": "pinetreeactivism.org",
+          "postText": "And TROY JACKSON in Maine, where every working class Mainer I know is thrilled to have him as our new U.S. Senator, on the side of and speaking up for the working class.\n\n#MEpolitics",
+          "createdAt": "2026-12-13T22:03:32.863Z",
+          "uri": "at://did:plc:dw4dtjqgp77v7wabugthvy2c/app.bsky.feed.post/3n4lggdkc2s2k",
+          "sentiment": 1
+        },
+        {
+          "id": "7c21a8a98e662d1911b49e35ea30491ab8f22f46c939f5c12fc61ae5bc8cb0b1",
+          "authorHandle": "guiltypanacea.bsky.social",
+          "postText": "Wait, you really thought Chuck Schumer threatened to have Troy Jackson murdered? Lol",
+          "createdAt": "2026-12-13T20:03:29.544Z",
+          "uri": "at://did:plc:cioysrizau2wi25mrvlxpqvg/app.bsky.feed.post/3n4l7pnwgu227",
+          "sentiment": 0
+        },
+        {
+          "id": "7d21a871912161e51e948dab388bca52d235f635fc1ff551f7c41f938b10597a",
+          "authorHandle": "rmmcgrath.bsky.social",
+          "postText": "Platner was not pushing bigotry whatsoever. It was part of his allure. He was as \"woke\" as anyone (inasmuch as any working-class Mainer could be). Troy Jackson is very similar in that respect. \n\nThe problem was that Platner was a rapist. Not his campaign.",
+          "createdAt": "2026-12-13T18:19:33.408Z",
+          "uri": "at://did:plc:bvln5ajveyy4aa72hnd2eo7c/app.bsky.feed.post/3n4kzvsot6c2n",
+          "sentiment": 0
+        },
+        {
+          "id": "f0b8dddefdc7b091e39810fd895c5c5d352a8d1debe9f33ccb6c88ea3bb7aceb",
+          "authorHandle": "dewforpolitics.bsky.social",
+          "postText": "Sen.-elect Troy Jackson pledged to strengthen workers’ rights to unionize and collectively bargain in the Senate, advocating better pay and safer workplaces.",
+          "createdAt": "2026-12-13T18:14:06.465Z",
+          "uri": "at://did:plc:hezyzlnv5l6mz2ng2w3dzamg/app.bsky.feed.post/3n4kzm2vax22e",
+          "sentiment": 0
+        },
+        {
+          "id": "17ca3720eacc9f33745a7bd8353e0f7df90bb7f8e4ed574fc92bb130a0c1063f",
+          "authorHandle": "dainslaif-ao3.bsky.social",
+          "postText": "I'll be frank: I wanted Platner as a concept more than as a person. Mills isn't a bad person by any means, but I figured someone younger would generally do better. Thankfully, we got Troy Jackson.\n\nPlatner, the person, disqualified himself by raping people. Simple as.",
+          "createdAt": "2026-12-13T17:33:50.755Z",
+          "uri": "at://did:plc:y2v55krc7ymfrmoh67txutyw/app.bsky.feed.post/3n4kxe33k7s2o",
+          "sentiment": 1
+        },
+        {
+          "id": "44dcff94c07d60d1b632827134b92da2d96f8339ac90331e5a00574e1f6648b8",
+          "authorHandle": "crazyinmaine.bsky.social",
+          "postText": "After Troy Jackson won here, I saw a rancid post on FB about how Jackson owed his win to Platner because Platner got Maine Dems wound up (in a good way) and eager to vote and that eagerness flowed over to Jackson.  I am not a violent person but the throatpunch I had to withhold was what was eager.",
+          "createdAt": "2026-12-13T17:26:01.516Z",
+          "uri": "at://did:plc:uc6nqbq4r6bd44ajdnztpzuz/app.bsky.feed.post/3n4kww3liz224",
+          "sentiment": 1
+        },
+        {
+          "id": "728fdb03141b424ddf7cabbd75e6debb1450cf491a397bd42bf0a66cba1cc87a",
+          "authorHandle": "silvawolves.bsky.social",
+          "postText": "Without Platner in the way Mainers came together and mobilized behind Troy Jackson, finally defeated Susan Collins and helped the Democrats win back the Senate.",
+          "createdAt": "2026-12-13T17:13:16.703Z",
+          "uri": "at://did:plc:6udzmxohn3fy2dm6jfbi276e/app.bsky.feed.post/3n4kw7c7cc225",
+          "sentiment": 1
+        },
+        {
           "id": "582df7e5c5212a1170670469efd0b6f111a6cbc2aab895105389f4f1bda09b4a",
           "authorHandle": "thegranmanator58.bsky.social",
           "postText": "During Bidens term, accountability took a back seat. A large portion of the blue wave was because of El Sayed in Michigan, Maine's Troy Jackson and more, brought  the promise for accountability, out front. This is the Dems last  chance to produce. Trust is hard to gain but easy to lose.",
           "createdAt": "2026-12-13T05:19:39.181Z",
           "uri": "at://did:plc:66yolgvz6s77cb5qohrfdlzb/app.bsky.feed.post/3n4jodaeok32b",
           "sentiment": 0.8
-        },
-        {
-          "id": "5de8af733e5e0adfd409f2320a97f6b523e5e4d0a3b61ee7a24d9246e0787732",
-          "authorHandle": "roostersworldja.bsky.social",
-          "postText": "500 m inside Jackson Bay Cave, Jamaica, listening for a frog found nowhere else on Earth 🐸🎙️\n\nC-CAM's Troy & Justin deployed a @wildlifeacoustics.com Song Meter Micro to record the Critically Endangered Portland Ridge Frog's calls + a CredoSense logger for cave temp & humidity.\n\n#Bioacoustics",
-          "createdAt": "2026-12-12T20:11:53.294Z",
-          "uri": "at://did:plc:3g7y3lfqy6wnwxqwkzqi7hiz/app.bsky.feed.post/3n4ippquw7k27",
-          "sentiment": 0
-        },
-        {
-          "id": "372efad18feb1890eb94acf824964df72b95c6a8910864747a6a5e774b8825bd",
-          "authorHandle": "robertscotthorton.bsky.social",
-          "postText": "Maine Gov Janet Mills (D)—bitter to the end over Maine voters' refusal to send her to the Senate, or even give her the Democratic nomination.  www.bangordailynews.com/2026/12/12/p...",
-          "createdAt": "2026-12-12T20:03:05.279Z",
-          "uri": "at://did:plc:nyjm4ylfid2a7mjm6varxuiq/app.bsky.feed.post/3n4ip7zd5lk2d",
-          "sentiment": -0.1
-        },
-        {
-          "id": "c4ff7ecc44fd1f4f2b41dbe1fcd8d141bf3d979e6f8b64b14bccddb298a8f5f2",
-          "authorHandle": "chrisfumo.bsky.social",
-          "postText": "What campaign, exactly, did Troy Jackson, the guy who almost came in 4th place in a governor primary like 3 weeks earlier, have??",
-          "createdAt": "2026-12-12T19:12:32.542Z",
-          "uri": "at://did:plc:klxrfdfgw46owgd4lbeezssm/app.bsky.feed.post/3n4imfn3eec2m",
-          "sentiment": -0.8
-        },
-        {
-          "id": "2cf7a1d004e43ef7d37ad98f0bdc4e0b3f3dfc127ad41032b2bba271c6b017ce",
-          "authorHandle": "jamesxmyall.bsky.social",
-          "postText": "Something that stands out to me from this exit interview is the confused messaging on taxes. Instead of trying to create shifting red lines, politicians should be open to taxes based on who they impact and what they're funding #mepolitics\n\nwww.bangordailynews.com/2026/12/12/p...",
-          "createdAt": "2026-12-12T15:08:34.551Z",
-          "uri": "at://did:plc:tkej25vxsow55o6s4v42lhyd/app.bsky.feed.post/3n4i6rf7eas2p",
-          "sentiment": 0
-        },
-        {
-          "id": "b36cdf80937c93b09c6a3b0a1a07bcfeec65a56b8126ef6ec5de7ffa64605c71",
-          "authorHandle": "bangordailynews.bsky.social",
-          "postText": "Maine Gov. Janet Mills is finishing her final term on the heels of a chaotic year that included her abandoning a U.S. Senate campaign in April.",
-          "createdAt": "2026-12-12T12:08:14.766Z",
-          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n4huox7ts42n",
-          "sentiment": -0.1
         }
       ],
       "youtube": [
@@ -308,15 +348,15 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.3,
+      "overallSentiment": 0,
       "newsSentiment": 0,
-      "socialSentiment": 0.6,
+      "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
         "news": 2,
-        "social": 1,
+        "social": 0,
         "youtube": 0,
-        "total": 3
+        "total": 2
       },
       "news": [
         {
@@ -338,30 +378,21 @@
           "sentiment": 0
         }
       ],
-      "social": [
-        {
-          "id": "a1402dec5cc6329a8324568f470e03c12edc9149960f9999764b0aafbb98738a",
-          "authorHandle": "susanhendrick.bsky.social",
-          "postText": "House Representative Chellie Pingree got the message and is working to abolish ICE while working on issues like affordability and accountability.",
-          "createdAt": "2026-12-12T22:37:24.753Z",
-          "uri": "at://did:plc:hvl4zxqauzj26xg5ytcins42/app.bsky.feed.post/3n4ixtxtuo22q",
-          "sentiment": 0.6
-        }
-      ],
+      "social": [],
       "youtube": []
     },
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.16666666666666666,
+      "overallSentiment": -0.125,
       "newsSentiment": 0,
-      "socialSentiment": -0.3333333333333333,
+      "socialSentiment": -0.25,
       "youtubeSentiment": null,
       "mentions": {
         "news": 4,
-        "social": 9,
+        "social": 4,
         "youtube": 0,
-        "total": 13
+        "total": 8
       },
       "news": [
         {
@@ -403,6 +434,22 @@
       ],
       "social": [
         {
+          "id": "1032cf7ed3b2a14e623c64b4be5d32e6d23ab4888ea5c354bc5a548ea746bbb8",
+          "authorHandle": "dolorosasantos.bsky.social",
+          "postText": "Flood pants are never fashionable.",
+          "createdAt": "2026-12-13T20:05:21.224Z",
+          "uri": "at://did:plc:3ta3t2ky2v45qwn6ctn4iaxu/app.bsky.feed.post/3n4l7sygne22w",
+          "sentiment": -1
+        },
+        {
+          "id": "488f1e6f29242d66d0e33ef645bd2552af45b84e6202a975c0cff960fdb4e528",
+          "authorHandle": "senangusking.bsky.social",
+          "postText": "Homeless college students and veterans shouldn't have to choose between access to housing or getting an education.\n \nMy bipartisan bill would ensure that these full-time students and veterans are eligible for affordable housing.\n\nwgme.com/newsletter-d...",
+          "createdAt": "2026-12-13T16:06:27.542Z",
+          "uri": "at://did:plc:qsnuephkmovdh2u4c2u336qr/app.bsky.feed.post/3n4kshsrgy22y",
+          "sentiment": 1
+        },
+        {
           "id": "924bd735be08985fe83104919be02decac0b5022dc5887bec36e0cf28cf7b117",
           "authorHandle": "perfidy.press",
           "postText": "There are 2 independents, Bernie and Angus King. Only one voted. Who didn't?",
@@ -416,62 +463,6 @@
           "postText": "Less than five hours after Angus King's team posted this video, King voted for a govt funding bill that sent Trump billions of dollars -- with no language constraining Trump's illegal, deadly and costly wag-the-dog war of choice with Iran. #MEpolitics",
           "createdAt": "2026-12-13T01:23:54.400Z",
           "uri": "at://did:plc:kvityvfmxlhrepqg5kugljtd/app.bsky.feed.post/3n4jb5oppcs24",
-          "sentiment": -1
-        },
-        {
-          "id": "d4638ce85ba0458dd3bb22e9922ba4f2dcd04667fb646e14f3951327e6640225",
-          "authorHandle": "vero1986.bsky.social",
-          "postText": "Chris Coons (Del.), John Fetterman (Pa.), Ruben Gallego (Ariz.), Martin Heinrich (NM), John Hickenlooper (Colo.), Angus King (Maine), Amy Klobuchar (Minn.), Gary Peters (Mich.), Jack Reed (RI), Jacky Rosen (Nev.), Brian Schatz (Hawaii), Chuck Schumer (NY),",
-          "createdAt": "2026-12-12T23:48:17.280Z",
-          "uri": "at://did:plc:ncva6zby5n2spqewkaps4mi4/app.bsky.feed.post/3n4j3spep2s2g",
-          "sentiment": 0
-        },
-        {
-          "id": "56f96ecbd78c957835a5a8549f8b7759d27028a274c0d7c605e00521bdfbd629",
-          "authorHandle": "dextersaysmeow.bsky.social",
-          "postText": "Angus King is an Independent who caucuses with Dems and (as this vote seems to indicate, with the GOP).",
-          "createdAt": "2026-12-12T22:36:53.257Z",
-          "uri": "at://did:plc:shaerz4rc6kvfvqnz6mkfkvd/app.bsky.feed.post/3n4ixszsptc2y",
-          "sentiment": -1
-        },
-        {
-          "id": "561643748c978d5293b0a3a3ec4248a37fad26ad2408e02fd95bd2d325e4fc06",
-          "authorHandle": "incumbent.vote",
-          "postText": "H.R. 1520, Dec. 11: Senate cloture 85–14, then concurrence in the House amendment 82–14. Same 14 nays.\nhttps://www.incumbent.vote/bills/floor-senate-2026-00305?utm_source=bluesky&utm_medium=social&utm_campaign=roll-call&utm_content=2026-12-12\n#Congress #USSenate #HR1520 #Republicans #Democrats",
-          "createdAt": "2026-12-12T19:53:14.184344Z",
-          "uri": "at://did:plc:epobtgmt7qzd5s2lhs232d2m/app.bsky.feed.post/3n4ioofnqum27",
-          "sentiment": 0
-        },
-        {
-          "id": "4d5150d9cfbd4bd2d22fd3443256412dfa4d40c664876c39fe5add7fcb27fa5d",
-          "authorHandle": "pennylaneheart317.bsky.social",
-          "postText": "The **14 Senate Democrats** who voted for BAAJA were Chris Coons, John Fetterman, Ruben Gallego, Martin Heinrich, John Hickenlooper, Amy Klobuchar, Gary Peters, Jack Reed, Jacky Rosen, Brian Schatz, Chuck Schumer, Elissa Slotkin, Mark Warner, and Sheldon Whitehouse. Independent Angus King.",
-          "createdAt": "2026-12-12T17:20:49.163Z",
-          "uri": "at://did:plc:b6galcx5gaq5jsadqplbvrqg/app.bsky.feed.post/3n4ig5ualpk2r",
-          "sentiment": 0
-        },
-        {
-          "id": "b52bc1eb7d7e5f40b0e4d87e774641e9e491d6cb41180638156ddc92571951af",
-          "authorHandle": "lbvagina.bsky.social",
-          "postText": "But not the caucus. \nAngus King of Maine and Bernie Sanders of Vermont are Independents but are members of the Democratic caucus.\nKevin Kiley is the only House member that is an Independent and he caucuses with the Republicans.",
-          "createdAt": "2026-12-12T15:47:50.261Z",
-          "uri": "at://did:plc:xkgim5c3lzxlrvtepzjniwfp/app.bsky.feed.post/3n4iaxlrwcc2y",
-          "sentiment": 0
-        },
-        {
-          "id": "db0a026271655155ffba7f59da4a26e76a65fc2352623d7c578b29357d982b25",
-          "authorHandle": "ustacitus.bsky.social",
-          "postText": "🔺 AMENDMENT ADOPTED\n\nSAmdt 7061 — adopted amendment to HR 2290\n📌 Offered by Sen. Angus King (I-ME)\n📄 Amends: \"World War II Women's Memorial Location Act\"\n🔗 congress.gov/amendment/119th-congress/senate-amendment/7061",
-          "createdAt": "2026-12-12T14:15:32.504324Z",
-          "uri": "at://did:plc:gynvj4yoj2zfxl77von4jgck/app.bsky.feed.post/3n4i3skvzbw25",
-          "sentiment": 0
-        },
-        {
-          "id": "403eca14715a9cb0704c97a9cf00ccf9713fa27cef6a3af86da4fbb2eefbde71",
-          "authorHandle": "thinkronicity.bsky.social",
-          "postText": "Democrats CANNOT overturn this rediculous #Starmind plan. Also, Dec. 3rd voted for that #BAAJA bill which PROTECTS it against even environmental lawsuits. But everyone was cheering maybe if,  #AOC in the Senate ‘28. Oooo ahhhh. Oh & Datacenter buildout.\nDemocrats love those right?\nSuck it buttercups",
-          "createdAt": "2026-12-12T10:08:18.322Z",
-          "uri": "at://did:plc:ztvxledew74v3zmjgx7lv74j/app.bsky.feed.post/3n4hnyhlpls2c",
           "sentiment": -1
         }
       ],
