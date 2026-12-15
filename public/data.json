@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T14:08:22.957Z",
+  "lastUpdated": "2026-12-15T09:34:07.462Z",
   "windowHours": 24,
   "politicians": [
     {
@@ -127,43 +127,70 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": -0.06666666666666667,
-      "newsSentiment": -0.06666666666666667,
+      "overallSentiment": 0.09999999999999999,
+      "newsSentiment": 0.09999999999999999,
       "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 3,
+        "news": 6,
         "social": 0,
         "youtube": 0,
-        "total": 3
+        "total": 6
       },
       "news": [
         {
-          "id": "57f34bd1edf3539fa6931f2b61445f122dc211b1d940dc15b751da16d5954a45",
-          "title": "Home heating oil prices fall again in Maine",
-          "description": "The price of home heating oil in Maine dropped for the fifth consecutive week. The average price per gallon is now $5.09, according to the Maine Department of Energy Resources. That’s 17 cents less than last week’s average and the lowest price since mid-August. Still, prices are 46% higher than this time last year, when […] The post Home heating oil prices fall again in Maine appeared first on News Pub.",
-          "sourceName": "News Pub",
-          "url": "https://newspub.live/northeast/maine/home-heating-oil-prices-fall-again-in-maine/",
-          "publishedAt": "2026-12-13T13:05:04.000Z",
-          "sentiment": -0.1
-        },
-        {
-          "id": "a20f747b41e083413e2347841b38cc0992615984a363d1971dd5e814e88eba5c",
-          "title": "Home heating oil prices fall again in Maine",
-          "description": "Still, prices are 46% higher than this time last year, when Mainers were paying about $3.50 a gallon.",
-          "sourceName": "Maine Public",
-          "url": "https://www.mainepublic.org/business-and-economy/2026-12-13/home-heating-oil-prices-fall-again-in-maine",
-          "publishedAt": "2026-12-13T12:00:16.000Z",
-          "sentiment": -0.1
-        },
-        {
-          "id": "a76ecb3770ce7e563019fce0be8eba42ff018c12d42c8b4f4277f486ef65eb15",
-          "title": "Proposed Jay data center would power AI company backed by Google and Blackstone",
-          "description": "Developers of what could be Maine’s first AI data center encountered a mostly friendly crowd at Thursday's open house.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/13/mainefocus/mainefocus-environment/jay-data-center-ai-company-joam40zk0w/",
-          "publishedAt": "2026-12-13T06:00:00.000Z",
+          "id": "93554ec387bc402afad2afc9bdddfaf9b0297b1d991725dd76770c9a81db7a7b",
+          "title": "Here's the Average Savings Account Balance of 82-Year-Old Americans (How Do You Compare?)",
+          "description": "For 82-year-olds, the $14,000 median tells a clearer story than the $97,200 average, especially when higher savings rates change the payoff on the same cash.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/money/banking/average-savings-account-balance-age-82",
+          "publishedAt": "2026-12-14T20:02:15.000Z",
           "sentiment": 0
+        },
+        {
+          "id": "9f4a55406206fd4a9553bafd4e1302ff11505de5d235adc38f9d2706b00195aa",
+          "title": "The Fed Made Its Final Decision of 2026 - Here's What Happens to Savings Rates Next",
+          "description": "The Fed's final 2026 decision won't move every savings APY at once. See how $25,000 can earn about $902 more at 4.00% than the average after the Fed meeting.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/money/banking/fed-final-decision-savings-rates",
+          "publishedAt": "2026-12-14T18:02:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ddaf8bb7a7c0d955510e8d80730fb77a36e6e9824d1f3e2e182abbbc65c6d51f",
+          "title": "Janet Mills to become Harvard fellow after leaving office",
+          "description": "Mills is expected to work alongside outgoing Minnesota Gov. Tim Walz, among others.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/14/janet-mills-to-become-harvard-fellow-after-leaving-office/",
+          "publishedAt": "2026-12-14T17:31:29.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "98c352b6811bddf1ad13602db3b9266d1172e205c4d2ac6e737e69e9548b185d",
+          "title": "Janet Mills to become Harvard fellow after leaving office",
+          "description": "Mills is expected to work alongside outgoing Minnesota Gov. Tim Walz, among others.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/14/janet-mills-to-become-harvard-fellow-after-leaving-office/",
+          "publishedAt": "2026-12-14T17:31:29.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "fe5224ae3107b25fbef65ac37cf2a1cfe89d9d217b74390dfe1b0a77bc942455",
+          "title": "Janet Mills to become Harvard fellow after leaving office",
+          "description": "Mills is expected to work alongside outgoing Minnesota Gov. Tim Walz, among others.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/14/janet-mills-to-become-harvard-fellow-after-leaving-office/",
+          "publishedAt": "2026-12-14T17:31:29.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b43cfcbf3b03761c5ef1e5643e7b3d08d0693a69189dac4a88833a53259dc8b2",
+          "title": "Governor-elect Hannah Pingree outlines priorities for administration, state budget",
+          "description": "Maine Gov.-elect Hannah Pingree signals a qualifications-first cabinet, open to Republicans, as she confronts a projected $700M budget gap. She vows a balanced budget while protecting housing, healthcare and education.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/news/local/gov-elect-hannah-pingree-outlines-priorities-for-administration-state-budget-maine-news-politics-budget-republicans-democrats-governor",
+          "publishedAt": "2026-12-14T14:45:17.000Z",
+          "sentiment": 0.6
         }
       ],
       "social": [],
@@ -198,25 +225,52 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.14722222222222223,
-      "newsSentiment": 0,
+      "overallSentiment": 0.39722222222222225,
+      "newsSentiment": 0.5,
       "socialSentiment": 0.29444444444444445,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 1,
+        "news": 4,
         "social": 18,
         "youtube": 0,
-        "total": 19
+        "total": 22
       },
       "news": [
         {
-          "id": "2cf33193f2a6f0d2d7c353a7b2da0ddf0c1d4fe177895376039bcbc517191a81",
-          "title": "An accidental slip ties Trump to a crime that got an old king beheaded",
-          "description": "At the Kennedy Center Honors this month, Trump was asked why money that TikTok paid our government to settle charges about illegally harvesting children’s personal data should be used to pay for the 250-foot triumphal arch monstrosity he wants to build to block out the view of the Arlington National Cemetery for veterans (aka “suckers and losers”). His answer was that he’s “entitled to use it for the enhancement of Washington.” He isn’t, and the reason he isn’t is older than our country itself. The settlement with TikTok directs the first $300 million to be paid “to the Treasurer of the United States,” but instead of that happening per the law and the settlement, the money ended up in a National Park Service “donations” account that Trump’s been using to pay for his vanity reinventions of Washington, D.C. People make these donations at national parks and in their wills, etc., and usually around $100 million is taken in during a normal year. But in fiscal 2026, the New York Times found $747 million in the account. In the month of September alone, $345 million showed up there. When Senator Jeff Merkley and Congresswoman Chellie Pingree demanded to know who gave all that money and what it’s for — including whether any of it came from foreign governments — the Trump regime stonewalled them. A Justice Department spokesperson, though, perhaps accidentally, mentioned that TikTok’s money isn’t the first to end up there. There’s a phrase to identify this: “slush fund.” And it violates the Appropriations Clause of the Constitution, which in Article I, Section 9 is pretty emphatic that the president can only spend money that Congress has appropriated and only for the things they designated: “No Money shall be drawn from the Treasury, but in Consequence of Appropriations made by Law; and a regular Statement and Account of the Receipts and Expenditures of all public Money shall be published from time to time.” — When the banksters almost destroyed our economy in the last year of George W. Bush’s administration, Obama’s Justice Department hit some of them with fines and set the fines up to go to housing and community groups. Pointing to the quote above from the Constitution, Republicans screamed to high heaven that Obama had created an illegal “slush fund.” — When Trump came into office, AG Jeff Sessions officially banned “slush funds” in 2017, declaring that settlement money should go “first to the victims and then to the American people.” Pam Bondi put that ban back into effect on her first day as Trump’s attorney general. House Republicans are still drafting a bill they titled the Stop Settlement Slush Funds Act. — And in 2014 the Republican House successfully sued the Obama administration for giving ACA money that Congress hadn’t appropriated to low-income people for healthcare. The federal judge in the case ruled that: “Paying out reimbursement without an appropriation [from Congress] violates the Constitution. Congress authorized reduced cost-sharing but did not appropriate monies for it, in the fiscal year 2014 budget or since. Congress is the only source for such an appropriation, and no public money can be spent without one.” But with Trump, everything’s negotiable, even the plain language of the Constitution. The DOJ now says it's produced an internal memo written in September by Associate Attorney General Stanley Woodward that says any agency that can legally accept gifts can take settlement payments that otherwise should have gone into the Treasury. If this holds up (the DOJ is still refusing to show us that memo), that could turn the roughly $15 billion a year that is typically collected in settlements into a slush fund that Trump could use to do just about anything, all in defiance of Congress and the Constitution. The men who gathered in Philadelphia in 1787 to write our Constitution were very, very familiar with this little slush fund trick, which is why they specifically outlawed it in Article I, Section 9. Back during the reign of Charles I, he created his very own slush fund by shaking down wealthy people with “forced loans” and so-called “benevolences,” even throwing the men who refused to cough up the money into jail. Parliament answered in 1628 with the Petition of Right, demanding: “…that no man hereafter be compelled to make or yield any gift, loan, benevolence, tax or such like charge, without common consent by Act of Parliament.” While Charles signed the law, he also completely ignored it, ruling for 11 more years without calling a Parliament, and ran his court with money extracted from shippers until the country went to war with itself and he went to the scaffold in 1649. That’s why Article I, Section 9 both says that money can only be spent when it’s appropriated by Congress and that there will be a “regular Statement and Account of the Receipts and Expenditures of all public Money.” As James Madison explained in Federalist 58: This power over the purse may, in fact, be regarded as the most complete and effectual weapon with which any constitution can arm the immediate representatives of the people [Congress], for obtaining a redress of every grievance, and for carrying into effect every just and salutary measure. And this isn’t a new issue. The 1849 Congress (including one-term Illinois Congressman Abraham Lincoln) put a law (“Custodians of Money”) onto the books that’s still there: it requires any official who receives money for the government from any source to deposit it in the Treasury. Trump has been working toward this corruption of the Constitution for years. — When Congress refused to give him the $5.7 billion he wanted for his border wall, he simply took that money from a fund to maintain the housing of our troops. A federal appeals court ruled in 2020 that he’d violated the Appropriations Clause of the Constitution (Art I, Section 9) but the Supreme Court never ruled on it as he’d left office by the time they got around to it. — According to the Government Accountability Office (GAO) his Interior Department also broke that law (violated the Constitution) when, in 2019, they raided park fees to keep things going during a government shutdown. — Similarly, last year he paid troops during another shutdown with R&D money Congress had appropriated exclusively for research and development. — He also tried to create a $1.776 billion fund to pay off his January 6th mob out of the Treasury’s Judgement Fund and give himself $10 billion until Judge Leonie Brinkema blocked it. A scheme like that doesn’t just elevate the president to emperor status; it also could corrupt law enforcement if the president wants more and more judgement money for his personal projects and thus directs the DOJ/FBI to arrest and fine more and more people. It’d be like one of those notorious speed traps in small towns in the Old South before they were outlawed by the Supreme Court and capped out by state legislatures. Federal judges have twice blocked Trump’s arch, the second one finding that it likely violates laws requiring Congress to authorize monuments in the capital. What the six corrupt Republicans on the Supreme Court will do about this unauthorized monument paid for with unappropriated funds is anybody’s guess these days, given how easily they twist or altogether ignore the Constitution; time will tell.",
-          "sourceName": "Raw Story",
-          "url": "https://www.rawstory.com/raw-investigates/trump-slush-fund/",
-          "publishedAt": "2026-12-13T11:30:01.000Z",
+          "id": "caac3ddcd631d26059b9ae5090c78be3370078b69a563e9cbfa5163c3f9757ff",
+          "title": "Democrats' Data Center Backlash Risks Revolt from Core Constituency",
+          "description": "Labor unions have long-been staunch Democratic supporters. But calls for data center moratoriums might have them moving right.",
+          "sourceName": "Newsweek",
+          "url": "https://www.newsweek.com/democrats-data-center-backlash-risks-revolt-from-core-constituency-12824479",
+          "publishedAt": "2026-12-14T21:28:35.000Z",
           "sentiment": 0
+        },
+        {
+          "id": "dfbe2fb0096168a9714a15a556aa18253959711e727abfb8155d35610a2e59e7",
+          "title": "Incoming House Sub-Committee Chair: ‘No Question’ Democrats Will Hold Hearings on Smithsonian Interference",
+          "description": "Chellie Pingree is set to become chair of the House of Representatives appropriations subcommittee on interior and environment.",
+          "sourceName": "Art News",
+          "url": "https://www.artnews.com/art-news/news/democrats-congress-hearings-smithsonian-1234810577/",
+          "publishedAt": "2026-12-14T17:48:34.000Z",
+          "sentiment": 0.7
+        },
+        {
+          "id": "9330731f5ef65c96747734ac2096dbd342b3405e7cf87cf9f1ca93c0fb5799db",
+          "title": "Pingree Vows House Democrats Will Probe Smithsonian Interference",
+          "description": "(MENAFN - USA Art News) Chellie Pingree, the Maine congresswoman set to become chair of the House Appropriations Subcommittee on Interior, Environment, and Related Agencies, told the Guardian this ...",
+          "sourceName": "Menafn",
+          "url": "https://menafn.com/1112114128/Pingree-Vows-House-Democrats-Will-Probe-Smithsonian-Interference",
+          "publishedAt": "2026-12-14T14:07:35.000Z",
+          "sentiment": 0.7
+        },
+        {
+          "id": "1fea2fc4a995c3d83712d3ba39d96e7dc6e28833c3b945bda585632b05e68977",
+          "title": "Trump’s Washington takeover is threatening the Smithsonian – this Democrat could get in his way",
+          "description": "Chellie Pingree says new Congress will stop White House from using funding to bully museums into altering exhibits Oscar Wilde wrote that one should always have something sensational to read in the train. That was the experience of a rail passenger who spied White House plans for the Smithsonian Institution on another man’s laptop. Photos of a man in a grey plaid suit riding the Washington Metro’s orange line and drafting “Smithsonian Institution Renewal Plan” were published by the ProPublica website, which identified the careless commuter as Sam Bock, 27, an associate policy adviser with the Domestic Policy Council. Continue reading...",
+          "sourceName": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/hellie-pingree-house-appropriations-trump-renovations",
+          "publishedAt": "2026-12-14T11:00:20.000Z",
+          "sentiment": 0.6
         }
       ],
       "social": [
@@ -371,16 +425,26 @@
       "id": "angus-king",
       "name": "Angus King",
       "overallSentiment": 0,
-      "newsSentiment": null,
+      "newsSentiment": 0,
       "socialSentiment": 0,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 0,
+        "news": 1,
         "social": 2,
         "youtube": 0,
-        "total": 2
+        "total": 3
       },
-      "news": [],
+      "news": [
+        {
+          "id": "53d260c916d494f5ed213080f763ffd6ea89c67cc7dc59094a144e8e2e1b5b50",
+          "title": "Read full episode transcripts of \"Face the Nation with Margaret Brennan\" from 2026",
+          "description": "Browse all of our full episode transcripts from 2026 of \"Face the Nation with Margaret Brennan.\"",
+          "sourceName": "Cbs News",
+          "url": "https://www.cbsnews.com/face-the-nation/transcripts/",
+          "publishedAt": "2026-12-14T12:08:08.000Z",
+          "sentiment": 0
+        }
+      ],
       "social": [
         {
           "id": "1032cf7ed3b2a14e623c64b4be5d32e6d23ab4888ea5c354bc5a548ea746bbb8",
