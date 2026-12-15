@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T09:34:07.462Z",
+  "lastUpdated": "2026-12-15T10:13:39.775Z",
   "windowHours": 24,
   "politicians": [
     {
@@ -427,12 +427,12 @@
       "overallSentiment": 0,
       "newsSentiment": 0,
       "socialSentiment": 0,
-      "youtubeSentiment": null,
+      "youtubeSentiment": 0,
       "mentions": {
         "news": 1,
         "social": 2,
-        "youtube": 0,
-        "total": 3
+        "youtube": 2,
+        "total": 5
       },
       "news": [
         {
@@ -463,7 +463,28 @@
           "sentiment": 1
         }
       ],
-      "youtube": []
+      "youtube": [
+        {
+          "id": "da1cb3d4384e2137173660ee80fca06c14e753699c62962990eae9f36477d190",
+          "authorName": "@JuliaLynch-n4v",
+          "commentText": "The Trump administration has no leg to stand on with continuing resolutions, much less “recesses” and shut downs. Soooooo, Trump IS the King of some things.",
+          "publishedAt": "2026-12-14T19:09:16Z",
+          "videoId": "vbz0p5iBqWg",
+          "videoTitle": "King PRESSES Hegseth on Ukraine Aid: &quot;Why Are We Abandoning Ukraine?&quot;",
+          "commentId": "UgySL41CILmT31wcmqd4AaABAg",
+          "sentiment": 0
+        },
+        {
+          "id": "0d06288375d08f2b677e85118dfdd539f21a90475a6496d4509f3c37cd73317b",
+          "authorName": "@TheWitnessTableUS",
+          "commentText": "Senator King showed the chart; Secretary Hegseth called it beautiful. Should Europe carry Ukraine from here? Yes or no, and tell us why.",
+          "publishedAt": "2026-12-14T18:00:42Z",
+          "videoId": "vbz0p5iBqWg",
+          "videoTitle": "King PRESSES Hegseth on Ukraine Aid: &quot;Why Are We Abandoning Ukraine?&quot;",
+          "commentId": "UgxiD57ZiqkP2kkho0l4AaABAg",
+          "sentiment": 0
+        }
+      ]
     }
   ]
 }
