@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-16T06:02:17.982Z",
+  "lastUpdated": "2026-12-16T16:08:09.991Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.016666666666666666,
+      "overallSentiment": 0.06666666666666667,
       "newsSentiment": -0.03333333333333333,
-      "socialSentiment": 0,
+      "socialSentiment": 0.16666666666666666,
       "mentions": {
         "news": 3,
-        "social": 8,
+        "social": 6,
         "youtube": 0,
-        "total": 11
+        "total": 9
       },
       "news": [
         {
@@ -91,22 +91,6 @@
           "createdAt": "2026-12-15T17:10:45.817Z",
           "uri": "at://did:plc:bvqs4ojxhalx4ihpdf545eel/app.bsky.feed.post/3n4pwyna2q22w",
           "sentiment": 1
-        },
-        {
-          "id": "e25a3458bf2d659ac056136f85bd957caa59a8703e18c82386f0c0cae3f68a19",
-          "authorHandle": "mybrid.bsky.social",
-          "postText": "MAGA BDN slams Troy Jackson for wearing a Target suit and glazes Susan Collins. This is why I cancelled by sub.",
-          "createdAt": "2026-12-15T16:02:18.871Z",
-          "uri": "at://did:plc:qt52xacjyfajvyymcsy3gpz7/app.bsky.feed.post/3n4pt6ajzbk22",
-          "sentiment": -1
-        },
-        {
-          "id": "a59204d0d3691bcf74ee5af94aa8e12d3032f6a9745aca1cca7f7a9eb7292301",
-          "authorHandle": "decisiondeskhq.bsky.social",
-          "postText": "In Maine's Senate race, Democrat Troy Jackson defeated longtime incumbent Republican Susan Collins by a margin of 5.6%.\n\nThis was a smaller margin than in the 2024 presidential election - fairly impressive, considering the 14-point advantage Dems held nationally.",
-          "createdAt": "2026-12-15T15:29:56.007Z",
-          "uri": "at://did:plc:catipgdd42lzwcqfsfcc6ype/app.bsky.feed.post/3n4predom3c2p",
-          "sentiment": 0
         }
       ],
       "youtube": [],
@@ -115,9 +99,9 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": -0.04166666666666666,
+      "overallSentiment": -0.125,
       "newsSentiment": -0.3,
-      "socialSentiment": 0.21666666666666667,
+      "socialSentiment": 0.049999999999999996,
       "youtubeSentiment": null,
       "mentions": {
         "news": 1,
@@ -137,6 +121,14 @@
         }
       ],
       "social": [
+        {
+          "id": "0b5055fb5d8f3e54717ddc21bb59f9ef1e1f6236ee7540b139c36ee0eab440ae",
+          "authorHandle": "pressherald.com",
+          "postText": "Hannah Pingree names new health agency leader",
+          "createdAt": "2026-12-16T15:19:51+00:00",
+          "uri": "at://did:plc:d5o3s6f5eynrmd2r74voih2t/app.bsky.feed.post/3n4sbbatqze2f",
+          "sentiment": 0
+        },
         {
           "id": "515b769022b03aeb1a0cefef101596e5bf9d0a601097a31cbe0c32e099fc13e3",
           "authorHandle": "mainepublic.org",
@@ -176,14 +168,6 @@
           "createdAt": "2026-12-15T20:19:57+00:00",
           "uri": "at://did:plc:d5o3s6f5eynrmd2r74voih2t/app.bsky.feed.post/3n4qbkwrq4w2v",
           "sentiment": 0
-        },
-        {
-          "id": "4dfeb76c23aa2da20cfe93e2a444597df4ecc2fd92c2fbf5d133efd9d450bfdd",
-          "authorHandle": "bluekkatt.bsky.social",
-          "postText": "Sometimes,  it just takes a woman. 🇺🇸🎄\n\nwww.ms.now/on-the-line/...",
-          "createdAt": "2026-12-15T11:21:23.796Z",
-          "uri": "at://did:plc:5yd4yxioc2ke6rfoppdnw6g4/app.bsky.feed.post/3n4pdhwby3227",
-          "sentiment": 1
         }
       ],
       "youtube": []
@@ -193,13 +177,13 @@
       "name": "Paul LePage",
       "overallSentiment": 0,
       "newsSentiment": 0,
-      "socialSentiment": 0,
+      "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
         "news": 3,
-        "social": 1,
+        "social": 0,
         "youtube": 0,
-        "total": 4
+        "total": 3
       },
       "news": [
         {
@@ -230,30 +214,21 @@
           "sentiment": 0
         }
       ],
-      "social": [
-        {
-          "id": "2c0eb62b91033add49e5823cc706a6be72e3896cecf78cbeace601c6c54a6a2f",
-          "authorHandle": "hancockcountydems.bsky.social",
-          "postText": "The weather has been so mild. Has Paul LePage moved back to Florida yet?",
-          "createdAt": "2026-12-15T19:43:08.710Z",
-          "uri": "at://did:plc:7expgbr42k6s436jjvpmr7al/app.bsky.feed.post/3n4q7j4kz6c2g",
-          "sentiment": 0
-        }
-      ],
+      "social": [],
       "youtube": []
     },
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.09999999999999999,
+      "overallSentiment": 0.05,
       "newsSentiment": 0,
-      "socialSentiment": 0.19999999999999998,
+      "socialSentiment": 0.1,
       "youtubeSentiment": null,
       "mentions": {
         "news": 3,
-        "social": 6,
+        "social": 5,
         "youtube": 0,
-        "total": 9
+        "total": 8
       },
       "news": [
         {
@@ -286,6 +261,14 @@
       ],
       "social": [
         {
+          "id": "d0d2ed05a22c6b462e4367ce30a7c6834d9e036a809284926df1101ced1dd129",
+          "authorHandle": "bears-1.bsky.social",
+          "postText": "www.rawstory.com/trump-park-m...",
+          "createdAt": "2026-12-16T11:26:31.045Z",
+          "uri": "at://did:plc:4nfbtszujoqjrgpw6k25gxug/app.bsky.feed.post/3n4ru7yr7wc2o",
+          "sentiment": 0
+        },
+        {
           "id": "7be17665d2dc11c5b03f90e650d6b7f8a9d8ed7e3e60e9432245ad46f3393880",
           "authorHandle": "mariondaze.bsky.social",
           "postText": "www.theguardian.com/us-news/2026...",
@@ -316,22 +299,6 @@
           "createdAt": "2026-12-15T19:57:25.848Z",
           "uri": "at://did:plc:nxqu6vmpqfs6clmfyzkez332/app.bsky.feed.post/3n4qacnysy22w",
           "sentiment": 0
-        },
-        {
-          "id": "ee4396d0cd87c83f4c56fb198df14afa12ea3cbb84d26bf46188ed81f8589f47",
-          "authorHandle": "tylergreenbooks.bsky.social",
-          "postText": "Expect the incoming Democratic Congress to investigate Trump pressure and interference in the Smithsonian. \n\n(Could Congress also investigate the pathetic, new Hirshhorn sculpture garden? $68 million, ffs.)\n\nwww.theguardian.com/us-news/2026...",
-          "createdAt": "2026-12-15T13:45:11.317Z",
-          "uri": "at://did:plc:6em4lazpz4whqdkz66atwlws/app.bsky.feed.post/3n4plj252jk2v",
-          "sentiment": 0
-        },
-        {
-          "id": "0785cca492c42ae4c57f279789f7082dd2858a97c46a46cf3922aca0e3b1ce78",
-          "authorHandle": "acdc25.bsky.social",
-          "postText": "Chellie Pingree says new Congress will stop White House from using funding to bully museums into altering exhibits\n\nwww.theguardian.com/us-news/2026...",
-          "createdAt": "2026-12-15T05:48:24.809Z",
-          "uri": "at://did:plc:grvqhukaed3us6s6ftno2rit/app.bsky.feed.post/3n4oquitolc2l",
-          "sentiment": 0.7
         }
       ],
       "youtube": []
@@ -397,6 +364,22 @@
         }
       ],
       "social": [
+        {
+          "id": "31449b1c9c44eea987a862f5ce5cd673da5ecff7a605b220b537656112b99232",
+          "authorHandle": "music-genre-ator.bsky.social",
+          "postText": "🎺 The algorithm has spoken: freak indiginous hardcore 🎺\n\nTop tracks:\n• Серебряная Свадьба - Не стыдно\n• Supernova 2018 - Loul\n• Indidginus - Babylon King (feat Teba)\n• Indidginus - Lost Coast (feat Colin Angus)\n\nGenerate yours: https://www.musicgenre.site/freak-indiginous-hardcore",
+          "createdAt": "2026-12-16T14:04:29.700Z",
+          "uri": "at://did:plc:6oqfknmnuhr5oklwhhpcnejq/app.bsky.feed.post/3n4s52l4lac2i",
+          "sentiment": 0
+        },
+        {
+          "id": "4ea26ed6cafeffb70144a1ed0edd21813270549dd3f21806b110b7e831250735",
+          "authorHandle": "anitafellows4.bsky.social",
+          "postText": "  John Fetterman (PA)\n•  Ruben Gallego (AZ)\n•  Kirsten Gillibrand (NY)\n•  Mazie Hirono (HI)\n•  Mark Kelly (AZ)\n•  Angus King (ME)\n•  Jack Reed (RI)\n•  Jacky Rosen (NV)\n•  Brian Schatz (HI)\n•  Mark Warner (VA)\n•  Sheldon Whitehouse (RI",
+          "createdAt": "2026-12-16T13:39:38.254Z",
+          "uri": "at://did:plc:7c3fh7fygw66ryoozm5x6ceh/app.bsky.feed.post/3n4s3nzxxec2v",
+          "sentiment": 0
+        },
         {
           "id": "f0e861bc45d5b6095b292793ac5bc8b5b6f78d9c7ab35323764bb8c84be5c6fd",
           "authorHandle": "movies-on-sale.bsky.social",
@@ -467,22 +450,6 @@
           "postText": "Senate Passes America the Beautiful Act, Boosting Funding for National Parks\n\n ",
           "createdAt": "2026-12-15T20:33:40.006Z",
           "uri": "at://did:plc:x667cst43p24nlffica76754/app.bsky.feed.post/3n4qcdhh7wq2b",
-          "sentiment": 0
-        },
-        {
-          "id": "dd11ef37912274a47ccc985bf935441c81efbdce822eb27b60f9a0b408432a7f",
-          "authorHandle": "mr-nobody-01.bsky.social",
-          "postText": "Virginia Foxx (R, NC-05), Adriano Espaillat (D, NY-13), Sam Liccardo (D, CA-16), Rudy Yakym (R, IN-02), April McClain Delaney (D, MD-06), Beth Van Duyne (R, TX-24). \n\nSenate\nSteve Daines (R, MT), Deb Fischer (R, NE), Angus King (I, ME), Lisa Blunt Rochester (D, DE),",
-          "createdAt": "2026-12-15T15:47:10.489Z",
-          "uri": "at://did:plc:mpqyj4hyl7bfv53cmprqimor/app.bsky.feed.post/3n4psd74oqs2f",
-          "sentiment": 0
-        },
-        {
-          "id": "9d262448563e79a60ebe149d502098c11c30337d8fd27a8779e0a7de6b589353",
-          "authorHandle": "anitafellows4.bsky.social",
-          "postText": "Catherine Cortez Masto (NV) •  John Fetterman (PA) •  Ruben Gallego (AZ) •  Kirsten Gillibrand (NY) •  Mazie Hirono (HI) •  Mark Kelly (AZ) •  Angus King (ME) •  Jack Reed (RI) •  Jacky Rosen (NV) •  Brian Schatz (HI) •  Mark Warner (VA) •  Sheldon Whitehouse (RI)",
-          "createdAt": "2026-12-15T13:30:09.787Z",
-          "uri": "at://did:plc:7c3fh7fygw66ryoozm5x6ceh/app.bsky.feed.post/3n4pko6lev22y",
           "sentiment": 0
         }
       ],
