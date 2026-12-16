@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-16T20:49:58.392Z",
+  "lastUpdated": "2026-12-16T21:17:57.210Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.08333333333333333,
+      "overallSentiment": -0.2777777777777778,
       "newsSentiment": 0,
       "socialSentiment": 0.16666666666666666,
       "mentions": {
         "news": 12,
         "social": 6,
-        "youtube": 0,
-        "total": 18
+        "youtube": 1,
+        "total": 19
       },
       "news": [
         {
@@ -174,8 +174,19 @@
           "sentiment": 1
         }
       ],
-      "youtube": [],
-      "youtubeSentiment": null
+      "youtube": [
+        {
+          "id": "eb494a1ca2fa325807973a96c26d8198ead7a4f1ae0a9c61493c6ec14bb1334d",
+          "authorName": "@JaredRicardson",
+          "commentText": "Troy Jackson is a complete idiot! If we didn&#39;t allow southern Maine to control the voting in Maine he would not have been elected.",
+          "publishedAt": "2026-12-16T13:26:57Z",
+          "videoId": "YdeNpJTa1xY",
+          "videoTitle": "For the first time in more than a decade, Maine will have two freshmen in Congress",
+          "commentId": "Ugx0MkgOZ-azzqEO-VZ4AaABAg",
+          "sentiment": -1
+        }
+      ],
+      "youtubeSentiment": -1
     },
     {
       "id": "hannah-pingree",
@@ -657,15 +668,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": 0.048484848484848485,
+      "overallSentiment": -0.3265151515151515,
       "newsSentiment": 0,
       "socialSentiment": -0.45454545454545453,
-      "youtubeSentiment": 0.6,
+      "youtubeSentiment": -0.525,
       "mentions": {
         "news": 8,
         "social": 11,
-        "youtube": 1,
-        "total": 20
+        "youtube": 4,
+        "total": 23
       },
       "news": [
         {
@@ -832,6 +843,36 @@
         }
       ],
       "youtube": [
+        {
+          "id": "42f66729989f0c98e01c7515aee601c23a33eaaedd28210a5146a427122cabc7",
+          "authorName": "@WoffgangHowlin",
+          "commentText": "😅I have been very disappointed in angus as the &quot;independent &quot; senator for Maine.  He has not been nearly vocal  enough on the troubles and crimes  our nation has been facing since trumps election. As an independent, I feel he should.. must be calling out the problems we are facing because of the polarized politics we&#39;ve been locked in for the past decade. Make some noise angus! represent your constituents angus! We have much bigger problems than the names of bases you should be taking about!! I voted for you, and believe you have been insufficient to the needs of our time!",
+          "publishedAt": "2026-12-16T14:24:22Z",
+          "videoId": "lYqNu7LVQCM",
+          "videoTitle": "Angus King EXPOSES Hegseth&#39;s Confederate Base Name Trick in Brutal Hearing",
+          "commentId": "UgwtLoVyKTfH8DY0iJp4AaABAg",
+          "sentiment": -0.7
+        },
+        {
+          "id": "42c7730cf621fc240937088c84c9796ab45a5f7757ee0f896388b2198e5c4ee5",
+          "authorName": "@scpoe81178",
+          "commentText": "King your a clown.",
+          "publishedAt": "2026-12-16T13:05:09Z",
+          "videoId": "3LPRd-VkvIU",
+          "videoTitle": "Sen. King to General: &quot;How Many Soldiers Were Wounded?&quot;",
+          "commentId": "UgzXBH9ptcB9Cz8rzwR4AaABAg",
+          "sentiment": -1
+        },
+        {
+          "id": "ff180a6a066b1525a0fb283170a8dfd0f00d13cee36b385d80400aac499524c8",
+          "authorName": "@jerrymangrum5480",
+          "commentText": "The less information King gets the better off America is!",
+          "publishedAt": "2026-12-16T09:10:01Z",
+          "videoId": "3LPRd-VkvIU",
+          "videoTitle": "Sen. King to General: &quot;How Many Soldiers Were Wounded?&quot;",
+          "commentId": "UgzgtBvQw31XCE_iLQ14AaABAg",
+          "sentiment": -1
+        },
         {
           "id": "4aea494d0214082db93d7164511c5da59eaa9119452c395f3f38b683d59bf7b2",
           "authorName": "@terrencebailey7567",
