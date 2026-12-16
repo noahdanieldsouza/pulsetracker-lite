@@ -1,45 +1,126 @@
 {
-  "lastUpdated": "2026-12-16T16:08:09.991Z",
+  "lastUpdated": "2026-12-16T20:49:58.392Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.06666666666666667,
-      "newsSentiment": -0.03333333333333333,
+      "overallSentiment": 0.08333333333333333,
+      "newsSentiment": 0,
       "socialSentiment": 0.16666666666666666,
       "mentions": {
-        "news": 3,
+        "news": 12,
         "social": 6,
         "youtube": 0,
-        "total": 9
+        "total": 18
       },
       "news": [
         {
-          "id": "8a345e6c6456e21bd1079187ee2583c7284a30992b530c0968de9db9c2dca089",
-          "title": "If not AOC, who is the progressive standard-bearer?",
-          "description": "Despite Rep. Alexandria Ocasio-Cortez's decision to seek Sen. Chuck Schumer's New York seat in 2028 instead of pursuing the presidency, progressives maintain momentum following significant gains in the 2026 midterm elections.",
-          "sourceName": "The Hill",
-          "url": "https://thehill.com/opinion/campaign/6280611-progressive-agenda-2028/",
-          "publishedAt": "2026-12-15T17:00:00.000Z",
-          "sentiment": -0.1
+          "id": "05519610e678a3a222c727a9c0d7a3e5a4742cf33e2d8fb6319a022cc817e6be",
+          "title": "McConnell Bids Farewell to Susan Collins in Shockingly Garbled Speech on Senate Floor (VIDEO)",
+          "description": "Senator Mitch McConnell on Tuesday delivered a speech honoring outgoing Senator Susan Collins. The post McConnell Bids Farewell to Susan Collins in Shockingly Garbled Speech on Senate Floor (VIDEO) appeared first on The Gateway Pundit.",
+          "sourceName": "Thegatewaypundit",
+          "url": "https://www.thegatewaypundit.com/2026/12/mcconnell-bids-farewell-susan-collins-shockingly-garbled-speech/",
+          "publishedAt": "2026-12-16T02:20:19.000Z",
+          "sentiment": -1
         },
         {
-          "id": "6c355f8a04e5e423acfbef5d7c442ad0a631dc4e999f7ea90e30a4f86933d92f",
-          "title": "Sen. Susan Collins to deliver farewell remarks Tuesday",
-          "description": "According to the Senator’s office, the remarks are scheduled to begin at 3:15 p.m.",
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/15/sen-susan-collins-deliver-farewell-remarks-tuesday/",
-          "publishedAt": "2026-12-15T15:02:41.000Z",
+          "id": "5f1550c13cb26c07c54828cef23a885ed6c13a7e5f34688da38439117a9bd96e",
+          "title": "Leaving the Senate, Maine's Susan Collins makes one last case for compromise",
+          "description": "Sen. Susan Collins used her final floor speech to deliver the same message that defined much of her career: Washington works best when lawmakers find common ground.",
+          "sourceName": "The Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/15/leaving-senate-maines-susan-collins-makes-one-last-case-compromise/",
+          "publishedAt": "2026-12-16T00:10:25.000Z",
           "sentiment": 0
         },
         {
-          "id": "4e63662a40aaeacc5ebed48fd6e7a287a869ca74017bb3ab29b7e638a22d5be2",
-          "title": "Thank you Susan Collins for 30 years of service to Maine",
-          "description": "“Her work ethic — she never missed a vote during her three decades in the Senate — and her attention to detail were unmatched.”",
+          "id": "9adf2d64611e01871c09b12a5169190365cf6c224bad81ead1f19b431636b5ba",
+          "title": "Maine Senator Susan Collins reflects on time in Senate",
+          "description": "As her time in office comes to an end, Maine Senator Susan Collins is reflecting on her three decades of service.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/newsletter-daily/maine-senator-susan-collins-reflects-on-time-in-senate",
+          "publishedAt": "2026-12-15T23:14:41.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "4632fca0c99c0f42a39469a75ed46fb1fe480cab8b3ee992c4e76732b806b8ad",
+          "title": "Praising compromise, Susan Collins bids farewell to US Senate",
+          "description": "Collins, who has served in the U.S. Senate since 1997 and never missed a vote, gave her farewell address before the U.S. Senate on Tuesday.",
+          "sourceName": "Maine Public",
+          "url": "https://www.mainepublic.org/politics/2026-12-15/praising-compromise-susan-collins-bids-farewell-to-us-senate",
+          "publishedAt": "2026-12-15T22:58:36.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "f59d355cf8ebcbb25a20a1a8913c4bd908c9619ec3b6fabcbda687ce55375b58",
+          "title": "Susan Collins gives sentimental farewell speech on Senate floor",
+          "description": "After 30 years in the upper chamber, this marks Collins' final week of action in the Senate.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/15/susan-collins-gives-sentimental-farewell-speech-on-senate-floor/",
+          "publishedAt": "2026-12-15T21:49:28.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "5346584375f443fc541bd75ccfffe202e2d04d69a5c399015ef07a426f3267b6",
+          "title": "Susan Collins gives sentimental farewell speech on Senate floor",
+          "description": "After 30 years in the upper chamber, this marks Collins' final week of action in the Senate.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/15/susan-collins-gives-sentimental-farewell-speech-on-senate-floor/",
+          "publishedAt": "2026-12-15T21:49:28.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "719e76f22238f4230457b2d795ec3c38ca282f9167d68fbdbc26ebb3d43792db",
+          "title": "Susan Collins gives sentimental farewell speech on Senate floor",
+          "description": "After 30 years in the upper chamber, this marks Collins' final week of action in the Senate.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/15/susan-collins-gives-sentimental-farewell-speech-on-senate-floor/",
+          "publishedAt": "2026-12-15T21:49:28.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "327d43973d11e136d633fd467f42472dff4fe9d5268386c86920f3c49a2b1f99",
+          "title": "Susan Collins urges compromise in farewell to an increasingly partisan Senate",
+          "description": "“It is only through civil discourse and a spirit of cooperation that the people's business gets done,” the five-term senator said.",
           "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/15/opinion/editorials/thank-you-susan-collins-for-30-years-of-service-to-maine-joam40zk0w/",
-          "publishedAt": "2026-12-15T06:00:00.000Z",
+          "url": "https://www.bangordailynews.com/2026/12/15/politics/washington/susan-collins-farewell-speech/",
+          "publishedAt": "2026-12-15T21:40:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1ee99731ce1d216a0f44381eb79defcd2cf9bb4eb3bc729feb97dca43a33431e",
+          "title": "Susan Collins praises compromise as she bids the Senate farewell in final speech",
+          "description": "Collins’ long tenure will formally end January 3, when Senator-elect Troy Jackson, the Democrat who defeated her in November, will be sworn into office.",
+          "sourceName": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/15/nation/susan-collins-senate-speech/",
+          "publishedAt": "2026-12-15T21:39:06.000Z",
+          "sentiment": 1
+        },
+        {
+          "id": "27bf03b8ae3ea6831b8d813daf69d9c13295e00e4bbe7fe706b644fcc5b894a6",
+          "title": "Medical examiner confirms cause of death for UMaine Presque Isle president",
+          "description": "Raymond Rice, the celebrated leader of the public university, took his own life. He was 59.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/15/medical-examiner-confirms-cause-of-death-for-umaine-presque-isle-president/",
+          "publishedAt": "2026-12-15T20:54:37.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "fe61392b1d8b988054f1176fa1fae1a01615968d11c8018147fc48a212c66017",
+          "title": "Medical examiner confirms cause of death for UMaine Presque Isle president",
+          "description": "Raymond Rice, the celebrated leader of the public university, took his own life. He was 59.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/15/medical-examiner-confirms-cause-of-death-for-umaine-presque-isle-president/",
+          "publishedAt": "2026-12-15T20:54:37.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ff44767e8d18d77fd474ea9483319063d83fd45adf86939bce099e87fe57dce8",
+          "title": "Medical examiner confirms cause of death for UMaine Presque Isle president",
+          "description": "Raymond Rice, the celebrated leader of the public university, took his own life. He was 59.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/15/medical-examiner-confirms-cause-of-death-for-umaine-presque-isle-president/",
+          "publishedAt": "2026-12-15T20:54:37.000Z",
           "sentiment": 0
         }
       ],
@@ -99,25 +180,142 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": -0.125,
-      "newsSentiment": -0.3,
+      "overallSentiment": 0.20714285714285716,
+      "newsSentiment": 0.3642857142857143,
       "socialSentiment": 0.049999999999999996,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 1,
+        "news": 14,
         "social": 6,
         "youtube": 0,
-        "total": 7
+        "total": 20
       },
       "news": [
         {
-          "id": "3cac22775e3807086f7505a3f20a73d05408e472184aad2026071ae6e817edcf",
-          "title": "Windham pet store faces protests, investigation after 3 puppies die",
-          "description": "Windham’s Pawz and Petz, Maine’s last pet store allowed to sell puppies, faces protests and an official probe after three littermates died days after purchase. Store blames vaccines; an owner alleges illness spread.",
-          "sourceName": "Wgme Television",
-          "url": "https://wgme.com/news/local/windham-pet-store-faces-protests-investigation-after-3-puppies-die",
-          "publishedAt": "2026-12-15T11:30:04.000Z",
-          "sentiment": -0.3
+          "id": "026c8f3068aa6e2dcc7c84a0c889ce1ca5479d73aa145c736f6274b5c1c974f0",
+          "title": "Maine cannot balance its budget by borrowing against its public health",
+          "description": "“Reducing current expenditure on disease prevention can increase future expenditure on healthcare.”",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/12/16/opinion/opinion-contributor/maine-cannot-balance-its-budget-by-borrowing-against-its-public-health-joam40zk0w/",
+          "publishedAt": "2026-12-16T06:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "8618045566e39c8e5892e57823d4b2e1ac1d68c371ed17fe40ed4467ff333b5b",
+          "title": "The Case for 14-Year Public Education",
+          "description": "Making technical and community college free would go a long way toward giving young people and adults the workforce skills to thrive. Some states are well along toward that goal.",
+          "sourceName": "Governing",
+          "url": "https://www.governing.com/workforce/the-case-for-14-year-public-education",
+          "publishedAt": "2026-12-16T05:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "65f89a4dfd3ec4bb86f9103e02c53781520aff66e5ce0cb9a95557d1da46fc9b",
+          "title": "Portland activists hold vigil in response to attack on Milwaukee mosque",
+          "description": "The event in Monument Square aimed to emphasize solidarity between faith communities after 1 man was killed and another was injured in Wisconsin.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/15/portland-activists-hold-vigil-in-response-to-milwaukee-attack-on-mosque/",
+          "publishedAt": "2026-12-16T03:31:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "6fb0b5e78cd63384433e368777634bdc76f79213a9e58c96df2cddad29262919",
+          "title": "Pingree to nominate Emily Cain as Maine’s finance commissioner",
+          "description": "AUGUSTA, Maine (WABI) – Governor-elect Hannah Pingree says she will nominate former state lawmaker Emily Cain to serve as Commissioner of the Department of Administrative and Financial Services. The commissioner is the governor’s principal fiscal advisor, prepares the state budget, and coordinates financial planning across state agencies. Cain, who’s from Orono, served in the Maine […] The post Pingree to nominate Emily Cain as Maine’s finance commissioner appeared first on News Pub.",
+          "sourceName": "News Pub",
+          "url": "https://newspub.live/northeast/maine/pingree-to-nominate-emily-cain-as-maines-finance-commissioner/",
+          "publishedAt": "2026-12-16T01:35:07.000Z",
+          "sentiment": 0.7
+        },
+        {
+          "id": "2b57aab27114a22581401e18b319427f2f4883add3ffacbabf01db2881a28cf4",
+          "title": "Pingree to nominate Emily Cain as Maine’s finance commissioner",
+          "description": "The commissioner is the governor’s principal fiscal advisor.",
+          "sourceName": "Wabi",
+          "url": "https://www.wabi.tv/2026/12/16/pingree-nominate-emily-cain-maines-finance-commissioner/",
+          "publishedAt": "2026-12-16T00:24:00.000Z",
+          "sentiment": 0.7
+        },
+        {
+          "id": "2a310755d9cef271802b7fdbb761b60cfc3dc7e5fa8414d610c24b65688516e5",
+          "title": "Hannah Pingree chooses campaign treasurer, former legislator Emily Cain as her top financial advisor",
+          "description": "Cain spent 10 years in the legislature and six years on the appropriations committee. Experience, she says, will be invaluable in her new role.",
+          "sourceName": "Newscentermaine",
+          "url": "https://www.newscentermaine.com/article/news/politics/maine-politics/hannah-pingree-chooses-emily-cain-as-her-top-financial-advisor/97-86a121b4-dac9-4df2-8629-2cd3f81e6a0e",
+          "publishedAt": "2026-12-15T23:43:59.000Z",
+          "sentiment": 0.8
+        },
+        {
+          "id": "84e9dd17aa110160ad040eb7feb297b7cda4d7b45c494ba4d333394c93851b32",
+          "title": "Gov.-elect Pingree nominates Emily Cain to lead finance agency",
+          "description": "Cain is a former state lawmaker from Orono who helped craft state budgets during her eight years on the Legislature's Appropriations and Financial Affairs Committee.",
+          "sourceName": "Maine Public",
+          "url": "https://www.mainepublic.org/politics/2026-12-15/gov-elect-pingree-nominates-emily-cain-to-lead-finance-agency",
+          "publishedAt": "2026-12-15T23:30:39.000Z",
+          "sentiment": 0.7
+        },
+        {
+          "id": "60bc30dc94bd5c6ce8600943a111420dfbe1f30b467d39cacd6223977b867d41",
+          "title": "Maine House progressives question transfer of efficiency funding to heating subsidies",
+          "description": "Leaders of the House Progressive Caucus said the bill should be amended to increase benefits and avoid raiding funding for Efficiency Maine.",
+          "sourceName": "Maine Public",
+          "url": "https://www.mainepublic.org/climate/2026-12-15/maine-house-progressives-question-transfer-of-efficiency-funding-to-heating-subsidies",
+          "publishedAt": "2026-12-15T22:33:42.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "66254b98f08b664c8d4c282d615caa9d32b478dacbb0c595e9e362b2a200a39f",
+          "title": "Pingree taps Emily Cain to lead state budget office",
+          "description": "Cain is a former legislator and former executive director of EMILY's List. Her nomination is pending legislative approval.",
+          "sourceName": "Wmtw",
+          "url": "https://www.wmtw.com/article/pingree-taps-emily-cain-lead-state-budget-office/74712905",
+          "publishedAt": "2026-12-15T22:03:00.000Z",
+          "sentiment": 0.7
+        },
+        {
+          "id": "dd3711f5ecc50a30bfb021ddc1e94d3424c8d1ecb6506a1ca599d5b1119558f6",
+          "title": "Gov.-elect Hannah Pingree backs maternity care recommendations outlined in new report",
+          "description": "Pingree said she wants Maine to be a national model in pioneering ways to reverse the trend of shuttered labor and delivery units.",
+          "sourceName": "Maine Public",
+          "url": "https://www.mainepublic.org/health/2026-12-15/gov-elect-hannah-pingree-backs-maternity-care-recommendations-outlined-in-new-report",
+          "publishedAt": "2026-12-15T21:53:39.000Z",
+          "sentiment": 0.8
+        },
+        {
+          "id": "1c9126e44fc32efbf08f17cde149a39657c85501efc2501a7e2ff06b4d0a6eb0",
+          "title": "MaineHealth had options to keep Lincoln Hospital birthing center open, report finds",
+          "description": "The Damariscotta hospital's birthing center is set to close Friday.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/15/mainehealth-had-options-to-keep-lincoln-hospital-birthing-center-open-report-finds/",
+          "publishedAt": "2026-12-15T21:40:38.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1a4ee0ee6e1d0488341dbd1e7c0826c3eff5ed743d16f5abf245639dee0b4a85",
+          "title": "MaineHealth had options to keep Lincoln Hospital birthing center open, report finds",
+          "description": "The Damariscotta hospital's birthing center is set to close Friday.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/15/mainehealth-had-options-to-keep-lincoln-hospital-birthing-center-open-report-finds/",
+          "publishedAt": "2026-12-15T21:40:38.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "212444f87e4802ff2fa5391c9f81d726ee8a7772a2c69f4568fb8a2c8e7e7ed4",
+          "title": "MaineHealth had options to keep Lincoln Hospital birthing center open, report finds",
+          "description": "The Damariscotta hospital's birthing center is set to close Friday.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/15/mainehealth-had-options-to-keep-lincoln-hospital-birthing-center-open-report-finds/",
+          "publishedAt": "2026-12-15T21:40:38.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1113312496d7f659d458015c0e5452c1b035fadb4cd816430ad378267e57240a",
+          "title": "Hannah Pingree taps Emily Cain for budget commissioner",
+          "description": "It will be a big job as the state is facing a budget gap, originally projected as $1 billion but essentially halved with new estimates.",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/12/15/politics/state-politics/hannah-pingree-nominates-emily-cain-principal-fiscal-advisor/",
+          "publishedAt": "2026-12-15T21:35:00.000Z",
+          "sentiment": 0.7
         }
       ],
       "social": [
@@ -187,30 +385,30 @@
       },
       "news": [
         {
-          "id": "108182fa64d0d234c38adf35476e1f03b90fcb0a7f8706afaed68cfc0050dc37",
-          "title": "Windham pet store faces protests, investigation after 3 puppies die",
-          "description": "Windham’s Pawz and Petz, Maine’s last pet store allowed to sell puppies, faces protests and an official probe after three littermates died days after purchase. Store blames vaccines; an owner alleges illness spread.",
-          "sourceName": "Wgme Television",
-          "url": "https://wgme.com/news/local/windham-pet-store-faces-protests-investigation-after-3-puppies-die",
-          "publishedAt": "2026-12-15T11:30:04.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "cfe7a551a908b74f957bbb795b297cb714af0e1837ca57e624ceddf6dbbb2645",
-          "title": "Melania Trump Unveils 2026 White House Christmas Decor",
-          "description": "\"Each room explores a quality that has sustained the country across generations.\" ( Published Tuesday, December 15th, 2026 @ 4:15 am )",
+          "id": "7667e1e59733e0494c3c1cdd06f4daa790a0137e433a7be2a974089e126037f9",
+          "title": "Dem Wants John Wayne's Name Off An Airport Over A 1971 Playboy Interview",
+          "description": "\"My father's legacy has never depended on the name of an airport,\" his son responded. ( Published Tuesday, December 15th, 2026 @ 8:50 pm )",
           "sourceName": "Encnow",
-          "url": "https://www.beaufortcountynow.com/post/99491/melania-trump-unveils-2026-white-house-christmas-decor.html",
-          "publishedAt": "2026-12-15T09:15:10.000Z",
+          "url": "https://www.beaufortcountynow.com/post/99511/dem-wants-john-wayne-s-name-off-an-airport-over-a-1971-playboy-interview.html",
+          "publishedAt": "2026-12-16T01:50:09.000Z",
           "sentiment": 0
         },
         {
-          "id": "a1a77c1f3d6996e2085d7e855da8971de8abb3d9c068412ad22c4b0785b2ddaf",
-          "title": "Thank you Susan Collins for 30 years of service to Maine",
-          "description": "“Her work ethic — she never missed a vote during her three decades in the Senate — and her attention to detail were unmatched.”",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/15/opinion/editorials/thank-you-susan-collins-for-30-years-of-service-to-maine-joam40zk0w/",
-          "publishedAt": "2026-12-15T06:00:00.000Z",
+          "id": "a6310dc0ccb34826e63668b02b2cb7f1126735aa8115032a5750f9d81a86757e",
+          "title": "House Democrats' majority powered by leftward shifts in nearly all districts",
+          "description": "WASHINGTON — Not long after Democrat Shannon Taylor narrowly lost a primary for Virginia attorney general in June 2025, she started hearing from other elected officials in the commonwealth about challenging Republican Rep. Rob Wittman. Her ...",
+          "sourceName": "Arcamax",
+          "url": "https://www.arcamax.com/politicalnews/s-4365852",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "e783ed443f383344f33a8b9159f10af82e1e127e9dbac2b5b27839878670d18d",
+          "title": "Paul LePage discusses tariffs, affordability and rural hospitals ahead of congressional term",
+          "description": "LePage said he expects to disagree with his own party on some issues that negatively affect Maine, pointing to Golden’s willingness to break with his party.",
+          "sourceName": "Wabi",
+          "url": "https://www.wabi.tv/2026/12/15/paul-lepage-discusses-tariffs-affordability-rural-hospitals-ahead-congressional-term/",
+          "publishedAt": "2026-12-15T21:30:02.000Z",
           "sentiment": 0
         }
       ],
@@ -225,37 +423,190 @@
       "socialSentiment": 0.1,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 3,
+        "news": 20,
         "social": 5,
         "youtube": 0,
-        "total": 8
+        "total": 25
       },
       "news": [
         {
-          "id": "bc21729d29a9b1a2351a3ab7525f0bdaff3e193baf75a55cedc96584108ebcc1",
-          "title": "What to Know About the House-Passed Farm Bill",
-          "description": "Andy Corriher examines his wheat crop at his farm in China Grove, N.C., on April 10, 2026. (Grant Baldwin/AFP via Getty Images)",
-          "sourceName": "The Epoch Times",
-          "url": "https://www.theepochtimes.com/article/what-to-know-about-the-house-passed-farm-bill-6137069",
-          "publishedAt": "2026-12-15T17:18:47.000Z",
+          "id": "0ebafcb62ffebcdf3c4d6a6a7db4f36ddb7b28fcb5dd3eda40207d6bf0275728",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "News-herald",
+          "url": "https://www.news-herald.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T08:15:49.000Z",
           "sentiment": 0
         },
         {
-          "id": "bf27a85cacd0637a8256631d66fe993f61eaeec685753632f73f1b2e3e99194a",
-          "title": "What to Know About the House-Passed Farm Bill",
-          "description": "The House of Representatives passed a new five-year farm bill on Dec. 11, following delays in the closely split House over the Supplemental Nutrition Assistance Program (SNAP) program and other issues. The bill, unveiled on Dec. 6, would replace the 2018 farm bill, which Congress has kept in place through temporary extensions. The bill’s original […] The post What to Know About the House-Passed Farm Bill appeared first on Whatfinger Wire News.",
-          "sourceName": "Whatfinger News",
-          "url": "https://www.theepochtimes.com/article/what-to-know-about-the-house-passed-farm-bill-6137069/?src_cmp=whatfinger&src_src=partner",
-          "publishedAt": "2026-12-15T17:18:47.000Z",
+          "id": "3e1a576b85bf3d98f4e2364dabd17a2bfe2d8941905ed235060755501ff015b5",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "The Morning Sun",
+          "url": "https://www.themorningsun.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T08:15:42.000Z",
           "sentiment": 0
         },
         {
-          "id": "4e6505af3050ebe661b2f81a9e4b4a8c1394fdda893fad01668f5e45b4b3414c",
-          "title": "71 of the most stupid things Donald Trump has ever said",
-          "description": "Whether you love him or hate him, Donald Trump is undoubtedly unafraid to speak his mind - even if it means getting ridiculed mercilessly by the internet. From the invention of \"covfefe\" (does anyone know what that is yet?), to the claim that you \"can't be too greedy\" (and don't we know it), there's ...",
-          "sourceName": "Indy100",
-          "url": "https://www.indy100.com/politics/trump/donald-trump-most-stupid-quotes-funny-2678716417",
-          "publishedAt": "2026-12-15T09:56:39.000Z",
+          "id": "4ab9f7a12517e075c73a87c6231b7de8adf08b79e5b046572e2b9325bc131d5f",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "Oneida Dispatch",
+          "url": "https://www.oneidadispatch.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T08:15:40.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b7db25b532d9038466183f3cb0026a97d6c43be4d1d282a8e58930b137272324",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "Scranton Times-tribune",
+          "url": "https://www.thetimes-tribune.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T08:15:17.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "03bac4ff16ca550a3b43685572f2f8917addeef9bb960851af817dfb3ef181c9",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "Standardspeaker",
+          "url": "https://www.standardspeaker.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T08:15:17.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d9c8207d4c0e8000903bc74e36fdc133abb1da4584271beb516100ece7de6346",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "Redlands Daily Facts",
+          "url": "https://www.redlandsdailyfacts.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T05:15:49.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "58d1340bafc0018e1b36c8cb367cb2ab8f1bde71ff31ff7ca949f0c8f4d2c873",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "San Bernardino Sun",
+          "url": "https://www.sbsun.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T05:15:48.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "3a3a24e5cc0776ac10472bc951041f78f98cb4fb1bb45d348eaaea1c538703db",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "Press Enterprise",
+          "url": "https://www.pressenterprise.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T05:15:46.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "7adcab2ddde968d008fefe35be9f84f5a115e1fc2d24af3a033b528eb8f8b22a",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "Inland Valley Daily Bulletin",
+          "url": "https://www.dailybulletin.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T05:15:46.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ad54774ca2fa2dd445b8e578c998bafd0dd8d2dc88e63c3b62454c41f02efbeb",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "Paradise Post",
+          "url": "https://www.paradisepost.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T05:15:37.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ce71458922f5de779eb13c4863cb825049b1dbfb3a9b70cd394649d20b2a38e2",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "Santacruzsentinel.com",
+          "url": "https://www.santacruzsentinel.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T05:15:17.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "fc8c331961faa12f0509bc9895860813de02961aefcdbe2fce1c85f73e000b02",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "The Reporter",
+          "url": "https://www.thereporter.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T05:15:17.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "c88f50704a95d6af630be5473977e2db7f4bae1fb79e2f5e3d877a7993351bfa",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "Daily Democrat",
+          "url": "https://www.dailydemocrat.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T05:15:17.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "6fe4555fc5688f9d256e8f7e09b3128788efd5100e8fbd4f49116e9e15db9f35",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "Ukiah Daily Journal",
+          "url": "https://www.ukiahdailyjournal.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T05:15:17.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "359289e1f311b7c3f53da079718784b2866f841bf8a355418cc402e21e8d70fa",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "Marin Independent Journal",
+          "url": "https://www.marinij.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T05:15:17.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "093f7dfe020f110aba6709e687ccc2ad424e3f4d244a958a461ce192430c1f70",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "The Mendocino Beacon",
+          "url": "https://www.mendocinobeacon.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T05:15:17.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "dac83a15b0a0744f1c0a06a51b236e3cd30bad854319fc77b30f3d0f97dd423f",
+          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
+          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
+          "sourceName": "Times Herald Online",
+          "url": "https://www.timesheraldonline.com/2026/12/16/post-midterm-election-maha/",
+          "publishedAt": "2026-12-16T05:15:17.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d64a041fc49270cff84b991d0e17bc638725394cb01ae197045eb5c6bd757895",
+          "title": "Schiff and Padilla Probe Trump Administration's Use of $300M TikTok Settlement Funds",
+          "description": "Two California senators demand DOJ explanations over redirecting TikTok settlement money to Trump construction projects, raising constitutional concerns about congressional appropriations power.",
+          "sourceName": "Headtopics",
+          "url": "https://us.headtopics.com/news/schiff-and-padilla-probe-trump-administration-s-use-of-90778651",
+          "publishedAt": "2026-12-16T03:38:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "9af38f23ddb8bf4d7388cfffe8fc823a768ef8efb7ff9ee3866bc647100fdfd3",
+          "title": "Trump’s $300M TikTok Deal Faces New Scrutiny: Could Others Be Next?",
+          "description": "Two California senators are demanding the DOJ explain how $300 million from a TikTok settlement is being used for projects in D.C.",
+          "sourceName": "Newsweek",
+          "url": "https://www.newsweek.com/trumps-300m-tiktok-deal-faces-new-scrutiny-could-others-be-next-12829210",
+          "publishedAt": "2026-12-16T02:03:57.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "61e553b963d0aba0e26a40b13d9fed45f582e2cefa4ad20ea7222e68159d5414",
+          "title": "Trump argues the public exposed to ‘dramatic risks’ if Triumphal Arch isn’t built",
+          "description": "The court filing reads like it was written like Donald Trump himself.",
+          "sourceName": "9news",
+          "url": "https://www.nine.com.au/world-news/usa/trump-argues-the-public-exposed-to-dramatic-risks-if-triumphal-arch-isn-t-built-20261216-p61mu7.html",
+          "publishedAt": "2026-12-15T23:39:35.000Z",
           "sentiment": 0
         }
       ],
@@ -306,61 +657,88 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": 0.11515151515151516,
-      "newsSentiment": 0.2,
+      "overallSentiment": 0.048484848484848485,
+      "newsSentiment": 0,
       "socialSentiment": -0.45454545454545453,
       "youtubeSentiment": 0.6,
       "mentions": {
-        "news": 5,
+        "news": 8,
         "social": 11,
         "youtube": 1,
-        "total": 17
+        "total": 20
       },
       "news": [
         {
-          "id": "b3f6fe4a503241638c95587c560c308602122fdb05003104424237360e8ae7e0",
-          "title": "Veteran’s bill, which includes millions in funding for Maine Veteran’s Home, passes Senate",
-          "description": "The House will now vote on a year-end veterans package which includes multiple bills to give vets access to better care and improve brain health research.",
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/15/veterans-bill-which-includes-millions-funding-maine-veterans-home-passes-senate/",
-          "publishedAt": "2026-12-15T17:11:06.000Z",
+          "id": "cfa42b4a94233478b4b0fc985e8109907ef8634d01a3fe9e7871453a81eef177",
+          "title": "As Sen. Dick Durbin wraps up 44 years in Congress, colleagues hail him as ‘not the stuffy senator type’",
+          "description": "On Jan. 3, the Springfield attorney turned politician will once again be a private citizen for the first time since 1982. “I want to stay active and involved, so I’ve got some options that are on the table already,” Durbin says.",
+          "sourceName": "Wbez",
+          "url": "https://www.wbez.org/politics/2026/12/15/sen-dick-durbin-farewell-44-years-in-congress-illinois-springfield",
+          "publishedAt": "2026-12-15T22:59:53.000Z",
           "sentiment": 0
         },
         {
-          "id": "eae04f772e286fc1b3e3821b1f70db822c40e5ec341c1582aa7c76b22352ea84",
-          "title": "A Deadly Intelligence Failure and a General’s Confirmation in Question",
-          "description": "“Senator, the off-the-X operation [dispersing forces before an anticipated enemy strike] that we conducted across Kuwait moved 7,500 soldiers from Camp Arifjan, Camp Buehring and the air base Ali Al Salem where we had dedicated threats from the Iranians. We had no specific threat at Port Shuaiba from an intelligence perspective.” That was Lt. Gen. Patrick D. Frank, who has been nominated to be the commander of both the United States Northern Command (NORTHCOM) and the North American Aerospace Defense Command (NORAD), speaking at his confirmation hearing last Thursday before the Senate Armed Services Committee. Also being heard by the committee that day was Space Command Lt. Gen. David N. Miller Jr., who’s been nominated to be commander of the U.S. Space Command. I will review one element of his questioning below. But a major subject of the hearing revolved around Gen. Frank’s roles before and after the March 1, 2026, Iranian drone attack – the second day of the U.S./Israel initiated Iran war – on the American tactical operations center at Port Shuaiba. The one-way, Iranian Shahed drone killed six U.S. Army Reservists and, as recently learned, wounded 43 more U.S. service personnel. Bipartisan committee members’ concerns about Gen. Frank’s answers, and the tight Senate legislative calendar before the new Democratic-controlled Congress takes over, may endanger Frank’s confirmation. Sen. Jack Reed (D-R.I.), the ranking Democrat on the committee and a West Point graduate himself, started the questioning by outlining Gen. Frank’s multiple roles as the head of U.S. Army Central (USARCENT) at the time of the Iranian strike. Reed said at one point, “You issued several of the orders that are now under scrutiny, including the decision that moved [American] forces to the Port [Shuaiba] in the first place. You then directed and signed off for the [post-attack] investigation.” The post-attack “investigation” was based on Army Regulation 15-6 and called a 15-6 investigation, which is a command-directed administrative inquiry used to establish facts, and assess misconduct and recommend action to a commander. Gen. Frank’s keeping Americans at Port Shuaiba and his control over the post-attack investigation became subjects other Senators raised during the hearing. Sen. Jeanne Shaheen (D-N.H.), who had read attachments to the still classified 400-page AR 15-6 report, said there had been intelligence reports before the war that Port Shuaiba was on an Iranian target list and there were reports of Iranian reconnaissance drones the night prior to the attack. Shaheen asked, “Why were those intelligence assessments not included in the [body of the] report when they ended up being correct? Gen. Frank responded that those people’s claims were among 78 sworn statements attached to the investigation, but he added, it raised the prior intelligence issue. “This brings back the lesson learned,” Frank said, “to ensure that at all echelons for our intelligence officers that we're sharing information, that we're ensuring that we have a collective picture and that we're able to red team, essentially think what the enemy is going to do against our locations uh to the best of our knowledge and our intel capacity.” Committee Chairman Sen. Roger Wicker (R-Miss.) then interceded asking whether the “comments of the intelligence officer were heard and ignored, or were they not heard?” It was a question that got Gen. Frank to admit he was directly involved in deciding which Kuwait-located U.S. bases were evacuated or given added defenses. “We had moved soldiers from the [Kuwait] locations where we had dedicated threats,” Gen. Frank told Wicker, adding, “I personally walked Camp Arifjan, Camp Buehring and all the locations where we believed would be targeted and locked those locations behind us. If I had thought the same threat was at Port Shuaiba, I would have been personally to Port Shuaiba as I was at the other two major bases.” Sen. Mazie K. Hirono (D-Hawaii) picked up questioning Gen. Frank asking, “My understanding is that you were involved in the decisions that led to our troops being at the Port [Shuaiba] and therefore you had an involvement. You could have been a witness in the [AR 15-6] investigation. And there is a rule in Army regulation that has to do with conflict of interest.” Gen. Frank responded that “we were in combat operations, I was in Jordan at the Joint Training Center which is our headquarters forward.” He said he learned a lower Army echelon had planned to start the AR 15-6 investigation and he [Gen. Frank] “called immediately and did not allow that to begin. And we pulled the 15-6 to the ARCENT [his] level.” In short, Gen. Frank admitted he took control of the investigation and he then told Sen. Hirino, “I placed a colonel, a disinterested officer, an 06 [colonel] who has operational experience, as the investigating officer.” Sen. Hirino went on to say, “Just the way this was handled really raises to me the question of conflict of interest and that the investigation itself was very limited in its findings and Mr. Chairman [Sen. Wicker], I think it would be appropriate for this committee to ask the DoD to do an independent review of what happened at Port [Shuaiba].” Sen. Tim Kaine (D-Va.) picked up the colonel’s appointment saying, “The executive summary of the 15-6 on the Port said this was the most sustained air assault against U.S. positions that had been undertaken since World War II. We were surprised to get that investigation report and see it was done by a colonel…In something like that where there's been this loss of life with dozens also injured, it just seems to us from having reviewed other 15-6s that you ask that to be done by somebody of a very elevated rank, who is not likely to be worried that they'll [the investigator] be viewed negatively if they issue recommendations about the actions of superior officers.” During a second round of questions, Sen. Reed noted that Gen. Frank had earlier set up a 15-6 investigation of a January 28, 2024, attack by an Iranian drone that killed three American soldiers at Tower 22 in Jordan. In that situation, a Brigadier General was chosen to run the investigation. Reed asked. “Why in this instance you took a relatively junior officer dealing with three stars and four stars and a very much complicated and very sensitive set of issues.” Gen. Frank again said more senior officers were involved in the fighting. Sen. Reed then asked who the rating officer would be for the colonel – meaning who evaluates his performance. Gen. Frank said that since the colonel was in the G3 [Operations] section, it would be the ARCENT G3. But when Reed asked “Who’s the senior rater?,” Gen. Frank answered, “I believe I was the senior rater in that chain.” To that Reed responded, “Okay. So you picked an 06 colonel to do a very sensitive report, which ultimately you would decide his rating, which is his advancement in the military -- essentially his whole life. So I think he, probably in the back of his mind, he wanted to do what you wanted, not what was required by an investigation.” It is worth noting here, Sen. Reed may well regain chairmanship of the Senate Armed Services Committee when the Democrats take control of Congress next year. As I indicated above, there is one point that came up during the questioning of Space Force’s Gen. Miller by Sen. Angus King (I-Maine) that needs further public exposure. “General Miller, quick question,” King said, “What parts of the United States is Golden Dome [the Trump proposed U.S. missile defense system] supposed to protect?” When Miller narrowed the answer down to the continental United States and Alaska, King said, “It’s designed to protect all the United States, correct?” “That is the intent, Senator,” Miller replied. King, who in the past was chairman of Armed Services Strategic Subcommittee, continued, “As you know that is impossible. And I keep asking this question because there’s no way anything remotely like the full protection for every little hamlet in this country is going to be protected and have it be cost effective.” Miller responded with what he had been told by Space Force Gen. Michael A. Guetlein, Director of Golden Dome for America. “Scalability and affordability,” Miller said, “and if he [Guetlein] cannot get to those two milestones the recommendation will not go forward to proceed. So those are the two key statements that he made specific to the design of the system. So we are looking at those priorities.” “Well,” King said, “I think we ought to be honest with the American people about what this system is actually going to protect, and how those decisions are going to be made -- about what cities and towns get protected and which don’t.” King is correct, but I believe the drone issue adds a whole new element to the problem.",
-          "sourceName": "The Cipher Brief",
-          "url": "https://www.thecipherbrief.com/a-deadly-intelligence-failure-and-a-generals-confirmation-in-question",
-          "publishedAt": "2026-12-15T15:53:47.000Z",
+          "id": "ecae65358860c5a21f34eb10341480507bc4d6897768bf1f2a66f5d3bd6ef75f",
+          "title": "Susan Collins gives sentimental farewell speech on Senate floor",
+          "description": "After 30 years in the upper chamber, this marks Collins' final week of action in the Senate.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/15/susan-collins-gives-sentimental-farewell-speech-on-senate-floor/",
+          "publishedAt": "2026-12-15T21:49:28.000Z",
           "sentiment": 0
         },
         {
-          "id": "c83395abe13c7f6b848f178f418f396d4dfa51208358e0ab3643c4325c1b7e90",
-          "title": "Sgt. Ben Pennington killed in Iranian attack on Prince Sultan Air Base",
-          "description": "The U. S. Army and the Department of Defense are currently managing the administrative aftermath of an Iranian attack on Prince Sultan Air Base in Saudi Arabia, which resulted in the death of Sgt. Ben Pennington. While the military has confirmed the casualty, the specific operational details regarding the strike remain classified, reflecting a broader pattern of restricted information surrounding the Iran conflict. Reporting and Classification Protocols The Department of Defense officially announced Sgt. Pennington's death on March 9, stating he died on March 8 following injuries sustained during \"initial attacks\" by the Iranian regime on March 1. However, the Pentagon has not released comprehensive data regarding the range, cost, or effectiveness of these strikes. This lack of transparency extends to other incidents in the region; for example, an investigation into a deadly Iranian strike at Port Shuaiba, Kuwait, notably redacted the number of wounded service members. Institutional Response and Oversight During a congressional hearing, Sen. Angus King questioned the necessity of redacting casualty data from the public. Army Lt. Gen. Patrick Frank of U. S. Central Command stated he was unaware of the specific reasons the classification team removed that information, though he emphasized that lessons from these attacks are being integrated into military formations to improve safety and lethality against Iranian and proxy forces.",
-          "sourceName": "Pravda",
-          "url": "https://pravdareport.com/news/world/177136-sgt-ben-pennington-iranian-attack-prince-sultan-air-base/",
-          "publishedAt": "2026-12-15T15:48:00.000Z",
+          "id": "c3b9e732f316c97d5c89be5f3047594ba7e04e69dfe8e0673456010b66ec4b29",
+          "title": "Susan Collins gives sentimental farewell speech on Senate floor",
+          "description": "After 30 years in the upper chamber, this marks Collins' final week of action in the Senate.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/15/susan-collins-gives-sentimental-farewell-speech-on-senate-floor/",
+          "publishedAt": "2026-12-15T21:49:28.000Z",
           "sentiment": 0
         },
         {
-          "id": "e5d642a07b0d2630c2bcdc99f0671aabbdededc0d577e9786e6b0f99f8fc7714",
-          "title": "Trust and Estate Tax Changes to Watch in 2027",
-          "description": "Important estate and trust tax developments could reshape wealth-transfer planning in the new year.",
-          "sourceName": "Kiplinger",
-          "url": "https://www.kiplinger.com/taxes/trust-and-estate-tax-changes-to-watch-in-2027",
-          "publishedAt": "2026-12-15T14:27:00.000Z",
+          "id": "82797134c090989b6b8809985f7cbd46a2ca0ad7a549a3cd0fe2aa68e2409a0e",
+          "title": "Susan Collins gives sentimental farewell speech on Senate floor",
+          "description": "After 30 years in the upper chamber, this marks Collins' final week of action in the Senate.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/15/susan-collins-gives-sentimental-farewell-speech-on-senate-floor/",
+          "publishedAt": "2026-12-15T21:49:28.000Z",
           "sentiment": 0
         },
         {
-          "id": "029bfcca2bfb57199049733344ab15283bae63b4f369afa2f9fb1f99d558fb81",
-          "title": "Hoeven: Senate passes America the Beautiful Act",
-          "description": "WASHINGTON – Sen. John Hoeven, R-ND, on Tuesday, Dec. 15, joined his Senate colleagues in passing the America the Beautiful Act. The bipartisan legislation, which is sponsored by Senators Steve Daines, R-Mont., and Angus King, I-Maine, and cosponsored by Hoeven, reauthorizes the National Parks and Public Lands Legacy Restoration Fund through 2028 and increases funding […]",
-          "sourceName": "Minot Daily News",
-          "url": "https://www.minotdailynews.com/news/local-news/2026/12/hoeven-senate-passes-america-the-beautiful-act/",
-          "publishedAt": "2026-12-15T06:00:31.000Z",
-          "sentiment": 1
+          "id": "070dc8140cef92f6d703e1742fd91c161d7c4343a4d98972dbfc39264288625b",
+          "title": "Susan Collins urges compromise in farewell to an increasingly partisan Senate",
+          "description": "“It is only through civil discourse and a spirit of cooperation that the people's business gets done,” the five-term senator said.",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/12/15/politics/washington/susan-collins-farewell-speech/",
+          "publishedAt": "2026-12-15T21:40:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "9890bd9d70636b4ac1e2d522d889eae9b2a9e389ce8c6e30bdd496fce410a531",
+          "title": "Medical examiner confirms cause of death for UMaine Presque Isle president",
+          "description": "Raymond Rice, the celebrated leader of the public university, took his own life. He was 59.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/15/medical-examiner-confirms-cause-of-death-for-umaine-presque-isle-president/",
+          "publishedAt": "2026-12-15T20:54:37.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "2677cafc3981926a3af08b5e30eddf930be9be5885c25c6b35512dd35752c591",
+          "title": "Medical examiner confirms cause of death for UMaine Presque Isle president",
+          "description": "Raymond Rice, the celebrated leader of the public university, took his own life. He was 59.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/15/medical-examiner-confirms-cause-of-death-for-umaine-presque-isle-president/",
+          "publishedAt": "2026-12-15T20:54:37.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "f3b7429ef40cd2a665627dc5c3a282e6303ae31d89ecfe42c7744e630dd81a14",
+          "title": "Medical examiner confirms cause of death for UMaine Presque Isle president",
+          "description": "Raymond Rice, the celebrated leader of the public university, took his own life. He was 59.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/15/medical-examiner-confirms-cause-of-death-for-umaine-presque-isle-president/",
+          "publishedAt": "2026-12-15T20:54:37.000Z",
+          "sentiment": 0
         }
       ],
       "social": [
