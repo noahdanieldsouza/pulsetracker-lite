@@ -1,20 +1,48 @@
 {
-  "lastUpdated": "2026-12-16T05:11:53.092Z",
+  "lastUpdated": "2026-12-16T05:37:11.719Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0,
-      "newsSentiment": null,
+      "overallSentiment": -0.016666666666666666,
+      "newsSentiment": -0.03333333333333333,
       "socialSentiment": 0,
       "mentions": {
-        "news": 0,
+        "news": 3,
         "social": 8,
         "youtube": 0,
-        "total": 8
+        "total": 11
       },
-      "news": [],
+      "news": [
+        {
+          "id": "8a345e6c6456e21bd1079187ee2583c7284a30992b530c0968de9db9c2dca089",
+          "title": "If not AOC, who is the progressive standard-bearer?",
+          "description": "Despite Rep. Alexandria Ocasio-Cortez's decision to seek Sen. Chuck Schumer's New York seat in 2028 instead of pursuing the presidency, progressives maintain momentum following significant gains in the 2026 midterm elections.",
+          "sourceName": "The Hill",
+          "url": "https://thehill.com/opinion/campaign/6280611-progressive-agenda-2028/",
+          "publishedAt": "2026-12-15T17:00:00.000Z",
+          "sentiment": -0.1
+        },
+        {
+          "id": "6c355f8a04e5e423acfbef5d7c442ad0a631dc4e999f7ea90e30a4f86933d92f",
+          "title": "Sen. Susan Collins to deliver farewell remarks Tuesday",
+          "description": "According to the Senator’s office, the remarks are scheduled to begin at 3:15 p.m.",
+          "sourceName": "Wabi",
+          "url": "https://www.wabi.tv/2026/12/15/sen-susan-collins-deliver-farewell-remarks-tuesday/",
+          "publishedAt": "2026-12-15T15:02:41.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "4e63662a40aaeacc5ebed48fd6e7a287a869ca74017bb3ab29b7e638a22d5be2",
+          "title": "Thank you Susan Collins for 30 years of service to Maine",
+          "description": "“Her work ethic — she never missed a vote during her three decades in the Senate — and her attention to detail were unmatched.”",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/12/15/opinion/editorials/thank-you-susan-collins-for-30-years-of-service-to-maine-joam40zk0w/",
+          "publishedAt": "2026-12-15T06:00:00.000Z",
+          "sentiment": 0
+        }
+      ],
       "social": [
         {
           "id": "79090fd96e29c4d96cea4b141d19e659540406d469de3cf2c94c1cb2f296d7a0",
@@ -87,70 +115,25 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0.15833333333333333,
-      "newsSentiment": 0.09999999999999999,
+      "overallSentiment": -0.04166666666666666,
+      "newsSentiment": -0.3,
       "socialSentiment": 0.21666666666666667,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 6,
+        "news": 1,
         "social": 6,
         "youtube": 0,
-        "total": 12
+        "total": 7
       },
       "news": [
         {
-          "id": "93554ec387bc402afad2afc9bdddfaf9b0297b1d991725dd76770c9a81db7a7b",
-          "title": "Here's the Average Savings Account Balance of 82-Year-Old Americans (How Do You Compare?)",
-          "description": "For 82-year-olds, the $14,000 median tells a clearer story than the $97,200 average, especially when higher savings rates change the payoff on the same cash.",
+          "id": "3cac22775e3807086f7505a3f20a73d05408e472184aad2026071ae6e817edcf",
+          "title": "Windham pet store faces protests, investigation after 3 puppies die",
+          "description": "Windham’s Pawz and Petz, Maine’s last pet store allowed to sell puppies, faces protests and an official probe after three littermates died days after purchase. Store blames vaccines; an owner alleges illness spread.",
           "sourceName": "Wgme Television",
-          "url": "https://wgme.com/money/banking/average-savings-account-balance-age-82",
-          "publishedAt": "2026-12-14T20:02:15.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "9f4a55406206fd4a9553bafd4e1302ff11505de5d235adc38f9d2706b00195aa",
-          "title": "The Fed Made Its Final Decision of 2026 - Here's What Happens to Savings Rates Next",
-          "description": "The Fed's final 2026 decision won't move every savings APY at once. See how $25,000 can earn about $902 more at 4.00% than the average after the Fed meeting.",
-          "sourceName": "Wgme Television",
-          "url": "https://wgme.com/money/banking/fed-final-decision-savings-rates",
-          "publishedAt": "2026-12-14T18:02:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "ddaf8bb7a7c0d955510e8d80730fb77a36e6e9824d1f3e2e182abbbc65c6d51f",
-          "title": "Janet Mills to become Harvard fellow after leaving office",
-          "description": "Mills is expected to work alongside outgoing Minnesota Gov. Tim Walz, among others.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/14/janet-mills-to-become-harvard-fellow-after-leaving-office/",
-          "publishedAt": "2026-12-14T17:31:29.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "98c352b6811bddf1ad13602db3b9266d1172e205c4d2ac6e737e69e9548b185d",
-          "title": "Janet Mills to become Harvard fellow after leaving office",
-          "description": "Mills is expected to work alongside outgoing Minnesota Gov. Tim Walz, among others.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/14/janet-mills-to-become-harvard-fellow-after-leaving-office/",
-          "publishedAt": "2026-12-14T17:31:29.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "fe5224ae3107b25fbef65ac37cf2a1cfe89d9d217b74390dfe1b0a77bc942455",
-          "title": "Janet Mills to become Harvard fellow after leaving office",
-          "description": "Mills is expected to work alongside outgoing Minnesota Gov. Tim Walz, among others.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/14/janet-mills-to-become-harvard-fellow-after-leaving-office/",
-          "publishedAt": "2026-12-14T17:31:29.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "b43cfcbf3b03761c5ef1e5643e7b3d08d0693a69189dac4a88833a53259dc8b2",
-          "title": "Governor-elect Hannah Pingree outlines priorities for administration, state budget",
-          "description": "Maine Gov.-elect Hannah Pingree signals a qualifications-first cabinet, open to Republicans, as she confronts a projected $700M budget gap. She vows a balanced budget while protecting housing, healthcare and education.",
-          "sourceName": "Wgme Television",
-          "url": "https://wgme.com/news/local/gov-elect-hannah-pingree-outlines-priorities-for-administration-state-budget-maine-news-politics-budget-republicans-democrats-governor",
-          "publishedAt": "2026-12-14T14:45:17.000Z",
-          "sentiment": 0.6
+          "url": "https://wgme.com/news/local/windham-pet-store-faces-protests-investigation-after-3-puppies-die",
+          "publishedAt": "2026-12-15T11:30:04.000Z",
+          "sentiment": -0.3
         }
       ],
       "social": [
@@ -209,16 +192,44 @@
       "id": "paul-lepage",
       "name": "Paul LePage",
       "overallSentiment": 0,
-      "newsSentiment": null,
+      "newsSentiment": 0,
       "socialSentiment": 0,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 0,
+        "news": 3,
         "social": 1,
         "youtube": 0,
-        "total": 1
+        "total": 4
       },
-      "news": [],
+      "news": [
+        {
+          "id": "108182fa64d0d234c38adf35476e1f03b90fcb0a7f8706afaed68cfc0050dc37",
+          "title": "Windham pet store faces protests, investigation after 3 puppies die",
+          "description": "Windham’s Pawz and Petz, Maine’s last pet store allowed to sell puppies, faces protests and an official probe after three littermates died days after purchase. Store blames vaccines; an owner alleges illness spread.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/news/local/windham-pet-store-faces-protests-investigation-after-3-puppies-die",
+          "publishedAt": "2026-12-15T11:30:04.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "cfe7a551a908b74f957bbb795b297cb714af0e1837ca57e624ceddf6dbbb2645",
+          "title": "Melania Trump Unveils 2026 White House Christmas Decor",
+          "description": "\"Each room explores a quality that has sustained the country across generations.\" ( Published Tuesday, December 15th, 2026 @ 4:15 am )",
+          "sourceName": "Encnow",
+          "url": "https://www.beaufortcountynow.com/post/99491/melania-trump-unveils-2026-white-house-christmas-decor.html",
+          "publishedAt": "2026-12-15T09:15:10.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a1a77c1f3d6996e2085d7e855da8971de8abb3d9c068412ad22c4b0785b2ddaf",
+          "title": "Thank you Susan Collins for 30 years of service to Maine",
+          "description": "“Her work ethic — she never missed a vote during her three decades in the Senate — and her attention to detail were unmatched.”",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/12/15/opinion/editorials/thank-you-susan-collins-for-30-years-of-service-to-maine-joam40zk0w/",
+          "publishedAt": "2026-12-15T06:00:00.000Z",
+          "sentiment": 0
+        }
+      ],
       "social": [
         {
           "id": "2c0eb62b91033add49e5823cc706a6be72e3896cecf78cbeace601c6c54a6a2f",
@@ -234,52 +245,43 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.35,
-      "newsSentiment": 0.5,
+      "overallSentiment": 0.09999999999999999,
+      "newsSentiment": 0,
       "socialSentiment": 0.19999999999999998,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 4,
+        "news": 3,
         "social": 6,
         "youtube": 0,
-        "total": 10
+        "total": 9
       },
       "news": [
         {
-          "id": "caac3ddcd631d26059b9ae5090c78be3370078b69a563e9cbfa5163c3f9757ff",
-          "title": "Democrats' Data Center Backlash Risks Revolt from Core Constituency",
-          "description": "Labor unions have long-been staunch Democratic supporters. But calls for data center moratoriums might have them moving right.",
-          "sourceName": "Newsweek",
-          "url": "https://www.newsweek.com/democrats-data-center-backlash-risks-revolt-from-core-constituency-12824479",
-          "publishedAt": "2026-12-14T21:28:35.000Z",
+          "id": "bc21729d29a9b1a2351a3ab7525f0bdaff3e193baf75a55cedc96584108ebcc1",
+          "title": "What to Know About the House-Passed Farm Bill",
+          "description": "Andy Corriher examines his wheat crop at his farm in China Grove, N.C., on April 10, 2026. (Grant Baldwin/AFP via Getty Images)",
+          "sourceName": "The Epoch Times",
+          "url": "https://www.theepochtimes.com/article/what-to-know-about-the-house-passed-farm-bill-6137069",
+          "publishedAt": "2026-12-15T17:18:47.000Z",
           "sentiment": 0
         },
         {
-          "id": "dfbe2fb0096168a9714a15a556aa18253959711e727abfb8155d35610a2e59e7",
-          "title": "Incoming House Sub-Committee Chair: ‘No Question’ Democrats Will Hold Hearings on Smithsonian Interference",
-          "description": "Chellie Pingree is set to become chair of the House of Representatives appropriations subcommittee on interior and environment.",
-          "sourceName": "Art News",
-          "url": "https://www.artnews.com/art-news/news/democrats-congress-hearings-smithsonian-1234810577/",
-          "publishedAt": "2026-12-14T17:48:34.000Z",
-          "sentiment": 0.7
+          "id": "bf27a85cacd0637a8256631d66fe993f61eaeec685753632f73f1b2e3e99194a",
+          "title": "What to Know About the House-Passed Farm Bill",
+          "description": "The House of Representatives passed a new five-year farm bill on Dec. 11, following delays in the closely split House over the Supplemental Nutrition Assistance Program (SNAP) program and other issues. The bill, unveiled on Dec. 6, would replace the 2018 farm bill, which Congress has kept in place through temporary extensions. The bill’s original […] The post What to Know About the House-Passed Farm Bill appeared first on Whatfinger Wire News.",
+          "sourceName": "Whatfinger News",
+          "url": "https://www.theepochtimes.com/article/what-to-know-about-the-house-passed-farm-bill-6137069/?src_cmp=whatfinger&src_src=partner",
+          "publishedAt": "2026-12-15T17:18:47.000Z",
+          "sentiment": 0
         },
         {
-          "id": "9330731f5ef65c96747734ac2096dbd342b3405e7cf87cf9f1ca93c0fb5799db",
-          "title": "Pingree Vows House Democrats Will Probe Smithsonian Interference",
-          "description": "(MENAFN - USA Art News) Chellie Pingree, the Maine congresswoman set to become chair of the House Appropriations Subcommittee on Interior, Environment, and Related Agencies, told the Guardian this ...",
-          "sourceName": "Menafn",
-          "url": "https://menafn.com/1112114128/Pingree-Vows-House-Democrats-Will-Probe-Smithsonian-Interference",
-          "publishedAt": "2026-12-14T14:07:35.000Z",
-          "sentiment": 0.7
-        },
-        {
-          "id": "1fea2fc4a995c3d83712d3ba39d96e7dc6e28833c3b945bda585632b05e68977",
-          "title": "Trump’s Washington takeover is threatening the Smithsonian – this Democrat could get in his way",
-          "description": "Chellie Pingree says new Congress will stop White House from using funding to bully museums into altering exhibits Oscar Wilde wrote that one should always have something sensational to read in the train. That was the experience of a rail passenger who spied White House plans for the Smithsonian Institution on another man’s laptop. Photos of a man in a grey plaid suit riding the Washington Metro’s orange line and drafting “Smithsonian Institution Renewal Plan” were published by the ProPublica website, which identified the careless commuter as Sam Bock, 27, an associate policy adviser with the Domestic Policy Council. Continue reading...",
-          "sourceName": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/14/hellie-pingree-house-appropriations-trump-renovations",
-          "publishedAt": "2026-12-14T11:00:20.000Z",
-          "sentiment": 0.6
+          "id": "4e6505af3050ebe661b2f81a9e4b4a8c1394fdda893fad01668f5e45b4b3414c",
+          "title": "71 of the most stupid things Donald Trump has ever said",
+          "description": "Whether you love him or hate him, Donald Trump is undoubtedly unafraid to speak his mind - even if it means getting ridiculed mercilessly by the internet. From the invention of \"covfefe\" (does anyone know what that is yet?), to the claim that you \"can't be too greedy\" (and don't we know it), there's ...",
+          "sourceName": "Indy100",
+          "url": "https://www.indy100.com/politics/trump/donald-trump-most-stupid-quotes-funny-2678716417",
+          "publishedAt": "2026-12-15T09:56:39.000Z",
+          "sentiment": 0
         }
       ],
       "social": [
@@ -337,25 +339,61 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.15151515151515152,
-      "newsSentiment": 0,
+      "overallSentiment": -0.08484848484848484,
+      "newsSentiment": 0.2,
       "socialSentiment": -0.45454545454545453,
       "youtubeSentiment": 0,
       "mentions": {
-        "news": 1,
+        "news": 5,
         "social": 11,
         "youtube": 2,
-        "total": 14
+        "total": 18
       },
       "news": [
         {
-          "id": "53d260c916d494f5ed213080f763ffd6ea89c67cc7dc59094a144e8e2e1b5b50",
-          "title": "Read full episode transcripts of \"Face the Nation with Margaret Brennan\" from 2026",
-          "description": "Browse all of our full episode transcripts from 2026 of \"Face the Nation with Margaret Brennan.\"",
-          "sourceName": "Cbs News",
-          "url": "https://www.cbsnews.com/face-the-nation/transcripts/",
-          "publishedAt": "2026-12-14T12:08:08.000Z",
+          "id": "b3f6fe4a503241638c95587c560c308602122fdb05003104424237360e8ae7e0",
+          "title": "Veteran’s bill, which includes millions in funding for Maine Veteran’s Home, passes Senate",
+          "description": "The House will now vote on a year-end veterans package which includes multiple bills to give vets access to better care and improve brain health research.",
+          "sourceName": "Wabi",
+          "url": "https://www.wabi.tv/2026/12/15/veterans-bill-which-includes-millions-funding-maine-veterans-home-passes-senate/",
+          "publishedAt": "2026-12-15T17:11:06.000Z",
           "sentiment": 0
+        },
+        {
+          "id": "eae04f772e286fc1b3e3821b1f70db822c40e5ec341c1582aa7c76b22352ea84",
+          "title": "A Deadly Intelligence Failure and a General’s Confirmation in Question",
+          "description": "“Senator, the off-the-X operation [dispersing forces before an anticipated enemy strike] that we conducted across Kuwait moved 7,500 soldiers from Camp Arifjan, Camp Buehring and the air base Ali Al Salem where we had dedicated threats from the Iranians. We had no specific threat at Port Shuaiba from an intelligence perspective.” That was Lt. Gen. Patrick D. Frank, who has been nominated to be the commander of both the United States Northern Command (NORTHCOM) and the North American Aerospace Defense Command (NORAD), speaking at his confirmation hearing last Thursday before the Senate Armed Services Committee. Also being heard by the committee that day was Space Command Lt. Gen. David N. Miller Jr., who’s been nominated to be commander of the U.S. Space Command. I will review one element of his questioning below. But a major subject of the hearing revolved around Gen. Frank’s roles before and after the March 1, 2026, Iranian drone attack – the second day of the U.S./Israel initiated Iran war – on the American tactical operations center at Port Shuaiba. The one-way, Iranian Shahed drone killed six U.S. Army Reservists and, as recently learned, wounded 43 more U.S. service personnel. Bipartisan committee members’ concerns about Gen. Frank’s answers, and the tight Senate legislative calendar before the new Democratic-controlled Congress takes over, may endanger Frank’s confirmation. Sen. Jack Reed (D-R.I.), the ranking Democrat on the committee and a West Point graduate himself, started the questioning by outlining Gen. Frank’s multiple roles as the head of U.S. Army Central (USARCENT) at the time of the Iranian strike. Reed said at one point, “You issued several of the orders that are now under scrutiny, including the decision that moved [American] forces to the Port [Shuaiba] in the first place. You then directed and signed off for the [post-attack] investigation.” The post-attack “investigation” was based on Army Regulation 15-6 and called a 15-6 investigation, which is a command-directed administrative inquiry used to establish facts, and assess misconduct and recommend action to a commander. Gen. Frank’s keeping Americans at Port Shuaiba and his control over the post-attack investigation became subjects other Senators raised during the hearing. Sen. Jeanne Shaheen (D-N.H.), who had read attachments to the still classified 400-page AR 15-6 report, said there had been intelligence reports before the war that Port Shuaiba was on an Iranian target list and there were reports of Iranian reconnaissance drones the night prior to the attack. Shaheen asked, “Why were those intelligence assessments not included in the [body of the] report when they ended up being correct? Gen. Frank responded that those people’s claims were among 78 sworn statements attached to the investigation, but he added, it raised the prior intelligence issue. “This brings back the lesson learned,” Frank said, “to ensure that at all echelons for our intelligence officers that we're sharing information, that we're ensuring that we have a collective picture and that we're able to red team, essentially think what the enemy is going to do against our locations uh to the best of our knowledge and our intel capacity.” Committee Chairman Sen. Roger Wicker (R-Miss.) then interceded asking whether the “comments of the intelligence officer were heard and ignored, or were they not heard?” It was a question that got Gen. Frank to admit he was directly involved in deciding which Kuwait-located U.S. bases were evacuated or given added defenses. “We had moved soldiers from the [Kuwait] locations where we had dedicated threats,” Gen. Frank told Wicker, adding, “I personally walked Camp Arifjan, Camp Buehring and all the locations where we believed would be targeted and locked those locations behind us. If I had thought the same threat was at Port Shuaiba, I would have been personally to Port Shuaiba as I was at the other two major bases.” Sen. Mazie K. Hirono (D-Hawaii) picked up questioning Gen. Frank asking, “My understanding is that you were involved in the decisions that led to our troops being at the Port [Shuaiba] and therefore you had an involvement. You could have been a witness in the [AR 15-6] investigation. And there is a rule in Army regulation that has to do with conflict of interest.” Gen. Frank responded that “we were in combat operations, I was in Jordan at the Joint Training Center which is our headquarters forward.” He said he learned a lower Army echelon had planned to start the AR 15-6 investigation and he [Gen. Frank] “called immediately and did not allow that to begin. And we pulled the 15-6 to the ARCENT [his] level.” In short, Gen. Frank admitted he took control of the investigation and he then told Sen. Hirino, “I placed a colonel, a disinterested officer, an 06 [colonel] who has operational experience, as the investigating officer.” Sen. Hirino went on to say, “Just the way this was handled really raises to me the question of conflict of interest and that the investigation itself was very limited in its findings and Mr. Chairman [Sen. Wicker], I think it would be appropriate for this committee to ask the DoD to do an independent review of what happened at Port [Shuaiba].” Sen. Tim Kaine (D-Va.) picked up the colonel’s appointment saying, “The executive summary of the 15-6 on the Port said this was the most sustained air assault against U.S. positions that had been undertaken since World War II. We were surprised to get that investigation report and see it was done by a colonel…In something like that where there's been this loss of life with dozens also injured, it just seems to us from having reviewed other 15-6s that you ask that to be done by somebody of a very elevated rank, who is not likely to be worried that they'll [the investigator] be viewed negatively if they issue recommendations about the actions of superior officers.” During a second round of questions, Sen. Reed noted that Gen. Frank had earlier set up a 15-6 investigation of a January 28, 2024, attack by an Iranian drone that killed three American soldiers at Tower 22 in Jordan. In that situation, a Brigadier General was chosen to run the investigation. Reed asked. “Why in this instance you took a relatively junior officer dealing with three stars and four stars and a very much complicated and very sensitive set of issues.” Gen. Frank again said more senior officers were involved in the fighting. Sen. Reed then asked who the rating officer would be for the colonel – meaning who evaluates his performance. Gen. Frank said that since the colonel was in the G3 [Operations] section, it would be the ARCENT G3. But when Reed asked “Who’s the senior rater?,” Gen. Frank answered, “I believe I was the senior rater in that chain.” To that Reed responded, “Okay. So you picked an 06 colonel to do a very sensitive report, which ultimately you would decide his rating, which is his advancement in the military -- essentially his whole life. So I think he, probably in the back of his mind, he wanted to do what you wanted, not what was required by an investigation.” It is worth noting here, Sen. Reed may well regain chairmanship of the Senate Armed Services Committee when the Democrats take control of Congress next year. As I indicated above, there is one point that came up during the questioning of Space Force’s Gen. Miller by Sen. Angus King (I-Maine) that needs further public exposure. “General Miller, quick question,” King said, “What parts of the United States is Golden Dome [the Trump proposed U.S. missile defense system] supposed to protect?” When Miller narrowed the answer down to the continental United States and Alaska, King said, “It’s designed to protect all the United States, correct?” “That is the intent, Senator,” Miller replied. King, who in the past was chairman of Armed Services Strategic Subcommittee, continued, “As you know that is impossible. And I keep asking this question because there’s no way anything remotely like the full protection for every little hamlet in this country is going to be protected and have it be cost effective.” Miller responded with what he had been told by Space Force Gen. Michael A. Guetlein, Director of Golden Dome for America. “Scalability and affordability,” Miller said, “and if he [Guetlein] cannot get to those two milestones the recommendation will not go forward to proceed. So those are the two key statements that he made specific to the design of the system. So we are looking at those priorities.” “Well,” King said, “I think we ought to be honest with the American people about what this system is actually going to protect, and how those decisions are going to be made -- about what cities and towns get protected and which don’t.” King is correct, but I believe the drone issue adds a whole new element to the problem.",
+          "sourceName": "The Cipher Brief",
+          "url": "https://www.thecipherbrief.com/a-deadly-intelligence-failure-and-a-generals-confirmation-in-question",
+          "publishedAt": "2026-12-15T15:53:47.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "c83395abe13c7f6b848f178f418f396d4dfa51208358e0ab3643c4325c1b7e90",
+          "title": "Sgt. Ben Pennington killed in Iranian attack on Prince Sultan Air Base",
+          "description": "The U. S. Army and the Department of Defense are currently managing the administrative aftermath of an Iranian attack on Prince Sultan Air Base in Saudi Arabia, which resulted in the death of Sgt. Ben Pennington. While the military has confirmed the casualty, the specific operational details regarding the strike remain classified, reflecting a broader pattern of restricted information surrounding the Iran conflict. Reporting and Classification Protocols The Department of Defense officially announced Sgt. Pennington's death on March 9, stating he died on March 8 following injuries sustained during \"initial attacks\" by the Iranian regime on March 1. However, the Pentagon has not released comprehensive data regarding the range, cost, or effectiveness of these strikes. This lack of transparency extends to other incidents in the region; for example, an investigation into a deadly Iranian strike at Port Shuaiba, Kuwait, notably redacted the number of wounded service members. Institutional Response and Oversight During a congressional hearing, Sen. Angus King questioned the necessity of redacting casualty data from the public. Army Lt. Gen. Patrick Frank of U. S. Central Command stated he was unaware of the specific reasons the classification team removed that information, though he emphasized that lessons from these attacks are being integrated into military formations to improve safety and lethality against Iranian and proxy forces.",
+          "sourceName": "Pravda",
+          "url": "https://pravdareport.com/news/world/177136-sgt-ben-pennington-iranian-attack-prince-sultan-air-base/",
+          "publishedAt": "2026-12-15T15:48:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "e5d642a07b0d2630c2bcdc99f0671aabbdededc0d577e9786e6b0f99f8fc7714",
+          "title": "Trust and Estate Tax Changes to Watch in 2027",
+          "description": "Important estate and trust tax developments could reshape wealth-transfer planning in the new year.",
+          "sourceName": "Kiplinger",
+          "url": "https://www.kiplinger.com/taxes/trust-and-estate-tax-changes-to-watch-in-2027",
+          "publishedAt": "2026-12-15T14:27:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "029bfcca2bfb57199049733344ab15283bae63b4f369afa2f9fb1f99d558fb81",
+          "title": "Hoeven: Senate passes America the Beautiful Act",
+          "description": "WASHINGTON – Sen. John Hoeven, R-ND, on Tuesday, Dec. 15, joined his Senate colleagues in passing the America the Beautiful Act. The bipartisan legislation, which is sponsored by Senators Steve Daines, R-Mont., and Angus King, I-Maine, and cosponsored by Hoeven, reauthorizes the National Parks and Public Lands Legacy Restoration Fund through 2028 and increases funding […]",
+          "sourceName": "Minot Daily News",
+          "url": "https://www.minotdailynews.com/news/local-news/2026/12/hoeven-senate-passes-america-the-beautiful-act/",
+          "publishedAt": "2026-12-15T06:00:31.000Z",
+          "sentiment": 1
         }
       ],
       "social": [
