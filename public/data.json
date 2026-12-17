@@ -1,126 +1,855 @@
 {
-  "lastUpdated": "2026-12-17T16:34:02.647Z",
+  "lastUpdated": "2026-12-17T17:41:46.385Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.21925000000000003,
-      "newsSentiment": 0,
+      "overallSentiment": -0.18591666666666665,
+      "newsSentiment": 0.10000000000000003,
       "socialSentiment": 0.34225,
       "mentions": {
-        "news": 12,
+        "news": 93,
         "social": 16,
         "youtube": 1,
-        "total": 29
+        "total": 110
       },
       "news": [
         {
-          "id": "05519610e678a3a222c727a9c0d7a3e5a4742cf33e2d8fb6319a022cc817e6be",
-          "title": "McConnell Bids Farewell to Susan Collins in Shockingly Garbled Speech on Senate Floor (VIDEO)",
-          "description": "Senator Mitch McConnell on Tuesday delivered a speech honoring outgoing Senator Susan Collins. The post McConnell Bids Farewell to Susan Collins in Shockingly Garbled Speech on Senate Floor (VIDEO) appeared first on The Gateway Pundit.",
-          "sourceName": "Thegatewaypundit",
-          "url": "https://www.thegatewaypundit.com/2026/12/mcconnell-bids-farewell-susan-collins-shockingly-garbled-speech/",
-          "publishedAt": "2026-12-16T02:20:19.000Z",
-          "sentiment": -1
-        },
-        {
-          "id": "5f1550c13cb26c07c54828cef23a885ed6c13a7e5f34688da38439117a9bd96e",
-          "title": "Leaving the Senate, Maine's Susan Collins makes one last case for compromise",
-          "description": "Sen. Susan Collins used her final floor speech to deliver the same message that defined much of her career: Washington works best when lawmakers find common ground.",
-          "sourceName": "The Washington Times",
-          "url": "https://www.washingtontimes.com/news/2026/dec/15/leaving-senate-maines-susan-collins-makes-one-last-case-compromise/",
-          "publishedAt": "2026-12-16T00:10:25.000Z",
+          "id": "020eb9375ba42f24f3d92bcd241f4b9cdb0656549db37c91471341f1eb4f818b",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
+          "sourceName": "Times Herald Online",
+          "url": "https://www.timesheraldonline.com/2026/12/17/senate-farewells-republicans/",
+          "publishedAt": "2026-12-17T05:22:21.000Z",
           "sentiment": 0
         },
         {
-          "id": "9adf2d64611e01871c09b12a5169190365cf6c224bad81ead1f19b431636b5ba",
-          "title": "Maine Senator Susan Collins reflects on time in Senate",
-          "description": "As her time in office comes to an end, Maine Senator Susan Collins is reflecting on her three decades of service.",
+          "id": "fce75c2da80467c100c6c3cb68215322fee917c6107d30ab00642d7017478bf5",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
+          "sourceName": "Monterey Herald",
+          "url": "https://www.montereyherald.com/2026/12/17/senate-farewells-republicans/",
+          "publishedAt": "2026-12-17T05:22:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "42f17a8928493cd49cacbe4d0088dd38e01631c5221bb87ce8e62773d2d5f6b2",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
+          "sourceName": "Marin Independent Journal",
+          "url": "https://www.marinij.com/2026/12/17/senate-farewells-republicans/",
+          "publishedAt": "2026-12-17T05:22:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "8fa12025cb6389039fe9f45bb86335a164db56e117a131296d8a39023ffff99d",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
+          "sourceName": "The Reporter",
+          "url": "https://www.thereporter.com/2026/12/17/senate-farewells-republicans/",
+          "publishedAt": "2026-12-17T05:22:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "5f88cba6e8efb4af8798d63738dda5f52a651d44f1d4f69af52e35b6f1634327",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
+          "sourceName": "Press Enterprise",
+          "url": "https://www.pressenterprise.com/2026/12/17/senate-farewells-republicans/",
+          "publishedAt": "2026-12-17T05:22:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "cdf072e064623680af5cfc1ce09ae44ccdb32eed7157719e285c4afc9af5936b",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
+          "sourceName": "San Bernardino Sun",
+          "url": "https://www.sbsun.com/2026/12/17/senate-farewells-republicans/",
+          "publishedAt": "2026-12-17T05:22:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "60b948e4010987cfb873f87bf4f8ff7f7163f05591020989ad5408e0ed4472ea",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
+          "sourceName": "Paradise Post",
+          "url": "https://www.paradisepost.com/2026/12/17/senate-farewells-republicans/",
+          "publishedAt": "2026-12-17T05:22:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d977741068d08d5f9f5f51a1894163a78c877bd9faa7dc505b4948e83570bb84",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
+          "sourceName": "Ukiah Daily Journal",
+          "url": "https://www.ukiahdailyjournal.com/2026/12/17/senate-farewells-republicans/",
+          "publishedAt": "2026-12-17T05:22:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a326688e0811194c62c578fc3435fb0f85eac3f3f8c6ab8a3aaed05b7729b1fa",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
+          "sourceName": "The Mendocino Beacon",
+          "url": "https://www.mendocinobeacon.com/2026/12/17/senate-farewells-republicans/",
+          "publishedAt": "2026-12-17T05:22:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "7056b4b4e717dfaf0ec3bc80d23de3e450d33401685823600cd6702f2a81bf08",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
+          "sourceName": "Daily Democrat",
+          "url": "https://www.dailydemocrat.com/2026/12/17/senate-farewells-republicans/",
+          "publishedAt": "2026-12-17T05:22:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "2d613f645aa880a269e18b3839240ffa5622bc42d12db1394c2c7b8761b72f6a",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
+          "sourceName": "Santacruzsentinel.com",
+          "url": "https://www.santacruzsentinel.com/2026/12/17/senate-farewells-republicans/",
+          "publishedAt": "2026-12-17T05:22:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "7fc397bfaca1c4a5c523a0da97b450c4d8979fe2b71f2d07f04c71946e6cdb0f",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
+          "sourceName": "Lake County Record-bee",
+          "url": "https://www.record-bee.com/2026/12/17/senate-farewells-republicans/",
+          "publishedAt": "2026-12-17T05:22:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "0e2acb6cff8ff4115aa9711f741152f681f70bc02f645602ba3734ecdb885658",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "WASHINGTON (AP) — Sen. Darline Graham’s composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years. “I hope we have made you proud,” she said. “And to my dear...",
+          "sourceName": "Wtop News",
+          "url": "https://wtop.com/us-politics/2026/12/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
+          "publishedAt": "2026-12-17T05:15:33.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d0cc7e3dcaae55780b033623edcb69321b052f330dc5e07e5aa6791378d5de4b",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority",
+          "sourceName": "Wgau Radio",
+          "url": "https://www.wgauradio.com/news/politics/tearful-farewells/RY5GQR6NEI2N3HZ4ZTHWSNT534/",
+          "publishedAt": "2026-12-17T05:10:40.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "e59f0c862611486d53cee956f9d71460aef9b5e9c1d8fdf2a6460a84344c4dd4",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Information about Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "sourceName": "Wral Television",
+          "url": "https://www.wral.com/news/ap/bed93-tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
+          "publishedAt": "2026-12-17T05:08:19.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "44c60cf6e0b7accb0b735dbb8ef40ced05a9652b3643b7f5c910f28d8d40c66c",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "WASHINGTON (AP) — Sen. Darline Graham’s composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham , and thanked the people of South Carolina for allowing them to",
+          "sourceName": "Wbal Broadcasting",
+          "url": "https://www.wbal.com/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority",
+          "publishedAt": "2026-12-17T05:06:04.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "235e1ace39afd0594ad931741a18e18a21bdf4b1860532c2e9ce2a00db124ea8",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "WASHINGTON (AP) — Sen. Darline Graham’s composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years. “I hope we have made you proud,” she said. “And to my dear […]",
+          "sourceName": "Infonews.ca",
+          "url": "https://infonews.ca/news/8012575/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
+          "publishedAt": "2026-12-17T05:05:40.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "fb9f4674251cb899352c656e5d5ef2740f2dc6be6c937fbdb61e2b1ed686f1cb",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "WASHINGTON (AP) — Sen. Darline Graham's composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years.",
+          "sourceName": "Winnipeg Free Press",
+          "url": "https://www.winnipegfreepress.com/world/2026/12/17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority",
+          "publishedAt": "2026-12-17T05:05:40.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "fa9bc96c47e9ad79545fba80fc80d5211b8ea02bf9f5a5708017024674fb91b0",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "WASHINGTON (AP) — Sen. Darline Graham's composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for…",
+          "sourceName": "The Star",
+          "url": "https://www.thestar.com/news/world/united-states/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_3b4fefc8-2ebc-5359-a3de-a4a75ad38155.html",
+          "publishedAt": "2026-12-17T05:05:40.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "fa053a0303b6ad2032356aeb02eb8e7a07425dffcf9c4198c1c7331fe7516293",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
+          "sourceName": "Registernh",
+          "url": "https://www.nhregister.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
+          "publishedAt": "2026-12-17T05:05:29.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "08d2db8cb85d2e650b7f245abd42717caee1b873c545ad5046e48770dabb63f9",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
+          "sourceName": "Plainview Daily Herald",
+          "url": "https://www.myplainview.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
+          "publishedAt": "2026-12-17T05:05:29.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b1124c4098abc5cc023d901791f4b1a880f5ceb230e02f2ae748f15723004594",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
+          "sourceName": "Thehour",
+          "url": "https://www.thehour.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
+          "publishedAt": "2026-12-17T05:05:29.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "5d6d59007d228edf2747d3c8e9b60ce46c42b8cdc21cf6c3c6bfdadaf4f1f901",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
+          "sourceName": "News Times",
+          "url": "https://www.newstimes.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
+          "publishedAt": "2026-12-17T05:05:29.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "74eba945c3dc8a1292bd72736e7914de37f6e7704cbfa949d661d73a4936b00d",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "WASHINGTON (AP) — Sen. Darline Graham's composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years.",
+          "sourceName": "Local 10 News",
+          "url": "https://www.local10.com/news/politics/2026/12/17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
+          "publishedAt": "2026-12-17T05:05:19.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "9dba068f65270a404ea2449674070ef44ab7c86ca17aff4aeae99c1dfc8d9f7b",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
+          "sourceName": "Houston Chronicle",
+          "url": "https://www.houstonchronicle.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "c3fd0219aab0507a87f78631c8b1a8cce724e75448d1645513ead628eec33548",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are…",
+          "sourceName": "Dailygazette.com",
+          "url": "https://www.dailygazette.com/ap/washington/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_206ad783-be96-56e6-af31-40f60438c49f.html",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "06ace429e213cf0fad813e3cc9e8f623491895b6b276e8bc96cb03064773194a",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are…",
+          "sourceName": "Wv News",
+          "url": "https://www.wvnews.com/newsfeed/politics/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_2561659b-1eb7-5117-bb91-a6b3ad86e6bf.html",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "f7b152b548723cbd19c2cbdc8f0efd0f086dafa3b4a189372de5cdc50154fc45",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are…",
+          "sourceName": "Winchesterstar",
+          "url": "https://www.winchesterstar.com/associated_press/washington/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_87a142d8-be9b-53cd-b116-25f4e2822c98.html",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "747175129ff51ea67ac2ee8b7048af2a13e7fa5e68ed1db298aee8f0fe071c54",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
+          "sourceName": "Times Union",
+          "url": "https://www.timesunion.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d4886ffb3f196f4d0948e95d0020a9291b8a89131ad2742952677dc34c81a0ad",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Senate Majority Leader John Thune, of S.D., second from right, flanked by, from left, Sen. Tom Cotton, R-Ark., Sen. Shelley Moore Capito, R-W.Va., and Senate Majority Whip John Barrasso, of Wyo., speaks with reporters on Capitol Hill, Tuesday, Dec. 15, 2026, in Washington. (AP Photo/Mark Schiefelbein)(AP Photo/Mark Schiefelbein) WASHINGTON (AP) — Sen. Darline Graham’s composure […]",
+          "sourceName": "The Journal",
+          "url": "https://www.the-journal.com/articles/associated-press/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "17a4bc762742abbbb7a51258a2985fef49094e87957a0a077e37eb02645af8e7",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
+          "sourceName": "Beaumont Enterprise",
+          "url": "https://www.beaumontenterprise.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "6fe12ccc694ca3e4992402ff901bc338ed6948a2b45b9e2291ff034f43dad89f",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are…",
+          "sourceName": "Dnronline",
+          "url": "https://www.dnronline.com/associated_press/national/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_3e2b1043-0725-5170-a39a-d9c09c47c791.html",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "3ea85689acde7237dcbacc498b470fe730cab1815634f810849c08841472743c",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are…",
+          "sourceName": "Nvdaily",
+          "url": "https://www.nvdaily.com/associated_press_national/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_f0baef3f-e9aa-509f-955f-2893744660f0.html",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "cdd7b81ea96af0d15cda92a1c6054b3fb893ad20163f2c91f25e8c03d9a1c49c",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are…",
+          "sourceName": "Beloit Daily News",
+          "url": "https://www.beloitdailynews.com/news/national-news/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_f4b241e0-613b-587b-8aee-1e72dbac6965.html",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "26247e92734a6b068bb269fdd623661f6401e092cf893a5b638954fabe1b73be",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
+          "sourceName": "Big Rapids News",
+          "url": "https://www.bigrapidsnews.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "adc55d64529d6d7480421813fb74d98a6fe39b75fa87e9489cda778f727ad3ce",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "WASHINGTON (AP) — Sen. Darline Graham's composure began to break as she glanced at the nearby photo of her brother, the late Sen.",
+          "sourceName": "Semissourian",
+          "url": "https://www.semissourian.com/world/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority-75366e3b",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a8bcc497e83ca36af0b9a2632f5f0991420c59ce12f0d030636e948af87c383c",
+          "title": "Tearful Senate farewells as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are urging those who will remain to keep Senate traditions like the filibuster, while others call for change. The speeches offer glimpses into senators' personal lives and achievements. They're also a bracing reminder of the GOP’s extraordinary fall from early 2025, when they swept into the majority. After their election losses this year, Republicans will have only 44 seats in the 100-member Senate next year.",
+          "sourceName": "Apnews",
+          "url": "https://apnews.com/article/senate-republicans-farewell-speeches-midterms-bed931f206b825c2a884e2d7f9d50229",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1b9a6ed0dd64adbbb9e68f57de877efb0cd3444f0a4b24950599d328dd668fbc",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
+          "sourceName": "Laredo Morning Times Online",
+          "url": "https://www.lmtonline.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ffab9ca2e6ff0369181e4ba8c36967fab1d1b524f65dba2b5e3437edd53689bc",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
+          "sourceName": "San Antonio Express-news",
+          "url": "https://www.expressnews.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "db685005ab14094352ffbb5026fbdfa17024f506011c4e62aa2fb99b335962bc",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Senate Majority Leader John Thune, of S.D., second from right, flanked by, from left, Sen. Tom Cotton, R-Ark., Sen. Shelley Moore Capito, R-W.Va., and Senate Majority Whip John Barrasso, of Wyo., speaks with reporters on Capitol Hill, Tuesday, Dec. 15, 2026, in Washington. (AP Photo/Mark Schiefelbein)(AP Photo/Mark Schiefelbein) WASHINGTON (AP) — Sen. Darline Graham’s composure […]",
+          "sourceName": "Durango Herald",
+          "url": "https://www.durangoherald.com/articles/associated-press/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d44e846ee7d17c0242ae65253d251999c38b2192004c66e5fa758cda51e4d365",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are…",
+          "sourceName": "Hastingstribune",
+          "url": "https://www.hastingstribune.com/ap/agriculture/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_5dc5a66e-e4e3-57de-a281-4ba96befe034.html",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "6eb9d2357d9a0ff2c41527c25ed4658531f017ab21f34acc3b28b878fbfd0dd8",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "WASHINGTON (AP) — Sen. Darline Graham's composure began to break as she glanced at the nearby photo of her brother, the late Sen.",
+          "sourceName": "Daily American Republic",
+          "url": "https://www.darnews.com/world/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority-e1d29bb4",
+          "publishedAt": "2026-12-17T05:04:16.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "bab1f25a7f8e7f378a207ad82ca75c822fef678a2b5d8803e602c7c756b55ee5",
+          "title": "Tearful Farewells Echo Through Senate as Republicans Brace for Life in the Minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority",
+          "sourceName": "Usnews",
+          "url": "https://www.usnews.com/news/politics/articles/2026-12-17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority",
+          "publishedAt": "2026-12-17T05:04:15.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "c2a5aedb20393c1fd25de173027ccd1533c8881acb5905bf3a87b5b2a0a5c328",
+          "title": "Emotional goodbyes mark the end of an era for departing Republican senators",
+          "description": "WASHINGTON (AP) — Sen. Darline Graham's composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years. “I hope we have made you proud,” she said. “And to my dear brother Lindsey, I hope I've made you proud, too. You will be forever loved, forever missed and never forgotten.” Republicans have spent the final days of their Senate majority in a scramble to keep the government open, confirm more conservative judges and finalize other agenda items before they're relegated in January to their thinnest ranks since 2011. They've also spent a lot of time saying goodbye. A somber procession unfolded this month as Republicans came to the Senate floor one after another to deliver often emotional farewell speeches to a place that, for many, represents the pinnacle of their careers. Longtime staff have been sitting a few feet away while family members, often dabbing their eyes, watch from the gallery above. At the end, other senators have been lining up to give their departing colleagues a hug. The parting words have included calls for bipartisanship, advice for future senators and occasional humor, as when Sen. Bill Cassidy, R-La., compared life in politics to his prior career performing colonoscopies. The speeches are a reminder of the GOP's fall The sheer number of departures has served as a bracing reminder of the GOP's extraordinary fall from early 2025, when President Donald Trump was just inaugurated to a second term and Republicans were newly in charge of the Senate. With full power in Washington, even the most bipartisan-minded GOP senators deferred to Trump on nearly everything, letting him set much of the agenda and supporting his Cabinet members even as they acknowledged deep concerns about some of them. Almost two years later, Senate Republicans suffered an election wipeout, unable to even hold a seat in South Carolina, a longtime party stronghold where Graham lost to Democrat Annie Andrews. The GOP also lost in Texas, Mississippi and Kansas along with more traditionally competitive territory like Michigan. Their conference will shrink next year from 52 members to 44, a deep electoral hole that could keep them in the minority well past 2028. As they make their exits, few Republicans are praising Trump, eager instead to highlight their proudest accomplishments and how they worked across the aisle to get them done, an approach rarely embraced by the president. “That is when we are at our best,” Cassidy, who was ousted in his state’s primary after Trump endorsed his opponent, said of bipartisanship. Sen. Thom Tillis of North Carolina, who opted against reelection after breaking with Trump on a massive tax and spending bill, urged fellow Republicans to “transition into a minority in a Senate that is willing to work with Democrats on behalf of the American people.” “Republicans, show some humility and grace as we move forward,” he said. Graham and Sen. John Cornyn, R-Texas, also urged humility. “Winning a majority doesn't mean you can stop persuading others of your point of view or try to find common ground,” Cornyn said. The Senate is experiencing a moment of change One of Washington's most tradition-bound institutions, the Senate is navigating a moment of profound change as 20 members — one-fifth of the chamber — cast their final votes. Most of the departures are due to Republican retirements or losses. Their successors are often younger and less tied to the customs of the past, prompting departing senators to make one last call for preserving some of the chamber's rituals. The shift is surfacing most urgently in the debate over the filibuster. Former President Barack Obama, himself a former senator, recently added to Democratic calls to end the practice and lower the threshold for advancing bills to a simple majority. Incoming Senate Majority Leader Chuck Schumer hasn't made a commitment. Several outgoing Republican senators urged against a change, insisting the filibuster is what makes the Senate unique and fosters bipartisan cooperation. “Getting a bill through the Senate is supposed to be hard by design,” said Cornyn, who also lost a primary to a Trump-backed opponent. “It's like running a gauntlet. That is a feature, not a bug.” Tillis dismissed arguments for getting rid of the filibuster as “lipstick on a pig.” But Sen. Cynthia Lummis, R-Wyo., who didn't seek reelection, bemoaned the Senate's “ossified rules” and called for “doing away with the filibuster.” For some, the speeches offer an opportunity to reflect on the arc of their careers. Sen. Susan Collins, R-Maine, attracted a particularly large crowd, including 10 Democrats, as she recounted nearly 30 years in office that will end after she was defeated by Democrat Troy Jackson. She spoke of her alliance with the late Sen. Joe Lieberman, a Connecticut Democrat who later became an independent. Pointing to Sen. Dick Durbin, the Illinois Democrat who is also exiting, she highlighted early fights against the tobacco industry. “Let me simply observe that the most effective of my colleagues have understood that civility and compromise are the keys to progress,” she said. The speeches were also notable for what was left unsaid. Collins didn't address her controversial vote to confirm Brett Kavanaugh to the Supreme Court. Cassidy described his 2021 vote to convict Trump in the impeachment trial over the Jan. 6 attack on the Capitol as “the best vote I ever took in my life.” He didn't mention his decisive vote to confirm Robert F. Kennedy Jr. as Health and Human Services secretary. Senators offer a window into their private lives Still, the farewells offered unique windows into the private lives of the senators who will no longer roam Capitol Hill with looks of power and determination. Several broke down as they described the role spouses and other family members played in supporting them through the ups and downs of public life. Addressing his wife as “sweetie,” Tillis thanked her for providing “a foundation and grounding that, without it, I know I would not be standing in this chamber today.” For their part, the handful of Democrats who are leaving the Senate were far more optimistic, a reminder of their fortunes after the party's dominance in the midterms. Sen. Amy Klobuchar, the Minnesota Democrat who is leaving to become governor, said, “I am not leaving out of anger or frustration.” “I truly believe that this is an exciting and exhilarating time to be a United States senator,” she said. As for outgoing three-term Sen. Jeanne Shaheen of New Hampshire, who was also her state's first female elected governor, she said she and her husband might take a few classes in ballroom dancing. “We are pretty good jitterbuggers,” she said. This article originally appeared on Associated Press at https://www.yahoo.com/news/politics/articles/tearful-farewells-echo-senate-republicans-050415078.html",
+          "sourceName": "Yahoo! News",
+          "url": "https://www.yahoo.com/news/politics/articles/tearful-farewells-echo-senate-republicans-050415078.html",
+          "publishedAt": "2026-12-17T05:04:15.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "155c54ce76b6dc75cf44774b196004b9dfa63fad8d90231dda63518d442d2052",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority.",
+          "sourceName": "Wsls",
+          "url": "https://www.wsls.com/news/politics/2026/12/17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
+          "publishedAt": "2026-12-17T05:04:15.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "320c359577052f5ec4def3c531386f5426bd1e5494f63ecf3a5b46a3773d34dc",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority.",
+          "sourceName": "Wkmg",
+          "url": "https://www.clickorlando.com/news/politics/2026/12/17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
+          "publishedAt": "2026-12-17T05:04:15.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b33ac5d13101902256dc150d8ca9a4e53c663083730583e49aa7fc1ca784f00c",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "WASHINGTON (AP) — Sen. Darline Graham’s composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years. “I hope we have made you proud,” she said. “And to my dear […]",
+          "sourceName": "Ktar News 92.3",
+          "url": "https://ktar.com/national-news/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority",
+          "publishedAt": "2026-12-17T05:04:15.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "50fbbc2942f720a15f7d9ad5f0146064ea4d352e784aa186aeebe26ab8428761",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "WASHINGTON (AP) — Sen. Darline Graham’s composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years. “I hope we have made you proud,” she said. “And to my dear […] The post Tearful farewells echo through Senate as Republicans brace for life in the minority appeared first on Whatfinger Wire News.",
+          "sourceName": "Whatfinger News",
+          "url": "https://mynorthwest.com/national/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/4313096",
+          "publishedAt": "2026-12-17T05:04:15.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1d6ffd3ee57db2905a2741f830757944ee0763b228334c04d9cdf399e347e5c9",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority.",
+          "sourceName": "Ksat",
+          "url": "https://www.ksat.com/news/politics/2026/12/17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
+          "publishedAt": "2026-12-17T05:04:15.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "22cb2e9434e86f4c076cf0e59195aa8c748f12eedc20f3e028f988786e4fa51b",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "WASHINGTON (AP) — Sen. Darline Graham’s composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years. “I hope we have made you proud,” she said. “And to my dear […]",
+          "sourceName": "Tri-city Record Nm",
+          "url": "https://www.tricityrecordnm.com/articles/associated-press-new-mexico/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
+          "publishedAt": "2026-12-17T05:04:15.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "e3fdb4de491e763e8abbf59b48841921cb32847968fa3f72140935d7b430fdb5",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority.",
+          "sourceName": "News4jax",
+          "url": "https://www.news4jax.com/news/politics/2026/12/17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
+          "publishedAt": "2026-12-17T05:04:15.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b4368e558846cb50ba88d91008af15c9e3616afbedf5306879ffd2e60c00087d",
+          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority.",
+          "sourceName": "Clickondetroit",
+          "url": "https://www.clickondetroit.com/news/politics/2026/12/17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
+          "publishedAt": "2026-12-17T05:04:15.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "4b35364073ef83315ac16179314e7567e59a9bb5b3b6c62ee8662aef78881d7f",
+          "title": "Sen.-elect Troy Jackson names chief of staff, senior leadership team",
+          "description": "Jackson announced that Kayla vanWieringen will serve as his chief of staff.",
+          "sourceName": "Wabi",
+          "url": "https://www.wabi.tv/2026/12/16/sen-elect-troy-jackson-names-chief-staff-senior-leadership-team/",
+          "publishedAt": "2026-12-16T23:05:16.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "fe51ad270110b8786ebd7a039b95197172420006e0b5eeaeefbb8d7bd335c97f",
+          "title": "AOC’s Supreme Court Math Always Seems to Add Four Seats",
+          "description": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) had a history lesson ready when a reporter asked her about packing the Supreme Court. America...",
+          "sourceName": "Pjmedia.com",
+          "url": "https://pjmedia.com/david-manney/2026/12/16/aocs-supreme-court-math-always-seems-to-add-four-seats-n4960476",
+          "publishedAt": "2026-12-16T23:04:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "6921e04be8ec74906ed5d8762292ed4183bfe6af8fd9b41a53e4f23100c1da27",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Wlos Television",
+          "url": "https://wlos.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:04.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "a57f749d170b6268df2ee4baffc0612bee4e333fa87a094ce43785893d36902e",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Fox San Antonio",
+          "url": "https://foxsanantonio.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:04.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "9dc6f1e589250d0ddbc82da2192cea60b937431b6123fd929b4bf2b3b1488202",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
           "sourceName": "Wgme Television",
-          "url": "https://wgme.com/newsletter-daily/maine-senator-susan-collins-reflects-on-time-in-senate",
-          "publishedAt": "2026-12-15T23:14:41.000Z",
+          "url": "https://wgme.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:04.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "f1457829409b861f3ddfe40c21bfcc8fccb0345e1b30440c1468efd57193c143",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Turnto10",
+          "url": "https://turnto10.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:04.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "82e20fbdc9140aaf5a399aacbdc99fbda7ed05cf08821283e7cd8e4908cce506",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Wach",
+          "url": "https://wach.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:04.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "17355a7e9293e82b4d02300ec07adcf95e7dc476262b310a8e284db7b0bd21e8",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Kmph News",
+          "url": "https://kmph.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:04.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "b33d5469bafee0097bfe47fc9a75c0500d41d29b0a588a57dac719022d287af8",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Katu News",
+          "url": "https://katu.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:04.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "1380b1b0255e1545d7247f4daa1e1e6eaf5c5b41084fc9d2c3bc4e7b9372d854",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Fox 11 Online",
+          "url": "https://fox11online.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:04.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "0aa676f148df3befeb339189f731882117a78282e35b4410156b83e80f5e38de",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Abc 33/40 News",
+          "url": "https://abc3340.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:04.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "6457ca1df8e301347f2551363474e3c000e253db3142b14edbd257127d14a821",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "American Broadcasting Company News Four",
+          "url": "https://abcnews4.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:04.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "c181ec8043e4332d2e2d601162c2ebc6f6b9298284a46092e48e98da81129369",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Komo News",
+          "url": "https://komonews.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "37e739b07720c5a5a7b4fb5c0d1013c8c45a503774485852c1a808642e57090a",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Coastal Abc",
+          "url": "https://coastalabc.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "1a7a68edff731d331b864facdf17f0c29fda7b8ecf85ad68bca3f4d88d7dd679",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Wwmt",
+          "url": "https://wwmt.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "dd801059b4730774c74273cdd009c448bdcc009a53ae735ea6ef52904655a33b",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Kfox14",
+          "url": "https://kfoxtv.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "a259a1ad1f432933e5a29a62d7e1c1ec7c2be9b7cd822aa9318af1633951f786",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Stl 30 – St. Louis Local News",
+          "url": "https://stl30.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "3035f5444151ae4dfa120a14778c289109143589930b4fd81ee98607818d8c90",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Fox 17 News",
+          "url": "https://fox17.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "9bb94e9f862423b55c7c625ca9b29f6bd6b0c33d4c2465cb843966822a75dc88",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "My Fox 28 Columbus",
+          "url": "https://myfox28columbus.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "5ebd6eb2c3def0f48d7258ba3be481644e8dcc0ec3dc297c183a84be0a26cd6b",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "My News 4",
+          "url": "https://mynews4.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "8f3d58a9e4ac5131dc19c70372c3bf8a099f9be69643c8515c8e8faaff1fe63a",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Kutv",
+          "url": "https://kutv.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "9149040a4d44b641e1019cd242d9f95b9812e83f3fb1cd4ccf835b8ae513eada",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Bakersfield Now",
+          "url": "https://bakersfieldnow.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "feb0bc739ef5b164d658875ac161e404c315678e4986cee7bd73adc9829b0cfa",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Ksnv",
+          "url": "https://news3lv.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "a09e7dd797ef236d6e830907ee0725bf06f360c054233618aa9d40b8eb6ee540",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Cbs Austin",
+          "url": "https://cbsaustin.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "c03f87bca23b66132491dbc837491e57ffff730b82df586c67f5361a97e4b946",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Local 12 News",
+          "url": "https://local12.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "565f36e6e34371a04eb0e77a72a4358008edaf9a0e92a5fd796902e1684018d2",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Ktul",
+          "url": "https://ktul.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "341875912e032822e41b4c54ea922ba56465734345d223dd933016a904eff404",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "American Broadcasting Company Forty Five",
+          "url": "https://abc45.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "92132147b4254ffa23b4bebc08a4ab07c86bbf823e75dd360987133d1bf7906a",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Wchs Television",
+          "url": "https://wchstv.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:03.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "689b9ba7c4c62cf8f80a000fadce20dde5dc60d9f16c88806ef85296cf21e180",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Wtvc",
+          "url": "https://newschannel9.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:02.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "ccc1fbd9ab0f32260343022caf85e277ef5b3c19a4002b75d068794234b1b332",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Wutv29",
+          "url": "https://wutv29.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:02.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "cf4d3ee7d182a4661d7017433f129b76ec2d8f9db14fd50ca3ecf486bd84945c",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "El Paso News",
+          "url": "https://cbs4local.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:02.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "cc7a5d1b7bc22141d5aa2532e18e8d5c91d7386f0d50c654d7c1a77fb9cbe0bb",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "San Antonio News",
+          "url": "https://news4sanantonio.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:02.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "027b96ce89fb6275d243ea8314b7018cb33081422d4ee053e265efafe0005545",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Katv",
+          "url": "https://katv.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:02.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "d35ddc7715ab1279184d76fcdd93a1e2a132c21cbc01b989429a299866981188",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "American Broadcasting Company Six On Your Side",
+          "url": "https://abc6onyourside.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:02.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "aac268dafd95cdf09cc7ed2a922eacba94afeb7ca684a5a2a6fa226a93e0ec1e",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Wgxa",
+          "url": "https://wgxa.tv/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:02.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "ad2a2ec288ce06d8c484432094fe07642282a0925bd0e851665a5d2e5be8413f",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Wset",
+          "url": "https://wset.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:02.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "2807c3f8810600773d37f82e06d7bd3c96c3b56bf65a0a1fc6faf9bc86697147",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Idaho News",
+          "url": "https://idahonews.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:14:02.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "76015a1c91833506b4a6e6f23f73bf3990e0c2d397205c27843079419d74efcd",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Fox News Channel Twenty Three",
+          "url": "https://fox23.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:13:36.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "f7bcfe7670175fe728cdd9dda5176ec5ca648a939d0779242490f1a6d9cd8ef4",
+          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
+          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
+          "sourceName": "Wsbt 22",
+          "url": "https://wsbt.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+          "publishedAt": "2026-12-16T22:13:36.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "b40c93ed7108a359ec71e29a2a34bd5699c588cb78b4d2fe6d1372fab99ee2f1",
+          "title": "Passing paid leave should be no-brainer for next Congress",
+          "description": "OPINION -- The midterm elections sent a clear mandate to Congress: Voters want change now. They want change that will make their lives more affordable and economically secure ... and they can't afford to wait any longer.",
+          "sourceName": "The Daily Independent At Yourvalley.net",
+          "url": "https://www.yourvalley.net/stories/passing-paid-leave-should-be-a-no-brainer-for-the-next-congress,747465",
+          "publishedAt": "2026-12-16T19:00:00.000Z",
           "sentiment": 0
         },
         {
-          "id": "4632fca0c99c0f42a39469a75ed46fb1fe480cab8b3ee992c4e76732b806b8ad",
-          "title": "Praising compromise, Susan Collins bids farewell to US Senate",
-          "description": "Collins, who has served in the U.S. Senate since 1997 and never missed a vote, gave her farewell address before the U.S. Senate on Tuesday.",
-          "sourceName": "Maine Public",
-          "url": "https://www.mainepublic.org/politics/2026-12-15/praising-compromise-susan-collins-bids-farewell-to-us-senate",
-          "publishedAt": "2026-12-15T22:58:36.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "f59d355cf8ebcbb25a20a1a8913c4bd908c9619ec3b6fabcbda687ce55375b58",
-          "title": "Susan Collins gives sentimental farewell speech on Senate floor",
-          "description": "After 30 years in the upper chamber, this marks Collins' final week of action in the Senate.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/15/susan-collins-gives-sentimental-farewell-speech-on-senate-floor/",
-          "publishedAt": "2026-12-15T21:49:28.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "5346584375f443fc541bd75ccfffe202e2d04d69a5c399015ef07a426f3267b6",
-          "title": "Susan Collins gives sentimental farewell speech on Senate floor",
-          "description": "After 30 years in the upper chamber, this marks Collins' final week of action in the Senate.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/15/susan-collins-gives-sentimental-farewell-speech-on-senate-floor/",
-          "publishedAt": "2026-12-15T21:49:28.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "719e76f22238f4230457b2d795ec3c38ca282f9167d68fbdbc26ebb3d43792db",
-          "title": "Susan Collins gives sentimental farewell speech on Senate floor",
-          "description": "After 30 years in the upper chamber, this marks Collins' final week of action in the Senate.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/15/susan-collins-gives-sentimental-farewell-speech-on-senate-floor/",
-          "publishedAt": "2026-12-15T21:49:28.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "327d43973d11e136d633fd467f42472dff4fe9d5268386c86920f3c49a2b1f99",
-          "title": "Susan Collins urges compromise in farewell to an increasingly partisan Senate",
-          "description": "“It is only through civil discourse and a spirit of cooperation that the people's business gets done,” the five-term senator said.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/15/politics/washington/susan-collins-farewell-speech/",
-          "publishedAt": "2026-12-15T21:40:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "1ee99731ce1d216a0f44381eb79defcd2cf9bb4eb3bc729feb97dca43a33431e",
-          "title": "Susan Collins praises compromise as she bids the Senate farewell in final speech",
-          "description": "Collins’ long tenure will formally end January 3, when Senator-elect Troy Jackson, the Democrat who defeated her in November, will be sworn into office.",
-          "sourceName": "The Boston Globe",
-          "url": "https://www.bostonglobe.com/2026/12/15/nation/susan-collins-senate-speech/",
-          "publishedAt": "2026-12-15T21:39:06.000Z",
-          "sentiment": 1
-        },
-        {
-          "id": "27bf03b8ae3ea6831b8d813daf69d9c13295e00e4bbe7fe706b644fcc5b894a6",
-          "title": "Medical examiner confirms cause of death for UMaine Presque Isle president",
-          "description": "Raymond Rice, the celebrated leader of the public university, took his own life. He was 59.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/15/medical-examiner-confirms-cause-of-death-for-umaine-presque-isle-president/",
-          "publishedAt": "2026-12-15T20:54:37.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "fe61392b1d8b988054f1176fa1fae1a01615968d11c8018147fc48a212c66017",
-          "title": "Medical examiner confirms cause of death for UMaine Presque Isle president",
-          "description": "Raymond Rice, the celebrated leader of the public university, took his own life. He was 59.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/15/medical-examiner-confirms-cause-of-death-for-umaine-presque-isle-president/",
-          "publishedAt": "2026-12-15T20:54:37.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "ff44767e8d18d77fd474ea9483319063d83fd45adf86939bce099e87fe57dce8",
-          "title": "Medical examiner confirms cause of death for UMaine Presque Isle president",
-          "description": "Raymond Rice, the celebrated leader of the public university, took his own life. He was 59.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/15/medical-examiner-confirms-cause-of-death-for-umaine-presque-isle-president/",
-          "publishedAt": "2026-12-15T20:54:37.000Z",
+          "id": "7c5a2346f62a787f551d76e1dfb4b04f6b23ec6e32e140ff2946edccb4bcbc50",
+          "title": "Passing paid leave should be no-brainer for next Congress",
+          "description": "OPINION -- The midterm elections sent a clear mandate to Congress: Voters want change now. They want change that will make their lives more affordable and economically secure ... and they can't afford to wait any longer.",
+          "sourceName": "Independent Newsmedia, Inc.",
+          "url": "https://iniusa.org/stories/passing-paid-leave-should-be-no-brainer-for-next-congress,6782",
+          "publishedAt": "2026-12-16T19:00:00.000Z",
           "sentiment": 0
         }
       ],
@@ -271,142 +1000,124 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0.34464285714285714,
-      "newsSentiment": 0.3642857142857143,
+      "overallSentiment": 0.3833333333333333,
+      "newsSentiment": 0.44166666666666665,
       "socialSentiment": 0.325,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 14,
+        "news": 12,
         "social": 4,
         "youtube": 0,
-        "total": 18
+        "total": 16
       },
       "news": [
         {
-          "id": "026c8f3068aa6e2dcc7c84a0c889ce1ca5479d73aa145c736f6274b5c1c974f0",
-          "title": "Maine cannot balance its budget by borrowing against its public health",
-          "description": "“Reducing current expenditure on disease prevention can increase future expenditure on healthcare.”",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/16/opinion/opinion-contributor/maine-cannot-balance-its-budget-by-borrowing-against-its-public-health-joam40zk0w/",
-          "publishedAt": "2026-12-16T06:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "8618045566e39c8e5892e57823d4b2e1ac1d68c371ed17fe40ed4467ff333b5b",
-          "title": "The Case for 14-Year Public Education",
-          "description": "Making technical and community college free would go a long way toward giving young people and adults the workforce skills to thrive. Some states are well along toward that goal.",
-          "sourceName": "Governing",
-          "url": "https://www.governing.com/workforce/the-case-for-14-year-public-education",
-          "publishedAt": "2026-12-16T05:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "65f89a4dfd3ec4bb86f9103e02c53781520aff66e5ce0cb9a95557d1da46fc9b",
-          "title": "Portland activists hold vigil in response to attack on Milwaukee mosque",
-          "description": "The event in Monument Square aimed to emphasize solidarity between faith communities after 1 man was killed and another was injured in Wisconsin.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/15/portland-activists-hold-vigil-in-response-to-milwaukee-attack-on-mosque/",
-          "publishedAt": "2026-12-16T03:31:09.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "6fb0b5e78cd63384433e368777634bdc76f79213a9e58c96df2cddad29262919",
-          "title": "Pingree to nominate Emily Cain as Maine’s finance commissioner",
-          "description": "AUGUSTA, Maine (WABI) – Governor-elect Hannah Pingree says she will nominate former state lawmaker Emily Cain to serve as Commissioner of the Department of Administrative and Financial Services. The commissioner is the governor’s principal fiscal advisor, prepares the state budget, and coordinates financial planning across state agencies. Cain, who’s from Orono, served in the Maine […] The post Pingree to nominate Emily Cain as Maine’s finance commissioner appeared first on News Pub.",
-          "sourceName": "News Pub",
-          "url": "https://newspub.live/northeast/maine/pingree-to-nominate-emily-cain-as-maines-finance-commissioner/",
-          "publishedAt": "2026-12-16T01:35:07.000Z",
-          "sentiment": 0.7
-        },
-        {
-          "id": "2b57aab27114a22581401e18b319427f2f4883add3ffacbabf01db2881a28cf4",
-          "title": "Pingree to nominate Emily Cain as Maine’s finance commissioner",
-          "description": "The commissioner is the governor’s principal fiscal advisor.",
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/16/pingree-nominate-emily-cain-maines-finance-commissioner/",
-          "publishedAt": "2026-12-16T00:24:00.000Z",
-          "sentiment": 0.7
-        },
-        {
-          "id": "2a310755d9cef271802b7fdbb761b60cfc3dc7e5fa8414d610c24b65688516e5",
-          "title": "Hannah Pingree chooses campaign treasurer, former legislator Emily Cain as her top financial advisor",
-          "description": "Cain spent 10 years in the legislature and six years on the appropriations committee. Experience, she says, will be invaluable in her new role.",
-          "sourceName": "Newscentermaine",
-          "url": "https://www.newscentermaine.com/article/news/politics/maine-politics/hannah-pingree-chooses-emily-cain-as-her-top-financial-advisor/97-86a121b4-dac9-4df2-8629-2cd3f81e6a0e",
-          "publishedAt": "2026-12-15T23:43:59.000Z",
-          "sentiment": 0.8
-        },
-        {
-          "id": "84e9dd17aa110160ad040eb7feb297b7cda4d7b45c494ba4d333394c93851b32",
-          "title": "Gov.-elect Pingree nominates Emily Cain to lead finance agency",
-          "description": "Cain is a former state lawmaker from Orono who helped craft state budgets during her eight years on the Legislature's Appropriations and Financial Affairs Committee.",
-          "sourceName": "Maine Public",
-          "url": "https://www.mainepublic.org/politics/2026-12-15/gov-elect-pingree-nominates-emily-cain-to-lead-finance-agency",
-          "publishedAt": "2026-12-15T23:30:39.000Z",
-          "sentiment": 0.7
-        },
-        {
-          "id": "60bc30dc94bd5c6ce8600943a111420dfbe1f30b467d39cacd6223977b867d41",
-          "title": "Maine House progressives question transfer of efficiency funding to heating subsidies",
-          "description": "Leaders of the House Progressive Caucus said the bill should be amended to increase benefits and avoid raiding funding for Efficiency Maine.",
-          "sourceName": "Maine Public",
-          "url": "https://www.mainepublic.org/climate/2026-12-15/maine-house-progressives-question-transfer-of-efficiency-funding-to-heating-subsidies",
-          "publishedAt": "2026-12-15T22:33:42.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "66254b98f08b664c8d4c282d615caa9d32b478dacbb0c595e9e362b2a200a39f",
-          "title": "Pingree taps Emily Cain to lead state budget office",
-          "description": "Cain is a former legislator and former executive director of EMILY's List. Her nomination is pending legislative approval.",
+          "id": "090fa571ba1d42bb7e5af62a928d410152dec3ce7afb31266b5cd7e13fe85f26",
+          "title": "Pingree chooses former Massachusetts official to lead DHHS",
+          "description": "Andrea Patstone served under both Republican and Democratic governors in Massachusetts.",
           "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/pingree-taps-emily-cain-lead-state-budget-office/74712905",
-          "publishedAt": "2026-12-15T22:03:00.000Z",
-          "sentiment": 0.7
+          "url": "https://www.wmtw.com/article/pingree-chooses-former-massachusetts-official-lead-dhhs/74725399",
+          "publishedAt": "2026-12-16T22:45:00.000Z",
+          "sentiment": 0.5
         },
         {
-          "id": "dd3711f5ecc50a30bfb021ddc1e94d3424c8d1ecb6506a1ca599d5b1119558f6",
-          "title": "Gov.-elect Hannah Pingree backs maternity care recommendations outlined in new report",
-          "description": "Pingree said she wants Maine to be a national model in pioneering ways to reverse the trend of shuttered labor and delivery units.",
-          "sourceName": "Maine Public",
-          "url": "https://www.mainepublic.org/health/2026-12-15/gov-elect-hannah-pingree-backs-maternity-care-recommendations-outlined-in-new-report",
-          "publishedAt": "2026-12-15T21:53:39.000Z",
-          "sentiment": 0.8
-        },
-        {
-          "id": "1c9126e44fc32efbf08f17cde149a39657c85501efc2501a7e2ff06b4d0a6eb0",
-          "title": "MaineHealth had options to keep Lincoln Hospital birthing center open, report finds",
-          "description": "The Damariscotta hospital's birthing center is set to close Friday.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/15/mainehealth-had-options-to-keep-lincoln-hospital-birthing-center-open-report-finds/",
-          "publishedAt": "2026-12-15T21:40:38.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "1a4ee0ee6e1d0488341dbd1e7c0826c3eff5ed743d16f5abf245639dee0b4a85",
-          "title": "MaineHealth had options to keep Lincoln Hospital birthing center open, report finds",
-          "description": "The Damariscotta hospital's birthing center is set to close Friday.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/15/mainehealth-had-options-to-keep-lincoln-hospital-birthing-center-open-report-finds/",
-          "publishedAt": "2026-12-15T21:40:38.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "212444f87e4802ff2fa5391c9f81d726ee8a7772a2c69f4568fb8a2c8e7e7ed4",
-          "title": "MaineHealth had options to keep Lincoln Hospital birthing center open, report finds",
-          "description": "The Damariscotta hospital's birthing center is set to close Friday.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/15/mainehealth-had-options-to-keep-lincoln-hospital-birthing-center-open-report-finds/",
-          "publishedAt": "2026-12-15T21:40:38.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "1113312496d7f659d458015c0e5452c1b035fadb4cd816430ad378267e57240a",
-          "title": "Hannah Pingree taps Emily Cain for budget commissioner",
-          "description": "It will be a big job as the state is facing a budget gap, originally projected as $1 billion but essentially halved with new estimates.",
+          "id": "492a81059670ed6d6f45ae8aaaface5778ca0e18de739510d49a86c60921c00a",
+          "title": "Penobscot County sheriff says 22 trips to Augusta haven’t fixed jail funding",
+          "description": "If state funding doesn’t go up, counties will be forced to decide if keeping sheriff’s departments and emergency call centers fully staffed is worth a tax hike, Sheriff Troy Morton said.",
           "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/15/politics/state-politics/hannah-pingree-nominates-emily-cain-principal-fiscal-advisor/",
-          "publishedAt": "2026-12-15T21:35:00.000Z",
-          "sentiment": 0.7
+          "url": "https://www.bangordailynews.com/2026/12/16/penobscot/penobscot-government/penobscot-county-sheriff-trips-to-augusta-havent-fixed-jail-funding/",
+          "publishedAt": "2026-12-16T22:35:00.000Z",
+          "sentiment": -0.3
+        },
+        {
+          "id": "2402f320d84cd367e19f3cdbf8e3b2dbb7b50e00207723df9fb1f8ebeec31e1f",
+          "title": "Top Maine Democrat proposes 2-year moratorium on birthing center closures",
+          "description": "The Maine Delivers Policy Coalition will lobby for women's health issues in the next state legislative session.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/16/top-maine-democrat-proposes-two-year-moratorium-on-birthing-center-closures/",
+          "publishedAt": "2026-12-16T20:58:07.000Z",
+          "sentiment": 0.4
+        },
+        {
+          "id": "06bf8fbc56d815f28a2c33c8ca87dcfe7288ba6514ffe9b1e598d60154c946d5",
+          "title": "Top Maine Democrat proposes 2-year moratorium on birthing center closures",
+          "description": "The Maine Delivers Policy Coalition will lobby for women's health issues in the next state legislative session.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/16/top-maine-democrat-proposes-two-year-moratorium-on-birthing-center-closures/",
+          "publishedAt": "2026-12-16T20:58:07.000Z",
+          "sentiment": 0.4
+        },
+        {
+          "id": "65f5ebc2c0faa3b729886fbe7b697b2d2116b23b1aba071aaee25dd94043648a",
+          "title": "Top Maine Democrat proposes two-year moratorium on birthing center closures",
+          "description": "The Maine Delivers Policy Coalition will lobby for women's health issues in the next state legislative session.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/16/top-maine-democrat-proposes-two-year-moratorium-on-birthing-center-closures/",
+          "publishedAt": "2026-12-16T20:58:07.000Z",
+          "sentiment": 0.4
+        },
+        {
+          "id": "3706d96b1f3954c03373e7e66145b3103299ab4628bfc325bbf715c23a9dec7f",
+          "title": "How Maine Democrats are working to give Hannah Pingree a day 1 win on heating assistance",
+          "description": "Lawmakers are moving quickly ahead of Pingree's Jan. 6 inauguration.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/16/how-maine-democrats-are-working-to-give-hannah-pingree-a-day-1-win-on-heating-assistance/",
+          "publishedAt": "2026-12-16T20:32:51.000Z",
+          "sentiment": 0.6
+        },
+        {
+          "id": "4822ad2e6ef6d1c36fc82a99290dbaec32382c64b1bff6f262cf48782e63b87f",
+          "title": "How Maine Democrats are working to give Hannah Pingree a day 1 win on heating assistance",
+          "description": "Lawmakers are moving quickly ahead of Pingree's Jan. 6 inauguration.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/16/how-maine-democrats-are-working-to-give-hannah-pingree-a-day-1-win-on-heating-assistance/",
+          "publishedAt": "2026-12-16T20:32:51.000Z",
+          "sentiment": 0.6
+        },
+        {
+          "id": "864b4bd766b25489923a0d59410cf234debc23605cc41d30b2b6084263471644",
+          "title": "How Maine Democrats are working to give Hannah Pingree a Day 1 win on heating assistance",
+          "description": "Lawmakers are moving quickly ahead of Pingree's Jan. 6 inauguration.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/16/how-maine-democrats-are-working-to-give-hannah-pingree-a-day-1-win-on-heating-assistance/",
+          "publishedAt": "2026-12-16T20:32:51.000Z",
+          "sentiment": 0.6
+        },
+        {
+          "id": "3756fad0709de649f7c4c3964eebd3c753712e0e0b0404ca6403db1fea45d0d0",
+          "title": "Franklin County sending letter of support to Gov.-elect Hannah Pingree for Jay data center",
+          "description": "County commissioners believe the proposed center at the former Androscoggin Mill site will be a major economic opportunity.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/16/franklin-county-sending-letter-of-support-to-gov-elect-hannah-pingree-for-jay-data-center/",
+          "publishedAt": "2026-12-16T19:29:54.000Z",
+          "sentiment": 0.5
+        },
+        {
+          "id": "3c54176671aa4da3c346e1139adcb7e3d87fbc9f3640153c64c025d0c7ce43be",
+          "title": "Franklin County sending letter of support to Gov.-elect Hannah Pingree for Jay data center",
+          "description": "County commissioners believe the proposed center at the former Androscoggin Mill site will be a major economic opportunity.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/16/franklin-county-sending-letter-of-support-to-gov-elect-hannah-pingree-for-jay-data-center/",
+          "publishedAt": "2026-12-16T19:29:54.000Z",
+          "sentiment": 0.5
+        },
+        {
+          "id": "35656e62055d733b04029706b9087a062e1117d3eb174e0e06d1d44bd7f08056",
+          "title": "Franklin County sending letter of support to Gov.-elect Hannah Pingree for Jay data center",
+          "description": "County commissioners believe the proposed center at the former Androscoggin Mill site will be a major economic opportunity.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/16/franklin-county-sending-letter-of-support-to-gov-elect-hannah-pingree-for-jay-data-center/",
+          "publishedAt": "2026-12-16T19:29:54.000Z",
+          "sentiment": 0.5
+        },
+        {
+          "id": "493ed1381dd84d9fd25afb0a6c4a1214795b53e3774b1fd3d2b1a6357ca02ece",
+          "title": "Gov.-elect Hannah Pingree taps longtime public health official to lead Maine DHHS",
+          "description": "If confirmed by the state Senate, Andrea \"Andy\" Patstone would take over state government's largest agency, with responsibility for child welfare, Medicaid and many social services programs.",
+          "sourceName": "Maine Public",
+          "url": "https://www.mainepublic.org/health/2026-12-16/gov-elect-hannah-pingree-taps-longtime-public-health-official-to-lead-maine-dhhs",
+          "publishedAt": "2026-12-16T18:36:21.000Z",
+          "sentiment": 0.6
         }
       ],
       "social": [
@@ -448,241 +1159,42 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": 0,
-      "newsSentiment": 0,
+      "overallSentiment": null,
+      "newsSentiment": null,
       "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 3,
+        "news": 0,
         "social": 0,
         "youtube": 0,
-        "total": 3
+        "total": 0
       },
-      "news": [
-        {
-          "id": "7667e1e59733e0494c3c1cdd06f4daa790a0137e433a7be2a974089e126037f9",
-          "title": "Dem Wants John Wayne's Name Off An Airport Over A 1971 Playboy Interview",
-          "description": "\"My father's legacy has never depended on the name of an airport,\" his son responded. ( Published Tuesday, December 15th, 2026 @ 8:50 pm )",
-          "sourceName": "Encnow",
-          "url": "https://www.beaufortcountynow.com/post/99511/dem-wants-john-wayne-s-name-off-an-airport-over-a-1971-playboy-interview.html",
-          "publishedAt": "2026-12-16T01:50:09.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "a6310dc0ccb34826e63668b02b2cb7f1126735aa8115032a5750f9d81a86757e",
-          "title": "House Democrats' majority powered by leftward shifts in nearly all districts",
-          "description": "WASHINGTON — Not long after Democrat Shannon Taylor narrowly lost a primary for Virginia attorney general in June 2025, she started hearing from other elected officials in the commonwealth about challenging Republican Rep. Rob Wittman. Her ...",
-          "sourceName": "Arcamax",
-          "url": "https://www.arcamax.com/politicalnews/s-4365852",
-          "publishedAt": "2026-12-16T00:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "e783ed443f383344f33a8b9159f10af82e1e127e9dbac2b5b27839878670d18d",
-          "title": "Paul LePage discusses tariffs, affordability and rural hospitals ahead of congressional term",
-          "description": "LePage said he expects to disagree with his own party on some issues that negatively affect Maine, pointing to Golden’s willingness to break with his party.",
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/15/paul-lepage-discusses-tariffs-affordability-rural-hospitals-ahead-congressional-term/",
-          "publishedAt": "2026-12-15T21:30:02.000Z",
-          "sentiment": 0
-        }
-      ],
+      "news": [],
       "social": [],
       "youtube": []
     },
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.35,
-      "newsSentiment": 0,
+      "overallSentiment": -0.15000000000000002,
+      "newsSentiment": -1,
       "socialSentiment": 0.7,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 20,
+        "news": 1,
         "social": 2,
         "youtube": 0,
-        "total": 22
+        "total": 3
       },
       "news": [
         {
-          "id": "0ebafcb62ffebcdf3c4d6a6a7db4f36ddb7b28fcb5dd3eda40207d6bf0275728",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "News-herald",
-          "url": "https://www.news-herald.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T08:15:49.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "3e1a576b85bf3d98f4e2364dabd17a2bfe2d8941905ed235060755501ff015b5",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "The Morning Sun",
-          "url": "https://www.themorningsun.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T08:15:42.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "4ab9f7a12517e075c73a87c6231b7de8adf08b79e5b046572e2b9325bc131d5f",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "Oneida Dispatch",
-          "url": "https://www.oneidadispatch.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T08:15:40.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "b7db25b532d9038466183f3cb0026a97d6c43be4d1d282a8e58930b137272324",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "Scranton Times-tribune",
-          "url": "https://www.thetimes-tribune.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T08:15:17.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "03bac4ff16ca550a3b43685572f2f8917addeef9bb960851af817dfb3ef181c9",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "Standardspeaker",
-          "url": "https://www.standardspeaker.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T08:15:17.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "d9c8207d4c0e8000903bc74e36fdc133abb1da4584271beb516100ece7de6346",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "Redlands Daily Facts",
-          "url": "https://www.redlandsdailyfacts.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T05:15:49.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "58d1340bafc0018e1b36c8cb367cb2ab8f1bde71ff31ff7ca949f0c8f4d2c873",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "San Bernardino Sun",
-          "url": "https://www.sbsun.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T05:15:48.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "3a3a24e5cc0776ac10472bc951041f78f98cb4fb1bb45d348eaaea1c538703db",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "Press Enterprise",
-          "url": "https://www.pressenterprise.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T05:15:46.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "7adcab2ddde968d008fefe35be9f84f5a115e1fc2d24af3a033b528eb8f8b22a",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "Inland Valley Daily Bulletin",
-          "url": "https://www.dailybulletin.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T05:15:46.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "ad54774ca2fa2dd445b8e578c998bafd0dd8d2dc88e63c3b62454c41f02efbeb",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "Paradise Post",
-          "url": "https://www.paradisepost.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T05:15:37.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "ce71458922f5de779eb13c4863cb825049b1dbfb3a9b70cd394649d20b2a38e2",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "Santacruzsentinel.com",
-          "url": "https://www.santacruzsentinel.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T05:15:17.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "fc8c331961faa12f0509bc9895860813de02961aefcdbe2fce1c85f73e000b02",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "The Reporter",
-          "url": "https://www.thereporter.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T05:15:17.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "c88f50704a95d6af630be5473977e2db7f4bae1fb79e2f5e3d877a7993351bfa",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "Daily Democrat",
-          "url": "https://www.dailydemocrat.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T05:15:17.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "6fe4555fc5688f9d256e8f7e09b3128788efd5100e8fbd4f49116e9e15db9f35",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "Ukiah Daily Journal",
-          "url": "https://www.ukiahdailyjournal.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T05:15:17.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "359289e1f311b7c3f53da079718784b2866f841bf8a355418cc402e21e8d70fa",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "Marin Independent Journal",
-          "url": "https://www.marinij.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T05:15:17.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "093f7dfe020f110aba6709e687ccc2ad424e3f4d244a958a461ce192430c1f70",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "The Mendocino Beacon",
-          "url": "https://www.mendocinobeacon.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T05:15:17.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "dac83a15b0a0744f1c0a06a51b236e3cd30bad854319fc77b30f3d0f97dd423f",
-          "title": "In a post-election haze, MAHA’s path snarled by varying priorities and identities",
-          "description": "MAHA is struggling to remain politically relevant in the face of a less friendly Congress.",
-          "sourceName": "Times Herald Online",
-          "url": "https://www.timesheraldonline.com/2026/12/16/post-midterm-election-maha/",
-          "publishedAt": "2026-12-16T05:15:17.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "d64a041fc49270cff84b991d0e17bc638725394cb01ae197045eb5c6bd757895",
-          "title": "Schiff and Padilla Probe Trump Administration's Use of $300M TikTok Settlement Funds",
-          "description": "Two California senators demand DOJ explanations over redirecting TikTok settlement money to Trump construction projects, raising constitutional concerns about congressional appropriations power.",
-          "sourceName": "Headtopics",
-          "url": "https://us.headtopics.com/news/schiff-and-padilla-probe-trump-administration-s-use-of-90778651",
-          "publishedAt": "2026-12-16T03:38:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "9af38f23ddb8bf4d7388cfffe8fc823a768ef8efb7ff9ee3866bc647100fdfd3",
-          "title": "Trump’s $300M TikTok Deal Faces New Scrutiny: Could Others Be Next?",
-          "description": "Two California senators are demanding the DOJ explain how $300 million from a TikTok settlement is being used for projects in D.C.",
-          "sourceName": "Newsweek",
-          "url": "https://www.newsweek.com/trumps-300m-tiktok-deal-faces-new-scrutiny-could-others-be-next-12829210",
-          "publishedAt": "2026-12-16T02:03:57.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "61e553b963d0aba0e26a40b13d9fed45f582e2cefa4ad20ea7222e68159d5414",
-          "title": "Trump argues the public exposed to ‘dramatic risks’ if Triumphal Arch isn’t built",
-          "description": "The court filing reads like it was written like Donald Trump himself.",
-          "sourceName": "9news",
-          "url": "https://www.nine.com.au/world-news/usa/trump-argues-the-public-exposed-to-dramatic-risks-if-triumphal-arch-isn-t-built-20261216-p61mu7.html",
-          "publishedAt": "2026-12-15T23:39:35.000Z",
-          "sentiment": 0
+          "id": "97307a635c677acad2b1d5ebc8d2ac88cf89927fc46f4b7a8403c5b37db91a7b",
+          "title": "Salinas praises farm bill’s help for specialty crops, organics, forestry, SNAP",
+          "description": "She expects quick Senate passage after overwhelming House approval U.S. Rep. Andrea Salinas (D-Ore.) was thrilled to see the new farm bill progressing given that she helped shape its support […]",
+          "sourceName": "Capital Press",
+          "url": "https://capitalpress.com/2026/12/16/salinas-praises-farm-bills-help-for-specialty-crops-organics-forestry-snap/",
+          "publishedAt": "2026-12-17T00:20:00.000Z",
+          "sentiment": -1
         }
       ],
       "social": [
@@ -708,87 +1220,78 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.23055555555555554,
-      "newsSentiment": 0,
+      "overallSentiment": -0.18293650793650795,
+      "newsSentiment": 0.14285714285714285,
       "socialSentiment": -0.16666666666666666,
       "youtubeSentiment": -0.525,
       "mentions": {
-        "news": 8,
+        "news": 7,
         "social": 9,
         "youtube": 4,
-        "total": 21
+        "total": 20
       },
       "news": [
         {
-          "id": "cfa42b4a94233478b4b0fc985e8109907ef8634d01a3fe9e7871453a81eef177",
-          "title": "As Sen. Dick Durbin wraps up 44 years in Congress, colleagues hail him as ‘not the stuffy senator type’",
-          "description": "On Jan. 3, the Springfield attorney turned politician will once again be a private citizen for the first time since 1982. “I want to stay active and involved, so I’ve got some options that are on the table already,” Durbin says.",
-          "sourceName": "Wbez",
-          "url": "https://www.wbez.org/politics/2026/12/15/sen-dick-durbin-farewell-44-years-in-congress-illinois-springfield",
-          "publishedAt": "2026-12-15T22:59:53.000Z",
+          "id": "9f7d0f812e7e07477eae69b159077b028111e1d0e0ae3b3ba345536ea8d16410",
+          "title": "General’s promotion to lead NORAD and Northern Command in question",
+          "description": "After a highly contentious Senate hearing where Lt. Gen. Patrick Frank faced tough questions about his decisions before and after a deadly attack in Kuwait, his promotion to lead Colorado Springs-based commands is in question. The Senate will not vote to confirm Frank’s nomination to lead Northern Command and the North American Aerospace Defense Command […]",
+          "sourceName": "Gazette",
+          "url": "https://gazette.com/2026/12/16/generals-promotion-to-lead-norad-and-northern-command-in-question/",
+          "publishedAt": "2026-12-17T01:46:01.000Z",
           "sentiment": 0
         },
         {
-          "id": "ecae65358860c5a21f34eb10341480507bc4d6897768bf1f2a66f5d3bd6ef75f",
-          "title": "Susan Collins gives sentimental farewell speech on Senate floor",
-          "description": "After 30 years in the upper chamber, this marks Collins' final week of action in the Senate.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/15/susan-collins-gives-sentimental-farewell-speech-on-senate-floor/",
-          "publishedAt": "2026-12-15T21:49:28.000Z",
+          "id": "e0f1be133802f32b31ce5c3e7a92d91777393e17be706f27b8f428276a49eae4",
+          "title": "Sen. Angus King celebrates senate passage of America the Beautiful Act",
+          "description": null,
+          "sourceName": "Newsbreak",
+          "url": "https://www.newsbreak.com/news/5074941553975-sen-angus-king-celebrates-senate-passage-of-america-the-beautiful-act",
+          "publishedAt": "2026-12-17T00:00:00.000Z",
+          "sentiment": 1
+        },
+        {
+          "id": "e16e43c3ddc0a7fab2ef222b059b9576c627acec82c6e59aa37fa2a2edb40f0b",
+          "title": "Senate gives up confirmation for CENTCOM’s deputy commander after tense hearing",
+          "description": "The Senate will not vote to confirm Lt. Gen. Patrick Frank after he faced an intense grilling at a Senate hearing.",
+          "sourceName": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4836821/senate-gives-up-confirmation-centcom-deputy-commander/",
+          "publishedAt": "2026-12-16T22:35:14.000Z",
           "sentiment": 0
         },
         {
-          "id": "c3b9e732f316c97d5c89be5f3047594ba7e04e69dfe8e0673456010b66ec4b29",
-          "title": "Susan Collins gives sentimental farewell speech on Senate floor",
-          "description": "After 30 years in the upper chamber, this marks Collins' final week of action in the Senate.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/15/susan-collins-gives-sentimental-farewell-speech-on-senate-floor/",
-          "publishedAt": "2026-12-15T21:49:28.000Z",
+          "id": "24e43472780c2308c5c89893f70effe8971ba7f86bbd6bb2a3779a9c0316830a",
+          "title": "Senate passes America the Beautiful Act to fund national park maintenance",
+          "description": "The bill would reauthorize the Legacy Restoration Fund through 2028 at $1.8 billion a year",
+          "sourceName": "Https://www.valleynewslive.com",
+          "url": "https://www.valleynewslive.com/2026/12/16/senate-passes-america-beautiful-act-fund-national-park-maintenance/",
+          "publishedAt": "2026-12-16T21:34:01.000Z",
           "sentiment": 0
         },
         {
-          "id": "82797134c090989b6b8809985f7cbd46a2ca0ad7a549a3cd0fe2aa68e2409a0e",
-          "title": "Susan Collins gives sentimental farewell speech on Senate floor",
-          "description": "After 30 years in the upper chamber, this marks Collins' final week of action in the Senate.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/15/susan-collins-gives-sentimental-farewell-speech-on-senate-floor/",
-          "publishedAt": "2026-12-15T21:49:28.000Z",
+          "id": "a434cba106c6d4ce32c9670ed910879ecc129582cdbb37d6829701c6bb4ef043",
+          "title": "Leadership gaps amid VA’s health reorganization a concern, lawmakers say",
+          "description": "Organizational changes to the Department of Veterans Affairs’ health agency are nearly complete, but unfilled leadership roles leave lawmakers concerned about the system’s stability.",
+          "sourceName": "Air Force Times",
+          "url": "https://www.airforcetimes.com/news/pentagon-congress/2026/12/16/leadership-gaps-amid-vas-health-reorganization-a-concern-lawmakers-say/",
+          "publishedAt": "2026-12-16T20:07:07.000Z",
           "sentiment": 0
         },
         {
-          "id": "070dc8140cef92f6d703e1742fd91c161d7c4343a4d98972dbfc39264288625b",
-          "title": "Susan Collins urges compromise in farewell to an increasingly partisan Senate",
-          "description": "“It is only through civil discourse and a spirit of cooperation that the people's business gets done,” the five-term senator said.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/15/politics/washington/susan-collins-farewell-speech/",
-          "publishedAt": "2026-12-15T21:40:00.000Z",
+          "id": "9332f64d14e20e429dea7391a7508ef8f7dbc131a477d5e7e0071c231e8da291",
+          "title": "Leadership gaps amid VA’s health reorganization a concern, lawmakers say",
+          "description": "Organizational changes to the Department of Veterans Affairs’ health agency are nearly complete, but unfilled leadership roles leave lawmakers concerned about the system’s stability.",
+          "sourceName": "Military Times",
+          "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/leadership-gaps-amid-vas-health-reorganization-a-concern-lawmakers-say/",
+          "publishedAt": "2026-12-16T20:07:07.000Z",
           "sentiment": 0
         },
         {
-          "id": "9890bd9d70636b4ac1e2d522d889eae9b2a9e389ce8c6e30bdd496fce410a531",
-          "title": "Medical examiner confirms cause of death for UMaine Presque Isle president",
-          "description": "Raymond Rice, the celebrated leader of the public university, took his own life. He was 59.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/15/medical-examiner-confirms-cause-of-death-for-umaine-presque-isle-president/",
-          "publishedAt": "2026-12-15T20:54:37.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "2677cafc3981926a3af08b5e30eddf930be9be5885c25c6b35512dd35752c591",
-          "title": "Medical examiner confirms cause of death for UMaine Presque Isle president",
-          "description": "Raymond Rice, the celebrated leader of the public university, took his own life. He was 59.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/15/medical-examiner-confirms-cause-of-death-for-umaine-presque-isle-president/",
-          "publishedAt": "2026-12-15T20:54:37.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "f3b7429ef40cd2a665627dc5c3a282e6303ae31d89ecfe42c7744e630dd81a14",
-          "title": "Medical examiner confirms cause of death for UMaine Presque Isle president",
-          "description": "Raymond Rice, the celebrated leader of the public university, took his own life. He was 59.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/15/medical-examiner-confirms-cause-of-death-for-umaine-presque-isle-president/",
-          "publishedAt": "2026-12-15T20:54:37.000Z",
+          "id": "236080484cb05da1527a5c43354bf18781df699384d0ace0a94c2c2020888283",
+          "title": "Senate passes bill to fund maintenance projects for national parks",
+          "description": "The bill would reauthorize the National Parks and Public Land Legacy Restoration Fund.",
+          "sourceName": "Wabi",
+          "url": "https://www.wabi.tv/2026/12/16/senate-passes-bill-fund-maintenance-projects-national-parks/",
+          "publishedAt": "2026-12-16T18:21:53.000Z",
           "sentiment": 0
         }
       ],
