@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-16T23:03:15.434Z",
+  "lastUpdated": "2026-12-17T03:13:45.040Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.2843333333333333,
+      "overallSentiment": -0.22199999999999998,
       "newsSentiment": 0,
-      "socialSentiment": 0.147,
+      "socialSentiment": 0.334,
       "mentions": {
         "news": 12,
-        "social": 9,
+        "social": 15,
         "youtube": 1,
-        "total": 22
+        "total": 28
       },
       "news": [
         {
@@ -126,6 +126,54 @@
       ],
       "social": [
         {
+          "id": "1ec5841c7dba75556b5fef679460ef8782b26eb6bb77619314963aaf26a17ab3",
+          "authorHandle": "tedichasse.bsky.social",
+          "postText": "www.bangordailynews.com/2026/12/16/p...",
+          "createdAt": "2026-12-17T02:22:15.639Z",
+          "uri": "at://did:plc:ddyp3xcqiccoylicmy3clahq/app.bsky.feed.post/3n4tgbpm3y224",
+          "sentiment": 0
+        },
+        {
+          "id": "2450f58a07c1d59a0cf2d97f993e1824ce48eaf67b62670224973cbd08f2e1c2",
+          "authorHandle": "stomp250.bsky.social",
+          "postText": "You left out Troy Jackson! He didn't take AIPAC money!",
+          "createdAt": "2026-12-17T00:40:46.659Z",
+          "uri": "at://did:plc:ohsztedfu72wq5zewxlx5ybr/app.bsky.feed.post/3n4tamap4ik2p",
+          "sentiment": 1
+        },
+        {
+          "id": "90a92f7bf1bf1f4a17ff0773306cd3f1a35f773484ead0b4a656e86888600727",
+          "authorHandle": "readgrid.bsky.social",
+          "postText": "Senator-elect Troy Jackson relies on his background as a logger and state legislator to connect with the working class.",
+          "createdAt": "2026-12-16T23:53:34.648Z",
+          "uri": "at://did:plc:bfggb2knuaytsofzqofi4ocd/app.bsky.feed.post/3n4t5xudoio2n",
+          "sentiment": 0.5
+        },
+        {
+          "id": "eb05acbb59dc5956d11da2230e5f09b995bb1beb689031a87461b53a8ae94e9b",
+          "authorHandle": "nextstamina.com",
+          "postText": "Senator-elect Troy Jackson relies on his logger and state lawmaker background to appeal to working-class voters in Maine.",
+          "createdAt": "2026-12-16T23:53:34.647Z",
+          "uri": "at://did:plc:uypucti3laehjouuvvc7jccl/app.bsky.feed.post/3n4t5xuhajk2c",
+          "sentiment": 0.5
+        },
+        {
+          "id": "18adbb75f92151e2b0c92b5a3af8d0288599fa73ff7270d5a66e08c2cf7c9e78",
+          "authorHandle": "news-wire.bsky.social",
+          "postText": "Senator-elect Troy Jackson relies on his background as a logger and state legislator to appeal directly to the working class.",
+          "createdAt": "2026-12-16T23:53:34.645Z",
+          "uri": "at://did:plc:tl4p5gf6advrvxq6a6om5r4b/app.bsky.feed.post/3n4t5xuhkbw25",
+          "sentiment": 0.5
+        },
+        {
+          "id": "8e9b2b4eacba9d70a95e01358480352afc253d823b2ef6226e3bb7833189a268",
+          "authorHandle": "lwtroy88.bsky.social",
+          "postText": "LOVE TROY ❤️JACKSON",
+          "createdAt": "2026-12-16T23:36:39.831Z",
+          "uri": "at://did:plc:d5ueu3z2suqq7bctovhflssb/app.bsky.feed.post/3n4t4zm3bis2d",
+          "sentiment": 1
+        },
+        {
           "id": "e93c75721410c8e35c072399ffd971e3b68c33b4873dc33aa9a5eb15ee413cd4",
           "authorHandle": "eoinhiggins.bsky.social",
           "postText": "Progressive giant Ralph Nader has spoken recently to Abdul El Sayed,  Troy Jackson, and Angie Nixon, he tells @wamc.org",
@@ -215,15 +263,15 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0.2904761904761905,
+      "overallSentiment": 0.31214285714285717,
       "newsSentiment": 0.3642857142857143,
-      "socialSentiment": 0.21666666666666667,
+      "socialSentiment": 0.26,
       "youtubeSentiment": null,
       "mentions": {
         "news": 14,
-        "social": 6,
+        "social": 5,
         "youtube": 0,
-        "total": 20
+        "total": 19
       },
       "news": [
         {
@@ -393,14 +441,6 @@
           "createdAt": "2026-12-16T15:19:51+00:00",
           "uri": "at://did:plc:d5o3s6f5eynrmd2r74voih2t/app.bsky.feed.post/3n4sbbatqze2f",
           "sentiment": 0
-        },
-        {
-          "id": "515b769022b03aeb1a0cefef101596e5bf9d0a601097a31cbe0c32e099fc13e3",
-          "authorHandle": "mainepublic.org",
-          "postText": "Gov.-elect Hannah Pingree nominated a former state lawmaker from Orono, Emily Cain, to lead the state's financial agency as the incoming administration prepares to face a sizable budget shortfall.\nhttps://bit.ly/4fEGhCM",
-          "createdAt": "2026-12-16T00:37:01.109316405Z",
-          "uri": "at://did:plc:fhfcgh73g7y4wjk7tx647lnp/app.bsky.feed.post/3n4qpwm5pkj2c",
-          "sentiment": 0
         }
       ],
       "youtube": []
@@ -453,15 +493,15 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.15,
+      "overallSentiment": 0.175,
       "newsSentiment": 0,
-      "socialSentiment": 0.3,
+      "socialSentiment": 0.35,
       "youtubeSentiment": null,
       "mentions": {
         "news": 20,
-        "social": 4,
+        "social": 2,
         "youtube": 0,
-        "total": 24
+        "total": 22
       },
       "news": [
         {
@@ -661,22 +701,6 @@
           "createdAt": "2026-12-16T11:26:31.045Z",
           "uri": "at://did:plc:4nfbtszujoqjrgpw6k25gxug/app.bsky.feed.post/3n4ru7yr7wc2o",
           "sentiment": 0
-        },
-        {
-          "id": "7be17665d2dc11c5b03f90e650d6b7f8a9d8ed7e3e60e9432245ad46f3393880",
-          "authorHandle": "mariondaze.bsky.social",
-          "postText": "www.theguardian.com/us-news/2026...",
-          "createdAt": "2026-12-15T23:33:12.039Z",
-          "uri": "at://did:plc:kj6xxopntqh4jarf6gtzvnwt/app.bsky.feed.post/3n4qmeih6nk2v",
-          "sentiment": 0
-        },
-        {
-          "id": "c93a76a35eace394f070859029e30568b7097c5e50391f3d23af8c2b7fa2b2bf",
-          "authorHandle": "patesalo-e.bsky.social",
-          "postText": "Pingree, Balint, Ross Probe Possible DOJ Bias in Landmark OpenAI Copyright Fight - Representative Chellie Pingree (.gov)",
-          "createdAt": "2026-12-15T23:22:20Z",
-          "uri": "at://did:plc:li6cac3muamfbv5et2cuclpr/app.bsky.feed.post/3n4qlr4rklm2x",
-          "sentiment": 0.5
         }
       ],
       "youtube": []
@@ -684,15 +708,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.375,
+      "overallSentiment": -0.2601851851851852,
       "newsSentiment": 0,
-      "socialSentiment": -0.6,
+      "socialSentiment": -0.25555555555555554,
       "youtubeSentiment": -0.525,
       "mentions": {
         "news": 8,
-        "social": 10,
+        "social": 9,
         "youtube": 4,
-        "total": 22
+        "total": 21
       },
       "news": [
         {
@@ -770,6 +794,38 @@
       ],
       "social": [
         {
+          "id": "9737655476aaadc1ed19804a18f875e6db735a4ebfcb256f5ebddf962b931492",
+          "authorHandle": "scobiwan2.bsky.social",
+          "postText": "But remember, Bernie is not a Democrat, he is an independent who caucuses with the Democrats, like Angus King.  He was not part of the grift machine, that is why they chose Clinton.  She did have the most government experience of any candidate, ever.  We would still be at least normal.",
+          "createdAt": "2026-12-17T02:46:58.479Z",
+          "uri": "at://did:plc:475vm7ve57adipd7cbavl7lf/app.bsky.feed.post/3n4thnvqpxk2a",
+          "sentiment": 0
+        },
+        {
+          "id": "54aa02d2d2c85bc5f214b5f4a2d9bb09f216c93c8db45015c6ce40e5b18fd97b",
+          "authorHandle": "liselatulippe.bsky.social",
+          "postText": "“Senator, I believe that was provided in the classified study,” Frank told Sen. Angus King (I-Maine).\n\n“And why should that not be public?” King then asked.\n\n“Senator, I'm uncertain as to who provided the redaction in the memo,” the general said.\n l.smartnews.com/p-952nOFEI/Y...",
+          "createdAt": "2026-12-17T00:03:35.812Z",
+          "uri": "at://did:plc:nwohato66ne5f5jg7bdyglsd/app.bsky.feed.post/3n4t6jr73x227",
+          "sentiment": 0
+        },
+        {
+          "id": "aea56089f20d800c04dc26e4365111373983f388ad8ab8dd7807b411a6c6713a",
+          "authorHandle": "maximilianododson.bsky.social",
+          "postText": "VA says RISE is nearly done: 300 functions reorganized, 18 VISNs cut to 5, 33,000 staff lost in FY2026 incl. 1,000 physicians. But Sen. Angus King says 70% of VHA leadership posts are vacant or acting. A reorg that leaves the chairs empty is not finished. (Military Times, Dec 16)",
+          "createdAt": "2026-12-16T23:10:17.370Z",
+          "uri": "at://did:plc:sirc5b3ivuna3xt4ti7zsgul/app.bsky.feed.post/3n4t3kgwgfs27",
+          "sentiment": -0.3
+        },
+        {
+          "id": "2712c2e289a619b9bee1aba4bacca1bacfd8baa415f333370a413d02df4103fb",
+          "authorHandle": "incumbent.vote",
+          "postText": "All five also voted yes when the Senate passed S. 4668 on Sept 28, 77–22 (roll 250), along with 21 other Democrats, 50 Republicans and Angus King. No: 19 Democrats, Bernie Sanders, Rand Paul and Rick Scott. https://www.incumbent.vote/bills/floor-senate-2026-00250",
+          "createdAt": "2026-12-16T23:05:57.135246Z",
+          "uri": "at://did:plc:epobtgmt7qzd5s2lhs232d2m/app.bsky.feed.post/3n4t3cppxg22g",
+          "sentiment": 0
+        },
+        {
           "id": "1092754c17274c7c517f3080c2a1f26ebf5c511d19cc4b0d77cb12c27b4caee1",
           "authorHandle": "jukesgrrl.bsky.social",
           "postText": "Gee, she's almost as old as Sen. Angus King. I'll bet her employers are sorry now that they don't have an age limit for employees.",
@@ -807,46 +863,6 @@
           "postText": "The (TV Series) Shut Eye (2016–2017) (Season 2) is available today on (Vudu) (US) for $9.99 Cast: Jeffrey Donovan, KaDee Strickland, Angus Sampson, David Zayas, Layla Alizada, Aasif Mandvi, Havana Guppy, Rowena King, Lorrie Odom, Dylan Schmid, Mel Harris, Emmanuelle Chriqui",
           "createdAt": "2026-12-16T04:31:58.738Z",
           "uri": "at://did:plc:wub7jjxlq7uaaokl77gvi2zz/app.bsky.feed.post/3n4r52qonmk2m",
-          "sentiment": -1
-        },
-        {
-          "id": "10502992f17fa369d970ca87407d72e5b8bbcf55ec8659900d636c249509c766",
-          "authorHandle": "movies-on-sale.bsky.social",
-          "postText": "The (TV Series) Euphoria (Season 3) is available today on (Vudu) (US) for $12.99 Cast: Zendaya, Hunter Schafer, Sydney Sweeney, Jacob Elordi, Maude Apatow, Angus Cloud, Nika King, Eric Dane, Algee Smith, Barbie Ferreira, Alexa Demie, Storm Reid, John Ales",
-          "createdAt": "2026-12-16T02:24:41.338Z",
-          "uri": "at://did:plc:wub7jjxlq7uaaokl77gvi2zz/app.bsky.feed.post/3n4qvx53o7c2g",
-          "sentiment": -1
-        },
-        {
-          "id": "d8947b7825b3db42ade6c1ec677945ecc51df7780af5a5b792a51de38f7af895",
-          "authorHandle": "movies-on-sale.bsky.social",
-          "postText": "The (TV Series) Euphoria (The Complete Series) is available today on (Vudu) (US) for $29.99 Cast: Zendaya, Hunter Schafer, Sydney Sweeney, Jacob Elordi, Angus Cloud, Alexa Demie, Barbie Ferreira, Nika King, John Ales, Algee Smith, Eric Dane, Maude Apatow, Storm Reid",
-          "createdAt": "2026-12-16T02:24:34.459Z",
-          "uri": "at://did:plc:wub7jjxlq7uaaokl77gvi2zz/app.bsky.feed.post/3n4qvwwjqgk2g",
-          "sentiment": -1
-        },
-        {
-          "id": "48d94977d6662a6e56b559468b9e8d6d8a38237e0c48ec38a356c62c4e28c17d",
-          "authorHandle": "zombiefeet.bsky.social",
-          "postText": "Angus is king of double speak. Total shitbag.",
-          "createdAt": "2026-12-16T01:45:45.776Z",
-          "uri": "at://did:plc:csqiiy2vdzghfoqu5r4jllif/app.bsky.feed.post/3n4qtrjpxws22",
-          "sentiment": -1
-        },
-        {
-          "id": "0963ec7263908fca7ede3cae0238a6890471b10a787b7fe7d0be57ac2761d5d0",
-          "authorHandle": "jbrubaker.bsky.social",
-          "postText": "Inaugural poster in the Wells station (Angus King-signed)",
-          "createdAt": "2026-12-16T01:41:24.372Z",
-          "uri": "at://did:plc:d6yfcwvgaklmxsglnz4lhvhf/app.bsky.feed.post/3n4qtjqgnjk2j",
-          "sentiment": 0
-        },
-        {
-          "id": "27970bf3d118b690caa5503c292043e252a15203278405faf5ba1442517fa367",
-          "authorHandle": "collinswatch.bsky.social",
-          "postText": "Still a bit silly -- just scrap the anti-democratic nonsense -- but a way more productive stance than what Angus King has been putting out there. And Cortez Masto is up for reelection in 2028 in a purple state!\n\nAngus needs to wake up and folks are probably going to need to wake him up. #MEpolitics",
-          "createdAt": "2026-12-16T01:15:09.008Z",
-          "uri": "at://did:plc:kvityvfmxlhrepqg5kugljtd/app.bsky.feed.post/3n4qs2s2c622t",
           "sentiment": -1
         }
       ],
