@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-17T10:07:44.566Z",
+  "lastUpdated": "2026-12-17T16:34:02.647Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.23591666666666666,
+      "overallSentiment": -0.21925000000000003,
       "newsSentiment": 0,
-      "socialSentiment": 0.29225,
+      "socialSentiment": 0.34225,
       "mentions": {
         "news": 12,
-        "social": 17,
+        "social": 16,
         "youtube": 1,
-        "total": 30
+        "total": 29
       },
       "news": [
         {
@@ -126,6 +126,14 @@
       ],
       "social": [
         {
+          "id": "fef36f24da1e02b8f1c8bdad318d5533b58c95c68950a8f72d7f9fd3bb74cb21",
+          "authorHandle": "artisttom1.bsky.social",
+          "postText": "One of the best political news stories of 2026 was Troy Jackson's win in the Senate race. You got my vote. Knowing how to dress is much better than the label or the store where it was purchased. You're looking great, Sen. Jackson!",
+          "createdAt": "2026-12-17T10:17:02.023Z",
+          "uri": "at://did:plc:d4anxn72fkmjtwxs34mrqzup/app.bsky.feed.post/3n4uasodke22y",
+          "sentiment": 0.8
+        },
+        {
           "id": "7234038d84e2b34fd92340acf72a5168a9345aa8f487c2bc672414903619f71d",
           "authorHandle": "wsbt22.bsky.social",
           "postText": "Senator-elect Troy Jackson, the Maine Democrat, is maintaining the persona he donned over the course of his campaign.\nhttps://bit.ly/4BE55Dw",
@@ -139,14 +147,6 @@
           "postText": "How does that saying go ... ?\n\nYou can't eat road salt oops I mean AI tokens...\n\nwww.jacksonformaine.com/answers-meet...",
           "createdAt": "2026-12-17T05:45:27.388Z",
           "uri": "at://did:plc:tszndsg6tlgig754zv7cnzjn/app.bsky.feed.post/3n4trn2kpv22n",
-          "sentiment": 0
-        },
-        {
-          "id": "1ec5841c7dba75556b5fef679460ef8782b26eb6bb77619314963aaf26a17ab3",
-          "authorHandle": "tedichasse.bsky.social",
-          "postText": "www.bangordailynews.com/2026/12/16/p...",
-          "createdAt": "2026-12-17T02:22:15.639Z",
-          "uri": "at://did:plc:ddyp3xcqiccoylicmy3clahq/app.bsky.feed.post/3n4tgbpm3y224",
           "sentiment": 0
         },
         {
@@ -252,14 +252,6 @@
           "createdAt": "2026-12-16T16:50:11.250Z",
           "uri": "at://did:plc:bfhqkxkar6f4chsdcig2b342/app.bsky.feed.post/3n4sgcrcwsc2z",
           "sentiment": -0.3828
-        },
-        {
-          "id": "eef88a941140ba3d27274dc5acdfd232a615ff375e2be13647d6d78aa2213ed4",
-          "authorHandle": "wbur.org.web.brid.gy",
-          "postText": "",
-          "createdAt": "2026-12-16T14:40:57.000Z",
-          "uri": "at://did:plc:276ax7x753tqfyx7d34uheuj/app.bsky.feed.post/3n4sjr577lzp2",
-          "sentiment": null
         }
       ],
       "youtube": [
@@ -279,15 +271,15 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0.31214285714285717,
+      "overallSentiment": 0.34464285714285714,
       "newsSentiment": 0.3642857142857143,
-      "socialSentiment": 0.26,
+      "socialSentiment": 0.325,
       "youtubeSentiment": null,
       "mentions": {
         "news": 14,
-        "social": 5,
+        "social": 4,
         "youtube": 0,
-        "total": 19
+        "total": 18
       },
       "news": [
         {
@@ -449,14 +441,6 @@
           "createdAt": "2026-12-16T16:34:16.053Z",
           "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n4sfgcq2zk2s",
           "sentiment": 0
-        },
-        {
-          "id": "0b5055fb5d8f3e54717ddc21bb59f9ef1e1f6236ee7540b139c36ee0eab440ae",
-          "authorHandle": "pressherald.com",
-          "postText": "Hannah Pingree names new health agency leader",
-          "createdAt": "2026-12-16T15:19:51+00:00",
-          "uri": "at://did:plc:d5o3s6f5eynrmd2r74voih2t/app.bsky.feed.post/3n4sbbatqze2f",
-          "sentiment": 0
         }
       ],
       "youtube": []
@@ -509,9 +493,9 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.175,
+      "overallSentiment": 0.35,
       "newsSentiment": 0,
-      "socialSentiment": 0.35,
+      "socialSentiment": 0.7,
       "youtubeSentiment": null,
       "mentions": {
         "news": 20,
@@ -703,20 +687,20 @@
       ],
       "social": [
         {
+          "id": "d63e3c5b0b104c784d7f1ee37c0c04533f7a843eb6b155a6a0f94995d28d9d95",
+          "authorHandle": "pressherald.com",
+          "postText": "Chellie Pingree, the stage is yours | Douglas Rooks",
+          "createdAt": "2026-12-17T12:02:59+00:00",
+          "uri": "at://did:plc:d5o3s6f5eynrmd2r74voih2t/app.bsky.feed.post/3n4ugq5h6qr2b",
+          "sentiment": 0.7
+        },
+        {
           "id": "de628a0b88b232b107e639ba61c59fb2286431ee5842fd6dd50cbce349be1f3b",
           "authorHandle": "rjritzel.bsky.social",
           "postText": "Excellent @theguardian.com interview with Maine's @pingree.house.gov, longtime chair of the House Arts Caucus on all things Trump and aesthetics. www.theguardian.com/us-news/2026...",
           "createdAt": "2026-12-16T17:38:23.619Z",
           "uri": "at://did:plc:nmkesvc7oqfv4j4su3smshya/app.bsky.feed.post/3n4siyxowxs2n",
           "sentiment": 0.7
-        },
-        {
-          "id": "d0d2ed05a22c6b462e4367ce30a7c6834d9e036a809284926df1101ced1dd129",
-          "authorHandle": "bears-1.bsky.social",
-          "postText": "www.rawstory.com/trump-park-m...",
-          "createdAt": "2026-12-16T11:26:31.045Z",
-          "uri": "at://did:plc:4nfbtszujoqjrgpw6k25gxug/app.bsky.feed.post/3n4ru7yr7wc2o",
-          "sentiment": 0
         }
       ],
       "youtube": []
@@ -810,6 +794,22 @@
       ],
       "social": [
         {
+          "id": "48ff3bf37283dc622dc1b5275031820c641bde8f394fc1b08ea24bf9123330c9",
+          "authorHandle": "anitafellows4.bsky.social",
+          "postText": "•  Scott Colom (MS, senator-elect) •  Catherine Cortez Masto (NV) •  John Fetterman (PA) •  Ruben Gallego (AZ) •  Kirsten Gillibrand (NY) •  Mazie Hirono (HI) •  Mark Kelly (AZ) •  Angus King (ME) •  Jack Reed (RI) •  Jacky Rosen",
+          "createdAt": "2026-12-17T15:35:25.814Z",
+          "uri": "at://did:plc:7c3fh7fygw66ryoozm5x6ceh/app.bsky.feed.post/3n4uslzedm22h",
+          "sentiment": 0
+        },
+        {
+          "id": "8c15d1d8ef8d6614b1126fdb97a37502c0e91b06fc6c8a1249fb01170ed3d0bc",
+          "authorHandle": "bill-bot.bsky.social",
+          "postText": "S5981\nA bill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the S...\n\n📢 Introduced in Senate\n\nhttps://congress.gov/bill/119th-congress/senate-bill/5981\n\n#S5981 #congress119 #senate #independent #congress #newbill",
+          "createdAt": "2026-12-17T12:15:44.197Z",
+          "uri": "at://did:plc:gighpuzx2cisqc7kkcjlerec/app.bsky.feed.post/3n4uhgwlkcz2t",
+          "sentiment": 0
+        },
+        {
           "id": "7e8bbde46441a5ab25d0826bfd28941ee385c63af6c13ba65754df5737cac7c3",
           "authorHandle": "congvotetracker.bsky.social",
           "postText": "Did Not Vote\nKirsten Gillibrand (D) NY\nJames Justice (R) WV\nMark Kelly (D) AZ\nAngus King (I) ME\nMitch McConnell (R) KY\nChristopher Murphy (D) CT\nJeanne Shaheen (D) NH\nTina Smith (D) MN\nThomas Tillis (R) NC\nMark Warner (D) VA\n2/2",
@@ -863,22 +863,6 @@
           "postText": "Maine's independent streak has made for some quirky results. Angus King served as an Independent governor and now senator, and Susan Collins held her seat for nearly 30 years until losing to Troy Jackson.\n\nDemocrats were close to controlling everything, but LePage's win prevented that from happening",
           "createdAt": "2026-12-16T21:19:38.794Z",
           "uri": "at://did:plc:r2wew37repqtwhf63wysczrn/app.bsky.feed.post/3n4svelxr222u",
-          "sentiment": 0
-        },
-        {
-          "id": "31449b1c9c44eea987a862f5ce5cd673da5ecff7a605b220b537656112b99232",
-          "authorHandle": "music-genre-ator.bsky.social",
-          "postText": "🎺 The algorithm has spoken: freak indiginous hardcore 🎺\n\nTop tracks:\n• Серебряная Свадьба - Не стыдно\n• Supernova 2018 - Loul\n• Indidginus - Babylon King (feat Teba)\n• Indidginus - Lost Coast (feat Colin Angus)\n\nGenerate yours: https://www.musicgenre.site/freak-indiginous-hardcore",
-          "createdAt": "2026-12-16T14:04:29.700Z",
-          "uri": "at://did:plc:6oqfknmnuhr5oklwhhpcnejq/app.bsky.feed.post/3n4s52l4lac2i",
-          "sentiment": 0
-        },
-        {
-          "id": "4ea26ed6cafeffb70144a1ed0edd21813270549dd3f21806b110b7e831250735",
-          "authorHandle": "anitafellows4.bsky.social",
-          "postText": "  John Fetterman (PA)\n•  Ruben Gallego (AZ)\n•  Kirsten Gillibrand (NY)\n•  Mazie Hirono (HI)\n•  Mark Kelly (AZ)\n•  Angus King (ME)\n•  Jack Reed (RI)\n•  Jacky Rosen (NV)\n•  Brian Schatz (HI)\n•  Mark Warner (VA)\n•  Sheldon Whitehouse (RI",
-          "createdAt": "2026-12-16T13:39:38.254Z",
-          "uri": "at://did:plc:7c3fh7fygw66ryoozm5x6ceh/app.bsky.feed.post/3n4s3nzxxec2v",
           "sentiment": 0
         }
       ],
