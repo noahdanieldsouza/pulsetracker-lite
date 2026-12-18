@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-18T05:02:59.143Z",
+  "lastUpdated": "2026-12-18T11:14:49.174Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.2625037037037037,
+      "overallSentiment": 0.21597777777777774,
       "newsSentiment": 0.10000000000000003,
-      "socialSentiment": -0.012488888888888895,
+      "socialSentiment": -0.15206666666666668,
       "mentions": {
         "news": 93,
-        "social": 10,
+        "social": 7,
         "youtube": 1,
-        "total": 104
+        "total": 101
       },
       "news": [
         {
@@ -909,30 +909,6 @@
           "createdAt": "2026-12-17T14:02:23.000Z",
           "uri": "at://did:plc:5vw7qxcaenqkstcby2a7pkrt/app.bsky.feed.post/3n4v2zupihf22",
           "sentiment": null
-        },
-        {
-          "id": "fef36f24da1e02b8f1c8bdad318d5533b58c95c68950a8f72d7f9fd3bb74cb21",
-          "authorHandle": "artisttom1.bsky.social",
-          "postText": "One of the best political news stories of 2026 was Troy Jackson's win in the Senate race. You got my vote. Knowing how to dress is much better than the label or the store where it was purchased. You're looking great, Sen. Jackson!",
-          "createdAt": "2026-12-17T10:17:02.023Z",
-          "uri": "at://did:plc:d4anxn72fkmjtwxs34mrqzup/app.bsky.feed.post/3n4uasodke22y",
-          "sentiment": 0.8
-        },
-        {
-          "id": "7234038d84e2b34fd92340acf72a5168a9345aa8f487c2bc672414903619f71d",
-          "authorHandle": "wsbt22.bsky.social",
-          "postText": "Senator-elect Troy Jackson, the Maine Democrat, is maintaining the persona he donned over the course of his campaign.\nhttps://bit.ly/4BE55Dw",
-          "createdAt": "2026-12-17T08:00:13.860355569Z",
-          "uri": "at://did:plc:r2zq365s6dtxgx47cvs4oixl/app.bsky.feed.post/3n4tz62jwtl2h",
-          "sentiment": 0
-        },
-        {
-          "id": "532b5eb5eb2cdef2c6057b0a8ecbc661f8097eb03116f3dfb1d390f665d24253",
-          "authorHandle": "mit1975eecs.bsky.social",
-          "postText": "How does that saying go ... ?\n\nYou can't eat road salt oops I mean AI tokens...\n\nwww.jacksonformaine.com/answers-meet...",
-          "createdAt": "2026-12-17T05:45:27.388Z",
-          "uri": "at://did:plc:tszndsg6tlgig754zv7cnzjn/app.bsky.feed.post/3n4trn2kpv22n",
-          "sentiment": 0
         }
       ],
       "youtube": [
@@ -1140,15 +1116,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": 0.2624338624338624,
+      "overallSentiment": 0.263003663003663,
       "newsSentiment": 0.14285714285714285,
-      "socialSentiment": 0.04444444444444444,
+      "socialSentiment": 0.04615384615384615,
       "youtubeSentiment": 0.6,
       "mentions": {
         "news": 7,
-        "social": 9,
+        "social": 13,
         "youtube": 1,
-        "total": 17
+        "total": 21
       },
       "news": [
         {
@@ -1217,6 +1193,46 @@
       ],
       "social": [
         {
+          "id": "62d811be595cc12b1e2f3d23910c0bcdb0cd23cdf3a24dbdca91d581b42efa7c",
+          "authorHandle": "sg1954.bsky.social",
+          "postText": "7. Others are leaning no. Sen. Mark Warner of Virginia: \"I don't think we ought to get rid of the filibuster.\"\n\nSen. Angus King of Maine said in 2021 that democracy is \"more important than any Senate rule.\" Now he says the last two years changed his mind, and the filibuster is important.",
+          "createdAt": "2026-12-18T09:57:15.613Z",
+          "uri": "at://did:plc:klpscxolozwe7ujgebhhj5dr/app.bsky.feed.post/3n4wq6advuu2l",
+          "sentiment": -1
+        },
+        {
+          "id": "3cdefb1d5ae50d2fe99a951d3d2e8d94cb09b6c3eb429373ad89f97249a27bf0",
+          "authorHandle": "sg1954.bsky.social",
+          "postText": "5. The 12 who hadn't committed as of that count:\n\nChuck Schumer, NY\nBrian Schatz, HI\nBernie Sanders, VT\nPeter Welch, VT\nSheldon Whitehouse, RI\nTammy Baldwin, WI\nChris Coons, DE\nMark Warner, VA\nAngus King, ME\n\nAnd three newly elected:\nRoy Cooper, NC\nMary Peltola, AK\nScott Colom, MS",
+          "createdAt": "2026-12-18T09:57:15.611Z",
+          "uri": "at://did:plc:klpscxolozwe7ujgebhhj5dr/app.bsky.feed.post/3n4wq6advus2l",
+          "sentiment": 0
+        },
+        {
+          "id": "719e92ca23e875f3307f032c8216b33c85ce478d7bdab1bcc8e5c0dc2ccf779b",
+          "authorHandle": "formalgrass.bsky.social",
+          "postText": "Sen. Angus King wants AI developers to help fund a $1 billion recovery program for critical infrastructure hit by cyberattacks.\nournews.live/u/angus-king...",
+          "createdAt": "2026-12-18T08:54:44.254Z",
+          "uri": "at://did:plc:vqhg3bigkvgvoyvsm5sfqov4/app.bsky.feed.post/3n4wmogriec2a",
+          "sentiment": 1
+        },
+        {
+          "id": "3bba09f8be58f88cf32125ce76be37a94ee9391333f0c773584472256d60f830",
+          "authorHandle": "canadianpolling.bsky.social",
+          "postText": "\"Should it be mandatory or optional for an elected politician to swear an oath the King before take their seat?\"\n\nCPC:\nOptional: 50%\nMandatory: 37%\n\nLPC:\nOptional: 48%\nMandatory: 38%\n\nNDP:\nOptional: 65%\nMandatory: 24%\n\nBQ:\nOptional: 90%\nMandatory: 4%\n\nAngus Reid / Dec 16, 2026",
+          "createdAt": "2026-12-18T06:27:21.294Z",
+          "uri": "at://did:plc:2oxlnaoierkgu6jl645tg7va/app.bsky.feed.post/3n4wegvhrac2u",
+          "sentiment": 0
+        },
+        {
+          "id": "9e43d9a4319c78c26753d9c9dabf5ec6197f99b9beb115ce9e1de2f301328ef9",
+          "authorHandle": "canadianpolling.bsky.social",
+          "postText": "\"Should it be mandatory or optional for an elected politician to swear an oath the King before take their seat?\"\n\nCanada:\nOptional: 51%\nMandatory: 33%\n\nOutside Quebec:\nOptional: 45%\nMandatory: 38%\n\nQuebec:\nOptional: 68%\nMandatory: 20%\n\nAngus Reid / Dec 16, 2026",
+          "createdAt": "2026-12-18T06:25:37.821Z",
+          "uri": "at://did:plc:2oxlnaoierkgu6jl645tg7va/app.bsky.feed.post/3n4wedss2ec2u",
+          "sentiment": 0
+        },
+        {
           "id": "e8c94f0b8d3e4cd92654b494def474efb006fde62e39747df228757d23fa623c",
           "authorHandle": "maineiac7.bsky.social",
           "postText": "The headline could just as easily been about Angus  King, right? Well, we're sure to see more of this \"final\" and\"last\" fluff for a couple more weeks and then it truly is Bye Bye Susan.",
@@ -1279,14 +1295,6 @@
           "createdAt": "2026-12-17T12:15:44.197Z",
           "uri": "at://did:plc:gighpuzx2cisqc7kkcjlerec/app.bsky.feed.post/3n4uhgwlkcz2t",
           "sentiment": 0
-        },
-        {
-          "id": "7e8bbde46441a5ab25d0826bfd28941ee385c63af6c13ba65754df5737cac7c3",
-          "authorHandle": "congvotetracker.bsky.social",
-          "postText": "Did Not Vote\nKirsten Gillibrand (D) NY\nJames Justice (R) WV\nMark Kelly (D) AZ\nAngus King (I) ME\nMitch McConnell (R) KY\nChristopher Murphy (D) CT\nJeanne Shaheen (D) NH\nTina Smith (D) MN\nThomas Tillis (R) NC\nMark Warner (D) VA\n2/2",
-          "createdAt": "2026-12-17T06:21:04.281189+00:00",
-          "uri": "at://did:plc:wt4e77abedwdqdy73saa4xps/app.bsky.feed.post/3n4ttmqlyct2e",
-          "sentiment": -0.2
         }
       ],
       "youtube": [
