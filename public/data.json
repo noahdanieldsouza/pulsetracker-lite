@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T11:14:49.174Z",
+  "lastUpdated": "2026-12-18T16:50:51.162Z",
   "windowHours": 24,
   "politicians": [
     {
@@ -10,9 +10,9 @@
       "socialSentiment": -0.15206666666666668,
       "mentions": {
         "news": 93,
-        "social": 7,
+        "social": 6,
         "youtube": 1,
-        "total": 101
+        "total": 100
       },
       "news": [
         {
@@ -901,14 +901,6 @@
           "createdAt": "2026-12-17T19:23:45.527Z",
           "uri": "at://did:plc:wqksmrbexroywrioamjacesa/app.bsky.feed.post/3n4v7ec6zas23",
           "sentiment": -0.6124
-        },
-        {
-          "id": "04989f1c362c9ad91d4bde2ef4691c3a0203a060f8aa37868794ae2dcf2325fa",
-          "authorHandle": "almanacofamericanpolitics.substack.com.web.brid.gy",
-          "postText": "",
-          "createdAt": "2026-12-17T14:02:23.000Z",
-          "uri": "at://did:plc:5vw7qxcaenqkstcby2a7pkrt/app.bsky.feed.post/3n4v2zupihf22",
-          "sentiment": null
         }
       ],
       "youtube": [
@@ -928,15 +920,15 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0.22083333333333333,
+      "overallSentiment": 0.3958333333333333,
       "newsSentiment": 0.44166666666666665,
-      "socialSentiment": 0,
+      "socialSentiment": 0.35,
       "youtubeSentiment": null,
       "mentions": {
         "news": 12,
-        "social": 1,
+        "social": 2,
         "youtube": 0,
-        "total": 13
+        "total": 14
       },
       "news": [
         {
@@ -1050,6 +1042,14 @@
       ],
       "social": [
         {
+          "id": "0e96fdea0d9fb8e563621d17ea767db0eafcc104f7a9fd1f1faf33d5d9ed966e",
+          "authorHandle": "maineequaljustice.bsky.social",
+          "postText": "Earlier this year, members of the EJPC and MEJ staff met with now Governor-elect Hannah Pingree to talk about many issues, including housing and food security. We are looking forward to working together with the Governor and the legislature in 2027 to make real changes happen for Maine people.",
+          "createdAt": "2026-12-18T13:34:53.760Z",
+          "uri": "at://did:plc:67k4a6a7heu2xvr7rj37nkqz/app.bsky.feed.post/3n4x4dgbbpp2u",
+          "sentiment": 0.7
+        },
+        {
           "id": "27fbe18b12498840abcc70d354e34c2ea65676356dfcbdb73acc4f05550608b0",
           "authorHandle": "bangordailynews.bsky.social",
           "postText": "If confirmed, Noel Taylor would be the first woman to lead the Maine Department of Transportation.",
@@ -1063,32 +1063,41 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": null,
+      "overallSentiment": -1,
       "newsSentiment": null,
-      "socialSentiment": null,
+      "socialSentiment": -1,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 0,
+        "social": 1,
         "youtube": 0,
-        "total": 0
+        "total": 1
       },
       "news": [],
-      "social": [],
+      "social": [
+        {
+          "id": "fdcc579b8d52630058e87b392e3b3a37437d19e4d8b12754f12701f27ae54cce",
+          "authorHandle": "ambodian.bsky.social",
+          "postText": "Paul LePage would have been even worse.",
+          "createdAt": "2026-12-18T16:00:15.985Z",
+          "uri": "at://did:plc:etd26gorhoh6m7ee7yfri4w2/app.bsky.feed.post/3n4xehdq4fc2x",
+          "sentiment": -1
+        }
+      ],
       "youtube": []
     },
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": -0.15000000000000002,
+      "overallSentiment": -1,
       "newsSentiment": -1,
-      "socialSentiment": 0.7,
+      "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
         "news": 1,
-        "social": 1,
+        "social": 0,
         "youtube": 0,
-        "total": 2
+        "total": 1
       },
       "news": [
         {
@@ -1101,24 +1110,15 @@
           "sentiment": -1
         }
       ],
-      "social": [
-        {
-          "id": "d63e3c5b0b104c784d7f1ee37c0c04533f7a843eb6b155a6a0f94995d28d9d95",
-          "authorHandle": "pressherald.com",
-          "postText": "Chellie Pingree, the stage is yours | Douglas Rooks",
-          "createdAt": "2026-12-17T12:02:59+00:00",
-          "uri": "at://did:plc:d5o3s6f5eynrmd2r74voih2t/app.bsky.feed.post/3n4ugq5h6qr2b",
-          "sentiment": 0.7
-        }
-      ],
+      "social": [],
       "youtube": []
     },
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": 0.263003663003663,
+      "overallSentiment": 0.2553113553113553,
       "newsSentiment": 0.14285714285714285,
-      "socialSentiment": 0.04615384615384615,
+      "socialSentiment": 0.02307692307692308,
       "youtubeSentiment": 0.6,
       "mentions": {
         "news": 7,
@@ -1192,6 +1192,30 @@
         }
       ],
       "social": [
+        {
+          "id": "fd8a701d953c0188983490c905a54332788d7a050bdf4bd0e6f7346ee03f88a6",
+          "authorHandle": "bangordailynews.bsky.social",
+          "postText": "Angus King has pitched a $1 billion fund that AI companies would pay into as hospitals, water systems, and small towns and cities face AI-supercharged cyberattacks. www.bangordailynews.com/2026/12/18/p...",
+          "createdAt": "2026-12-18T14:24:03.452Z",
+          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n4x73ddwr72b",
+          "sentiment": -0.1
+        },
+        {
+          "id": "aa6b0a39db746d6b4b248c90e3a2fda3bb7ee19c5a0613b3dd2ca865303832b3",
+          "authorHandle": "dave1agar.bsky.social",
+          "postText": "Chuck the Oath? Half say swearing of allegiance to King should be optional for politicians when taking their seats\nangusreid.org/oath-allegia...",
+          "createdAt": "2026-12-18T12:18:33.684Z",
+          "uri": "at://did:plc:nibu4sqcfd7upw7kxgb5nt5g/app.bsky.feed.post/3n4wy2vo4322b",
+          "sentiment": 0
+        },
+        {
+          "id": "aad68a579cddca4f63b7c0ae1c6031c90b51eb0ba92af49a4e2de0d8d718e79c",
+          "authorHandle": "mikestarace.bsky.social",
+          "postText": "There should no longer be any doubt about the choice ahead: It’s the filibuster or democracy. Senator Angus King, the Maine Independent...who had earlier rejected calls to reform the filibuster...recently concluded “democracy itself is more important than any Senate rule.” Exactly.",
+          "createdAt": "2026-12-18T12:07:51.820Z",
+          "uri": "at://did:plc:zjxvf45d2a6pwnygvyf3sxzf/app.bsky.feed.post/3n4wxhrjwrs2x",
+          "sentiment": 0.8
+        },
         {
           "id": "62d811be595cc12b1e2f3d23910c0bcdb0cd23cdf3a24dbdca91d581b42efa7c",
           "authorHandle": "sg1954.bsky.social",
@@ -1271,30 +1295,6 @@
           "createdAt": "2026-12-17T18:19:29.779Z",
           "uri": "at://did:plc:7yapm7awqgzowye5pv32kgca/app.bsky.feed.post/3n4v3rf32as23",
           "sentiment": -1
-        },
-        {
-          "id": "fb5cad1b7705edf3d27ea60cac185020d5ac2c58476aff712b847a42a8810ceb",
-          "authorHandle": "mainenewsroom.com",
-          "postText": "12/17 Maine Senator Angus King on President Trump’s overnight veto of bill requiring release of remaining Epstein files: “What does he have to hide?” #maine #MEpolitics",
-          "createdAt": "2026-12-17T16:36:35.642801Z",
-          "uri": "at://did:plc:f57d5h4u4j526q4huh7vtnx5/app.bsky.feed.post/3n4uvzf35wu2y",
-          "sentiment": 1
-        },
-        {
-          "id": "48ff3bf37283dc622dc1b5275031820c641bde8f394fc1b08ea24bf9123330c9",
-          "authorHandle": "anitafellows4.bsky.social",
-          "postText": "•  Scott Colom (MS, senator-elect) •  Catherine Cortez Masto (NV) •  John Fetterman (PA) •  Ruben Gallego (AZ) •  Kirsten Gillibrand (NY) •  Mazie Hirono (HI) •  Mark Kelly (AZ) •  Angus King (ME) •  Jack Reed (RI) •  Jacky Rosen",
-          "createdAt": "2026-12-17T15:35:25.814Z",
-          "uri": "at://did:plc:7c3fh7fygw66ryoozm5x6ceh/app.bsky.feed.post/3n4uslzedm22h",
-          "sentiment": 0
-        },
-        {
-          "id": "8c15d1d8ef8d6614b1126fdb97a37502c0e91b06fc6c8a1249fb01170ed3d0bc",
-          "authorHandle": "bill-bot.bsky.social",
-          "postText": "S5981\nA bill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the S...\n\n📢 Introduced in Senate\n\nhttps://congress.gov/bill/119th-congress/senate-bill/5981\n\n#S5981 #congress119 #senate #independent #congress #newbill",
-          "createdAt": "2026-12-17T12:15:44.197Z",
-          "uri": "at://did:plc:gighpuzx2cisqc7kkcjlerec/app.bsky.feed.post/3n4uhgwlkcz2t",
-          "sentiment": 0
         }
       ],
       "youtube": [
