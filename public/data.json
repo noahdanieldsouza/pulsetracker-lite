@@ -1,856 +1,73 @@
 {
-  "lastUpdated": "2026-12-18T16:50:51.162Z",
+  "lastUpdated": "2026-12-18T17:27:00.991Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.21597777777777774,
-      "newsSentiment": 0.10000000000000003,
+      "overallSentiment": 0.1270888888888889,
+      "newsSentiment": -0.16666666666666666,
       "socialSentiment": -0.15206666666666668,
       "mentions": {
-        "news": 93,
+        "news": 6,
         "social": 6,
         "youtube": 1,
-        "total": 100
+        "total": 13
       },
       "news": [
         {
-          "id": "020eb9375ba42f24f3d92bcd241f4b9cdb0656549db37c91471341f1eb4f818b",
+          "id": "e5cf3ca8ec3a458c2638a3653c64564d0a39e82e2657394222ef31ced318e026",
           "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
-          "sourceName": "Times Herald Online",
-          "url": "https://www.timesheraldonline.com/2026/12/17/senate-farewells-republicans/",
-          "publishedAt": "2026-12-17T05:22:21.000Z",
+          "description": "Sen. Darline Graham's composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years.",
+          "sourceName": "Abc Columbia",
+          "url": "https://www.abccolumbia.com/2026/12/17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
+          "publishedAt": "2026-12-17T20:50:57.000Z",
+          "sentiment": -0.5
+        },
+        {
+          "id": "2685a6bbf9072b53075c38dc692b790c59f9cd9474b2aeabe58e8d62f33953dd",
+          "title": "Meet Troy Jackson’s new Senate office leadership team",
+          "description": "Jackson is assembling a team before his Senate term starts on Jan. 3.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/17/meet-troy-jacksons-new-senate-office-leadership-team/",
+          "publishedAt": "2026-12-17T20:25:35.000Z",
           "sentiment": 0
         },
         {
-          "id": "fce75c2da80467c100c6c3cb68215322fee917c6107d30ab00642d7017478bf5",
+          "id": "91d4888c22c2d2afb775090a1803fb9d9fe6bf6d9b59e86222ee928926bad4f0",
+          "title": "Meet Troy Jackson’s new Senate office leadership team",
+          "description": "Jackson is assembling a team before his Senate term starts on Jan. 3.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/17/meet-troy-jacksons-new-senate-office-leadership-team/",
+          "publishedAt": "2026-12-17T20:25:35.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1135aae35ffead43bd2244b087feb6f8aa761c940d134db86fe848e8f1c05170",
+          "title": "Meet Troy Jackson’s new Senate office leadership team",
+          "description": "Jackson is assembling a team before his Senate term starts on Jan. 3.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/17/meet-troy-jacksons-new-senate-office-leadership-team/",
+          "publishedAt": "2026-12-17T20:25:35.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "5e12bfe3a611ebd76f01106a31bb0e68e6979b7d2363d5e8e2609d14dda061a1",
+          "title": "Monitor looks at incoming crop of senators and their nuclear views",
+          "description": "A month from now the U.S. Senate will have 19 members who were not there a month ago. This includes one senator, sworn in only this week, to fill out an unexpired term, after serving 18 years in the Senate previously. It also includes one as-yet-to-be-decided appointment and 17 others elected during the November mid-terms […]",
+          "sourceName": "Exchangemonitor",
+          "url": "https://www.exchangemonitor.com/monitor-looks-at-incoming-crop-of-senators-and-their-nuclear-views-2/",
+          "publishedAt": "2026-12-17T19:58:41.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "eb07254c7507faa0ae7208c33bdea29b2169159f9ff55994988eea007e3815b0",
           "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
-          "sourceName": "Monterey Herald",
-          "url": "https://www.montereyherald.com/2026/12/17/senate-farewells-republicans/",
-          "publishedAt": "2026-12-17T05:22:21.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "42f17a8928493cd49cacbe4d0088dd38e01631c5221bb87ce8e62773d2d5f6b2",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
-          "sourceName": "Marin Independent Journal",
-          "url": "https://www.marinij.com/2026/12/17/senate-farewells-republicans/",
-          "publishedAt": "2026-12-17T05:22:21.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "8fa12025cb6389039fe9f45bb86335a164db56e117a131296d8a39023ffff99d",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
-          "sourceName": "The Reporter",
-          "url": "https://www.thereporter.com/2026/12/17/senate-farewells-republicans/",
-          "publishedAt": "2026-12-17T05:22:21.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "5f88cba6e8efb4af8798d63738dda5f52a651d44f1d4f69af52e35b6f1634327",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
-          "sourceName": "Press Enterprise",
-          "url": "https://www.pressenterprise.com/2026/12/17/senate-farewells-republicans/",
-          "publishedAt": "2026-12-17T05:22:21.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "cdf072e064623680af5cfc1ce09ae44ccdb32eed7157719e285c4afc9af5936b",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
-          "sourceName": "San Bernardino Sun",
-          "url": "https://www.sbsun.com/2026/12/17/senate-farewells-republicans/",
-          "publishedAt": "2026-12-17T05:22:21.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "60b948e4010987cfb873f87bf4f8ff7f7163f05591020989ad5408e0ed4472ea",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
-          "sourceName": "Paradise Post",
-          "url": "https://www.paradisepost.com/2026/12/17/senate-farewells-republicans/",
-          "publishedAt": "2026-12-17T05:22:21.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "d977741068d08d5f9f5f51a1894163a78c877bd9faa7dc505b4948e83570bb84",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
-          "sourceName": "Ukiah Daily Journal",
-          "url": "https://www.ukiahdailyjournal.com/2026/12/17/senate-farewells-republicans/",
-          "publishedAt": "2026-12-17T05:22:21.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "a326688e0811194c62c578fc3435fb0f85eac3f3f8c6ab8a3aaed05b7729b1fa",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
-          "sourceName": "The Mendocino Beacon",
-          "url": "https://www.mendocinobeacon.com/2026/12/17/senate-farewells-republicans/",
-          "publishedAt": "2026-12-17T05:22:21.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "7056b4b4e717dfaf0ec3bc80d23de3e450d33401685823600cd6702f2a81bf08",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
-          "sourceName": "Daily Democrat",
-          "url": "https://www.dailydemocrat.com/2026/12/17/senate-farewells-republicans/",
-          "publishedAt": "2026-12-17T05:22:21.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "2d613f645aa880a269e18b3839240ffa5622bc42d12db1394c2c7b8761b72f6a",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
-          "sourceName": "Santacruzsentinel.com",
-          "url": "https://www.santacruzsentinel.com/2026/12/17/senate-farewells-republicans/",
-          "publishedAt": "2026-12-17T05:22:21.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "7fc397bfaca1c4a5c523a0da97b450c4d8979fe2b71f2d07f04c71946e6cdb0f",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "The Senate is navigating a moment of profound change as 20 members cast their final votes.",
-          "sourceName": "Lake County Record-bee",
-          "url": "https://www.record-bee.com/2026/12/17/senate-farewells-republicans/",
-          "publishedAt": "2026-12-17T05:22:21.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "0e2acb6cff8ff4115aa9711f741152f681f70bc02f645602ba3734ecdb885658",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "WASHINGTON (AP) — Sen. Darline Graham’s composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years. “I hope we have made you proud,” she said. “And to my dear...",
-          "sourceName": "Wtop News",
-          "url": "https://wtop.com/us-politics/2026/12/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
-          "publishedAt": "2026-12-17T05:15:33.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "d0cc7e3dcaae55780b033623edcb69321b052f330dc5e07e5aa6791378d5de4b",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority",
-          "sourceName": "Wgau Radio",
-          "url": "https://www.wgauradio.com/news/politics/tearful-farewells/RY5GQR6NEI2N3HZ4ZTHWSNT534/",
-          "publishedAt": "2026-12-17T05:10:40.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "e59f0c862611486d53cee956f9d71460aef9b5e9c1d8fdf2a6460a84344c4dd4",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Information about Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "sourceName": "Wral Television",
-          "url": "https://www.wral.com/news/ap/bed93-tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
-          "publishedAt": "2026-12-17T05:08:19.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "44c60cf6e0b7accb0b735dbb8ef40ced05a9652b3643b7f5c910f28d8d40c66c",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "WASHINGTON (AP) — Sen. Darline Graham’s composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham , and thanked the people of South Carolina for allowing them to",
-          "sourceName": "Wbal Broadcasting",
-          "url": "https://www.wbal.com/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority",
-          "publishedAt": "2026-12-17T05:06:04.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "235e1ace39afd0594ad931741a18e18a21bdf4b1860532c2e9ce2a00db124ea8",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "WASHINGTON (AP) — Sen. Darline Graham’s composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years. “I hope we have made you proud,” she said. “And to my dear […]",
-          "sourceName": "Infonews.ca",
-          "url": "https://infonews.ca/news/8012575/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
-          "publishedAt": "2026-12-17T05:05:40.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "fb9f4674251cb899352c656e5d5ef2740f2dc6be6c937fbdb61e2b1ed686f1cb",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "WASHINGTON (AP) — Sen. Darline Graham's composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years.",
-          "sourceName": "Winnipeg Free Press",
-          "url": "https://www.winnipegfreepress.com/world/2026/12/17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority",
-          "publishedAt": "2026-12-17T05:05:40.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "fa9bc96c47e9ad79545fba80fc80d5211b8ea02bf9f5a5708017024674fb91b0",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "WASHINGTON (AP) — Sen. Darline Graham's composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for…",
-          "sourceName": "The Star",
-          "url": "https://www.thestar.com/news/world/united-states/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_3b4fefc8-2ebc-5359-a3de-a4a75ad38155.html",
-          "publishedAt": "2026-12-17T05:05:40.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "fa053a0303b6ad2032356aeb02eb8e7a07425dffcf9c4198c1c7331fe7516293",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
-          "sourceName": "Registernh",
-          "url": "https://www.nhregister.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
-          "publishedAt": "2026-12-17T05:05:29.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "08d2db8cb85d2e650b7f245abd42717caee1b873c545ad5046e48770dabb63f9",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
-          "sourceName": "Plainview Daily Herald",
-          "url": "https://www.myplainview.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
-          "publishedAt": "2026-12-17T05:05:29.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "b1124c4098abc5cc023d901791f4b1a880f5ceb230e02f2ae748f15723004594",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
-          "sourceName": "Thehour",
-          "url": "https://www.thehour.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
-          "publishedAt": "2026-12-17T05:05:29.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "5d6d59007d228edf2747d3c8e9b60ce46c42b8cdc21cf6c3c6bfdadaf4f1f901",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
-          "sourceName": "News Times",
-          "url": "https://www.newstimes.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
-          "publishedAt": "2026-12-17T05:05:29.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "74eba945c3dc8a1292bd72736e7914de37f6e7704cbfa949d661d73a4936b00d",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "WASHINGTON (AP) — Sen. Darline Graham's composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years.",
-          "sourceName": "Local 10 News",
-          "url": "https://www.local10.com/news/politics/2026/12/17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
-          "publishedAt": "2026-12-17T05:05:19.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "9dba068f65270a404ea2449674070ef44ab7c86ca17aff4aeae99c1dfc8d9f7b",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
-          "sourceName": "Houston Chronicle",
-          "url": "https://www.houstonchronicle.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "c3fd0219aab0507a87f78631c8b1a8cce724e75448d1645513ead628eec33548",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are…",
-          "sourceName": "Dailygazette.com",
-          "url": "https://www.dailygazette.com/ap/washington/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_206ad783-be96-56e6-af31-40f60438c49f.html",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "06ace429e213cf0fad813e3cc9e8f623491895b6b276e8bc96cb03064773194a",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are…",
-          "sourceName": "Wv News",
-          "url": "https://www.wvnews.com/newsfeed/politics/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_2561659b-1eb7-5117-bb91-a6b3ad86e6bf.html",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "f7b152b548723cbd19c2cbdc8f0efd0f086dafa3b4a189372de5cdc50154fc45",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are…",
-          "sourceName": "Winchesterstar",
-          "url": "https://www.winchesterstar.com/associated_press/washington/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_87a142d8-be9b-53cd-b116-25f4e2822c98.html",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "747175129ff51ea67ac2ee8b7048af2a13e7fa5e68ed1db298aee8f0fe071c54",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
-          "sourceName": "Times Union",
-          "url": "https://www.timesunion.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "d4886ffb3f196f4d0948e95d0020a9291b8a89131ad2742952677dc34c81a0ad",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Senate Majority Leader John Thune, of S.D., second from right, flanked by, from left, Sen. Tom Cotton, R-Ark., Sen. Shelley Moore Capito, R-W.Va., and Senate Majority Whip John Barrasso, of Wyo., speaks with reporters on Capitol Hill, Tuesday, Dec. 15, 2026, in Washington. (AP Photo/Mark Schiefelbein)(AP Photo/Mark Schiefelbein) WASHINGTON (AP) — Sen. Darline Graham’s composure […]",
-          "sourceName": "The Journal",
-          "url": "https://www.the-journal.com/articles/associated-press/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "17a4bc762742abbbb7a51258a2985fef49094e87957a0a077e37eb02645af8e7",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
-          "sourceName": "Beaumont Enterprise",
-          "url": "https://www.beaumontenterprise.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "6fe12ccc694ca3e4992402ff901bc338ed6948a2b45b9e2291ff034f43dad89f",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are…",
-          "sourceName": "Dnronline",
-          "url": "https://www.dnronline.com/associated_press/national/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_3e2b1043-0725-5170-a39a-d9c09c47c791.html",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "3ea85689acde7237dcbacc498b470fe730cab1815634f810849c08841472743c",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are…",
-          "sourceName": "Nvdaily",
-          "url": "https://www.nvdaily.com/associated_press_national/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_f0baef3f-e9aa-509f-955f-2893744660f0.html",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "cdd7b81ea96af0d15cda92a1c6054b3fb893ad20163f2c91f25e8c03d9a1c49c",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are…",
-          "sourceName": "Beloit Daily News",
-          "url": "https://www.beloitdailynews.com/news/national-news/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_f4b241e0-613b-587b-8aee-1e72dbac6965.html",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "26247e92734a6b068bb269fdd623661f6401e092cf893a5b638954fabe1b73be",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
-          "sourceName": "Big Rapids News",
-          "url": "https://www.bigrapidsnews.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "adc55d64529d6d7480421813fb74d98a6fe39b75fa87e9489cda778f727ad3ce",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "WASHINGTON (AP) — Sen. Darline Graham's composure began to break as she glanced at the nearby photo of her brother, the late Sen.",
-          "sourceName": "Semissourian",
-          "url": "https://www.semissourian.com/world/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority-75366e3b",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "a8bcc497e83ca36af0b9a2632f5f0991420c59ce12f0d030636e948af87c383c",
-          "title": "Tearful Senate farewells as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are urging those who will remain to keep Senate traditions like the filibuster, while others call for change. The speeches offer glimpses into senators' personal lives and achievements. They're also a bracing reminder of the GOP’s extraordinary fall from early 2025, when they swept into the majority. After their election losses this year, Republicans will have only 44 seats in the 100-member Senate next year.",
-          "sourceName": "Apnews",
-          "url": "https://apnews.com/article/senate-republicans-farewell-speeches-midterms-bed931f206b825c2a884e2d7f9d50229",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "1b9a6ed0dd64adbbb9e68f57de877efb0cd3444f0a4b24950599d328dd668fbc",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
-          "sourceName": "Laredo Morning Times Online",
-          "url": "https://www.lmtonline.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "ffab9ca2e6ff0369181e4ba8c36967fab1d1b524f65dba2b5e3437edd53689bc",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors...",
-          "sourceName": "San Antonio Express-news",
-          "url": "https://www.expressnews.com/news/politics/article/tearful-farewells-echo-through-senate-as-22585198.php",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "db685005ab14094352ffbb5026fbdfa17024f506011c4e62aa2fb99b335962bc",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Senate Majority Leader John Thune, of S.D., second from right, flanked by, from left, Sen. Tom Cotton, R-Ark., Sen. Shelley Moore Capito, R-W.Va., and Senate Majority Whip John Barrasso, of Wyo., speaks with reporters on Capitol Hill, Tuesday, Dec. 15, 2026, in Washington. (AP Photo/Mark Schiefelbein)(AP Photo/Mark Schiefelbein) WASHINGTON (AP) — Sen. Darline Graham’s composure […]",
-          "sourceName": "Durango Herald",
-          "url": "https://www.durangoherald.com/articles/associated-press/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "d44e846ee7d17c0242ae65253d251999c38b2192004c66e5fa758cda51e4d365",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority. The Republicans leaving office are reflecting on their careers and calling on their successors to work in a bipartisan manner. Several are…",
-          "sourceName": "Hastingstribune",
-          "url": "https://www.hastingstribune.com/ap/agriculture/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/article_5dc5a66e-e4e3-57de-a281-4ba96befe034.html",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "6eb9d2357d9a0ff2c41527c25ed4658531f017ab21f34acc3b28b878fbfd0dd8",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "WASHINGTON (AP) — Sen. Darline Graham's composure began to break as she glanced at the nearby photo of her brother, the late Sen.",
-          "sourceName": "Daily American Republic",
-          "url": "https://www.darnews.com/world/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority-e1d29bb4",
-          "publishedAt": "2026-12-17T05:04:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "bab1f25a7f8e7f378a207ad82ca75c822fef678a2b5d8803e602c7c756b55ee5",
-          "title": "Tearful Farewells Echo Through Senate as Republicans Brace for Life in the Minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority",
-          "sourceName": "Usnews",
-          "url": "https://www.usnews.com/news/politics/articles/2026-12-17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority",
-          "publishedAt": "2026-12-17T05:04:15.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "c2a5aedb20393c1fd25de173027ccd1533c8881acb5905bf3a87b5b2a0a5c328",
-          "title": "Emotional goodbyes mark the end of an era for departing Republican senators",
-          "description": "WASHINGTON (AP) — Sen. Darline Graham's composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years. “I hope we have made you proud,” she said. “And to my dear brother Lindsey, I hope I've made you proud, too. You will be forever loved, forever missed and never forgotten.” Republicans have spent the final days of their Senate majority in a scramble to keep the government open, confirm more conservative judges and finalize other agenda items before they're relegated in January to their thinnest ranks since 2011. They've also spent a lot of time saying goodbye. A somber procession unfolded this month as Republicans came to the Senate floor one after another to deliver often emotional farewell speeches to a place that, for many, represents the pinnacle of their careers. Longtime staff have been sitting a few feet away while family members, often dabbing their eyes, watch from the gallery above. At the end, other senators have been lining up to give their departing colleagues a hug. The parting words have included calls for bipartisanship, advice for future senators and occasional humor, as when Sen. Bill Cassidy, R-La., compared life in politics to his prior career performing colonoscopies. The speeches are a reminder of the GOP's fall The sheer number of departures has served as a bracing reminder of the GOP's extraordinary fall from early 2025, when President Donald Trump was just inaugurated to a second term and Republicans were newly in charge of the Senate. With full power in Washington, even the most bipartisan-minded GOP senators deferred to Trump on nearly everything, letting him set much of the agenda and supporting his Cabinet members even as they acknowledged deep concerns about some of them. Almost two years later, Senate Republicans suffered an election wipeout, unable to even hold a seat in South Carolina, a longtime party stronghold where Graham lost to Democrat Annie Andrews. The GOP also lost in Texas, Mississippi and Kansas along with more traditionally competitive territory like Michigan. Their conference will shrink next year from 52 members to 44, a deep electoral hole that could keep them in the minority well past 2028. As they make their exits, few Republicans are praising Trump, eager instead to highlight their proudest accomplishments and how they worked across the aisle to get them done, an approach rarely embraced by the president. “That is when we are at our best,” Cassidy, who was ousted in his state’s primary after Trump endorsed his opponent, said of bipartisanship. Sen. Thom Tillis of North Carolina, who opted against reelection after breaking with Trump on a massive tax and spending bill, urged fellow Republicans to “transition into a minority in a Senate that is willing to work with Democrats on behalf of the American people.” “Republicans, show some humility and grace as we move forward,” he said. Graham and Sen. John Cornyn, R-Texas, also urged humility. “Winning a majority doesn't mean you can stop persuading others of your point of view or try to find common ground,” Cornyn said. The Senate is experiencing a moment of change One of Washington's most tradition-bound institutions, the Senate is navigating a moment of profound change as 20 members — one-fifth of the chamber — cast their final votes. Most of the departures are due to Republican retirements or losses. Their successors are often younger and less tied to the customs of the past, prompting departing senators to make one last call for preserving some of the chamber's rituals. The shift is surfacing most urgently in the debate over the filibuster. Former President Barack Obama, himself a former senator, recently added to Democratic calls to end the practice and lower the threshold for advancing bills to a simple majority. Incoming Senate Majority Leader Chuck Schumer hasn't made a commitment. Several outgoing Republican senators urged against a change, insisting the filibuster is what makes the Senate unique and fosters bipartisan cooperation. “Getting a bill through the Senate is supposed to be hard by design,” said Cornyn, who also lost a primary to a Trump-backed opponent. “It's like running a gauntlet. That is a feature, not a bug.” Tillis dismissed arguments for getting rid of the filibuster as “lipstick on a pig.” But Sen. Cynthia Lummis, R-Wyo., who didn't seek reelection, bemoaned the Senate's “ossified rules” and called for “doing away with the filibuster.” For some, the speeches offer an opportunity to reflect on the arc of their careers. Sen. Susan Collins, R-Maine, attracted a particularly large crowd, including 10 Democrats, as she recounted nearly 30 years in office that will end after she was defeated by Democrat Troy Jackson. She spoke of her alliance with the late Sen. Joe Lieberman, a Connecticut Democrat who later became an independent. Pointing to Sen. Dick Durbin, the Illinois Democrat who is also exiting, she highlighted early fights against the tobacco industry. “Let me simply observe that the most effective of my colleagues have understood that civility and compromise are the keys to progress,” she said. The speeches were also notable for what was left unsaid. Collins didn't address her controversial vote to confirm Brett Kavanaugh to the Supreme Court. Cassidy described his 2021 vote to convict Trump in the impeachment trial over the Jan. 6 attack on the Capitol as “the best vote I ever took in my life.” He didn't mention his decisive vote to confirm Robert F. Kennedy Jr. as Health and Human Services secretary. Senators offer a window into their private lives Still, the farewells offered unique windows into the private lives of the senators who will no longer roam Capitol Hill with looks of power and determination. Several broke down as they described the role spouses and other family members played in supporting them through the ups and downs of public life. Addressing his wife as “sweetie,” Tillis thanked her for providing “a foundation and grounding that, without it, I know I would not be standing in this chamber today.” For their part, the handful of Democrats who are leaving the Senate were far more optimistic, a reminder of their fortunes after the party's dominance in the midterms. Sen. Amy Klobuchar, the Minnesota Democrat who is leaving to become governor, said, “I am not leaving out of anger or frustration.” “I truly believe that this is an exciting and exhilarating time to be a United States senator,” she said. As for outgoing three-term Sen. Jeanne Shaheen of New Hampshire, who was also her state's first female elected governor, she said she and her husband might take a few classes in ballroom dancing. “We are pretty good jitterbuggers,” she said. This article originally appeared on Associated Press at https://www.yahoo.com/news/politics/articles/tearful-farewells-echo-senate-republicans-050415078.html",
-          "sourceName": "Yahoo! News",
-          "url": "https://www.yahoo.com/news/politics/articles/tearful-farewells-echo-senate-republicans-050415078.html",
-          "publishedAt": "2026-12-17T05:04:15.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "155c54ce76b6dc75cf44774b196004b9dfa63fad8d90231dda63518d442d2052",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority.",
-          "sourceName": "Wsls",
-          "url": "https://www.wsls.com/news/politics/2026/12/17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
-          "publishedAt": "2026-12-17T05:04:15.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "320c359577052f5ec4def3c531386f5426bd1e5494f63ecf3a5b46a3773d34dc",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority.",
-          "sourceName": "Wkmg",
-          "url": "https://www.clickorlando.com/news/politics/2026/12/17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
-          "publishedAt": "2026-12-17T05:04:15.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "b33ac5d13101902256dc150d8ca9a4e53c663083730583e49aa7fc1ca784f00c",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "WASHINGTON (AP) — Sen. Darline Graham’s composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years. “I hope we have made you proud,” she said. “And to my dear […]",
-          "sourceName": "Ktar News 92.3",
-          "url": "https://ktar.com/national-news/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority",
-          "publishedAt": "2026-12-17T05:04:15.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "50fbbc2942f720a15f7d9ad5f0146064ea4d352e784aa186aeebe26ab8428761",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "WASHINGTON (AP) — Sen. Darline Graham’s composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years. “I hope we have made you proud,” she said. “And to my dear […] The post Tearful farewells echo through Senate as Republicans brace for life in the minority appeared first on Whatfinger Wire News.",
-          "sourceName": "Whatfinger News",
-          "url": "https://mynorthwest.com/national/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/4313096",
-          "publishedAt": "2026-12-17T05:04:15.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "1d6ffd3ee57db2905a2741f830757944ee0763b228334c04d9cdf399e347e5c9",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority.",
-          "sourceName": "Ksat",
-          "url": "https://www.ksat.com/news/politics/2026/12/17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
-          "publishedAt": "2026-12-17T05:04:15.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "22cb2e9434e86f4c076cf0e59195aa8c748f12eedc20f3e028f988786e4fa51b",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "WASHINGTON (AP) — Sen. Darline Graham’s composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years. “I hope we have made you proud,” she said. “And to my dear […]",
-          "sourceName": "Tri-city Record Nm",
-          "url": "https://www.tricityrecordnm.com/articles/associated-press-new-mexico/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
-          "publishedAt": "2026-12-17T05:04:15.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "e3fdb4de491e763e8abbf59b48841921cb32847968fa3f72140935d7b430fdb5",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority.",
-          "sourceName": "News4jax",
-          "url": "https://www.news4jax.com/news/politics/2026/12/17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
-          "publishedAt": "2026-12-17T05:04:15.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "b4368e558846cb50ba88d91008af15c9e3616afbedf5306879ffd2e60c00087d",
-          "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-          "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority.",
-          "sourceName": "Clickondetroit",
-          "url": "https://www.clickondetroit.com/news/politics/2026/12/17/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
-          "publishedAt": "2026-12-17T05:04:15.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "4b35364073ef83315ac16179314e7567e59a9bb5b3b6c62ee8662aef78881d7f",
-          "title": "Sen.-elect Troy Jackson names chief of staff, senior leadership team",
-          "description": "Jackson announced that Kayla vanWieringen will serve as his chief of staff.",
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/16/sen-elect-troy-jackson-names-chief-staff-senior-leadership-team/",
-          "publishedAt": "2026-12-16T23:05:16.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "fe51ad270110b8786ebd7a039b95197172420006e0b5eeaeefbb8d7bd335c97f",
-          "title": "AOC’s Supreme Court Math Always Seems to Add Four Seats",
-          "description": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) had a history lesson ready when a reporter asked her about packing the Supreme Court. America...",
-          "sourceName": "Pjmedia.com",
-          "url": "https://pjmedia.com/david-manney/2026/12/16/aocs-supreme-court-math-always-seems-to-add-four-seats-n4960476",
-          "publishedAt": "2026-12-16T23:04:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "6921e04be8ec74906ed5d8762292ed4183bfe6af8fd9b41a53e4f23100c1da27",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Wlos Television",
-          "url": "https://wlos.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:04.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "a57f749d170b6268df2ee4baffc0612bee4e333fa87a094ce43785893d36902e",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Fox San Antonio",
-          "url": "https://foxsanantonio.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:04.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "9dc6f1e589250d0ddbc82da2192cea60b937431b6123fd929b4bf2b3b1488202",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Wgme Television",
-          "url": "https://wgme.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:04.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "f1457829409b861f3ddfe40c21bfcc8fccb0345e1b30440c1468efd57193c143",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Turnto10",
-          "url": "https://turnto10.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:04.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "82e20fbdc9140aaf5a399aacbdc99fbda7ed05cf08821283e7cd8e4908cce506",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Wach",
-          "url": "https://wach.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:04.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "17355a7e9293e82b4d02300ec07adcf95e7dc476262b310a8e284db7b0bd21e8",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Kmph News",
-          "url": "https://kmph.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:04.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "b33d5469bafee0097bfe47fc9a75c0500d41d29b0a588a57dac719022d287af8",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Katu News",
-          "url": "https://katu.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:04.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "1380b1b0255e1545d7247f4daa1e1e6eaf5c5b41084fc9d2c3bc4e7b9372d854",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Fox 11 Online",
-          "url": "https://fox11online.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:04.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "0aa676f148df3befeb339189f731882117a78282e35b4410156b83e80f5e38de",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Abc 33/40 News",
-          "url": "https://abc3340.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:04.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "6457ca1df8e301347f2551363474e3c000e253db3142b14edbd257127d14a821",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "American Broadcasting Company News Four",
-          "url": "https://abcnews4.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:04.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "c181ec8043e4332d2e2d601162c2ebc6f6b9298284a46092e48e98da81129369",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Komo News",
-          "url": "https://komonews.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "37e739b07720c5a5a7b4fb5c0d1013c8c45a503774485852c1a808642e57090a",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Coastal Abc",
-          "url": "https://coastalabc.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "1a7a68edff731d331b864facdf17f0c29fda7b8ecf85ad68bca3f4d88d7dd679",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Wwmt",
-          "url": "https://wwmt.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "dd801059b4730774c74273cdd009c448bdcc009a53ae735ea6ef52904655a33b",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Kfox14",
-          "url": "https://kfoxtv.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "a259a1ad1f432933e5a29a62d7e1c1ec7c2be9b7cd822aa9318af1633951f786",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Stl 30 – St. Louis Local News",
-          "url": "https://stl30.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "3035f5444151ae4dfa120a14778c289109143589930b4fd81ee98607818d8c90",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Fox 17 News",
-          "url": "https://fox17.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "9bb94e9f862423b55c7c625ca9b29f6bd6b0c33d4c2465cb843966822a75dc88",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "My Fox 28 Columbus",
-          "url": "https://myfox28columbus.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "5ebd6eb2c3def0f48d7258ba3be481644e8dcc0ec3dc297c183a84be0a26cd6b",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "My News 4",
-          "url": "https://mynews4.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "8f3d58a9e4ac5131dc19c70372c3bf8a099f9be69643c8515c8e8faaff1fe63a",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Kutv",
-          "url": "https://kutv.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "9149040a4d44b641e1019cd242d9f95b9812e83f3fb1cd4ccf835b8ae513eada",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Bakersfield Now",
-          "url": "https://bakersfieldnow.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "feb0bc739ef5b164d658875ac161e404c315678e4986cee7bd73adc9829b0cfa",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Ksnv",
-          "url": "https://news3lv.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "a09e7dd797ef236d6e830907ee0725bf06f360c054233618aa9d40b8eb6ee540",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Cbs Austin",
-          "url": "https://cbsaustin.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "c03f87bca23b66132491dbc837491e57ffff730b82df586c67f5361a97e4b946",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Local 12 News",
-          "url": "https://local12.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "565f36e6e34371a04eb0e77a72a4358008edaf9a0e92a5fd796902e1684018d2",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Ktul",
-          "url": "https://ktul.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "341875912e032822e41b4c54ea922ba56465734345d223dd933016a904eff404",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "American Broadcasting Company Forty Five",
-          "url": "https://abc45.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "92132147b4254ffa23b4bebc08a4ab07c86bbf823e75dd360987133d1bf7906a",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Wchs Television",
-          "url": "https://wchstv.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:03.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "689b9ba7c4c62cf8f80a000fadce20dde5dc60d9f16c88806ef85296cf21e180",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Wtvc",
-          "url": "https://newschannel9.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:02.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "ccc1fbd9ab0f32260343022caf85e277ef5b3c19a4002b75d068794234b1b332",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Wutv29",
-          "url": "https://wutv29.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:02.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "cf4d3ee7d182a4661d7017433f129b76ec2d8f9db14fd50ca3ecf486bd84945c",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "El Paso News",
-          "url": "https://cbs4local.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:02.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "cc7a5d1b7bc22141d5aa2532e18e8d5c91d7386f0d50c654d7c1a77fb9cbe0bb",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "San Antonio News",
-          "url": "https://news4sanantonio.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:02.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "027b96ce89fb6275d243ea8314b7018cb33081422d4ee053e265efafe0005545",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Katv",
-          "url": "https://katv.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:02.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "d35ddc7715ab1279184d76fcdd93a1e2a132c21cbc01b989429a299866981188",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "American Broadcasting Company Six On Your Side",
-          "url": "https://abc6onyourside.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:02.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "aac268dafd95cdf09cc7ed2a922eacba94afeb7ca684a5a2a6fa226a93e0ec1e",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Wgxa",
-          "url": "https://wgxa.tv/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:02.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "ad2a2ec288ce06d8c484432094fe07642282a0925bd0e851665a5d2e5be8413f",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Wset",
-          "url": "https://wset.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:02.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "2807c3f8810600773d37f82e06d7bd3c96c3b56bf65a0a1fc6faf9bc86697147",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Idaho News",
-          "url": "https://idahonews.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:14:02.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "76015a1c91833506b4a6e6f23f73bf3990e0c2d397205c27843079419d74efcd",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Fox News Channel Twenty Three",
-          "url": "https://fox23.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:13:36.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "f7bcfe7670175fe728cdd9dda5176ec5ca648a939d0779242490f1a6d9cd8ef4",
-          "title": "Maine Democrat maintains image as labor leader ahead of Senate entrance",
-          "description": "Senator-elect Troy Jackson is leveraging his background as a logger and state legislator to appeal to the working class.",
-          "sourceName": "Wsbt 22",
-          "url": "https://wsbt.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
-          "publishedAt": "2026-12-16T22:13:36.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "b40c93ed7108a359ec71e29a2a34bd5699c588cb78b4d2fe6d1372fab99ee2f1",
-          "title": "Passing paid leave should be no-brainer for next Congress",
-          "description": "OPINION -- The midterm elections sent a clear mandate to Congress: Voters want change now. They want change that will make their lives more affordable and economically secure ... and they can't afford to wait any longer.",
-          "sourceName": "The Daily Independent At Yourvalley.net",
-          "url": "https://www.yourvalley.net/stories/passing-paid-leave-should-be-a-no-brainer-for-the-next-congress,747465",
-          "publishedAt": "2026-12-16T19:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "7c5a2346f62a787f551d76e1dfb4b04f6b23ec6e32e140ff2946edccb4bcbc50",
-          "title": "Passing paid leave should be no-brainer for next Congress",
-          "description": "OPINION -- The midterm elections sent a clear mandate to Congress: Voters want change now. They want change that will make their lives more affordable and economically secure ... and they can't afford to wait any longer.",
-          "sourceName": "Independent Newsmedia, Inc.",
-          "url": "https://iniusa.org/stories/passing-paid-leave-should-be-no-brainer-for-next-congress,6782",
-          "publishedAt": "2026-12-16T19:00:00.000Z",
-          "sentiment": 0
+          "description": "By STEVEN SLOAN and MARY CLARE JALONICK WASHINGTON (AP) — Sen. Darline Graham’s composure began to break as she glanced at the nearby photo of her brother, the late Sen. Lindsey Graham, and thanked the people of South Carolina for allowing them to serve in office for 23 years. “I hope we have made you proud,” she said. “And to...",
+          "sourceName": "Wxxv Channel 25",
+          "url": "https://www.wxxv25.com/tearful-farewells-echo-through-senate-as-republicans-brace-for-life-in-the-minority/",
+          "publishedAt": "2026-12-17T19:00:21.000Z",
+          "sentiment": -0.5
         }
       ],
       "social": [
@@ -920,124 +137,70 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0.3958333333333333,
-      "newsSentiment": 0.44166666666666665,
+      "overallSentiment": 0.26666666666666666,
+      "newsSentiment": 0.18333333333333332,
       "socialSentiment": 0.35,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 12,
+        "news": 6,
         "social": 2,
         "youtube": 0,
-        "total": 14
+        "total": 8
       },
       "news": [
         {
-          "id": "090fa571ba1d42bb7e5af62a928d410152dec3ce7afb31266b5cd7e13fe85f26",
-          "title": "Pingree chooses former Massachusetts official to lead DHHS",
-          "description": "Andrea Patstone served under both Republican and Democratic governors in Massachusetts.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/pingree-chooses-former-massachusetts-official-lead-dhhs/74725399",
-          "publishedAt": "2026-12-16T22:45:00.000Z",
-          "sentiment": 0.5
+          "id": "336e0c8f24142a56447c2cf9c512d62d7e4f4b77e4957a01e6e189f438ad3f05",
+          "title": "Joyce Noel Taylor nominated to lead MaineDOT",
+          "description": "Joyce Noel Taylor was nominated by Gov.-elect Hannah Pingree on Thursday.",
+          "sourceName": "Wabi",
+          "url": "https://www.wabi.tv/2026/12/18/joyce-noel-taylor-nominated-lead-mainedot/",
+          "publishedAt": "2026-12-18T00:03:01.000Z",
+          "sentiment": 0
         },
         {
-          "id": "492a81059670ed6d6f45ae8aaaface5778ca0e18de739510d49a86c60921c00a",
-          "title": "Penobscot County sheriff says 22 trips to Augusta haven’t fixed jail funding",
-          "description": "If state funding doesn’t go up, counties will be forced to decide if keeping sheriff’s departments and emergency call centers fully staffed is worth a tax hike, Sheriff Troy Morton said.",
+          "id": "07c47bffaae379ba17897f51716b6c0a4da4965dd00d7d30866c0e9b12789b41",
+          "title": "Hannah Pingree taps Joyce Noel Taylor to become Maine's first female transportation commissioner",
+          "description": "Joyce Noel Taylor, who has worked for MaineDOT since 1995, would become the first woman to lead the department if confirmed by the Maine Senate.",
+          "sourceName": "Newscentermaine",
+          "url": "https://www.newscentermaine.com/article/news/politics/maine-politics/hannah-pingree-taps-joyce-noel-taylor-become-maines-first-female-transportation-commissioner-maine/97-27e90e8c-6bf8-40e8-a1d5-23c4582012e9",
+          "publishedAt": "2026-12-17T21:33:56.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "43139765ffd986884dde8d936aef738999c132c15f2c3983a0afa85f8c26efc4",
+          "title": "Pingree nominee would be 1st woman to lead MDOT",
+          "description": "Joyce Noel Taylor currently serves as the deputy commissioner and has nearly 30 years of experience with the Maine Department of Transportation.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/17/pingree-nominee-would-be-1st-woman-to-lead-mdot/",
+          "publishedAt": "2026-12-17T21:33:14.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "2a982e764ce1d00130d3a59b757404c9e36de5ddea229a601e8b79fea1305525",
+          "title": "Pingree nominee would be 1st woman to lead MDOT",
+          "description": "Joyce Noel Taylor currently serves as the deputy commissioner and has nearly 30 years of experience with the Maine Department of Transportation.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/17/pingree-nominee-would-be-1st-woman-to-lead-mdot/",
+          "publishedAt": "2026-12-17T21:33:14.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "69b4019782053df052704e70e304c6bb0ebfdb5e1fe901e6fa128b5ae0c8baf3",
+          "title": "Pingree nominee would be 1st woman to lead MDOT",
+          "description": "Joyce Noel Taylor currently serves as the deputy commissioner and has nearly 30 years of experience with the Maine Department of Transportation.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/17/pingree-nominee-would-be-1st-woman-to-lead-mdot/",
+          "publishedAt": "2026-12-17T21:33:14.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "fc818fd5770460f0b205e93df5b11c0de1bbf27712af434d17461822d6db066d",
+          "title": "Hannah Pingree picks Joyce Noel Taylor for transportation commissioner",
+          "description": "If confirmed, Noel Taylor would be the first woman to lead the Maine Department of Transportation.",
           "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/16/penobscot/penobscot-government/penobscot-county-sheriff-trips-to-augusta-havent-fixed-jail-funding/",
-          "publishedAt": "2026-12-16T22:35:00.000Z",
-          "sentiment": -0.3
-        },
-        {
-          "id": "2402f320d84cd367e19f3cdbf8e3b2dbb7b50e00207723df9fb1f8ebeec31e1f",
-          "title": "Top Maine Democrat proposes 2-year moratorium on birthing center closures",
-          "description": "The Maine Delivers Policy Coalition will lobby for women's health issues in the next state legislative session.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/16/top-maine-democrat-proposes-two-year-moratorium-on-birthing-center-closures/",
-          "publishedAt": "2026-12-16T20:58:07.000Z",
-          "sentiment": 0.4
-        },
-        {
-          "id": "06bf8fbc56d815f28a2c33c8ca87dcfe7288ba6514ffe9b1e598d60154c946d5",
-          "title": "Top Maine Democrat proposes 2-year moratorium on birthing center closures",
-          "description": "The Maine Delivers Policy Coalition will lobby for women's health issues in the next state legislative session.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/16/top-maine-democrat-proposes-two-year-moratorium-on-birthing-center-closures/",
-          "publishedAt": "2026-12-16T20:58:07.000Z",
-          "sentiment": 0.4
-        },
-        {
-          "id": "65f5ebc2c0faa3b729886fbe7b697b2d2116b23b1aba071aaee25dd94043648a",
-          "title": "Top Maine Democrat proposes two-year moratorium on birthing center closures",
-          "description": "The Maine Delivers Policy Coalition will lobby for women's health issues in the next state legislative session.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/16/top-maine-democrat-proposes-two-year-moratorium-on-birthing-center-closures/",
-          "publishedAt": "2026-12-16T20:58:07.000Z",
-          "sentiment": 0.4
-        },
-        {
-          "id": "3706d96b1f3954c03373e7e66145b3103299ab4628bfc325bbf715c23a9dec7f",
-          "title": "How Maine Democrats are working to give Hannah Pingree a day 1 win on heating assistance",
-          "description": "Lawmakers are moving quickly ahead of Pingree's Jan. 6 inauguration.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/16/how-maine-democrats-are-working-to-give-hannah-pingree-a-day-1-win-on-heating-assistance/",
-          "publishedAt": "2026-12-16T20:32:51.000Z",
-          "sentiment": 0.6
-        },
-        {
-          "id": "4822ad2e6ef6d1c36fc82a99290dbaec32382c64b1bff6f262cf48782e63b87f",
-          "title": "How Maine Democrats are working to give Hannah Pingree a day 1 win on heating assistance",
-          "description": "Lawmakers are moving quickly ahead of Pingree's Jan. 6 inauguration.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/16/how-maine-democrats-are-working-to-give-hannah-pingree-a-day-1-win-on-heating-assistance/",
-          "publishedAt": "2026-12-16T20:32:51.000Z",
-          "sentiment": 0.6
-        },
-        {
-          "id": "864b4bd766b25489923a0d59410cf234debc23605cc41d30b2b6084263471644",
-          "title": "How Maine Democrats are working to give Hannah Pingree a Day 1 win on heating assistance",
-          "description": "Lawmakers are moving quickly ahead of Pingree's Jan. 6 inauguration.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/16/how-maine-democrats-are-working-to-give-hannah-pingree-a-day-1-win-on-heating-assistance/",
-          "publishedAt": "2026-12-16T20:32:51.000Z",
-          "sentiment": 0.6
-        },
-        {
-          "id": "3756fad0709de649f7c4c3964eebd3c753712e0e0b0404ca6403db1fea45d0d0",
-          "title": "Franklin County sending letter of support to Gov.-elect Hannah Pingree for Jay data center",
-          "description": "County commissioners believe the proposed center at the former Androscoggin Mill site will be a major economic opportunity.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/16/franklin-county-sending-letter-of-support-to-gov-elect-hannah-pingree-for-jay-data-center/",
-          "publishedAt": "2026-12-16T19:29:54.000Z",
-          "sentiment": 0.5
-        },
-        {
-          "id": "3c54176671aa4da3c346e1139adcb7e3d87fbc9f3640153c64c025d0c7ce43be",
-          "title": "Franklin County sending letter of support to Gov.-elect Hannah Pingree for Jay data center",
-          "description": "County commissioners believe the proposed center at the former Androscoggin Mill site will be a major economic opportunity.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/16/franklin-county-sending-letter-of-support-to-gov-elect-hannah-pingree-for-jay-data-center/",
-          "publishedAt": "2026-12-16T19:29:54.000Z",
-          "sentiment": 0.5
-        },
-        {
-          "id": "35656e62055d733b04029706b9087a062e1117d3eb174e0e06d1d44bd7f08056",
-          "title": "Franklin County sending letter of support to Gov.-elect Hannah Pingree for Jay data center",
-          "description": "County commissioners believe the proposed center at the former Androscoggin Mill site will be a major economic opportunity.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/16/franklin-county-sending-letter-of-support-to-gov-elect-hannah-pingree-for-jay-data-center/",
-          "publishedAt": "2026-12-16T19:29:54.000Z",
-          "sentiment": 0.5
-        },
-        {
-          "id": "493ed1381dd84d9fd25afb0a6c4a1214795b53e3774b1fd3d2b1a6357ca02ece",
-          "title": "Gov.-elect Hannah Pingree taps longtime public health official to lead Maine DHHS",
-          "description": "If confirmed by the state Senate, Andrea \"Andy\" Patstone would take over state government's largest agency, with responsibility for child welfare, Medicaid and many social services programs.",
-          "sourceName": "Maine Public",
-          "url": "https://www.mainepublic.org/health/2026-12-16/gov-elect-hannah-pingree-taps-longtime-public-health-official-to-lead-maine-dhhs",
-          "publishedAt": "2026-12-16T18:36:21.000Z",
-          "sentiment": 0.6
+          "url": "https://www.bangordailynews.com/2026/12/17/politics/state-politics/joyce-noel-taylor-nominee-mdot-commissioner/",
+          "publishedAt": "2026-12-17T19:48:00.000Z",
+          "sentiment": 0.2
         }
       ],
       "social": [
@@ -1089,25 +252,115 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": -1,
-      "newsSentiment": -1,
+      "overallSentiment": 0,
+      "newsSentiment": 0,
       "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 1,
+        "news": 11,
         "social": 0,
         "youtube": 0,
-        "total": 1
+        "total": 11
       },
       "news": [
         {
-          "id": "97307a635c677acad2b1d5ebc8d2ac88cf89927fc46f4b7a8403c5b37db91a7b",
-          "title": "Salinas praises farm bill’s help for specialty crops, organics, forestry, SNAP",
-          "description": "She expects quick Senate passage after overwhelming House approval U.S. Rep. Andrea Salinas (D-Ore.) was thrilled to see the new farm bill progressing given that she helped shape its support […]",
-          "sourceName": "Capital Press",
-          "url": "https://capitalpress.com/2026/12/16/salinas-praises-farm-bills-help-for-specialty-crops-organics-forestry-snap/",
-          "publishedAt": "2026-12-17T00:20:00.000Z",
-          "sentiment": -1
+          "id": "b3535d53cffed592ffd1c2519704dfede46eadeb102f8cca55d8983c7fc368b7",
+          "title": "Forever chemicals from sewage sludge found in milk and beef",
+          "description": "Farms that fertilized with sewage sludge had PFAS levels in soil, feed and food products much higher than those that did not.",
+          "sourceName": "Wcvb",
+          "url": "https://www.wcvb.com/article/epa-forever-chemicals-sewage-sludge-milk-beef-health/74736303",
+          "publishedAt": "2026-12-17T21:50:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "dfda090b9af1fcffde31f35604da3e9e3cba1a7b99fa788e9ababac3433a11bf",
+          "title": "Forever chemicals from sewage sludge found in milk and beef",
+          "description": "Farms that fertilized with sewage sludge had PFAS levels in soil, feed and food products much higher than those that did not.",
+          "sourceName": "Kcra",
+          "url": "https://www.kcra.com/article/epa-forever-chemicals-sewage-sludge-milk-beef-health/74736303",
+          "publishedAt": "2026-12-17T21:50:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "bdb76cfa6e3f25abfc3974953867cde7f09f414ca85499030960159c8fdc6159",
+          "title": "Forever chemicals from sewage sludge found in milk and beef",
+          "description": "Farms that fertilized with sewage sludge had PFAS levels in soil, feed and food products much higher than those that did not.",
+          "sourceName": "Mor Tv",
+          "url": "https://www.mor-tv.com/article/epa-forever-chemicals-sewage-sludge-milk-beef-health/74736303",
+          "publishedAt": "2026-12-17T21:50:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ea15465b7e12cda72dd5a7d67350795cc69f20c4d787fcabfc495d9461fa2530",
+          "title": "Forever chemicals from sewage sludge found in milk and beef",
+          "description": "Farms that fertilized with sewage sludge had PFAS levels in soil, feed and food products much higher than those that did not.",
+          "sourceName": "Wisn 12 News",
+          "url": "https://www.wisn.com/article/epa-forever-chemicals-sewage-sludge-milk-beef-health/74736303",
+          "publishedAt": "2026-12-17T21:50:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "fe7fe11d3c91499ce4770c52b1c0bf7bba7a2519f14b8a6e6a4c83dc85293425",
+          "title": "Forever chemicals from sewage sludge found in milk and beef",
+          "description": "Farms that fertilized with sewage sludge had PFAS levels in soil, feed and food products much higher than those that did not.",
+          "sourceName": "Wmur",
+          "url": "https://www.wmur.com/article/epa-forever-chemicals-sewage-sludge-milk-beef-health/74736303",
+          "publishedAt": "2026-12-17T21:50:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "6de04ccdb9162d55d3605bce4f278ef7a71d89a45810b93df958d50a9ed22917",
+          "title": "Forever chemicals from sewage sludge found in milk and beef",
+          "description": "Farms that fertilized with sewage sludge had PFAS levels in soil, feed and food products much higher than those that did not.",
+          "sourceName": "Koco News Channel Five",
+          "url": "https://www.koco.com/article/epa-forever-chemicals-sewage-sludge-milk-beef-health/74736303",
+          "publishedAt": "2026-12-17T21:50:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "57280a568f1355060354e171f188d1e527d4006b4ee74fc0c73b3cf5fc4508e8",
+          "title": "Forever chemicals from sewage sludge found in milk and beef",
+          "description": "Farms that fertilized with sewage sludge had PFAS levels in soil, feed and food products much higher than those that did not.",
+          "sourceName": "Wvtm13",
+          "url": "https://www.wvtm13.com/article/epa-forever-chemicals-sewage-sludge-milk-beef-health/74736303",
+          "publishedAt": "2026-12-17T21:50:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "296a3820ccb8d0a10150aef29dac8cae10457cb63a40576ad33c059cbe419e5a",
+          "title": "US officials downplayed risk of forever chemicals from sewage slug found in milk and beef: report",
+          "description": "US officials downplayed risks of toxic PFAS in sewage sludge fertilizer, despite testing finding high chemical levels in 13 of 22 food samples.",
+          "sourceName": "New York Post",
+          "url": "https://nypost.com/2026/12/17/us-news/us-officials-downplayed-risk-of-forever-chemicals-from-sewage-slug-found-in-milk-and-beef-report/",
+          "publishedAt": "2026-12-17T20:04:18.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "fd383746399e3bc6aef36e4695c822589d0e73636981c0a67be56c0baf88cd74",
+          "title": "A new year brings fresh opportunities for climate action",
+          "description": "After a relentless period of environmental rollbacks, a new political landscape offers the chance to rebuild — and rethink — American climate policy.",
+          "sourceName": "Ehn",
+          "url": "https://atmos.earth/political-landscapes/new-year-for-climate-action",
+          "publishedAt": "2026-12-17T19:52:50.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "5b2e2354644a21d3b50b49875a5bb11e9026635e4d5cef2b92bcd2ae12f4e073",
+          "title": "US officials found forever chemicals in milk and beef, downplaying risk",
+          "description": "The federal government has encouraged spreading toxic sewage sludge on farms and ranches across the U.S., despite its own early testing that showed industrial chemicals in these fertilizers can infiltrate food. Officials pitched the federal program in the 1990s as an environmentally friendly way to recycle waste. Instead, it has introduced odorless, colorless chemicals called […]",
+          "sourceName": "Gazette",
+          "url": "https://gazette.com/2026/12/17/us-officials-found-forever-chemicals-in-milk-and-beef-downplaying-risk/",
+          "publishedAt": "2026-12-17T18:16:31.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "6743f428744852bd191aa86cca83dac607c80cfb6dbbfaa137dfdf378192b3db",
+          "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
+          "description": "Toxic chemicals in sewage sludge that farmers use as fertilizer have gotten into food. The extent of the problem is unclear, partly because federal regulators haven’t comprehensively measured the...",
+          "sourceName": "Mysa",
+          "url": "https://www.mysanantonio.com/living/article/us-officials-found-forever-chemicals-from-sewage-22585558.php",
+          "publishedAt": "2026-12-17T17:41:38.000Z",
+          "sentiment": 0
         }
       ],
       "social": [],
@@ -1116,79 +369,952 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": 0.2553113553113553,
-      "newsSentiment": 0.14285714285714285,
+      "overallSentiment": 0.21378205128205127,
+      "newsSentiment": 0.018269230769230767,
       "socialSentiment": 0.02307692307692308,
       "youtubeSentiment": 0.6,
       "mentions": {
-        "news": 7,
+        "news": 104,
         "social": 13,
         "youtube": 1,
-        "total": 21
+        "total": 118
       },
       "news": [
         {
-          "id": "9f7d0f812e7e07477eae69b159077b028111e1d0e0ae3b3ba345536ea8d16410",
-          "title": "General’s promotion to lead NORAD and Northern Command in question",
-          "description": "After a highly contentious Senate hearing where Lt. Gen. Patrick Frank faced tough questions about his decisions before and after a deadly attack in Kuwait, his promotion to lead Colorado Springs-based commands is in question. The Senate will not vote to confirm Frank’s nomination to lead Northern Command and the North American Aerospace Defense Command […]",
-          "sourceName": "Gazette",
-          "url": "https://gazette.com/2026/12/16/generals-promotion-to-lead-norad-and-northern-command-in-question/",
-          "publishedAt": "2026-12-17T01:46:01.000Z",
+          "id": "c4fd45ec70ead9da538e3b19856ddfbac9d9166b1f80b5aae359ccd956c19c15",
+          "title": "ACROSS THE NATION",
+          "description": "Congress approves $1.8 billion for repairs backlog at national parks and public lands WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created […]",
+          "sourceName": "Review Online",
+          "url": "https://www.reviewonline.com/uncategorized/2026/12/across-the-nation-93/",
+          "publishedAt": "2026-12-18T05:00:46.000Z",
           "sentiment": 0
         },
         {
-          "id": "e0f1be133802f32b31ce5c3e7a92d91777393e17be706f27b8f428276a49eae4",
-          "title": "Sen. Angus King celebrates senate passage of America the Beautiful Act",
-          "description": null,
-          "sourceName": "Newsbreak",
-          "url": "https://www.newsbreak.com/news/5074941553975-sen-angus-king-celebrates-senate-passage-of-america-the-beautiful-act",
-          "publishedAt": "2026-12-17T00:00:00.000Z",
+          "id": "cabddce20858784b1ec26434775ae7282e00653b068d0e6b9964c3ef29717ec5",
+          "title": "US Senate unanimously passes bipartisan legislation to map essential medicine supply chains",
+          "description": "US Senate unanimously passes bipartisan legislation to map essential medicine supply chains - Washington, Dec 18: The US Senate has unanimously passed bipartisan legislation seeking to map the supply chains of essential ... - Latest News. Find Breaking Headlines, Current and Latest health news at Lokmattimes.com",
+          "sourceName": "Lokmat Times",
+          "url": "https://www.lokmattimes.com/health/us-senate-unanimously-passes-bipartisan-legislation-to-map-essential-medicine-supply-chains-a001-w02/",
+          "publishedAt": "2026-12-18T03:50:47.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "196b6aaa3d5eede9891a83ce4d0168ac44fd52e02062ffc81f51b533af2ecc2e",
+          "title": "US Senate backs mapping of drug supply chains to curb shortages and security risks",
+          "description": "US Senate backs mapping of drug supply chains to curb shortages and security risks - Washington, Dec 18: The US Senate has unanimously passed bipartisan legislation seeking to map the supply chains of essential ... - Latest News. Find Breaking Headlines, Current and Latest international news at Lokmattimes.com",
+          "sourceName": "Lokmat Times",
+          "url": "https://www.lokmattimes.com/international/us-senate-backs-mapping-of-drug-supply-chains-to-curb-shortages-and-security-risks-a001-w02/",
+          "publishedAt": "2026-12-18T03:31:02.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "da161761c93edce2c8513fc2479a9f78aed32e481e710b4cc451f9edf9f1e05e",
+          "title": "US Senate backs mapping of drug supply chains",
+          "description": "Digital Desk | Washington, Dec 18 (IANS) The US Senate has unanimously passed bipartisan legislation seeking to map the supply chains of essential medicines and identify vulnerabilities that could...",
+          "sourceName": "Bhaskarlive",
+          "url": "https://bhaskarlive.in/international/us-senate-backs-mapping-of-drug-supply-chains-2179958",
+          "publishedAt": "2026-12-18T03:30:45.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "533f24c1455e71082099d5280d28824d07c8270502e87aa79a7d8ce439eff9be",
+          "title": "US Senate backs mapping of drug supply chains",
+          "description": "The US Senate has unanimously passed bipartisan legislation seeking to map the supply chains of essential medicines and identify vulnerabilities that could lead to drug shortages or pose national security risks. The legislation comes amid growing congressional scrutiny of America's dependence on China for pharmaceutical ingredients and the role of India in supplying generic medicines to the United States. The Senate on Thursday passed the Mapping America's Pharmaceutical Supply (MAPS) Act, introduced by Democratic Senator Gary Peters of Michigan and Republican Senator James Lankford of Oklahoma, among others. The bill was approved by unanimous consent after the Senate accepted a substitute amendment proposed by Republican Senator Ron Johnson of Wisconsin. It requires approval by the House of Representatives before it can go to President Donald Trump for his signature.\"As we learned during the COVID-19 pandemic, federal agencies lack the visibility needed to effectively identify and respond to supply chain chokepoints,\" Peters said when introducing the legislation in May 2025. The bill called for the Department of Health and Human Services to maintain and periodically update a list of essential medicines and assess risks associated with their production and supply. These included dependence on foreign suppliers, reliance on a single manufacturer, domestic manufacturing capacity and cybersecurity threats. The Senate action comes a week after pharmaceutical experts told a congressional hearing that much of America's dependence on China was difficult to identify by examining where finished medicines were manufactured.\"Generic medicines, which account for approximately 90 per cent of US prescription volume, rely primarily on API manufacturing in India,\" he said in written testimony submitted to a House Foreign Affairs subcommittee on December 10. Thomas J. Bollyky, a senior fellow at the Council on Foreign Relations, illustrated the extent of this dependence through amoxicillin, a widely prescribed antibiotic. American physicians issue about 60 million prescriptions for amoxicillin annually, he said in his written testimony to the same subcommittee. The active ingredients for the antibiotic are manufactured in Austria, China, India and Jordan. Finished doses are produced in Canada, the European Union, India, Jordan, Turkey and the United States, he said.\"But those suppliers all depend on the same upstream material from China,\" Bollyky said. China controls roughly 94 per cent of the global supply of 6-aminopenicillanic acid, a key starting material for amoxicillin, according to his research. Five Chinese companies account for more than four-fifths of its global production. Bollyky called for greater cooperation between Washington and its international partners to secure pharmaceutical supplies.\"We cannot return all key starting material and active ingredient production to the US, nor should we attempt to,\" he said. The MAPS Act was introduced in the Senate on May 15, 2025. Its original co-sponsors included Republican Senators Joni Ernst, Tom Cotton and Rick Scott, Democratic Senator Tim Kaine and Independent Senator Angus King. A companion bill was introduced in the House on June 26, 2025, by Democratic Congresswoman Doris Matsui and Republican Congressman Dan Crenshaw. It was referred to the House Energy and Commerce Committee.",
+          "sourceName": "Prokerala",
+          "url": "https://www.prokerala.com/news/articles/a1850431.html",
+          "publishedAt": "2026-12-18T03:30:01.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "fd8d93e3d4703aa3178c74ad75bc97af4c3f0c8f0a4e48f9f91cb9ae8d7cbf6d",
+          "title": "US Senate backs mapping of drug supply chains",
+          "description": "Washington, Dec 18 (IANS) The US Senate has unanimously passed bipartisan legislation seeking to map the supply chains of essential medicines and identify vulnerabilities that could lead to drug shortages or pose national security risks. The legislation comes amid growing congressional scrutiny of America's dependence on China for pharmaceutical ingredients and the role of India in supplying generic medicines to the United States. The Senate on Thursday passed the Mapping America's Pharmaceutical Supply (MAPS) Act, introduced by Democratic Senator Gary Peters of Michigan and Republican Senator James Lankford of Oklahoma, among others. The bill was approved by unanimous consent after the Senate accepted a substitute amendment proposed by Republican Senator Ron Johnson of Wisconsin. Custom Ad: Multiplex It requires approval by the House of Representatives before it can go to President Donald Trump for his signature. “As we learned during the COVID-19 pandemic, federal agencies lack the visibility needed to effectively identify and respond to supply chain chokepoints,” Peters said when introducing the legislation in May 2025. The bill called for the Department of Health and Human Services to maintain and periodically update a list of essential medicines and assess risks associated with their production and supply. These included dependence on foreign suppliers, reliance on a single manufacturer, domestic manufacturing capacity and cybersecurity threats. The Senate action comes a week after pharmaceutical experts told a congressional hearing that much of America's dependence on China was difficult to identify by examining where finished medicines were manufactured. “Generic medicines, which account for approximately 90 per cent of US prescription volume, rely primarily on API manufacturing in India,” he said in written testimony submitted to a House Foreign Affairs subcommittee on December 10. Thomas J. Bollyky, a senior fellow at the Council on Foreign Relations, illustrated the extent of this dependence through amoxicillin, a widely prescribed antibiotic. American physicians issue about 60 million prescriptions for amoxicillin annually, he said in his written testimony to the same subcommittee. The active ingredients for the antibiotic are manufactured in Austria, China, India and Jordan. Finished doses are produced in Canada, the European Union, India, Jordan, Turkey and the United States, he said. “But those suppliers all depend on the same upstream material from China,” Bollyky said. China controls roughly 94 per cent of the global supply of 6-aminopenicillanic acid, a key starting material for amoxicillin, according to his research. Five Chinese companies account for more than four-fifths of its global production. Bollyky called for greater cooperation between Washington and its international partners to secure pharmaceutical supplies. “We cannot return all key starting material and active ingredient production to the US, nor should we attempt to,” he said. The MAPS Act was introduced in the Senate on May 15, 2025. Its original co-sponsors included Republican Senators Joni Ernst, Tom Cotton and Rick Scott, Democratic Senator Tim Kaine and Independent Senator Angus King. A companion bill was introduced in the House on June 26, 2025, by Democratic Congresswoman Doris Matsui and Republican Congressman Dan Crenshaw. It was referred to the House Energy and Commerce Committee. --IANS lkj/rs/",
+          "sourceName": "Thehawk",
+          "url": "https://www.thehawk.in/news/world/us-senate-backs-mapping-of-drug-supply-chains",
+          "publishedAt": "2026-12-18T03:29:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "9c4394bdbae40dd83725d2e07e3d709aacda52fbdb4dd3dc9200bee8193b59b3",
+          "title": "US Senate backs mapping of drug supply chains",
+          "description": "Washington, Dec 18 (SocialNews.XYZ) The US Senate has unanimously passed bipartisan legislation seeking to map the supply chains of essential medicines and identify vulnerabilities that could lead to drug shortages or pose national security risks.... The post US Senate backs mapping of drug supply chains appeared first on Social News XYZ.",
+          "sourceName": "Social News Xyz",
+          "url": "https://www.socialnews.xyz/2026/12/17/us-senate-backs-mapping-of-drug-supply-chains/",
+          "publishedAt": "2026-12-18T03:28:42.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "25253a37e7364147122de1d95b16e7d062862631cb3561548158fb951a83a629",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week.",
+          "sourceName": "Dailyinterlake",
+          "url": "https://dailyinterlake.com/news/2026/dec/18/congress-approves-18-billion-for-repairs-backlog-at-national-parks-and-public-lands/",
+          "publishedAt": "2026-12-18T00:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "c3c7b4a4de9d09b3a056a42ad1d5791d8207e310200d5158ae8428e9a0ca79c5",
+          "title": "Unemployed Mainers grow frustrated as state payment system remains offline",
+          "description": "Cyberattacks on state unemployment systems have forced agencies to take those systems offline, including in Maine.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/news/instagram/unemployed-mainers-grow-frustrated-as-state-payment-system-remains-offline",
+          "publishedAt": "2026-12-17T23:49:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "183737ee3bcf71687f589c60979abbfb5fb01202b2dd69b8f800a71618c6970b",
+          "title": "Trump’s nominations for 2 top military posts are likely to fail, AP sources say",
+          "description": "Confirmation of Trump’s pick for Navy secretary is also far from guaranteed before Democrats take over.",
+          "sourceName": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/defense-news/2026/12/trumps-nominations-for-2-top-military-posts-are-likely-to-fail-ap-sources-say/",
+          "publishedAt": "2026-12-17T23:32:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "47f5fe79623c34bc17568489450c90040652054fa0fec901f9349ae3b4446dc2",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "By MATTHEW DALY WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year to...",
+          "sourceName": "Wxxv Channel 25",
+          "url": "https://www.wxxv25.com/congress-approves-1-8-billion-for-repairs-backlog-at-national-parks-and-public-lands/",
+          "publishedAt": "2026-12-17T23:00:41.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "656c1d6c4ac71c0539635482b285ee4d97c5e7c3c447377eb5ee424e1cf40b67",
+          "title": "US Senate Backs Mapping Of Drug Supply Chains",
+          "description": "(MENAFN - IANS) Washington, Dec 18 (IANS) The US Senate has unanimously passed bipartisan legislation seeking to map the supply chains of essential medicines and identify vulnerabilities that could ...",
+          "sourceName": "Menafn",
+          "url": "https://menafn.com/1112135513/US-Senate-Backs-Mapping-Of-Drug-Supply-Chains",
+          "publishedAt": "2026-12-17T22:30:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "3745dc4bdc17ace87200ba5735e05c76c18deb6b319d30c0ae44faa2614d33a1",
+          "title": "Sen. King criticizes Pres. Trump's veto of Epstein files bill",
+          "description": "Maine Senator Angus King says President Donald Trump's decision to veto a bill forcing the release of more Jeffrey Epstein files only fuels suspicion.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/newsletter-daily/sen-king-criticizes-pres-trumps-veto-of-epstein-files-bill",
+          "publishedAt": "2026-12-17T22:20:56.000Z",
           "sentiment": 1
         },
         {
-          "id": "e16e43c3ddc0a7fab2ef222b059b9576c627acec82c6e59aa37fa2a2edb40f0b",
-          "title": "Senate gives up confirmation for CENTCOM’s deputy commander after tense hearing",
-          "description": "The Senate will not vote to confirm Lt. Gen. Patrick Frank after he faced an intense grilling at a Senate hearing.",
-          "sourceName": "Washington Examiner",
-          "url": "https://www.washingtonexaminer.com/policy/defense/4836821/senate-gives-up-confirmation-centcom-deputy-commander/",
-          "publishedAt": "2026-12-16T22:35:14.000Z",
+          "id": "9f93ab70f9222800cb56649e8b743112fa119b0f6b429166ad25791ca4c03825",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week.",
+          "sourceName": "Local 10 News",
+          "url": "https://www.local10.com/news/politics/2026/12/17/congress-approves-18-billion-for-repairs-backlog-at-national-parks-and-public-lands/",
+          "publishedAt": "2026-12-17T22:04:46.000Z",
           "sentiment": 0
         },
         {
-          "id": "24e43472780c2308c5c89893f70effe8971ba7f86bbd6bb2a3779a9c0316830a",
-          "title": "Senate passes America the Beautiful Act to fund national park maintenance",
-          "description": "The bill would reauthorize the Legacy Restoration Fund through 2028 at $1.8 billion a year",
-          "sourceName": "Https://www.valleynewslive.com",
-          "url": "https://www.valleynewslive.com/2026/12/16/senate-passes-america-beautiful-act-fund-national-park-maintenance/",
-          "publishedAt": "2026-12-16T21:34:01.000Z",
+          "id": "00b361a586a37d5b60aab8727f9cc6f7c87ae302bce023b2601354c03d6fe529",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week.",
+          "sourceName": "The Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/17/congress-approves-18-billion-repairs-backlog-national-parks-public/",
+          "publishedAt": "2026-12-17T21:55:11.000Z",
           "sentiment": 0
         },
         {
-          "id": "a434cba106c6d4ce32c9670ed910879ecc129582cdbb37d6829701c6bb4ef043",
-          "title": "Leadership gaps amid VA’s health reorganization a concern, lawmakers say",
-          "description": "Organizational changes to the Department of Veterans Affairs’ health agency are nearly complete, but unfilled leadership roles leave lawmakers concerned about the system’s stability.",
-          "sourceName": "Air Force Times",
-          "url": "https://www.airforcetimes.com/news/pentagon-congress/2026/12/16/leadership-gaps-amid-vas-health-reorganization-a-concern-lawmakers-say/",
-          "publishedAt": "2026-12-16T20:07:07.000Z",
+          "id": "79165816d6788bfe03667e9bddf5afd351c26bf3865a08d5ba5ef011c7025592",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week.",
+          "sourceName": "Wkbn Television",
+          "url": "https://www.wkbn.com/news/national-world/ap-congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T21:55:11.000Z",
           "sentiment": 0
         },
         {
-          "id": "9332f64d14e20e429dea7391a7508ef8f7dbc131a477d5e7e0071c231e8da291",
-          "title": "Leadership gaps amid VA’s health reorganization a concern, lawmakers say",
-          "description": "Organizational changes to the Department of Veterans Affairs’ health agency are nearly complete, but unfilled leadership roles leave lawmakers concerned about the system’s stability.",
-          "sourceName": "Military Times",
-          "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/leadership-gaps-amid-vas-health-reorganization-a-concern-lawmakers-say/",
-          "publishedAt": "2026-12-16T20:07:07.000Z",
+          "id": "9c2e5d719a14246091f1d2b7202d53d9cff0d025ffa8eb218441ff49ce77793d",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by…",
+          "sourceName": "Dailyadvance",
+          "url": "https://www.dailyadvance.com/news/national/congress-approves-1-8-billion-for-repairs-backlog-at-national-parks-and-public-lands/article_2b281083-9985-595d-8fec-a14c34b3fbcf.html",
+          "publishedAt": "2026-12-17T21:55:11.000Z",
           "sentiment": 0
         },
         {
-          "id": "236080484cb05da1527a5c43354bf18781df699384d0ace0a94c2c2020888283",
-          "title": "Senate passes bill to fund maintenance projects for national parks",
-          "description": "The bill would reauthorize the National Parks and Public Land Legacy Restoration Fund.",
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/16/senate-passes-bill-fund-maintenance-projects-national-parks/",
-          "publishedAt": "2026-12-16T18:21:53.000Z",
+          "id": "062a4ac78d8d43274d017832e7dcfcc2842ff9249e3f8393d0d6176dac6a8fc5",
+          "title": "Trump’s nominations for 2 top military posts are likely to fail, AP sources say",
+          "description": "WASHINGTON (AP) — President Donald Trump’s nominations for two of the nation’s top military posts are unlikely to pass the Senate before Republicans cede control to Democrats in less than three weeks, two people familiar with the matter said, indicating Trump’s diminishing sway in Congress heading into his last two years in office. The likely...",
+          "sourceName": "Wtop News",
+          "url": "https://wtop.com/us-politics/2026/12/trumps-nominations-for-2-top-military-posts-are-likely-to-fail-ap-sources-say/",
+          "publishedAt": "2026-12-17T21:49:35.000Z",
           "sentiment": 0
+        },
+        {
+          "id": "7a2e74dcb2a475c0c3d74ad1e63bec2e1cf2ba5e03fae0fa5c12b4e5f588432f",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per...",
+          "sourceName": "Wtop News",
+          "url": "https://wtop.com/national/2026/12/congress-approves-1-8-billion-for-repairs-backlog-at-national-parks-and-public-lands/",
+          "publishedAt": "2026-12-17T21:39:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d9de3e37d0caa7cb2a587da27124fe020fea7540ac6e1072dc417f802cc1f309",
+          "title": "Donald Trump's nominations for 2 top military posts are likely to fail, AP sources say",
+          "description": "President Donald Trump's nominations for two of the nation's top military posts are unlikely to pass the Senate before Republicans cede control to Democrats in less than three weeks, two people familiar with the matter said, indicating Trump's diminishing sway in Congress heading into his last two years in office. The …",
+          "sourceName": "The Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/17/donald-trumps-nominations-2-top-military-posts-likely-fail-ap-sources/",
+          "publishedAt": "2026-12-17T21:31:10.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "4750b969c4801055c1daf530f94dc444d81ec6eab0db7ec9590b8a65c3419c33",
+          "title": "Trump's nominations for 2 top military posts are likely to fail, AP sources say",
+          "description": "President Donald Trump’s nominations for two of the nation’s top military posts are unlikely to pass the Senate before Republicans cede control to Democrats in less than three weeks. That's according to two people familiar with the nominations who were…",
+          "sourceName": "Beloit Daily News",
+          "url": "https://www.beloitdailynews.com/news/national-news/trumps-nominations-for-2-top-military-posts-are-likely-to-fail-ap-sources-say/article_a8e9c8a3-f301-5f5c-b293-303003920d4f.html",
+          "publishedAt": "2026-12-17T21:31:10.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "e86d49738d7c52c03686fc9c154445af27bdc840a97dc801ede79e1d956d865d",
+          "title": "Trump's nominations for 2 top military posts are likely to fail, AP sources say",
+          "description": "President Donald Trump’s nominations for two of the nation’s top military posts are unlikely to pass the Senate before Republicans cede control to Democrats in less than three weeks. That's according to two people familiar with the nominations who were…",
+          "sourceName": "Dailyadvance",
+          "url": "https://www.dailyadvance.com/news/national/trumps-nominations-for-2-top-military-posts-are-likely-to-fail-ap-sources-say/article_c02e43fa-3d39-58b2-8cb6-277f587f1db8.html",
+          "publishedAt": "2026-12-17T21:31:10.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "2dc246f39cfb63d91f0887e73eb858fb422d26d38da38c540c9dc85fa814f784",
+          "title": "Trump's nominations for 2 top military posts are likely to fail, AP sources say",
+          "description": "President Donald Trump’s nominations for two of the nation’s top military posts are unlikely to pass the Senate before Republicans cede control to Democrats in less than three weeks. That's...",
+          "sourceName": "Thehour",
+          "url": "https://www.thehour.com/news/article/trump-s-nominations-for-2-top-military-posts-are-22586440.php",
+          "publishedAt": "2026-12-17T20:49:29.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "2be1ffda10b3ab8c8d3daa25f2569a891cf0c91fb17079d7fa7a1bb37b7ce7de",
+          "title": "Trump's nominations for 2 top military posts are likely to fail, AP sources say",
+          "description": "President Donald Trump’s nominations for two of the nation’s top military posts are unlikely to pass the Senate before Republicans cede control to Democrats in less than three weeks. That's according to two people familiar with the nominations who were…",
+          "sourceName": "Times Argus",
+          "url": "https://www.timesargus.com/ap/national/trumps-nominations-for-2-top-military-posts-are-likely-to-fail-ap-sources-say/article_56fad866-ec37-50ce-86e6-334ffe3bd79c.html",
+          "publishedAt": "2026-12-17T20:47:13.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "15ec5f187669a4c29ea44197844a5e17f72c11571e143891945bf0fdd86b3da5",
+          "title": "Trump signs law revising federal permitting and state regulatory authority",
+          "description": "President Donald Trump (R) signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) on Dec. 3. Among other changes, the law revises how federal agencies review infrastructure projects, shortens the time to challenge some approvals, and changes who pays for power infrastructure serving data centers. Environmental reviews: Federal law already gave the lead […]",
+          "sourceName": "Ballotpedia News",
+          "url": "https://news.ballotpedia.org/2026/12/17/trump-signs-law-revising-federal-permitting-and-state-regulatory-authority/",
+          "publishedAt": "2026-12-17T20:39:56.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "941a26ce5c3fb6d07c9deb0c9dd0077c5afb63e8d969eb1d1def7a760aaf9f89",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands",
+          "sourceName": "Abc News",
+          "url": "https://abcnews.com/US/wireStory/congress-approves-18-billion-repairs-backlog-national-parks-139016965",
+          "publishedAt": "2026-12-17T20:08:21.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "f31d221289c67a08f42d32a53353164004a4f49d33282d6f03c377bc3b3555d4",
+          "title": "County Commissioner Retires After Three Decades in Office",
+          "description": "County officials, family, friends, and colleagues gathered to honor William “Bill” Blodgett after his final Lincoln County Board of Commissioners meeting on Tuesday, Dec. 15, bringing to a close a 30-plus tenure in county government.",
+          "sourceName": "The Lincoln County News",
+          "url": "https://lcnme.com/371015/currentnews/county-commissioner-retires-after-three-decades-in-office/",
+          "publishedAt": "2026-12-17T20:00:56.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "618955ab383b4fc5ad7be9831f3cffe2cee21b9abe9a71cef309abe7dc72fec4",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per...",
+          "sourceName": "Mymotherlode.com - The Mother Lode's Local News, S",
+          "url": "https://mymotherlode.com/news/national/11397826/congress-approves-1-8-billion-for-repairs-backlog-at-national-parks-and-public-lands.html",
+          "publishedAt": "2026-12-17T19:56:39.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "47ea4355be38751786c61bb001288297aa4508e23852fcb8775cb8197fe730bf",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year to address the estimated $24 billion maintenance backlog. Funding under the 2020 law lapsed last year. The House passed the bill 408-15 late Wednesday, a day after the Senate passed it by unanimous consent. President Donald Trump is expected the sign measure. Supporters said the new law will have positive impacts on national parks for years to come. The post Congress approves $1.8 billion for repairs backlog at national parks and public lands appeared first on WHEC.com.",
+          "sourceName": "Whec News10nbc",
+          "url": "https://www.whec.com/ap-top-news/congress-approves-1-8-billion-for-repairs-backlog-at-national-parks-and-public-lands/",
+          "publishedAt": "2026-12-17T19:56:03.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1978254f632f4bff9b87edfdabe4e34d767fa7d13896a4bc3b2a58eed8d26721",
+          "title": "Trump’s nominations for 2 top military posts are likely to fail, AP sources say",
+          "description": "The likely failures indicate Trump’s diminishing political capital in Congress.",
+          "sourceName": "Boulder Daily Camera",
+          "url": "https://www.dailycamera.com/2026/12/17/trump-military-nominations/",
+          "publishedAt": "2026-12-17T19:54:13.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "9673e2a1df80aae4c437d5341a1d1b0034a47bc8ddc6544e12fc02c41319e57f",
+          "title": "Trump's nominations for 2 top military posts are likely to fail, AP sources say",
+          "description": "President Donald Trump’s nominations for two of the nation’s top military posts are unlikely to pass the Senate before Republicans cede control to Democrats in less than three weeks",
+          "sourceName": "960 The Ref",
+          "url": "https://www.960theref.com/news/politics/trumps-nominations-2/JIVAF4NNQA2IBJB2G6L3L5WOYM/",
+          "publishedAt": "2026-12-17T19:49:22.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "321c6b415032736b8136aaa3f8ade21d54cfbaf549b778bbd94c96179308897d",
+          "title": "Trump's nominations for 2 top military posts are likely to fail, AP sources say",
+          "description": "Information about Trump's nominations for 2 top military posts are likely to fail, AP sources say",
+          "sourceName": "Wral Television",
+          "url": "https://www.wral.com/news/ap/bfbed-trumps-nominations-for-2-top-military-posts-are-likely-to-fail-ap-sources-say/",
+          "publishedAt": "2026-12-17T19:48:14.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "2f33c595dd36a0f0ff2362fc283f718c6408d565073915c480ab13e50cb8aea2",
+          "title": "Trump's nominations for 2 top military posts are likely to fail, AP sources say",
+          "description": "President Donald Trump's nominations for two of the nation's top military posts are unlikely to pass the Senate before Republicans cede control to Democrats in less than three weeks.",
+          "sourceName": "Newsday",
+          "url": "https://www.newsday.com/news/nation/trump-military-nominations-laneve-frank-cao-w52652",
+          "publishedAt": "2026-12-17T19:46:27.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "c0645c45575f4024c3b356dbae7693fdb47b8c48987bcd49a3539e5ca5ac929c",
+          "title": "Trump's nods for 2 top military posts are on track to fail",
+          "description": "President Donald Trump’s nominations for two of the nation’s top military posts are unlikely to pass the Senate before Republicans cede control to Democrats in less than three weeks. That's according to two people familiar with the nominations who were not authorized to discuss them publicly and spoke on the condition of anonymity. The two nominations are for Army chief of staff and for the post of leading U.S. Northern Command. The likely failures indicate Trump’s diminishing political capital in Congress ahead of his last two years in office. Acting Navy Secretary Hung Cao, meanwhile, needs a waiver from both the House and Senate to get the permanent job.",
+          "sourceName": "Apnews",
+          "url": "https://apnews.com/article/trump-military-nominations-laneve-frank-cao-bfbede5910c308ff4445f3b1ae862c8f",
+          "publishedAt": "2026-12-17T19:46:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b2003f952336c917a575fdba22c393760961b52d2ac3facc50bce082fd83c784",
+          "title": "Trump’s nominations for 2 top military posts are likely to fail, AP sources say",
+          "description": "Trump’s nominations for 2 top military posts are likely to fail, AP sources say The Associated Press . 11 Saat Önce Trump’s nominations for 2 top military posts",
+          "sourceName": "Bundle",
+          "url": "https://www.bundle.app/en/breaking-news/trumps-nominations-for-2-top-military-posts-are-likely-to-fail-ap-sources-say-F9CCF046-6C02-5836-A12D-E025685C09B1",
+          "publishedAt": "2026-12-17T19:46:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "3b20905c34cb1f293f99248dabd91d30849dd8fdc0077eee23f97242dacbcbab",
+          "title": "Trump's nominations for 2 top military posts are likely to fail, AP sources say",
+          "description": "President Donald Trump’s nominations for two of the nation’s top military posts are unlikely to pass the Senate before Republicans cede control to Democrats in less than three weeks.",
+          "sourceName": "Ksat",
+          "url": "https://www.ksat.com/news/politics/2026/12/17/trumps-nominations-for-2-top-military-posts-are-likely-to-fail-ap-sources-say/",
+          "publishedAt": "2026-12-17T19:45:59.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ed522a911f54cb8ad97624bf467c7e9946ed9dd1b57901ffd362d276b9346ebc",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful...",
+          "sourceName": "Registernh",
+          "url": "https://www.nhregister.com/news/article/congress-approves-1-8-billion-for-national-park-22586364.php",
+          "publishedAt": "2026-12-17T19:32:06.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "611701f901a0b600c53c28b78adb766dadbd19e39abc51e36829db865062affd",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful...",
+          "sourceName": "News Times",
+          "url": "https://www.newstimes.com/news/article/congress-approves-1-8-billion-for-national-park-22586364.php",
+          "publishedAt": "2026-12-17T19:32:06.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "84d36fc3f005786cfded252e1fa24df94261d4fa4b3d56f5c6efe6fc46fba175",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful...",
+          "sourceName": "Stamfordadvocate",
+          "url": "https://www.stamfordadvocate.com/news/article/congress-approves-1-8-billion-for-national-park-22586364.php",
+          "publishedAt": "2026-12-17T19:32:06.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "6067f69bf53f84f74692a25f3de4800312c742c1d591849281dcf473e74c39fb",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful...",
+          "sourceName": "Greenwich Time",
+          "url": "https://www.greenwichtime.com/news/article/congress-approves-1-8-billion-for-national-park-22586364.php",
+          "publishedAt": "2026-12-17T19:32:06.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b7683a888906f69b6dcdaa32411fceabfb4696b37789b3650182eb320a2c7eb2",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful...",
+          "sourceName": "Ct Insider",
+          "url": "https://www.ctinsider.com/news/article/congress-approves-1-8-billion-for-national-park-22586364.php",
+          "publishedAt": "2026-12-17T19:30:40.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "680b2760a6cc096ea07dcb426e24b2cfc199aaf5ef3b50ee5c5099b1c39a1c47",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by…",
+          "sourceName": "Reflector",
+          "url": "https://www.reflector.com/news/national/congress-approves-1-8-billion-for-repairs-backlog-at-national-parks-and-public-lands/article_8e45edb6-40d9-52d5-8991-496c7212211b.html",
+          "publishedAt": "2026-12-17T19:30:40.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "2a71dce2688637a6993f63221dac4e6c238a9ffd5830edfc4c940f33f960ca0a",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful...",
+          "sourceName": "Alton Telegraph",
+          "url": "https://www.thetelegraph.com/news/article/congress-approves-1-8-billion-for-national-park-22586364.php",
+          "publishedAt": "2026-12-17T19:30:40.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "8c246f580ae91c9625e7e1ed09e09644995a635a45eaa938f7125e1d942a301e",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by…",
+          "sourceName": "Beloit Daily News",
+          "url": "https://www.beloitdailynews.com/news/national-news/congress-approves-1-8-billion-for-repairs-backlog-at-national-parks-and-public-lands/article_b9a8333a-a34d-5e53-9643-77971a43bdee.html",
+          "publishedAt": "2026-12-17T19:30:40.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "4fab2b165111bb0ffa5bb1a0c085712698caed09e20b62ce2704511943ab6dfd",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful...",
+          "sourceName": "Laredo Morning Times Online",
+          "url": "https://www.lmtonline.com/news/article/congress-approves-1-8-billion-for-national-park-22586364.php",
+          "publishedAt": "2026-12-17T19:30:40.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "4bd12471333de4a83ea757fdcf3f7bdff4438324b057c652706d42bd57fff3d5",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by…",
+          "sourceName": "Times Argus",
+          "url": "https://www.timesargus.com/ap/state/congress-approves-1-8-billion-for-repairs-backlog-at-national-parks-and-public-lands/article_3bde55a4-6ae1-5c30-bc9b-cb0236988501.html",
+          "publishedAt": "2026-12-17T19:30:40.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a8455502c019debeec29d9ef10d514bb08dd415ac51c51328f2a256a76b1db60",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by…",
+          "sourceName": "Kxly",
+          "url": "https://www.kxly.com/news/congress-approves-1-8-billion-for-repairs-backlog-at-national-parks-and-public-lands/article_62d4f9f1-778a-5a1d-b66f-b73254fa69c0.html",
+          "publishedAt": "2026-12-17T19:30:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a99bd33d8d1abb3186a7afd2c2136616a253fc241ec80b7634dfb720f38348cc",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week ...",
+          "sourceName": "Las Vegas Sun",
+          "url": "https://lasvegassun.com/news/2026/dec/17/congress-approves-18-billion-for-national-park-and/",
+          "publishedAt": "2026-12-17T19:20:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1b1fdfeeff4a084dc21a2b21ea58b0bf283c9bfff8136bca9316d06690bae01c",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Supporters say new law will have positive impacts on national parks for years to come.",
+          "sourceName": "Loveland Reporter-herald",
+          "url": "https://www.reporterherald.com/2026/12/17/congress-national-parks-bill/",
+          "publishedAt": "2026-12-17T19:11:51.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b7c0e6a5388e7179db651fdc77da6b12aecc2b468793be8d4bf6a930ba7927ed",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Supporters say new law will have positive impacts on national parks for years to come.",
+          "sourceName": "Longmont Times Call",
+          "url": "https://www.timescall.com/2026/12/17/congress-national-parks-bill/",
+          "publishedAt": "2026-12-17T19:11:51.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ed3cae185970d04a2c41d11860058edf3c310ffb9e0b91293db6bcd0fd15f8a4",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Supporters say new law will have positive impacts on national parks for years to come.",
+          "sourceName": "Troy Record",
+          "url": "https://www.troyrecord.com/2026/12/17/congress-national-parks-bill/",
+          "publishedAt": "2026-12-17T19:11:51.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1cda04a1961d570a8984b550fae938a4feeaaba908c72619132d64ac76c53ae0",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Supporters say new law will have positive impacts on national parks for years to come.",
+          "sourceName": "Canon City Daily Record",
+          "url": "https://www.canoncitydailyrecord.com/2026/12/17/congress-national-parks-bill/",
+          "publishedAt": "2026-12-17T19:11:51.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "3ebd1ff031f36ee9fe79a22a66e561f3d60a91f4104bc9ca4b065ae3edf1698e",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Supporters say new law will have positive impacts on national parks for years to come.",
+          "sourceName": "Fortmorgantimes",
+          "url": "https://www.fortmorgantimes.com/2026/12/17/congress-national-parks-bill/",
+          "publishedAt": "2026-12-17T19:11:51.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "7a2204ea4154aec16efc7dd65b496e0520e962bae7c65cdaed2d46b60bcdf8b3",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Supporters say new law will have positive impacts on national parks for years to come.",
+          "sourceName": "Greeley Tribune",
+          "url": "https://www.greeleytribune.com/2026/12/17/congress-national-parks-bill/",
+          "publishedAt": "2026-12-17T19:11:51.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "fac1d60d5172ea4c9cfb2b63124e9ab4820515c756055a4f37c9bf76061aab09",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "Supporters say new law will have positive impacts on national parks for years to come.",
+          "sourceName": "Boston Herald",
+          "url": "https://www.bostonherald.com/2026/12/17/congress-national-parks-bill/",
+          "publishedAt": "2026-12-17T19:11:51.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "19def98a9febf70be2eddb9198f52b9ab5ccd83dcb5dcc5c90c7d3274b6d309f",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Supporters say new law will have positive impacts on national parks for years to come.",
+          "sourceName": "Boulder Daily Camera",
+          "url": "https://www.dailycamera.com/2026/12/17/congress-national-parks-bill/",
+          "publishedAt": "2026-12-17T19:11:51.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "9642f84854cc6e1cc6f8dcd1ca702f6b6ca146eb5cba54b1a65f011a141e8094",
+          "title": "Mark Warner elected Senate Intelligence chairman",
+          "description": "The 56 members of the Senate Democratic Caucus -- 54 Democrats plus Independents Bernie Sanders (Vermont) and Angus King (Maine) -- elected Mark Warner, D-Va., to chair the Senate Intelligence Committee during the 120th session of Congress.",
+          "sourceName": "Https://www.wdbj7.com",
+          "url": "https://www.wdbj7.com/2026/12/17/mark-warner-elected-senate-intelligence-chairman/",
+          "publishedAt": "2026-12-17T19:10:27.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "db903d1511373225d7a698524bce3f6841a2ebb2106f4774c24ab4fa0e7dc886",
+          "title": "Mark Warner elected Senate Intelligence chairman",
+          "description": "The 56 members of the Senate Democratic Caucus -- 54 Democrats plus Independents Bernie Sanders (Vermont) and Angus King (Maine) -- elected Mark Warner, D-Va., to chair the Senate Intelligence Committee during the 120th session of Congress.",
+          "sourceName": "Https://www.wvva.com",
+          "url": "https://www.wvva.com/2026/12/17/mark-warner-elected-senate-intelligence-chairman/",
+          "publishedAt": "2026-12-17T19:10:27.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d690d2b17d4bf27b9a679c75e7d0262df79602f772e0b4ed288e91db9c936b0d",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "Information about Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "sourceName": "Wral Television",
+          "url": "https://www.wral.com/news/ap/c49d5-congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:08:13.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "55b37429dfbf75cdc5fd8ea3e8c25d0ec0adb79789c11d724fd88532dc5c8422",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes",
+          "sourceName": "Wbal Broadcasting",
+          "url": "https://www.wbal.com/congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog",
+          "publishedAt": "2026-12-17T19:06:06.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "e388f85efd40d1b4f27c93263678cbcf33a46d30ee41844fc739a72f261c3549",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance...",
+          "sourceName": "Tnledger",
+          "url": "http://www.nashvilleledger.com/editorial/Article.aspx?id=211459",
+          "publishedAt": "2026-12-17T19:05:48.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "dcb48ddc40d7bbb63c45ce516f8ca264354a46a8bf286a8a329b45214c41fe5f",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week.",
+          "sourceName": "Local 10 News",
+          "url": "https://www.local10.com/news/politics/2026/12/17/congress-approves-18-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:05:01.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "8a942de43a54f6fa0492d7dce4fd499242fb334c02d6dece76bf084dbec7543f",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful...",
+          "sourceName": "Thehour",
+          "url": "https://www.thehour.com/news/article/congress-approves-1-8-billion-for-national-park-22586364.php",
+          "publishedAt": "2026-12-17T19:04:32.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "6ed6742c4201e333cdec6c023763c35684e35ae6b26e936844ce35b8cf656e7a",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week.",
+          "sourceName": "The Record",
+          "url": "https://www.therecord.com/life/congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/article_49fda337-8e48-5d4f-9b49-4e6d9d4049d1.html",
+          "publishedAt": "2026-12-17T19:04:10.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "46259531c502b05fdd66cb6b70c53226f55e444c74590f10bf007ec77cc6f514",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per […]",
+          "sourceName": "Infonews.ca",
+          "url": "https://infonews.ca/news/8012975/congress-approves-18-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:04:10.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "300b17a88e91d1ac1d73a0b6d137a1898f56ac4f0e37e757175a908d5d506c5a",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week.",
+          "sourceName": "The Standard",
+          "url": "https://www.stcatharinesstandard.ca/life/congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/article_4ab9adbd-4146-57c5-aaf9-247c054fd01a.html",
+          "publishedAt": "2026-12-17T19:04:10.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "3a04006540b07c5e6b273827b5639416abc663978808c81b2eb8b243e8e7d356",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week.",
+          "sourceName": "The Hamilton Spectator",
+          "url": "https://www.thespec.com/life/congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/article_3d95d0e6-944c-59b2-9ba4-a7844c7232d2.html",
+          "publishedAt": "2026-12-17T19:04:10.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "74d177ad37b126f9cd90fc3ea163d2dd88ca8b49dfd4132a658d8d63ca580dae",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week.",
+          "sourceName": "Winnipeg Free Press",
+          "url": "https://www.winnipegfreepress.com/arts-and-life/life/greenpage/2026/12/17/congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog",
+          "publishedAt": "2026-12-17T19:04:10.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ece0e90b7c750d4dbb808d642d42d10fd1e4d7c99bcd5cba5e14f2304e1a5d20",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands.",
+          "sourceName": "Newsday",
+          "url": "https://www.newsday.com/news/nation/national-parks-maintenance-backlog-congress-s72953",
+          "publishedAt": "2026-12-17T19:04:08.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "8207c92997080059cc57850b8becc1543ffee53fe3ac36ffc8bc246c1e9130d9",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands",
+          "sourceName": "The Independent",
+          "url": "https://www.independent.co.uk/news/congress-donald-trump-washington-steve-daines-money-b3104850.html",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "c2c06fdeeb5df9d5d3e50abc1ecabfb82cce380657cb589f94ed855f4696c17c",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per [...]",
+          "sourceName": "Eight News Now",
+          "url": "https://www.8newsnow.com/news/national-news/ap-congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "44904a50be51bafe122c7c9589b74656ebff38a03bd012a7ac76d6e884b8ae87",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per [...]",
+          "sourceName": "Wivb",
+          "url": "https://www.wivb.com/news/u-s-headlines/ap-congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a15f59afc542106623b8b180a74c32a8ced17823055022eec9e6d3f79e285236",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per [...]",
+          "sourceName": "Wpri News",
+          "url": "https://www.wpri.com/news/us-and-world/ap-congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "0a6cf9e8b6091d03613c03abc71b0461b25ecbc419ccc292c8d061735c47a03b",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per [...]",
+          "sourceName": "Cbs17",
+          "url": "https://www.cbs17.com/news/ap-congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "8a97d7d2e11483d2faf2969fc76d659b601d1c7763ed95052fe5564b33064f65",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week.",
+          "sourceName": "Daily American Republic",
+          "url": "https://www.darnews.com/world/congress-approves-18-billion-for-national-park-and-public-land-maintenance-backlog-b31801b7",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1f9d9fbcfc9ae17036961943590c149683e2dc8dc95ee8c14ff48fc07bdc708a",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per [...]",
+          "sourceName": "Wcbd-tv News Channel 2",
+          "url": "https://www.counton2.com/news/national-news/ap-congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "86c616211b6409bfaf4d1102e535774d1cfeca5c04a907aeb9e6f589f17bb34c",
+          "title": "Congress approves $1.8B to fix up national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year to address the estimated $24 billion maintenance backlog. Funding under the 2020 law lapsed last year. The House passed the bill 408-15 late Wednesday, a day after the Senate passed it by unanimous consent. President Donald Trump is expected the sign measure. Supporters said the new law will have positive impacts on national parks for years to come.",
+          "sourceName": "Apnews",
+          "url": "https://apnews.com/article/national-parks-maintenance-backlog-congress-c49d5329cb87c0f28e40df83950fc638",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "c514593f503d7d59e7efc6ca5fdebfaeb981cd8fd206d187f339636cd0a4c05c",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress approves $1.8 billion for repairs backlog at national parks and public lands The Associated Press . 10 Saat Önce Congress approves $1.8 billion for rep",
+          "sourceName": "Bundle",
+          "url": "https://www.bundle.app/en/breaking-news/congress-approves-18-billion-for-repairs-backlog-at-national-parks-and-public-lands-5053E053-D4DD-58BE-A76B-0960B6CBAB62",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "84a4e5751b79e8e5ed05736b58179a393e70ea4c3f14e9a174dfdf553c90ce81",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by…",
+          "sourceName": "Dnronline",
+          "url": "https://www.dnronline.com/associated_press/national/congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/article_cc2dd16a-4077-5df8-91ce-5b970b2025b6.html",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "29d1cc9764d15e86df743664aa80ff2a73d1725a376b4f3f49e3c6cda69e0b2b",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful...",
+          "sourceName": "Beaumont Enterprise",
+          "url": "https://www.beaumontenterprise.com/news/article/congress-approves-1-8-billion-for-national-park-22586364.php",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "6c9b46af348fbbe7e5711477cbfc965e8f90f961b5030e5d81353f7037665079",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per [...]",
+          "sourceName": "Rochester First",
+          "url": "https://www.rochesterfirst.com/news/national/ap-congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "2ea613691e4a5e5f96cbb06a05fd7cd79befe00627d37d84cac21b8b9c01c9ca",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful...",
+          "sourceName": "Midland Reporter-telegram",
+          "url": "https://www.mrt.com/news/article/congress-approves-1-8-billion-for-national-park-22586364.php",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "43c9b783415a6bc78f0c07662443ec5b104f1b783c4d849d884a856fd227d618",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per [...]",
+          "sourceName": "Wntz-tv Fox 48 | Cenlanow.com",
+          "url": "https://www.cenlanow.com/news/national/ap-congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a4f81341a51020c179ef0784c6c64d36ffbb77f56b53c25dbb2856739a1b3ec3",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful...",
+          "sourceName": "Houston Chronicle",
+          "url": "https://www.houstonchronicle.com/news/article/congress-approves-1-8-billion-for-national-park-22586364.php",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ca0a7d931fc98833b87da4c29d2505867e1445690c29ae5640c63921d569c88d",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per [...]",
+          "sourceName": "Wsav-tv",
+          "url": "https://www.wsav.com/news/national-news/ap-congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "4d25baf6144ebd2c5002a00fd2d539f5366d88c37b1a1ef38f758d4b85bd9541",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by…",
+          "sourceName": "Killeen Daily Herald",
+          "url": "https://kdhnews.com/news/ap/congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/article_e680414f-0ffc-59fd-b8ec-4b574e0c4bad.html",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "97ab26a3da97b625aa9858fc3a2b1c12fe2b0bfd20118046097d9a203f25e5e8",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per [...]",
+          "sourceName": "Salt Lake City",
+          "url": "https://www.abc4.com/news/national/ap-congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "74c4d7cd4f118ea314c106c5c96571b9967ecda309b0d7dde185afe7b4d17aa2",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by…",
+          "sourceName": "Wboc",
+          "url": "https://www.wboc.com/news/national/congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/article_c50f0541-bfa0-538d-8767-3f81851dc43b.html",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1b498a02c7f5dbb17339b19036c24eacc836822c5a4fd8022fb529a2d1ce6d3a",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by…",
+          "sourceName": "Beloit Daily News",
+          "url": "https://www.beloitdailynews.com/news/national-news/congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/article_b9a8333a-a34d-5e53-9643-77971a43bdee.html",
+          "publishedAt": "2026-12-17T19:03:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "9e36cf0eaa3867c8d4a38a64ba2ce6248e7c02d1db4d5a22a5261c732c0381bf",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands.",
+          "sourceName": "Ksat",
+          "url": "https://www.ksat.com/news/politics/2026/12/17/congress-approves-18-billion-for-repairs-backlog-at-national-parks-and-public-lands/",
+          "publishedAt": "2026-12-17T19:03:08.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ffee46d3eba5ff70f488d25bedb8fb0b75ae1c2caee2a2b72fcce9aa593897be",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands.",
+          "sourceName": "Clickondetroit",
+          "url": "https://www.clickondetroit.com/news/politics/2026/12/17/congress-approves-18-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:03:08.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ea23d68120857ea39ca6159130ccb48a37e20b8d001be0a830e24fcec922b3fe",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands.",
+          "sourceName": "Wsls",
+          "url": "https://www.wsls.com/news/politics/2026/12/17/congress-approves-18-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:03:08.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "c5d0f9b083387aa6f0dea951f03401fbaeac7a99e214f9572681b694a1d36c37",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands.",
+          "sourceName": "News4jax",
+          "url": "https://www.news4jax.com/news/politics/2026/12/17/congress-approves-18-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:03:08.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "0feb2e24ec36e454667cf51a9b8444613df26206551704152ec1f70280a58af5",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per […]",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/12/17/nation/congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:03:08.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "214b1c14fd154a8f2bc6eb69bf5c701490bd75384027bbbd160e0596885d0f65",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands.",
+          "sourceName": "Wkmg",
+          "url": "https://www.clickorlando.com/news/politics/2026/12/17/congress-approves-18-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:03:08.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "57bbaf069cb22754edd9b796ab4963ca302bca9088c79e09a98ed9e9a9aabf99",
+          "title": "Congress Approves $1.8 Billion for National Park and Public Land Maintenance Backlog",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands",
+          "sourceName": "Usnews",
+          "url": "https://www.usnews.com/news/politics/articles/2026-12-17/congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog",
+          "publishedAt": "2026-12-17T19:03:08.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "f0ab42d273d1cdcfe62349cb3b264d037ff7700250cf239d84fb5da0d67e3afb",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands.",
+          "sourceName": "Click2houston",
+          "url": "https://www.click2houston.com/news/politics/2026/12/17/congress-approves-18-billion-for-repairs-backlog-at-national-parks-and-public-lands/",
+          "publishedAt": "2026-12-17T19:03:08.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "37d87422363a2dd520bed42692d488262ed8ae2f310d4c8eab0a4975cbb1198d",
+          "title": "Congress approves $1.8 billion for national park and public land maintenance backlog",
+          "description": "WASHINGTON (AP) — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per […]",
+          "sourceName": "Tri-city Record Nm",
+          "url": "https://www.tricityrecordnm.com/articles/associated-press-new-mexico/congress-approves-1-8-billion-for-national-park-and-public-land-maintenance-backlog/",
+          "publishedAt": "2026-12-17T19:03:08.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b1315c460670c4fb23340f80376e1e5ac37efe2dd96224434a9dd6e431759246",
+          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+          "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year to address the estimated $24 billion maintenance backlog. Funding under the 2020 law lapsed last year. The House passed the bill 408-15 late Wednesday, a day after the Senate passed it by unanimous consent. President Donald Trump is expected the sign measure. Supporters said the new law will have positive impacts on national parks for years to come. The post Congress approves $1.8 billion for repairs backlog at national parks and public lands appeared first on KOB 4.",
+          "sourceName": "Kob 4",
+          "url": "https://www.kob.com/ap-top-news/congress-approves-1-8-billion-for-repairs-backlog-at-national-parks-and-public-lands/",
+          "publishedAt": "2026-12-17T19:03:08.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "2ad2a15ebb1e741eb90aa2968a70006a6af2f3866b2df2bbaa3887ebbaec67ca",
+          "title": "Watch CNBC's full interview with Sen. Angus King",
+          "description": "Sen. Angus King, I-Maine, joins 'The Exchange' to discuss his new bill aimed at closing the gap in cyber safety. The AI Cybersecurity Defense Act would make AI developers financially liable for certain attacks on critical infrastructure, even without proof of negligence.",
+          "sourceName": "Cnbc",
+          "url": "https://www.cnbc.com/video/2026/12/17/watch-cnbcs-full-interview-with-sen-angus-king.html",
+          "publishedAt": "2026-12-17T18:25:10.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "c6f2f1fc9f2320b3584b170db2275d09ce015318b64fe1f22d41898cf536fba1",
+          "title": "Sen. Angus King: Cybersecurity bill would make AI developers liable for certain attacks",
+          "description": "Sen. Angus King, I-Maine, joins 'The Exchange' to discuss his new bill aimed at closing the gap in cyber safety. The AI Cybersecurity Defense Act would make AI developers financially liable for certain attacks on critical infrastructure, even without proof of negligence.",
+          "sourceName": "Cnbc",
+          "url": "https://www.cnbc.com/video/2026/12/17/sen-angus-king-cybersecurity-bill-would-make-ai-developers-liable-for-certain-attacks.html",
+          "publishedAt": "2026-12-17T18:20:33.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "e8687186c6671f83933d8210b7f5b9cbc7c6de15d8746edff5b405078bb85f93",
+          "title": "How Angus King plans to chip away at AI cyberattacks",
+          "description": "The bill would impose strict liability on artificial intelligence companies for the use of their products for cyberattacks.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/17/how-angus-king-plans-to-chip-away-at-ai-cyberattacks/",
+          "publishedAt": "2026-12-17T18:07:06.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "df37dad08491cbff3d6f22f1c78427354e5f4443cd28292059c65e878ee7d613",
+          "title": "How Angus King plans to chip away at AI cyberattacks",
+          "description": "The bill would impose strict liability on artificial intelligence companies for the use of their products for cyberattacks.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/17/how-angus-king-plans-to-chip-away-at-ai-cyberattacks/",
+          "publishedAt": "2026-12-17T18:07:06.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "b3ad9c1ae302f914223c44dd1369595820b5603cd6470e67a12dab6d0b760201",
+          "title": "How Angus King plans to chip away at AI cyberattacks",
+          "description": "The bill would impose strict liability on artificial intelligence companies for the use of their products for cyberattacks.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/17/how-angus-king-plans-to-chip-away-at-ai-cyberattacks/",
+          "publishedAt": "2026-12-17T18:07:06.000Z",
+          "sentiment": 0.2
         }
       ],
       "social": [
