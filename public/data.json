@@ -1,21 +1,53 @@
 {
-  "lastUpdated": "2026-12-19T17:14:02.031Z",
+  "lastUpdated": "2026-12-19T19:39:06.162Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.5,
+      "overallSentiment": -0.3333333333333333,
       "newsSentiment": null,
-      "socialSentiment": 0.5,
+      "socialSentiment": -0.3333333333333333,
       "mentions": {
         "news": 0,
-        "social": 2,
+        "social": 6,
         "youtube": 0,
-        "total": 2
+        "total": 6
       },
       "news": [],
       "social": [
+        {
+          "id": "f3ab2743ba4d217ab3d1553aba2bbff870c77d750fe321eee278e8681afba1cf",
+          "authorHandle": "dickymcgeezak.bsky.social",
+          "postText": "I don't live in Maine, but I have seen some focus groups of voters being outright classist toward Troy Jackson & questioning if he has the intelligence for the job.",
+          "createdAt": "2026-12-19T18:31:19.514Z",
+          "uri": "at://did:plc:kqatenuowdowwbfclyzg2mq5/app.bsky.feed.post/3n525eetswk2p",
+          "sentiment": -1
+        },
+        {
+          "id": "c4192e458bb51118b997a8a4e892bb0233a5eb2c48288e4d2fecad0d24ce46c0",
+          "authorHandle": "dickymcgeezak.bsky.social",
+          "postText": "Something worth mentioning about why Troy Jackson isn't universally beloved in Maine is that to some working class Mainers, he is seen as representing elite values by being a Democrat, while to some elite Mainers he's seen as a dumb hick because of his background & how he talks.",
+          "createdAt": "2026-12-19T18:30:26.469Z",
+          "uri": "at://did:plc:kqatenuowdowwbfclyzg2mq5/app.bsky.feed.post/3n525csay722p",
+          "sentiment": -1
+        },
+        {
+          "id": "ee121020f01e8b1bda24535e73e45a15141b0a90d99df86c9498084d6a9da3a3",
+          "authorHandle": "dickymcgeezak.bsky.social",
+          "postText": "I was confused by his lack of endorsement for Troy Jackson while having endorsed Bernie for president one year & every other statewide Democrat this year but... \n\nI will miss Michel LaJoie so much.",
+          "createdAt": "2026-12-19T18:30:10.190Z",
+          "uri": "at://did:plc:kqatenuowdowwbfclyzg2mq5/app.bsky.feed.post/3n525ccq7pk2p",
+          "sentiment": -1
+        },
+        {
+          "id": "25d4ede0a511dc41be30fe8bcae1a6b9c8e881488834c141a0f480e07edc1088",
+          "authorHandle": "thedemcoalition.bsky.social",
+          "postText": "There's always money for another war. Always money for another billionaire tax break.\n\nAsk for affordable child care or housing you can actually afford? Suddenly Washington says it's time to tighten our belts.\n\nWorking people have been tightening their belts for years. It's the billionaires' turn.",
+          "createdAt": "2026-12-19T17:00:19.184870302Z",
+          "uri": "at://did:plc:o635ryg5viy22e5jjk56dlfe/app.bsky.feed.post/3n4zybnljez2d",
+          "sentiment": 0
+        },
         {
           "id": "1596d0a89a5e59073582b0880573fdc38a2b2ac09be7aae63f773c703d24d542",
           "authorHandle": "secularmoi.bsky.social",
@@ -39,15 +71,15 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0.1875,
+      "overallSentiment": 0.4375,
       "newsSentiment": 0.375,
-      "socialSentiment": 0,
+      "socialSentiment": 0.5,
       "youtubeSentiment": null,
       "mentions": {
         "news": 4,
-        "social": 3,
+        "social": 2,
         "youtube": 0,
-        "total": 7
+        "total": 6
       },
       "news": [
         {
@@ -103,14 +135,6 @@
           "createdAt": "2026-12-19T00:03:30.000Z",
           "uri": "at://did:plc:mveh6gfufi5b5gc6xa6wmeqr/app.bsky.feed.post/3n4y7hhmq6w2s",
           "sentiment": 0.7
-        },
-        {
-          "id": "dbcef966c367a3b82a412e4c2cdb982eed6c3c9dfaac291140f525b73fc3d65d",
-          "authorHandle": "bangordailynews.bsky.social",
-          "postText": "The governor elect praised Diane Dunn for her “steady judgment” and “deep respect” for the people of Maine. www.bangordailynews.com/2026/12/18/p...",
-          "createdAt": "2026-12-18T16:51:09.507Z",
-          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n4xhceotkk2t",
-          "sentiment": -1
         }
       ],
       "youtube": []
@@ -118,15 +142,15 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": -0.5,
+      "overallSentiment": 0,
       "newsSentiment": 0,
-      "socialSentiment": -1,
+      "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
         "news": 1,
-        "social": 1,
+        "social": 0,
         "youtube": 0,
-        "total": 2
+        "total": 1
       },
       "news": [
         {
@@ -139,24 +163,15 @@
           "sentiment": 0
         }
       ],
-      "social": [
-        {
-          "id": "fdcc579b8d52630058e87b392e3b3a37437d19e4d8b12754f12701f27ae54cce",
-          "authorHandle": "ambodian.bsky.social",
-          "postText": "Paul LePage would have been even worse.",
-          "createdAt": "2026-12-18T16:00:15.985Z",
-          "uri": "at://did:plc:etd26gorhoh6m7ee7yfri4w2/app.bsky.feed.post/3n4xehdq4fc2x",
-          "sentiment": -1
-        }
-      ],
+      "social": [],
       "youtube": []
     },
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.45127307692307694,
+      "overallSentiment": -0.04872692307692303,
       "newsSentiment": 0.40254615384615394,
-      "socialSentiment": 0.5,
+      "socialSentiment": -0.5,
       "youtubeSentiment": null,
       "mentions": {
         "news": 13,
@@ -285,20 +300,20 @@
       ],
       "social": [
         {
+          "id": "6872f8761e6d356aa2edfc8654c96eb2f0d9a134cd252024878947ce29bb1363",
+          "authorHandle": "emilylkay.bsky.social",
+          "postText": "Congresswoman Chellie Pingree is a complete and utter pro-hamas moron",
+          "createdAt": "2026-12-19T19:29:37.255Z",
+          "uri": "at://did:plc:4hqi6cr3sjisetee4wer4vji/app.bsky.feed.post/3n52ammkfms2b",
+          "sentiment": -1
+        },
+        {
           "id": "29d79e85f23a0f9ac060e87b3b208186e0b8629cfa30cb08bf40e727cf7fdad3",
           "authorHandle": "sg1954.bsky.social",
           "postText": "10. The pressure point is money. About 62% of the Smithsonian's budget is federal, more than $1 billion a year, and the White House has threatened to hold it back. In January, Rep. Chellie Pingree, a Maine Democrat, is in line to chair the House panel that writes that budget.",
           "createdAt": "2026-12-19T11:17:57.151Z",
           "uri": "at://did:plc:klpscxolozwe7ujgebhhj5dr/app.bsky.feed.post/3n4zf5h2lfh2x",
           "sentiment": 0
-        },
-        {
-          "id": "babdfc98baff4e3f5deccbb0dd3f6184830d82c8c1b94ea52115c2ca2d23578f",
-          "authorHandle": "stuartmiller1.bsky.social",
-          "postText": "2 hrs ago by @msrachelforlittles.bsky.social\n\n\"The CRUELTY. See if your reps signed - if not tag & ask them to - if so thank them\n\nChellie Pingree (Maine) @chelliepingree\nSydney Kamlager-Dove (California) @rep_kamlagerdove\nAmi Bera (California) @repbera\nSalud Carbajal (California) @repcarbajal\"",
-          "createdAt": "2026-12-18T17:56:18.846Z",
-          "uri": "at://did:plc:px7igiziewol5mom4kcxxd2z/app.bsky.feed.post/3n4xkwtzqen2j",
-          "sentiment": 1
         }
       ],
       "youtube": []
@@ -306,15 +321,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": 0.022727272727272707,
+      "overallSentiment": 0.05512820512820512,
       "newsSentiment": 0.09999999999999999,
-      "socialSentiment": 0.11818181818181817,
+      "socialSentiment": 0.21538461538461537,
       "youtubeSentiment": -0.15000000000000002,
       "mentions": {
         "news": 12,
-        "social": 11,
+        "social": 13,
         "youtube": 2,
-        "total": 25
+        "total": 27
       },
       "news": [
         {
@@ -428,6 +443,30 @@
       ],
       "social": [
         {
+          "id": "7241271bfaa0452a9ef805fdd1a119c47fce2c2934707402e7d31a1ab3e5e2a3",
+          "authorHandle": "andrewlevesque.bsky.social",
+          "postText": "www.mainepublic.org/politics/202...\nMaine U.S. Sen. Angus King is backing a bill that he said would harden defenses against cyberattacks and hold artificial intelligence developers legally liable if their models are used to perpetrate them…",
+          "createdAt": "2026-12-19T17:18:38.156Z",
+          "uri": "at://did:plc:vbljassbrgzig2nauh6mg5g6/app.bsky.feed.post/3n4zzcfjqb22o",
+          "sentiment": 0.5
+        },
+        {
+          "id": "550f0cafe387929c9dbf43a450a661ca9d9916ae34c74af099de4285f85bdc9c",
+          "authorHandle": "govtrack.us",
+          "postText": "🔜 S. 282 by Sen. Angus King [I-ME]: Katahdin Woods and Waters National Monument Access Act https://www.govtrack.us/congress/bills/119/s282 🏛️",
+          "createdAt": "2026-12-19T17:01:29.473446+00:00",
+          "uri": "at://did:plc:fzfsptsk6m2syloo2ddtiupz/app.bsky.feed.post/3n4zydqngh527",
+          "sentiment": 0.5
+        },
+        {
+          "id": "2d5e7e4cb3640352625c49ded733606024e85244afb6bea30e66521cd8ca4247",
+          "authorHandle": "reuterszengerle.bsky.social",
+          "postText": "Notable: U.S. Senators Angus King (I-ME) and Mike Rounds (R-SD) will lead the Senate NATO Observer Group in the 120th Congress. (Shaheen and Tillis are both leaving)",
+          "createdAt": "2026-12-19T16:41:42.602Z",
+          "uri": "at://did:plc:bhxlxdityghergi7qfkc7znr/app.bsky.feed.post/3n4zxaemj7k2a",
+          "sentiment": 0.5
+        },
+        {
           "id": "ad6ec1f1438f0216fbf36615e779f0f0490232526931fc6312ec4b7cd131e7ed",
           "authorHandle": "defiantlygay.bsky.social",
           "postText": "www.pressherald.com/2026/12/17/h...",
@@ -505,14 +544,6 @@
           "postText": "A Senate bill proposes a $1B recovery fund and frontier AI developer liability for certain attacks on critical infrastructure. www.king.senate.gov/newsroom/pre...",
           "createdAt": "2026-12-18T19:45:16.941Z",
           "uri": "at://did:plc:7z2ubkick4imaxrsv2fjvpmp/app.bsky.feed.post/3n4xqzpjs3d2d",
-          "sentiment": 0
-        },
-        {
-          "id": "f34b6d35075d10034bd7b50a6a15e89d971ac56403b19894c4b8b3c4a9f6651d",
-          "authorHandle": "incumbent.vote",
-          "postText": "Senate roll 317: H.R. 11270 passed 88–9, 3 not voting. All nine nays were Republicans.\nhttps://www.incumbent.vote/bills/floor-senate-2026-00317?utm_source=bluesky&utm_medium=social&utm_campaign=daily&utm_content=2026-12-18\n#Congress #USSenate #HR11270 #Republicans #Democrats",
-          "createdAt": "2026-12-18T18:35:49.383026Z",
-          "uri": "at://did:plc:epobtgmt7qzd5s2lhs232d2m/app.bsky.feed.post/3n4xn5iufvz2z",
           "sentiment": 0
         }
       ],
