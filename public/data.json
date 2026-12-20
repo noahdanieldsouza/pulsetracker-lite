@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-20T16:54:56.329Z",
+  "lastUpdated": "2026-12-20T17:26:44.998Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.3357142857142857,
+      "overallSentiment": -0.023809523809523798,
       "newsSentiment": -0.1,
       "socialSentiment": -0.5714285714285714,
       "mentions": {
         "news": 1,
         "social": 7,
-        "youtube": 0,
-        "total": 8
+        "youtube": 1,
+        "total": 9
       },
       "news": [
         {
@@ -83,8 +83,19 @@
           "sentiment": 0
         }
       ],
-      "youtube": [],
-      "youtubeSentiment": null
+      "youtube": [
+        {
+          "id": "32c1884a5fd06976a5e4104223e777c52c1c2bf5ebe838d6eed145a3a1793647",
+          "authorName": "@joshU207",
+          "commentText": "Platner was going to to beat her by double digits but he was a scum bag. The democrats have never had a strong antithesis of a candidate. Glad Troy had enough enough and that Americans had enough to vote in change.",
+          "publishedAt": "2026-12-20T15:47:00Z",
+          "videoId": "5qNYjUcPRKc",
+          "videoTitle": "Susan Collins vs. Troy Jackson: Why Maine Keeps Defying the Political Winds for Her",
+          "commentId": "UgyMcaQaHo9vTAB0IEt4AaABAg",
+          "sentiment": 0.6
+        }
+      ],
+      "youtubeSentiment": 0.6
     },
     {
       "id": "hannah-pingree",
@@ -211,10 +222,10 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.061111111111111116,
+      "overallSentiment": 0.03888888888888889,
       "newsSentiment": 0,
       "socialSentiment": -0.033333333333333326,
-      "youtubeSentiment": -0.15000000000000002,
+      "youtubeSentiment": 0.15,
       "mentions": {
         "news": 9,
         "social": 6,
@@ -356,24 +367,24 @@
       ],
       "youtube": [
         {
-          "id": "6a575550f3b4e8f8c5bcb5007a89e771621c0bfd179340bd2fc6fb623c0a9438",
-          "authorName": "@davidestes-l8q",
-          "commentText": "Angus King is the biggest nothing and does nothing for his pay",
-          "publishedAt": "2026-12-19T16:48:14Z",
-          "videoId": "keDosrD9baE",
-          "videoTitle": "Angus King Demands Answers: When Did the Military Know Iran War Was Coming? | WORLD NEWS | US NEWS",
-          "commentId": "Ugx8BUrreP027JEnoD94AaABAg",
-          "sentiment": -1
+          "id": "bb4e10995b556c69b020aec26a678b7c7f5edac96c1a9a01c253ff170410f453",
+          "authorName": "@OnTheRecordHearings",
+          "commentText": "At the Senate Armed Services Committee confirmation hearing on March 4, 2025, Senator Angus King pressed Elbridge Colby, nominee for Under Secretary of Defense for Policy, on why he would not say Russia started the war in Ukraine after the Vice President called him a truth teller. King then challenged Colby on intelligence cuts and terrorism, Taiwan&#39;s defense budget, and the cutoff of military aid to Ukraine. Colby said it was important to be discreet and pointed to the President&#39;s plan to end the war.<br><br>Should a truth teller have answered the question directly?",
+          "publishedAt": "2026-12-19T20:26:11Z",
+          "videoId": "iTH6VrATFLo",
+          "videoTitle": "&quot;Who Started the War in Ukraine?&quot;: Angus King Presses Defense Nominee Elbridge Colby on Truth Teller",
+          "commentId": "UgwM31XH6yNzJ0LaiD14AaABAg",
+          "sentiment": 0.3
         },
         {
-          "id": "88bfbf45efdbdcf919b7ec8cc4a68b85425d8ef3b6eaf01ba4f5d07e8d262a2b",
-          "authorName": "@hendrickpronk2133",
-          "commentText": "Senator King asked reasonable questions about war planning, military casualties, and accountability. The inability to provide clear answers is concerning. Congress and the American public deserve transparency, especially when lives are at stake.",
-          "publishedAt": "2026-12-19T06:17:09Z",
-          "videoId": "keDosrD9baE",
-          "videoTitle": "Angus King Demands Answers: When Did the Military Know Iran War Was Coming? | WORLD NEWS | US NEWS",
-          "commentId": "UgysripGdiARsmEXwQh4AaABAg",
-          "sentiment": 0.7
+          "id": "c3c13332bcbcc0853f683bd4d7680f474a750bed50fe0418af65992116147a9b",
+          "authorName": "@BirgittaAceves",
+          "commentText": "The future of finance is being written right now. Biggest ISO is on the way. Quanturium QNT is the king.",
+          "publishedAt": "2026-12-19T19:48:26Z",
+          "videoId": "kSg5nnooE8w",
+          "videoTitle": "&#39;This Is The Time To Pass This Bill&#39;: Roger Wicker, Angus King Make Case For Pentagon Funding Bill",
+          "commentId": "UgzTRm0BgMF1LLB5MGl4AaABAg",
+          "sentiment": 0
         }
       ]
     }
