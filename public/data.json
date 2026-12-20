@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-19T22:34:05.758Z",
+  "lastUpdated": "2026-12-20T01:26:03.976Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.5,
+      "overallSentiment": -0.8333333333333334,
       "newsSentiment": null,
-      "socialSentiment": -0.5,
+      "socialSentiment": -0.8333333333333334,
       "mentions": {
         "news": 0,
-        "social": 8,
+        "social": 6,
         "youtube": 0,
-        "total": 8
+        "total": 6
       },
       "news": [],
       "social": [
@@ -63,22 +63,6 @@
           "createdAt": "2026-12-19T17:00:19.184870302Z",
           "uri": "at://did:plc:o635ryg5viy22e5jjk56dlfe/app.bsky.feed.post/3n4zybnljez2d",
           "sentiment": 0
-        },
-        {
-          "id": "1596d0a89a5e59073582b0880573fdc38a2b2ac09be7aae63f773c703d24d542",
-          "authorHandle": "secularmoi.bsky.social",
-          "postText": "Jon Ossoff - Democrat\nJames Talarico - Democrat\nTroy Jackson - Democrat\nMark R. Warner Democrat\nRaja Krishnamoorthi - Democrat\nCory Booker - Democrat\nMary Peltola - Democrat\nAlexandria Ocasio-Cortez - Democrat\nRoy Cooper -  Democrat\nAbdul El-Sayed - Democrat\nSherrod Brown - Democrat",
-          "createdAt": "2026-12-19T00:08:02.393Z",
-          "uri": "at://did:plc:ol7j42n3qabayezkuklch7nq/app.bsky.feed.post/3n4y7pl2knp25",
-          "sentiment": 0
-        },
-        {
-          "id": "db3259d42664e119f80c38312b3cb7c3c921f093c8352fda4e93e3e690c49220",
-          "authorHandle": "lwtroy88.bsky.social",
-          "postText": "LOVE ❤️ TROY JACKSON",
-          "createdAt": "2026-12-18T23:16:40.176Z",
-          "uri": "at://did:plc:d5ueu3z2suqq7bctovhflssb/app.bsky.feed.post/3n4y4tow6gs27",
-          "sentiment": 1
         }
       ],
       "youtube": [],
@@ -87,15 +71,15 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0.4375,
+      "overallSentiment": 0.3375,
       "newsSentiment": 0.375,
-      "socialSentiment": 0.5,
+      "socialSentiment": 0.3,
       "youtubeSentiment": null,
       "mentions": {
         "news": 4,
-        "social": 2,
+        "social": 1,
         "youtube": 0,
-        "total": 6
+        "total": 5
       },
       "news": [
         {
@@ -143,14 +127,6 @@
           "createdAt": "2026-12-19T12:46:58.680Z",
           "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n4zk4nwegl2f",
           "sentiment": 0.3
-        },
-        {
-          "id": "0c93228ac5a2eff0391d523bedfa6bb1a2b7068ba1deb48f50c498faf2a48e22",
-          "authorHandle": "usftb.bsky.social",
-          "postText": "✔️#Trending: Pingree nominee would be 1st woman to lead MDOT – USFTB\r\n\r\nhttps://brown-wombat-144563.hostingersite.com/pingree-nominee-would-be-1st-woman-to-lead-mdot-usftb/\r\n\r\n#AustralianNewsToday",
-          "createdAt": "2026-12-19T00:03:30.000Z",
-          "uri": "at://did:plc:mveh6gfufi5b5gc6xa6wmeqr/app.bsky.feed.post/3n4y7hhmq6w2s",
-          "sentiment": 0.7
         }
       ],
       "youtube": []
