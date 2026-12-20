@@ -1,21 +1,29 @@
 {
-  "lastUpdated": "2026-12-20T01:26:03.976Z",
+  "lastUpdated": "2026-12-20T06:59:07.236Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.8333333333333334,
+      "overallSentiment": -0.5714285714285714,
       "newsSentiment": null,
-      "socialSentiment": -0.8333333333333334,
+      "socialSentiment": -0.5714285714285714,
       "mentions": {
         "news": 0,
-        "social": 6,
+        "social": 7,
         "youtube": 0,
-        "total": 6
+        "total": 7
       },
       "news": [],
       "social": [
+        {
+          "id": "636cfbf6cb50e841583b5c5a24a1bc1ebacbd35181aa712b8acb26d29690a8cf",
+          "authorHandle": "aubreygilleran.bsky.social",
+          "postText": "Very glad to have Troy Jackson and Peggy Flanagan going to the Senate.",
+          "createdAt": "2026-12-20T02:03:18.185Z",
+          "uri": "at://did:plc:ewzmk6cknma562phoo4cq7ym/app.bsky.feed.post/3n52wml7zzs2h",
+          "sentiment": 1
+        },
         {
           "id": "8832acd992f64b8f5ad2435b941a2d585cd638b0499f36d91de123dba5e67545",
           "authorHandle": "eliekent1.bsky.social",
@@ -330,15 +338,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.02407407407407408,
+      "overallSentiment": 0.004166666666666652,
       "newsSentiment": 0.09999999999999999,
-      "socialSentiment": -0.022222222222222216,
+      "socialSentiment": 0.0625,
       "youtubeSentiment": -0.15000000000000002,
       "mentions": {
         "news": 12,
-        "social": 9,
+        "social": 8,
         "youtube": 2,
-        "total": 23
+        "total": 22
       },
       "news": [
         {
@@ -514,14 +522,6 @@
           "createdAt": "2026-12-19T07:43:32.640Z",
           "uri": "at://did:plc:4rmxrxgnxzgqezienqgtegt7/app.bsky.feed.post/3n4yz62iybc2b",
           "sentiment": 0
-        },
-        {
-          "id": "7cb89af9487af153edc7b37854ce2ad6413c8da6fe44623adef053e4c125721e",
-          "authorHandle": "spotandmae.bsky.social",
-          "postText": "@senangusking.bsky.social \"Perhaps unsurprisingly #BAAJA's supporters(ANGUS KING)were lying when they claimed it would make Trump unblock wind energy. 77 of the 100 wind projects that were \"unblocked\" are now right back at DOD for more \"review.\"Aaron H. Weiss ED Center Western Priorities #Mepolitics",
-          "createdAt": "2026-12-19T02:29:54.157Z",
-          "uri": "at://did:plc:zfzi7qwcqzvn6t4waxofnumz/app.bsky.feed.post/3n4yhn7sgic2s",
-          "sentiment": -0.7
         }
       ],
       "youtube": [
