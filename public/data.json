@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-20T17:26:44.998Z",
+  "lastUpdated": "2026-12-20T17:50:55.459Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.023809523809523798,
+      "overallSentiment": 0.08333333333333333,
       "newsSentiment": -0.1,
-      "socialSentiment": -0.5714285714285714,
+      "socialSentiment": -0.25,
       "mentions": {
         "news": 1,
-        "social": 7,
+        "social": 8,
         "youtube": 1,
-        "total": 9
+        "total": 10
       },
       "news": [
         {
@@ -26,6 +26,22 @@
         }
       ],
       "social": [
+        {
+          "id": "a9b066556fd4e96cca7e59e69d19b77991f0f7478d615b0397d11ccb2431bccf",
+          "authorHandle": "giamonroe.bsky.social",
+          "postText": "Also enjoy that we were able to repel the Fight Agency’s rape candidate while the good guy, Troy Jackson, won and seems like he will be a head down, nose to the grindstone type of Senator focused on getting real work done vs. social media grandstanding.",
+          "createdAt": "2026-12-20T16:35:40.976Z",
+          "uri": "at://did:plc:xqnyajfc36cfzgyym6f7yoqe/app.bsky.feed.post/3n54hej7kn22l",
+          "sentiment": 1
+        },
+        {
+          "id": "8ef23e53bd9077a8224d6558530fe8a5648f423959ebd821f89bd2ef3ded90d2",
+          "authorHandle": "gusisus64.bsky.social",
+          "postText": "Very nice indeed. A big flip to blue. Troy Jackson now. Almost 53 percent! Yea, baby! Maine.",
+          "createdAt": "2026-12-20T16:25:08.637Z",
+          "uri": "at://did:plc:cbkv5z6lkbr6jdoahfprzzur/app.bsky.feed.post/3n54gro5qec2t",
+          "sentiment": 1
+        },
         {
           "id": "636cfbf6cb50e841583b5c5a24a1bc1ebacbd35181aa712b8acb26d29690a8cf",
           "authorHandle": "aubreygilleran.bsky.social",
@@ -73,14 +89,6 @@
           "createdAt": "2026-12-19T18:30:10.190Z",
           "uri": "at://did:plc:kqatenuowdowwbfclyzg2mq5/app.bsky.feed.post/3n525ccq7pk2p",
           "sentiment": -1
-        },
-        {
-          "id": "25d4ede0a511dc41be30fe8bcae1a6b9c8e881488834c141a0f480e07edc1088",
-          "authorHandle": "thedemcoalition.bsky.social",
-          "postText": "There's always money for another war. Always money for another billionaire tax break.\n\nAsk for affordable child care or housing you can actually afford? Suddenly Washington says it's time to tighten our belts.\n\nWorking people have been tightening their belts for years. It's the billionaires' turn.",
-          "createdAt": "2026-12-19T17:00:19.184870302Z",
-          "uri": "at://did:plc:o635ryg5viy22e5jjk56dlfe/app.bsky.feed.post/3n4zybnljez2d",
-          "sentiment": 0
         }
       ],
       "youtube": [
@@ -154,18 +162,26 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": -0.5,
+      "overallSentiment": -0.25,
       "newsSentiment": null,
-      "socialSentiment": -0.5,
+      "socialSentiment": -0.25,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 1,
+        "social": 2,
         "youtube": 0,
-        "total": 1
+        "total": 2
       },
       "news": [],
       "social": [
+        {
+          "id": "ab50ed8f71cbc51c405675cc288a78f990cb8724951349686fd68a1262045a21",
+          "authorHandle": "logomachistelections.com",
+          "postText": "The 2nd District of #Maine, which covers most of the state's land area, elected former governor Paul LePage to Congress.  He defeated Democrat Matt Dunlap after the race went to ranked-choice voting.  It was one of only a few GOP House flips in the midterms. #Election2026",
+          "createdAt": "2026-12-20T15:33:39.235Z",
+          "uri": "at://did:plc:qdelr3tlcy5ygfmig2y4rtop/app.bsky.feed.post/3n54dvluq6c25",
+          "sentiment": 0
+        },
         {
           "id": "0c5c4578a00c99b4c9e4c40fad2d93e5b472c3ff2debf024acec48ecc56fb742",
           "authorHandle": "unfundedthinktank.bsky.social",
@@ -180,18 +196,34 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": -0.10000000000000002,
+      "overallSentiment": -0.08,
       "newsSentiment": null,
-      "socialSentiment": -0.10000000000000002,
+      "socialSentiment": -0.08,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 3,
+        "social": 5,
         "youtube": 0,
-        "total": 3
+        "total": 5
       },
       "news": [],
       "social": [
+        {
+          "id": "40d235e0cc682d8e644528c3e6fb77eaa944ff501703cafde8828d591e7bd262",
+          "authorHandle": "tammytbone.bsky.social",
+          "postText": "Murderers hiden by an agency should be prosecuted & the agency  heads prosecuted for obstruction & harboring \nmainemorningstar.com/2026/09/23/f...",
+          "createdAt": "2026-12-20T16:32:40.724Z",
+          "uri": "at://did:plc:atvokfefluam6fj3xbfuscia/app.bsky.feed.post/3n54h75cihc2f",
+          "sentiment": -0.1
+        },
+        {
+          "id": "8aa1f36ffb5c9e11963427d97d33417426c768b75db83ec2e9e255965079f830",
+          "authorHandle": "notfromoff.bsky.social",
+          "postText": "Democrats Vow to Shield Smithsonian From Any Trump Overhaul www.propublica.org/article/smit...",
+          "createdAt": "2026-12-20T15:08:39.082Z",
+          "uri": "at://did:plc:ngqnqe6w7jnxp6oco42vrshx/app.bsky.feed.post/3n54civ7nzs2s",
+          "sentiment": 0
+        },
         {
           "id": "2fe2be66be09076f6cfa6d8df5345a56c22448f8d63ceb7a61c0e409dbe49129",
           "authorHandle": "mags69.bsky.social",
@@ -222,15 +254,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": 0.03888888888888889,
+      "overallSentiment": -0.1875,
       "newsSentiment": 0,
-      "socialSentiment": -0.033333333333333326,
+      "socialSentiment": -0.7125,
       "youtubeSentiment": 0.15,
       "mentions": {
         "news": 9,
-        "social": 6,
+        "social": 8,
         "youtube": 2,
-        "total": 17
+        "total": 19
       },
       "news": [
         {
@@ -317,6 +349,54 @@
       ],
       "social": [
         {
+          "id": "2060956be35e62949183dc6e5866f27c55dbb8fbf6dae9b5f9893e820998b0b5",
+          "authorHandle": "darickr.bsky.social",
+          "postText": "\"Five senators who caucus with Democrats backed the bill - but their votes didn’t close the gap. They were Sens. Fetterman (D-PA), Angus King (I-ME), Jack Reed (D-RI), Jeanne Shaheen (D-NH) and Sheldon Whitehouse (D-RI).\"\n\nA list of Dems that need to go.",
+          "createdAt": "2026-12-20T16:45:24.608Z",
+          "uri": "at://did:plc:q3usjczf2mxgprbw2ubzlzhf/app.bsky.feed.post/3n54hvvs72s2n",
+          "sentiment": -1
+        },
+        {
+          "id": "119df971128a7430d36805f81b0bc5d40b5dccae0071512e21acee0af0760448",
+          "authorHandle": "maineclyde.bsky.social",
+          "postText": "The years when UMaine hockey's in the mix for a natty get the entire state fired up; great job voting for this shit, Angus King.",
+          "createdAt": "2026-12-20T16:24:33.413Z",
+          "uri": "at://did:plc:4yehvs4k5eoaal4vkgrwjys6/app.bsky.feed.post/3n54gqmkrwc2k",
+          "sentiment": -1
+        },
+        {
+          "id": "ba021792cf43a110000cb641b8714f1bc2e1ec03c474b1f9862bd6c619c150d9",
+          "authorHandle": "jnavas.com",
+          "postText": "The senators who backed the bill were Democrats Jeanne Shaheen (N.H.), John Fetterman (Pa.), Sheldon Whitehouse (R.I.) and Senate Armed Services Committee Ranking Member Jack Reed (R.I.). Sen. Angus King (I-Maine), who caucuses with Democrats, also backed the NDAA. 🤮\nthehill.com/homenews/sen...\n🧵",
+          "createdAt": "2026-12-20T15:47:22.574Z",
+          "uri": "at://did:plc:swue6x2lhtat3alzwntwop5f/app.bsky.feed.post/3n54eo5pu6k23",
+          "sentiment": -1
+        },
+        {
+          "id": "3698c0ba28f5afbddc739f5e903a7b6920de6569b320605a4fbd334ca5d7f5fd",
+          "authorHandle": "bainard.bsky.social",
+          "postText": "Anyway, good to remember that the goal for Dems needs to be 62 or 63 senators in 2028 in order to prevent Angus King or Elissa Slotkin from dictating the legislative docket for two years (until you wonder if the implicit goal is to let Angus King and Elissa Slotkin dictate the legislative docket).",
+          "createdAt": "2026-12-20T15:42:33.435Z",
+          "uri": "at://did:plc:zxpwqngk2qwffu3gt37mkrds/app.bsky.feed.post/3n54efjd4wk2n",
+          "sentiment": -1
+        },
+        {
+          "id": "3d217f81ccf2c8c89a08bbbca9aa2df2aba0dd7b57a07f367f95cf33ca7a39e4",
+          "authorHandle": "dawoodward.bsky.social",
+          "postText": "Five Democrats voted in favor of the GOP-backed NDAA -Jack Reed (RI), Jeanne Shaheen (NH), John Fetterman (PA), and Sheldon Whitehouse (RI), as well as independent Angus King (ME).  \n\nTransgender athletes also wouldn’t be allowed to participate on girls’ sports teams at Defense Department schools.",
+          "createdAt": "2026-12-20T15:06:19.728Z",
+          "uri": "at://did:plc:adx5kxhhxfev6qr3bor2izcp/app.bsky.feed.post/3n54ceqcu6s2t",
+          "sentiment": 0
+        },
+        {
+          "id": "fa908db65ad96e763a42256adc4590c5099482953e25644202d04dcfa57fbaf2",
+          "authorHandle": "sailebed.bsky.social",
+          "postText": "Five senators who caucus with Democrats backed the bill Sunday, Adragna reported, but their votes didn’t close the gap. They were Sens. John Fetterman (D-PA), Angus King (I-ME), Jack Reed (D-RI), Jeanne Shaheen (D-NH) and Sheldon Whitehouse (D-RI).",
+          "createdAt": "2026-12-20T13:55:51.617Z",
+          "uri": "at://did:plc:ndb2bks646c5nqwbqeluqsle/app.bsky.feed.post/3n546gq36jc2g",
+          "sentiment": 0
+        },
+        {
           "id": "3228ea55f0ec7f897078badb9f89b5e3e03b4d7be05afe0f9bb590fa637ab01a",
           "authorHandle": "alextech.ai",
           "postText": "If a hacker uses an AI model to attack a hospital or water system, who pays? A bill from Angus King would put the cost on AI developers—even when victims cannot prove negligence.",
@@ -331,38 +411,6 @@
           "createdAt": "2026-12-19T19:44:00.748Z",
           "uri": "at://did:plc:vn4g6a25fht46rejvenqauwc/app.bsky.feed.post/3n52bge24j226",
           "sentiment": -1
-        },
-        {
-          "id": "7241271bfaa0452a9ef805fdd1a119c47fce2c2934707402e7d31a1ab3e5e2a3",
-          "authorHandle": "andrewlevesque.bsky.social",
-          "postText": "www.mainepublic.org/politics/202...\nMaine U.S. Sen. Angus King is backing a bill that he said would harden defenses against cyberattacks and hold artificial intelligence developers legally liable if their models are used to perpetrate them…",
-          "createdAt": "2026-12-19T17:18:38.156Z",
-          "uri": "at://did:plc:vbljassbrgzig2nauh6mg5g6/app.bsky.feed.post/3n4zzcfjqb22o",
-          "sentiment": 0.5
-        },
-        {
-          "id": "550f0cafe387929c9dbf43a450a661ca9d9916ae34c74af099de4285f85bdc9c",
-          "authorHandle": "govtrack.us",
-          "postText": "🔜 S. 282 by Sen. Angus King [I-ME]: Katahdin Woods and Waters National Monument Access Act https://www.govtrack.us/congress/bills/119/s282 🏛️",
-          "createdAt": "2026-12-19T17:01:29.473446+00:00",
-          "uri": "at://did:plc:fzfsptsk6m2syloo2ddtiupz/app.bsky.feed.post/3n4zydqngh527",
-          "sentiment": 0.5
-        },
-        {
-          "id": "2d5e7e4cb3640352625c49ded733606024e85244afb6bea30e66521cd8ca4247",
-          "authorHandle": "reuterszengerle.bsky.social",
-          "postText": "Notable: U.S. Senators Angus King (I-ME) and Mike Rounds (R-SD) will lead the Senate NATO Observer Group in the 120th Congress. (Shaheen and Tillis are both leaving)",
-          "createdAt": "2026-12-19T16:41:42.602Z",
-          "uri": "at://did:plc:bhxlxdityghergi7qfkc7znr/app.bsky.feed.post/3n4zxaemj7k2a",
-          "sentiment": 0.5
-        },
-        {
-          "id": "ad6ec1f1438f0216fbf36615e779f0f0490232526931fc6312ec4b7cd131e7ed",
-          "authorHandle": "defiantlygay.bsky.social",
-          "postText": "www.pressherald.com/2026/12/17/h...",
-          "createdAt": "2026-12-19T15:01:46.096Z",
-          "uri": "at://did:plc:o54kndlghijwqietk2yffyko/app.bsky.feed.post/3n4zrnnvlfc2j",
-          "sentiment": 0
         }
       ],
       "youtube": [
