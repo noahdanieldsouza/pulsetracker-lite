@@ -1,20 +1,30 @@
 {
-  "lastUpdated": "2026-12-20T13:11:09.780Z",
+  "lastUpdated": "2026-12-20T16:54:56.329Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.5714285714285714,
-      "newsSentiment": null,
+      "overallSentiment": -0.3357142857142857,
+      "newsSentiment": -0.1,
       "socialSentiment": -0.5714285714285714,
       "mentions": {
-        "news": 0,
+        "news": 1,
         "social": 7,
         "youtube": 0,
-        "total": 7
+        "total": 8
       },
-      "news": [],
+      "news": [
+        {
+          "id": "483586918225255e8181204c45f127991b57ed666980527064f4495db98da54d",
+          "title": "Thirty Years of Votes, One Final Block: Susan Collins's $35 Insulin Cap Fails Ahead of Senate Exit",
+          "description": "Senator Rand Paul blocked an attempt to fast-track Susan Collins's bipartisan INSULIN Act, which sought to cap insulin costs at $35 a month for privately insured patients.",
+          "sourceName": "International Business Times",
+          "url": "https://www.ibtimes.co.uk/rand-paul-blocks-35-insulin-cap-bill-1839759",
+          "publishedAt": "2026-12-19T22:08:30.000Z",
+          "sentiment": -0.1
+        }
+      ],
       "social": [
         {
           "id": "636cfbf6cb50e841583b5c5a24a1bc1ebacbd35181aa712b8acb26d29690a8cf",
@@ -79,52 +89,43 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0.4875,
-      "newsSentiment": 0.375,
+      "overallSentiment": 0.13333333333333333,
+      "newsSentiment": -0.3333333333333333,
       "socialSentiment": 0.6,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 4,
+        "news": 3,
         "social": 1,
         "youtube": 0,
-        "total": 5
+        "total": 4
       },
       "news": [
         {
-          "id": "d9dd75d3b035184f835cdf1503d67b22df2b43c2492b8a9dd909d4da45da1df2",
-          "title": "Hannah Pingree plans to forgo fancy inaugural events, citing high costs for Mainers",
-          "description": "BDN Exclusive Pingree's transition team said the move away from a ball-style event was “definitely a decision to support Mainers” and struggling communitie",
-          "sourceName": "Newsbreak",
-          "url": "https://www.newsbreak.com/bangor-daily-news-1696700/5079452685275-hannah-pingree-plans-to-forgo-fancy-inaugural-events-citing-high-costs-for-mainers",
-          "publishedAt": "2026-12-19T00:00:00.000Z",
-          "sentiment": 0.7
+          "id": "3ab7e16d6205c5ce41af6f11511f82d297827aab701c830af76b53b390b89e32",
+          "title": "These top Maine officials don’t have to file financial disclosures. That could change next year",
+          "description": "By Matt Junker of The Maine Monitor. Before she was elected governor this fall, Hannah Pingree was a leading voice in Gov. Janet Mills’ administration. As the first director of the Governor’s Office of Policy Innovation and the Future, Pingree helped shape state policy on issues such as housing affordability, climate change and the opioid […] The post These top Maine officials don’t have to file financial disclosures. That could change next year appeared first on News Pub.",
+          "sourceName": "News Pub",
+          "url": "https://newspub.live/northeast/maine/these-top-maine-officials-dont-have-to-file-financial-disclosures-that-could-change-next-year/",
+          "publishedAt": "2026-12-19T20:25:06.000Z",
+          "sentiment": -1
         },
         {
-          "id": "4ee8529cc4dda19809681ebb1d992f77bfe847bde34fdbbe00f082bbe62793c5",
-          "title": "Maj. Gen. Dianne Dunn to remain commissioner of Maine Department of Defense, Veterans and Emergency Management",
-          "description": null,
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/18/heating-oil-prices-maine-dip-under-5/",
-          "publishedAt": "2026-12-18T17:47:03.000Z",
+          "id": "5dec06a06b5bb4c7742bd1144fb3c75575bedbc1854e95352a07faef4b340877",
+          "title": "Bargaining away property tax protections is bad for all Mainers | Jacob Posik",
+          "description": "Today’s conversation may be about taxing people from away. Tomorrow it will be about higher property taxes for you.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/19/bargaining-away-property-tax-protections-is-bad-for-all-mainers-jacob-posik/",
+          "publishedAt": "2026-12-19T19:00:00.000Z",
           "sentiment": 0
         },
         {
-          "id": "0bc6702ec87ba57d992dbb7e49886551d3dab02095f50e2bdf34a9faeaa415d3",
-          "title": "Maj. Gen. Diane Dunn to remain commissioner of Maine Department of Defense, Veterans and Emergency Management",
-          "description": null,
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/18/maj-gen-diane-dunn-remain-commissioner-maine-department-defense-veterans-emergency-management/",
-          "publishedAt": "2026-12-18T17:47:03.000Z",
+          "id": "5513df9e1eefbea18d6b34b5c94357f66d553fb34a048a0f30a233637dd17430",
+          "title": "Bargaining away property tax protections is bad for all Mainers | Jacob Posik",
+          "description": "Today’s conversation may be about taxing people from away. Tomorrow it will be about higher property taxes for you.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/19/bargaining-away-property-tax-protections-is-bad-for-all-mainers-jacob-posik/",
+          "publishedAt": "2026-12-19T19:00:00.000Z",
           "sentiment": 0
-        },
-        {
-          "id": "e419f59e001381ac66a470935ab4b877920fbf7fba797ac736716fc1acb04aaa",
-          "title": "Hannah Pingree wants to keep Diane Dunn as leader of Maine National Guard",
-          "description": "The governor elect praised Diane Dunn for her “steady judgment” and “deep respect” for the people of Maine.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/18/politics/state-politics/maine-hannah-pingree-diane-dunn-national-guard-defense-ema-commissioner/",
-          "publishedAt": "2026-12-18T16:50:34.000Z",
-          "sentiment": 0.8
         }
       ],
       "social": [
@@ -142,27 +143,17 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": -0.25,
-      "newsSentiment": 0,
+      "overallSentiment": -0.5,
+      "newsSentiment": null,
       "socialSentiment": -0.5,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 1,
+        "news": 0,
         "social": 1,
         "youtube": 0,
-        "total": 2
+        "total": 1
       },
-      "news": [
-        {
-          "id": "027bb57a86a7c7c669aca1796aeda4198aa7e1ce1bc3912c35cb7a4857296e04",
-          "title": "Hannah Pingree plans to forgo fancy inaugural events, citing high costs for Mainers",
-          "description": "BDN Exclusive Pingree's transition team said the move away from a ball-style event was “definitely a decision to support Mainers” and struggling communitie",
-          "sourceName": "Newsbreak",
-          "url": "https://www.newsbreak.com/bangor-daily-news-1696700/5079452685275-hannah-pingree-plans-to-forgo-fancy-inaugural-events-citing-high-costs-for-mainers",
-          "publishedAt": "2026-12-19T00:00:00.000Z",
-          "sentiment": 0
-        }
-      ],
+      "news": [],
       "social": [
         {
           "id": "0c5c4578a00c99b4c9e4c40fad2d93e5b472c3ff2debf024acec48ecc56fb742",
@@ -178,135 +169,17 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.15127307692307695,
-      "newsSentiment": 0.40254615384615394,
+      "overallSentiment": -0.10000000000000002,
+      "newsSentiment": null,
       "socialSentiment": -0.10000000000000002,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 13,
+        "news": 0,
         "social": 3,
         "youtube": 0,
-        "total": 16
+        "total": 3
       },
-      "news": [
-        {
-          "id": "60c7e51c44c8c0e78d55acbf9105a18f6d1e570eec7bb2c4336a911e1e9cd73b",
-          "title": "Maine’s ACA enrollment for next year down by 14%",
-          "description": "Signups have declined through Dec. 15 for coverage that begins on Jan. 1.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/18/maines-aca-enrollment-for-next-year-down-by-14/",
-          "publishedAt": "2026-12-18T22:59:34.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "a8374890e64eae8cb2de7b941e4d6e037b09ff393e15ddf9174df26625c4ad0f",
-          "title": "Maine’s ACA enrollment for next year down by 14%",
-          "description": "Signups have declined through Dec. 15 for coverage that begins on Jan. 1.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/18/maines-aca-enrollment-for-next-year-down-by-14/",
-          "publishedAt": "2026-12-18T22:59:34.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "9cd57c9aef0d1a3f5bae78633f437ef0b59c9e001534452bb212c614d6e695ff",
-          "title": "Maine’s ACA enrollment for next year down by 14%",
-          "description": "Signups have declined through Dec. 15 for coverage that begins on Jan. 1.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/18/maines-aca-enrollment-for-next-year-down-by-14/",
-          "publishedAt": "2026-12-18T22:59:34.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "3ff72a03217deae9f9f753a6824f1e7323dad069cda0b457678e9cd93f9d1315",
-          "title": "A. O. Smith Applauds Congressional Passage of Healthy H2O Act",
-          "description": "Bipartisan legislation will expand access to affordable drinking water testing and treatment for rural and underserved communities",
-          "sourceName": "Poteaudailynews",
-          "url": "https://www.poteaudailynews.com/online_features/press_releases/a-o-smith-applauds-congressional-passage-of-healthy-h2o-act/article_eab6b321-386c-5d38-bbb4-61beaaa7703d.html",
-          "publishedAt": "2026-12-18T22:20:00.000Z",
-          "sentiment": 0.7506
-        },
-        {
-          "id": "ee78f0bf44dbb9602869f46bd3e12f0790e2215ef3e47c8295c578fa040957ca",
-          "title": "A. O. Smith Applauds Congressional Passage of Healthy H2O Act",
-          "description": "Bipartisan legislation will expand access to affordable drinking water testing and treatment for rural and underserved communities",
-          "sourceName": "Sweetwater Reporter",
-          "url": "https://www.sweetwaterreporter.com/online_features/press_releases/a-o-smith-applauds-congressional-passage-of-healthy-h2o-act/article_b17c80c6-0610-5a51-9be7-288d8982ec82.html",
-          "publishedAt": "2026-12-18T22:20:00.000Z",
-          "sentiment": 0.7506
-        },
-        {
-          "id": "82a27cf2ee5a47fb65fa42dbf96873810d539a01873691a5355e24dfe0b18bbc",
-          "title": "A. O. Smith Applauds Congressional Passage of Healthy H2O Act",
-          "description": "Bipartisan legislation will expand access to affordable drinking water testing and treatment for rural and underserved communities MILWAUKEE, Dec. 18, 2026 /PRNewswire/ — Global water technology company A. O. Smith...",
-          "sourceName": "Nynewscast",
-          "url": "https://nynewscast.com/a-o-smith-applauds-congressional-passage-of-healthy-h2o-act-334424/",
-          "publishedAt": "2026-12-18T22:20:00.000Z",
-          "sentiment": 0.7506
-        },
-        {
-          "id": "aab17d8512daf7a96013758670e7d3eb50fb67f91b279a568272ee6f246c9f7d",
-          "title": "A. O. Smith Applauds Congressional Passage of Healthy H2O Act",
-          "description": "Bipartisan legislation will expand access to affordable drinking water testing and treatment for rural and underserved communities MILWAUKEE, Dec. 18, 2026 /PRNewswire/ — Global water technology company A. O. Smith Corporation (NYSE: AOS) (the “Company”) applauds Congress for passing the Healthy Drinking Water Affordability Act, commonly known as the Healthy H2O Act, as part of […]",
-          "sourceName": "Ny Newsly",
-          "url": "https://nynewsly.com/a-o-smith-applauds-congressional-passage-of-healthy-h2o-act/78440/",
-          "publishedAt": "2026-12-18T22:20:00.000Z",
-          "sentiment": 0.9217
-        },
-        {
-          "id": "2dd8fd99bb5ff13676cd3ee587db48877db4a179b3c22808f122d7cde24a8f75",
-          "title": "A. O. Smith Applauds Congressional Passage of Healthy H2O Act",
-          "description": "Bipartisan legislation will expand access to affordable drinking water testing and treatment for rural and underserved communities MILWAUKEE, Dec. 18, 2026 /PRNewswire/ -- Global water technology company A. O. Smith Corporation (NYSE: AOS) (the \"Company\") applauds Congress for passing the...",
-          "sourceName": "Pr Newswire",
-          "url": "https://www.prnewswire.com/news-releases/a-o-smith-applauds-congressional-passage-of-healthy-h2o-act-302972073.html",
-          "publishedAt": "2026-12-18T22:20:00.000Z",
-          "sentiment": 0.8316
-        },
-        {
-          "id": "0bc8db4c0c77174957e87aab3fa8b41dd40df961187b601395276065614c2a94",
-          "title": "A. O. Smith Applauds Congressional Passage of Healthy H2O Act",
-          "description": "Bipartisan legislation will expand access to affordable drinking water testing and treatment for rural and underserved communities",
-          "sourceName": "Communitynewspapergroup",
-          "url": "https://www.communitynewspapergroup.com/online_features/press_releases/a-o-smith-applauds-congressional-passage-of-healthy-h2o-act/article_1f848bf6-3d19-59c4-9735-2639f8925181.html",
-          "publishedAt": "2026-12-18T22:20:00.000Z",
-          "sentiment": 0.7506
-        },
-        {
-          "id": "c75985aff47dfd48b819999a10bcf7100d429c77beae4187076ccc0013b8319d",
-          "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
-          "description": "Toxic chemicals in sewage sludge that farmers use as fertilizer have gotten into food",
-          "sourceName": "Los Angeles Times",
-          "url": "https://www.latimes.com/environment/story/2026-12-18/us-officials-found-downplayed-forever-chemicals-from-sewage-sludge-in-milk-beef",
-          "publishedAt": "2026-12-18T19:36:52.000Z",
-          "sentiment": -0.2732
-        },
-        {
-          "id": "c231fe5307e4ff355ad9611fa5daaa73b9453585eed3626adf7861f970039ea6",
-          "title": "All four members of Maine's congressional delegation vote to override Trump's veto of Epstein files bill",
-          "description": "All four members of Maine's congressional delegation joined the vast majority of Congress in voting to override President Donald Trump's veto of a bill aimed at forcing the release of more Epstein files.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/epstein-files-bill-veto-override-maine-delegation/74745945",
-          "publishedAt": "2026-12-18T19:29:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "6ec0b4fbb1c347e5e980fbf2264afd07fdb2ba4313607495fcbec962450519e7",
-          "title": "Biddeford receives $14K reimbursement from federal government for work following deadly ICE shooting",
-          "description": "The federal government is paying the city of Biddeford for keeping the peace following the fatal shooting that happened during an ICE operation.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/biddeford-reimbursement-ice-shooting-federal-government/74745709",
-          "publishedAt": "2026-12-18T19:11:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "20eba4a376d7e7bcd19f83248b2a6ec68d475a9efab30c620a8664f1576cabba",
-          "title": "A. O. Smith Applauds Congressional Passage Of Healthy H2O Act",
-          "description": "(MENAFN - PR Newswire) Bipartisan legislation will expand access to affordable drinking water testing and treatment for rural and underserved communitiesMILWAUKEE, Dec. 18, 2026 /PRNewswire/ -- ...",
-          "sourceName": "Menafn",
-          "url": "https://menafn.com/1112139596/A-O-Smith-Applauds-Congressional-Passage-Of-Healthy-H2O-Act",
-          "publishedAt": "2026-12-18T17:31:17.000Z",
-          "sentiment": 0.7506
-        }
-      ],
+      "news": [],
       "social": [
         {
           "id": "2fe2be66be09076f6cfa6d8df5345a56c22448f8d63ceb7a61c0e409dbe49129",
@@ -338,123 +211,96 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.027777777777777787,
-      "newsSentiment": 0.09999999999999999,
+      "overallSentiment": -0.061111111111111116,
+      "newsSentiment": 0,
       "socialSentiment": -0.033333333333333326,
       "youtubeSentiment": -0.15000000000000002,
       "mentions": {
-        "news": 12,
+        "news": 9,
         "social": 6,
         "youtube": 2,
-        "total": 20
+        "total": 17
       },
       "news": [
         {
-          "id": "763a5c95703ae2fc4618741a7bd0dd33f7629c536522c4be571f7be9d0ef0e49",
-          "title": "‘Skinny NDAA’ gains traction, but key senators demand vote on full $1.15T defense bill",
-          "description": "A more slimmed-down version of the National Defense Authorization Act (NDAA) is gaining some traction in the Senate, but key defense hawks are demanding a floor vote on the annual full $1.15 trillion defense bill that has faced roadblocks on Capitol Hill. The “skinny” NDAA, a limited variant of the legislation that would include pay…",
-          "sourceName": "The Hill",
-          "url": "https://thehill.com/homenews/senate/6292324-senate-skinny-ndaa-traction/",
-          "publishedAt": "2026-12-19T00:46:49.000Z",
-          "sentiment": -0.1
-        },
-        {
-          "id": "a1ba5fb9d92bf0d148c2655742fddb4aa6411aa52969db2626101e46f6b4dc34",
-          "title": "Senate unanimously passes Barrasso bill to improve national park safety",
-          "description": "WASHINGTON, D.C. – U.S. Sen. John Barrasso, R-Wyo., on Thursday released a statement after the U.S. Senate unanimously passed his Making National Parks Safer Act.",
-          "sourceName": "Wyoming Tribune Eagle",
-          "url": "https://www.wyomingnews.com/news/local_news/senate-unanimously-passes-barrasso-bill-to-improve-national-park-safety/article_c90abdf8-8d00-4204-8e0d-9b2b0538e520.html",
-          "publishedAt": "2026-12-18T23:31:00.000Z",
+          "id": "614cbdc12b4df06f22a26d720e4abee383f4ffc589a58c3f87992be658ebbb2e",
+          "title": "Jeanne Shaheen, Thom Tillis Urge Sustained US Military Aid to Ukraine",
+          "description": "Democratic Senator Jeanne Shaheen and Republican Senator Thom Tillis urged Washington to keep backing Ukraine militarily as they announced a leadership change in the Senate NATO Observer Group.",
+          "sourceName": "Newkerala.com",
+          "url": "https://www.newkerala.com/news/a/us-senators-seek-sustained-support-ukraine-391.htm",
+          "publishedAt": "2026-12-20T04:36:07.000Z",
           "sentiment": 0
         },
         {
-          "id": "5c9fe8b2122f67d878826557aa723b5790af503ef64c78370935f83e8fe6d860",
-          "title": "Bipartisan support sends America the Beautiful Act to the White House",
-          "description": "What is the America the Beautiful Act? How much money to Congress allocate to national parks? How much deferred maintenance at national parks?",
-          "sourceName": "Deseret",
-          "url": "https://www.deseret.com/environment/2026/12/18/america-the-beautiful-act-passes-congress-national-parks-public-lands/",
-          "publishedAt": "2026-12-18T23:21:29.000Z",
+          "id": "6f7646708a42b5d072365d9dfaaae639415366ad3441b11d5e1b3ca328823fca",
+          "title": "US senators seek sustained support for Ukraine",
+          "description": "Two senior US senators have urged Washington to continue providing military assistance to Ukraine, even as European allies shoulder a greater share of the financial and military burden of supporting Kyiv against Russia.",
+          "sourceName": "The Hans India",
+          "url": "https://www.thehansindia.com/news/international/us-senators-seek-sustained-support-for-ukraine-1153667",
+          "publishedAt": "2026-12-20T03:33:12.000Z",
           "sentiment": 0
         },
         {
-          "id": "0b6b4ee1521842f59c03ba6505aeec11414fc09d39ca62c994eaf62be07a7ec9",
-          "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
-          "description": "National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week.",
-          "sourceName": "Herald And News",
-          "url": "https://www.heraldandnews.com/ap_news/congress-approves-1-8-billion-for-repairs-backlog-at-national-parks-and-public-lands/article_c6e89158-ec13-4d67-b298-ee0b68286328.html",
-          "publishedAt": "2026-12-18T21:58:00.000Z",
+          "id": "e84b46ce51ec7abd15ef3efe7dac1e7db73e8da1757c4e38ba77b704b0c9c353",
+          "title": "US senators seek sustained support for Ukraine",
+          "description": "Digital Desk | Washington, Dec 20 (IANS) Two senior US senators have urged Washington to continue providing military assistance to Ukraine, even as European allies shoulder a greater share of the...",
+          "sourceName": "Bhaskarlive",
+          "url": "https://bhaskarlive.in/international/us-senators-seek-sustained-support-for-ukraine-2180843",
+          "publishedAt": "2026-12-20T03:10:59.000Z",
           "sentiment": 0
         },
         {
-          "id": "46cfe5075d80e9a707cd5cdad3dc5fae4018074415b159677711165dca704370",
-          "title": "King bill seeks to hold AI developers liable if models used in cyberattacks",
-          "description": "Senator Angus King's bill comes as the U.S. is grappling with a series of cyberattacks, including one that took down Maine's unemployment benefits system.",
-          "sourceName": "Maine Public",
-          "url": "https://www.mainepublic.org/politics/2026-12-18/king-bill-seeks-to-hold-ai-developers-liable-if-models-used-in-cyberattacks",
-          "publishedAt": "2026-12-18T21:03:04.000Z",
-          "sentiment": 0.6
-        },
-        {
-          "id": "3883c83b60df4440ed75cf051cc588b831bf2a64dabf0fb69277d89c08f52508",
-          "title": "Rounds and King Will Lead the Senate’s NATO Group",
-          "description": "They assume leadership from the outgoing co-chairs, Sens. Jeanne Shaheen and Thom Tillis, as the alliance continues to be tested by Russian aggression.",
-          "sourceName": "The Washington Sun",
-          "url": "https://www.washingtonsun.com/congress/rounds-and-king-will-lead-the-senate-nato-group",
-          "publishedAt": "2026-12-18T20:42:36.000Z",
-          "sentiment": 0.5
-        },
-        {
-          "id": "e8acbf6aed2301da2ca48ddde4f733d6e384c1f9d6d36bcabdec967795618a73",
-          "title": "Congress approves $1.8 billion for repairs at national parks",
-          "description": "WASHINGTON (AP) – National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill passed by Congress this week. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per […]",
-          "sourceName": "Observer-reporter",
-          "url": "https://www.observer-reporter.com/uncategorized/2026/dec/18/congress-approves-1-8-billion-for-repairs-at-national-parks/",
-          "publishedAt": "2026-12-18T20:17:36.000Z",
+          "id": "402798f9d1fb45c7985325deff436188d49a1fa322a3cfdef398e12eeed6b176",
+          "title": "US senators seek sustained support for Ukraine",
+          "description": "Washington, Dec 20 (IANS) Two senior US senators have urged Washington to continue providing military assistance to Ukraine, even as European allies shoulder a greater share of the financial and military burden of supporting Kyiv against Russia. Democratic Senator Jeanne Shaheen of New Hampshire and Republican Senator Thom Tillis of North Carolina made the appeal on Saturday as they announced plans for a leadership change in the bipartisan Senate NATO Observer Group. “Ukraine is the first line of defense for Europe and the transatlantic Alliance,” the two senators said in a joint statement. While NATO and European allies provide the bulk of economic and military support for Ukraine, the United States must retain a central role in “mobilizing and providing security assistance”, they said. Custom Ad: Multiplex The senators did not specify an amount or propose a fresh military assistance package. Shaheen, the ranking Democrat on the Senate Foreign Relations Committee, and Tillis are retiring at the end of the current Congress. Senate Majority Leader John Thune and Democratic Leader Chuck Schumer intend to appoint independent Senator Angus King of Maine and Republican Senator Mike Rounds of South Dakota to succeed them as co-chairs of the group, the statement said. Both King and Rounds are already members of the group. Shaheen and Tillis recommended them for the leadership positions in the next Congress. The outgoing co-chairs said adversaries were increasingly testing NATO’s strength and resolve, making sustained congressional engagement with the alliance particularly important. Under the Prioritised Ukraine Requirements List, NATO’s top military commander in Europe identifies equipment and ammunition that Washington can supply in greater quantities than European allies and Canada alone, according to the alliance. Individual countries or groups of countries finance the purchases. NATO coordinates deliveries to Ukraine. NATO Secretary General Mark Rutte told reporters on December 1 that supplies under the programme included air defence equipment, artillery and missiles. “First of all, all the PAC-3s, which have been paid for by Allies through PURL, have been delivered to Ukraine,” Rutte said, referring to advanced interceptors used in Patriot air defence systems. He also acknowledged limitations on available stockpiles and production capacity. At their Ankara summit earlier this year, NATO allies pledged to provide 70 billion euros in military equipment, assistance and training for Ukraine in 2026. They also committed to maintaining at least an equivalent level of assistance in 2027, according to NATO. Shaheen and Tillis have previously pressed for stronger American and European security guarantees for Ukraine. Their proposed successors have also supported NATO’s expansion. Both King and Rounds voted in August 2022 to approve the accession of Finland and Sweden to the alliance, Senate records show. The Senate NATO Observer Group was established in 1997 to improve coordination between Congress, the US administration and NATO. It was reconstituted in 2018 and comprises seven Republican and seven Democratic senators, according to the joint statement. The group monitors defence spending, military capabilities and the admission of new members. NATO has expanded to 32 countries following the accession of North Macedonia in 2020, Finland in 2023 and Sweden in 2024. --IANS lkj/rs",
+          "sourceName": "Thehawk",
+          "url": "https://www.thehawk.in/news/world/america/us-senators-seek-sustained-support-for-ukraine",
+          "publishedAt": "2026-12-20T03:10:51.000Z",
           "sentiment": 0
         },
         {
-          "id": "dfea656786aea5f99d347b241807ddbec60c34bffa0427b78a7e6bb801cca9bb",
-          "title": "Senate unanimously passes Barrasso bill aimed at improving national park safety",
-          "description": "The Senate unanimously passes the Making National Parks Safer Act, which would evaluate upgrades to 911 emergency systems in national parks.",
-          "sourceName": "Https://www.dakotanewsnow.com",
-          "url": "https://www.dakotanewsnow.com/2026/12/18/senate-unanimously-passes-barrasso-bill-aimed-improving-national-park-safety/",
-          "publishedAt": "2026-12-18T19:30:00.000Z",
+          "id": "92150316bf23407b72aa0011454c9f02632a8753522fba8cd948eaab221269ff",
+          "title": "US senators seek sustained support for Ukraine",
+          "description": "US senators seek sustained support for Ukraine - Washington, Dec 20: Two senior US senators have urged Washington to continue providing military assistance to Ukraine, even as ... - Latest News. Find Breaking Headlines, Current and Latest international news at Lokmattimes.com",
+          "sourceName": "Lokmat Times",
+          "url": "https://www.lokmattimes.com/international/us-senators-seek-sustained-support-for-ukraine-a001-w02/",
+          "publishedAt": "2026-12-20T03:10:48.000Z",
           "sentiment": 0
         },
         {
-          "id": "cebc97b687662d17aa6e48ad9396a51e85378e231855a12d0bbe999c3791a604",
-          "title": "Senate unanimously passes Barrasso bill aimed at improving national park safety",
-          "description": "The Senate unanimously passes the Making National Parks Safer Act, which would evaluate upgrades to 911 emergency systems in national parks.",
-          "sourceName": "Https://www.kotatv.com",
-          "url": "https://www.kotatv.com/2026/12/18/senate-unanimously-passes-barrasso-bill-aimed-improving-national-park-safety/",
-          "publishedAt": "2026-12-18T19:30:00.000Z",
+          "id": "79aa993587d65fe0b297c26907c19f27ba039200c56a1abd0d6532c0c39b5d67",
+          "title": "US senators seek sustained support for Ukraine",
+          "description": "Two senior US senators have urged Washington to continue providing military assistance to Ukraine, even as European allies shoulder a greater share of the financial and military burden of supporting Kyiv against Russia. Democratic Senator Jeanne Shaheen of New Hampshire and Republican Senator Thom Tillis of North Carolina made the appeal on Saturday as they announced plans for a leadership change in the bipartisan Senate NATO Observer Group.\"Ukraine is the first line of defense for Europe and the transatlantic Alliance,\" the two senators said in a joint statement. While NATO and European allies provide the bulk of economic and military support for Ukraine, the United States must retain a central role in \"mobilizing and providing security assistance\", they said. The senators did not specify an amount or propose a fresh military assistance package. Shaheen, the ranking Democrat on the Senate Foreign Relations Committee, and Tillis are retiring at the end of the current Congress. Senate Majority Leader John Thune and Democratic Leader Chuck Schumer intend to appoint independent Senator Angus King of Maine and Republican Senator Mike Rounds of South Dakota to succeed them as co-chairs of the group, the statement said. Both King and Rounds are already members of the group. Shaheen and Tillis recommended them for the leadership positions in the next Congress. The outgoing co-chairs said adversaries were increasingly testing NATO's strength and resolve, making sustained congressional engagement with the alliance particularly important. Under the Prioritised Ukraine Requirements List, NATO's top military commander in Europe identifies equipment and ammunition that Washington can supply in greater quantities than European allies and Canada alone, according to the alliance. Individual countries or groups of countries finance the purchases. NATO coordinates deliveries to Ukraine.NATO Secretary General Mark Rutte told reporters on December 1 that supplies under the programme included air defence equipment, artillery and missiles.\"First of all, all the PAC-3s, which have been paid for by Allies through PURL, have been delivered to Ukraine,\" Rutte said, referring to advanced interceptors used in Patriot air defence systems. He also acknowledged limitations on available stockpiles and production capacity. At their Ankara summit earlier this year, NATO allies pledged to provide 70 billion euros in military equipment, assistance and training for Ukraine in 2026. They also committed to maintaining at least an equivalent level of assistance in 2027, according to NATO.Shaheen and Tillis have previously pressed for stronger American and European security guarantees for Ukraine. Their proposed successors have also supported NATO's expansion. Both King and Rounds voted in August 2022 to approve the accession of Finland and Sweden to the alliance, Senate records show. The Senate NATO Observer Group was established in 1997 to improve coordination between Congress, the US administration and NATO. It was reconstituted in 2018 and comprises seven Republican and seven Democratic senators, according to the joint statement. The group monitors defence spending, military capabilities and the admission of new members. NATO has expanded to 32 countries following the accession of North Macedonia in 2020, Finland in 2023 and Sweden in 2024.",
+          "sourceName": "Prokerala",
+          "url": "https://www.prokerala.com/news/articles/a1851220.html",
+          "publishedAt": "2026-12-20T03:10:02.000Z",
           "sentiment": 0
         },
         {
-          "id": "66d7c14662277292458658d6015641d25b9f973f72da6bcbf489d6e83bc10cdb",
-          "title": "All four members of Maine's congressional delegation vote to override Trump's veto of Epstein files bill",
-          "description": "All four members of Maine's congressional delegation joined the vast majority of Congress in voting to override President Donald Trump's veto of a bill aimed at forcing the release of more Epstein files.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/epstein-files-bill-veto-override-maine-delegation/74745945",
-          "publishedAt": "2026-12-18T19:29:00.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "fd825c15be902e17b1ae592d058b36e52723cfae0565b5396d58e862e9880add",
-          "title": "Biddeford receives $14K reimbursement from federal government for work following deadly ICE shooting",
-          "description": "The federal government is paying the city of Biddeford for keeping the peace following the fatal shooting that happened during an ICE operation.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/biddeford-reimbursement-ice-shooting-federal-government/74745709",
-          "publishedAt": "2026-12-18T19:11:00.000Z",
+          "id": "dddeae2f25772359b6f6bc0c98c76cb823a8053af138739778ba3039e74a7a10",
+          "title": "US Senators Seek Sustained Support For Ukraine",
+          "description": "(MENAFN - IANS) Washington, Dec 20 (IANS) Two senior US senators have urged Washington to continue providing military assistance to Ukraine, even as European allies shoulder a greater share of the ...",
+          "sourceName": "Menafn",
+          "url": "https://menafn.com/1112142450/US-Senators-Seek-Sustained-Support-For-Ukraine",
+          "publishedAt": "2026-12-19T22:15:16.000Z",
           "sentiment": 0
         },
         {
-          "id": "c69ed28c17d5a9b28561c962d4a94e9dd08ced1f5bb94c963433e5bd4940a352",
-          "title": "Skidompha Celebrates Legacy of Barbara Cooney",
-          "description": "On the far wall of the children’s wing at Skidompha Public Library in Damariscotta, a photo of Barbara Cooney watches over little ones as they read their favorite books, many of them her own.",
-          "sourceName": "The Lincoln County News",
-          "url": "https://lcnme.com/371023/currentnews/skidompha-celebrates-legacy-of-barbara-cooney/",
-          "publishedAt": "2026-12-18T19:00:58.000Z",
+          "id": "d9614436d34a78574e424871576914435637d3fce9cf42e280d16ff4179e34c8",
+          "title": "US senators seek sustained support for Ukraine",
+          "description": "Two US senators urged Washington to maintain military assistance for Ukraine while European allies take on more support, as Senate leaders plan new co-chairs for the bipartisan Senate NATO Observer Group",
+          "sourceName": "Telangana Today",
+          "url": "https://telanganatoday.com/us-senators-seek-sustained-support-for-ukraine",
+          "publishedAt": "2026-12-19T21:54:18.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "87434b8e0c4bbe3ac859e34152397607043963862419788d3e7c5733e994d8dd",
+          "title": "Senate Republicans Crush Left-Wing ABA Smear to Confirm Trump Judge James Sullivan 51-45 on Saturday Morning as Democrat Chris Van Hollen Stalls the Floor",
+          "description": "Photo: Former Texas Supreme Court Justice James P. Sullivan speaking at confirmation hearing on Capitol Hill. – By U.S. Senate Judiciary Committee, Public domain, via Wikimedia Commons By Bash Harvey CBNC News Picture a working family in Austin fighting Saturday morning holiday traffic while a guild of Washington lawyers tries to tell the United States […] The post Senate Republicans Crush Left-Wing ABA Smear to Confirm Trump Judge James Sullivan 51-45 on Saturday Morning as Democrat Chris Van Hollen Stalls the Floor appeared first on CBNC.",
+          "sourceName": "Cbnc",
+          "url": "https://cbnc.com/senate-confirms-trump-judge-james-sullivan-51-45-aba-smear-van-hollen/",
+          "publishedAt": "2026-12-19T20:06:56.000Z",
           "sentiment": 0
         }
       ],
