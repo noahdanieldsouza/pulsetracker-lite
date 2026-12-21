@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-21T20:50:54.357Z",
+  "lastUpdated": "2026-12-21T21:13:00.176Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.3242424242424242,
+      "overallSentiment": 0.18636363636363634,
       "newsSentiment": 0,
       "socialSentiment": 0.3727272727272727,
       "mentions": {
         "news": 8,
         "social": 11,
-        "youtube": 1,
-        "total": 20
+        "youtube": 0,
+        "total": 19
       },
       "news": [
         {
@@ -178,19 +178,8 @@
           "sentiment": 1
         }
       ],
-      "youtube": [
-        {
-          "id": "32c1884a5fd06976a5e4104223e777c52c1c2bf5ebe838d6eed145a3a1793647",
-          "authorName": "@joshU207",
-          "commentText": "Platner was going to to beat her by double digits but he was a scum bag. The democrats have never had a strong antithesis of a candidate. Glad Troy had enough enough and that Americans had enough to vote in change.",
-          "publishedAt": "2026-12-20T15:47:00Z",
-          "videoId": "5qNYjUcPRKc",
-          "videoTitle": "Susan Collins vs. Troy Jackson: Why Maine Keeps Defying the Political Winds for Her",
-          "commentId": "UgyMcaQaHo9vTAB0IEt4AaABAg",
-          "sentiment": 0.6
-        }
-      ],
-      "youtubeSentiment": 0.6
+      "youtube": [],
+      "youtubeSentiment": null
     },
     {
       "id": "hannah-pingree",
@@ -289,15 +278,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.02246376811594203,
+      "overallSentiment": -0.4057971014492754,
       "newsSentiment": 0,
       "socialSentiment": -0.21739130434782608,
-      "youtubeSentiment": 0.15,
+      "youtubeSentiment": -1,
       "mentions": {
         "news": 3,
         "social": 23,
-        "youtube": 2,
-        "total": 28
+        "youtube": 1,
+        "total": 27
       },
       "news": [
         {
@@ -516,24 +505,14 @@
       ],
       "youtube": [
         {
-          "id": "bb4e10995b556c69b020aec26a678b7c7f5edac96c1a9a01c253ff170410f453",
-          "authorName": "@OnTheRecordHearings",
-          "commentText": "At the Senate Armed Services Committee confirmation hearing on March 4, 2025, Senator Angus King pressed Elbridge Colby, nominee for Under Secretary of Defense for Policy, on why he would not say Russia started the war in Ukraine after the Vice President called him a truth teller. King then challenged Colby on intelligence cuts and terrorism, Taiwan&#39;s defense budget, and the cutoff of military aid to Ukraine. Colby said it was important to be discreet and pointed to the President&#39;s plan to end the war.<br><br>Should a truth teller have answered the question directly?",
-          "publishedAt": "2026-12-19T20:26:11Z",
-          "videoId": "iTH6VrATFLo",
-          "videoTitle": "&quot;Who Started the War in Ukraine?&quot;: Angus King Presses Defense Nominee Elbridge Colby on Truth Teller",
-          "commentId": "UgwM31XH6yNzJ0LaiD14AaABAg",
-          "sentiment": 0.3
-        },
-        {
-          "id": "c3c13332bcbcc0853f683bd4d7680f474a750bed50fe0418af65992116147a9b",
-          "authorName": "@BirgittaAceves",
-          "commentText": "The future of finance is being written right now. Biggest ISO is on the way. Quanturium QNT is the king.",
-          "publishedAt": "2026-12-19T19:48:26Z",
-          "videoId": "kSg5nnooE8w",
-          "videoTitle": "&#39;This Is The Time To Pass This Bill&#39;: Roger Wicker, Angus King Make Case For Pentagon Funding Bill",
-          "commentId": "UgzTRm0BgMF1LLB5MGl4AaABAg",
-          "sentiment": 0
+          "id": "cf19e5430dba29f7dd25bd3266ed084dd1c77a6ee8f061724bffe8843de3ed18",
+          "authorName": "@timothyshoemaker9555",
+          "commentText": "I&#39;m sorry Angus dumbass. The army does not have to publicly announce soldiers who are wounded or killed. It is only required for them to notify the next of kin",
+          "publishedAt": "2026-12-21T15:05:21Z",
+          "videoId": "6pCDvIkT_wQ",
+          "videoTitle": "Angus King Grills NORAD Pick Patrick Frank Over Port Shuaiba Attack",
+          "commentId": "Ugz2HpB_-GG4G8m0KhN4AaABAg",
+          "sentiment": -1
         }
       ]
     }
