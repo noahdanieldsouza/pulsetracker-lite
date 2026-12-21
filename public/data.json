@@ -1,28 +1,91 @@
 {
-  "lastUpdated": "2026-12-21T15:59:32.653Z",
+  "lastUpdated": "2026-12-21T20:50:54.357Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.2909090909090909,
-      "newsSentiment": -0.1,
+      "overallSentiment": 0.3242424242424242,
+      "newsSentiment": 0,
       "socialSentiment": 0.3727272727272727,
       "mentions": {
-        "news": 1,
+        "news": 8,
         "social": 11,
         "youtube": 1,
-        "total": 13
+        "total": 20
       },
       "news": [
         {
-          "id": "483586918225255e8181204c45f127991b57ed666980527064f4495db98da54d",
-          "title": "Thirty Years of Votes, One Final Block: Susan Collins's $35 Insulin Cap Fails Ahead of Senate Exit",
-          "description": "Senator Rand Paul blocked an attempt to fast-track Susan Collins's bipartisan INSULIN Act, which sought to cap insulin costs at $35 a month for privately insured patients.",
-          "sourceName": "International Business Times",
-          "url": "https://www.ibtimes.co.uk/rand-paul-blocks-35-insulin-cap-bill-1839759",
-          "publishedAt": "2026-12-19T22:08:30.000Z",
-          "sentiment": -0.1
+          "id": "3fbeb670e31d8cacb5dce9bf5de97dde71885b8475f612728e2f8d707a91b8ed",
+          "title": "President puts anti-MAGA Republicans who voted to impeach him into 'Trump Graveyard' after they lose their seats",
+          "description": "The President, despite the Republican Party's losses in the 'blue tsunami' midterm, had a remarkable success rate with his preferred candidates in Republican primaries.",
+          "sourceName": "Mail Online",
+          "url": "https://www.dailymail.com/news/article-16384679/anti-MAGA-impeach-Trump-Graveyard.html",
+          "publishedAt": "2026-12-21T04:09:18.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "691ac5706b6ce68c949df7244349986eaf6701e1c86c61db87a05fe7a9b03898",
+          "title": "A forgotten porta-potty became a holiday attraction, and a way to feed Lee’s Summit families",
+          "description": "A porta-potty left behind after a road project has become one of Lee’s Summit’s most unusual holiday attractions - and a way to help feed local families.",
+          "sourceName": "Https://www.fox19.com",
+          "url": "https://www.fox19.com/2026/12/21/forgotten-porta-potty-became-holiday-attraction-way-feed-lees-summit-families/",
+          "publishedAt": "2026-12-21T04:06:37.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "984bff3ea9ebde6ff811cdd85d4f88256dc725232417bb665560811d0cb39fe3",
+          "title": "A forgotten porta-potty became a holiday attraction, and a way to feed Lee’s Summit families",
+          "description": "A porta-potty left behind after a road project has become one of Lee’s Summit’s most unusual holiday attractions - and a way to help feed local families.",
+          "sourceName": "Kctv5 News",
+          "url": "https://www.kctv5.com/2026/12/21/forgotten-porta-potty-became-holiday-attraction-way-feed-lees-summit-families/",
+          "publishedAt": "2026-12-21T04:06:37.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "f6aaa7f1f56c3ca7e4b3ab88f45c7ba389fa600cf491ad3e7a44ad9c7472840f",
+          "title": "Trump Touts 'Graveyard' of GOP Critics Amid Growing Party Defiance",
+          "description": "Trump touts his ‘graveyard’ of GOP critics as Republicans override his Epstein veto and Tim Scott questions his appointees.",
+          "sourceName": "Newsweek",
+          "url": "https://www.newsweek.com/trump-touts-graveyard-of-gop-critics-amid-growing-party-defiance-12844765",
+          "publishedAt": "2026-12-21T03:18:01.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "12441e9bbd11e700ef35ca350f321e7345cff0c7d4b4a3b1b35cd4c62155927f",
+          "title": "We Found an X Account Linked to the Fake Michigan Pollster. And Boy…",
+          "description": "Wedgewood Polls said it was conducting a social experiment. The postings of its creator suggest something darker.",
+          "sourceName": "Thebulwark",
+          "url": "https://www.thebulwark.com/p/bulwark-found-x-account-linked-to-fake-michigan-pollster-wedgewood",
+          "publishedAt": "2026-12-21T01:27:23.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "acb580004933ea049de49f22f964945aecb24cac3fd2e092d2661fd6823ca593",
+          "title": "Trump Sends 16 Republican Impeachers to ‘the Trump Graveyard’ and Puts Lisa Murkowski on Notice for 2028: ‘I Haven’t Had My Shot at Her Yet’",
+          "description": "Photo: President Donald Trump and Sen. Lisa Murkowski – By The Trump White House, Public domain, via Wikimedia Commons By Johnny Tango CBNC News President Donald Trump closed out the 119th Congress on Sunday by hanging a fresh wreath on the political careers of every Republican who joined Democrats to impeach or convict him, leaving […] The post Trump Sends 16 Republican Impeachers to ‘the Trump Graveyard’ and Puts Lisa Murkowski on Notice for 2028: ‘I Haven’t Had My Shot at Her Yet’ appeared first on CBNC.",
+          "sourceName": "Cbnc",
+          "url": "https://cbnc.com/trump-sends-16-gop-impeachers-to-trump-graveyard-targets-lisa-murkowski-2028/",
+          "publishedAt": "2026-12-20T23:58:12.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a2bbf82bdddd4993a9349405858fa06a068cdccdfa89e707e363b30d23bfbc99",
+          "title": "Trump celebrates political defeats of GOP critics: ‘THE TRUMP GRAVEYARD’",
+          "description": "President Trump celebrated the ouster of the majority of Republican lawmakers who voted to impeach and convict him over allegations that he incited the Jan. 6, 2021, attacks on the Capitol, calling the group “THE TRUMP GRAVEYARD.” “I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH...",
+          "sourceName": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/",
+          "publishedAt": "2026-12-20T23:13:31.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a9503635076205c1936fac7170d867266ea62e6b0a147fc86c4b0c54e1431e31",
+          "title": "Trump Revels in the Defeat of Foes Who Voted to Impeach Him in Jaw-Dropping Attack: ‘Now in THE TRUMP GRAVEYARD’ for ‘All of ETERNITY!’",
+          "description": "In a shocking post, Trump listed off 17 soon-to-be ex-members of Congress who are now, as far as he's concerned \"in THE TRUMP GRAVEYARD...for all of ETERNITY!\" The post Trump Revels in the Defeat of Foes Who Voted to Impeach Him in Jaw-Dropping Attack: ‘Now in THE TRUMP GRAVEYARD’ for ‘All of ETERNITY!’ first appeared on Mediaite.",
+          "sourceName": "Mediaite",
+          "url": "https://www.mediaite.com/politics/trump/trump-revels-in-the-defeat-of-foes-who-voted-to-impeach-him-in-jaw-dropping-attack-now-in-the-trump-graveyard-for-all-of-eternity/",
+          "publishedAt": "2026-12-20T22:13:20.000Z",
+          "sentiment": 0
         }
       ],
       "social": [
@@ -132,45 +195,17 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0.08333333333333334,
-      "newsSentiment": -0.3333333333333333,
+      "overallSentiment": 0.5,
+      "newsSentiment": null,
       "socialSentiment": 0.5,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 3,
+        "news": 0,
         "social": 1,
         "youtube": 0,
-        "total": 4
+        "total": 1
       },
-      "news": [
-        {
-          "id": "3ab7e16d6205c5ce41af6f11511f82d297827aab701c830af76b53b390b89e32",
-          "title": "These top Maine officials don’t have to file financial disclosures. That could change next year",
-          "description": "By Matt Junker of The Maine Monitor. Before she was elected governor this fall, Hannah Pingree was a leading voice in Gov. Janet Mills’ administration. As the first director of the Governor’s Office of Policy Innovation and the Future, Pingree helped shape state policy on issues such as housing affordability, climate change and the opioid […] The post These top Maine officials don’t have to file financial disclosures. That could change next year appeared first on News Pub.",
-          "sourceName": "News Pub",
-          "url": "https://newspub.live/northeast/maine/these-top-maine-officials-dont-have-to-file-financial-disclosures-that-could-change-next-year/",
-          "publishedAt": "2026-12-19T20:25:06.000Z",
-          "sentiment": -1
-        },
-        {
-          "id": "5dec06a06b5bb4c7742bd1144fb3c75575bedbc1854e95352a07faef4b340877",
-          "title": "Bargaining away property tax protections is bad for all Mainers | Jacob Posik",
-          "description": "Today’s conversation may be about taxing people from away. Tomorrow it will be about higher property taxes for you.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/19/bargaining-away-property-tax-protections-is-bad-for-all-mainers-jacob-posik/",
-          "publishedAt": "2026-12-19T19:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "5513df9e1eefbea18d6b34b5c94357f66d553fb34a048a0f30a233637dd17430",
-          "title": "Bargaining away property tax protections is bad for all Mainers | Jacob Posik",
-          "description": "Today’s conversation may be about taxing people from away. Tomorrow it will be about higher property taxes for you.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/19/bargaining-away-property-tax-protections-is-bad-for-all-mainers-jacob-posik/",
-          "publishedAt": "2026-12-19T19:00:00.000Z",
-          "sentiment": 0
-        }
-      ],
+      "news": [],
       "social": [
         {
           "id": "b4ee8c17fa97b60c158c2c85cc166cb9f96b83536665e1b75072001296dbf74d",
@@ -259,91 +294,37 @@
       "socialSentiment": -0.21739130434782608,
       "youtubeSentiment": 0.15,
       "mentions": {
-        "news": 9,
+        "news": 3,
         "social": 23,
         "youtube": 2,
-        "total": 34
+        "total": 28
       },
       "news": [
         {
-          "id": "614cbdc12b4df06f22a26d720e4abee383f4ffc589a58c3f87992be658ebbb2e",
-          "title": "Jeanne Shaheen, Thom Tillis Urge Sustained US Military Aid to Ukraine",
-          "description": "Democratic Senator Jeanne Shaheen and Republican Senator Thom Tillis urged Washington to keep backing Ukraine militarily as they announced a leadership change in the Senate NATO Observer Group.",
-          "sourceName": "Newkerala.com",
-          "url": "https://www.newkerala.com/news/a/us-senators-seek-sustained-support-ukraine-391.htm",
-          "publishedAt": "2026-12-20T04:36:07.000Z",
+          "id": "b3055b5d34d82add8646198db1febab81e2a4ee769cd3e6e90549a4e38d2dc31",
+          "title": "Sen. Kennedy Has A Dire Warning As Dems Block Defense Bill For First Time In 65 Years",
+          "description": "Senator John Kennedy (R-LA) sounded the alarm on Sunday after Democrats blocked the National Defense Authorization Act (NDAA) for the first time in 65 years. “That was the main objective of the lame duck session,” said Kennedy. “Priority number one is fund our military. We’ve got to. We’re running out of bullets for one thing.” ...",
+          "sourceName": "The Daily Wire",
+          "url": "https://www.dailywire.com/news/sen-kennedy-has-a-dire-warning-as-dems-block-defense-bill-for-first-time-in-65-years",
+          "publishedAt": "2026-12-21T07:58:51.000Z",
           "sentiment": 0
         },
         {
-          "id": "6f7646708a42b5d072365d9dfaaae639415366ad3441b11d5e1b3ca328823fca",
-          "title": "US senators seek sustained support for Ukraine",
-          "description": "Two senior US senators have urged Washington to continue providing military assistance to Ukraine, even as European allies shoulder a greater share of the financial and military burden of supporting Kyiv against Russia.",
-          "sourceName": "The Hans India",
-          "url": "https://www.thehansindia.com/news/international/us-senators-seek-sustained-support-for-ukraine-1153667",
-          "publishedAt": "2026-12-20T03:33:12.000Z",
+          "id": "e073a82276d96eced1e545cc9ba79a83ecc7708c130af5084b7ed42202d148b9",
+          "title": "Democrats’ block of Defense bill puts partisanship ahead of patriotism",
+          "description": "In an appalling triumph of partisanship over patriotism, Senate Democrats on Sunday used the filibuster to torpedo the National Defense Authorization Act — the first failure to pass the NDAA in 65 years. That long streak of basic bipartisanship seems sure to end, as the Senate’s not set to meet again before Dems take over...",
+          "sourceName": "New York Post",
+          "url": "https://nypost.com/2026/12/20/opinion/democrats-block-of-defense-bill-puts-partisanship-ahead-of-patriotism/",
+          "publishedAt": "2026-12-21T00:06:59.000Z",
           "sentiment": 0
         },
         {
-          "id": "e84b46ce51ec7abd15ef3efe7dac1e7db73e8da1757c4e38ba77b704b0c9c353",
-          "title": "US senators seek sustained support for Ukraine",
-          "description": "Digital Desk | Washington, Dec 20 (IANS) Two senior US senators have urged Washington to continue providing military assistance to Ukraine, even as European allies shoulder a greater share of the...",
-          "sourceName": "Bhaskarlive",
-          "url": "https://bhaskarlive.in/international/us-senators-seek-sustained-support-for-ukraine-2180843",
-          "publishedAt": "2026-12-20T03:10:59.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "402798f9d1fb45c7985325deff436188d49a1fa322a3cfdef398e12eeed6b176",
-          "title": "US senators seek sustained support for Ukraine",
-          "description": "Washington, Dec 20 (IANS) Two senior US senators have urged Washington to continue providing military assistance to Ukraine, even as European allies shoulder a greater share of the financial and military burden of supporting Kyiv against Russia. Democratic Senator Jeanne Shaheen of New Hampshire and Republican Senator Thom Tillis of North Carolina made the appeal on Saturday as they announced plans for a leadership change in the bipartisan Senate NATO Observer Group. “Ukraine is the first line of defense for Europe and the transatlantic Alliance,” the two senators said in a joint statement. While NATO and European allies provide the bulk of economic and military support for Ukraine, the United States must retain a central role in “mobilizing and providing security assistance”, they said. Custom Ad: Multiplex The senators did not specify an amount or propose a fresh military assistance package. Shaheen, the ranking Democrat on the Senate Foreign Relations Committee, and Tillis are retiring at the end of the current Congress. Senate Majority Leader John Thune and Democratic Leader Chuck Schumer intend to appoint independent Senator Angus King of Maine and Republican Senator Mike Rounds of South Dakota to succeed them as co-chairs of the group, the statement said. Both King and Rounds are already members of the group. Shaheen and Tillis recommended them for the leadership positions in the next Congress. The outgoing co-chairs said adversaries were increasingly testing NATO’s strength and resolve, making sustained congressional engagement with the alliance particularly important. Under the Prioritised Ukraine Requirements List, NATO’s top military commander in Europe identifies equipment and ammunition that Washington can supply in greater quantities than European allies and Canada alone, according to the alliance. Individual countries or groups of countries finance the purchases. NATO coordinates deliveries to Ukraine. NATO Secretary General Mark Rutte told reporters on December 1 that supplies under the programme included air defence equipment, artillery and missiles. “First of all, all the PAC-3s, which have been paid for by Allies through PURL, have been delivered to Ukraine,” Rutte said, referring to advanced interceptors used in Patriot air defence systems. He also acknowledged limitations on available stockpiles and production capacity. At their Ankara summit earlier this year, NATO allies pledged to provide 70 billion euros in military equipment, assistance and training for Ukraine in 2026. They also committed to maintaining at least an equivalent level of assistance in 2027, according to NATO. Shaheen and Tillis have previously pressed for stronger American and European security guarantees for Ukraine. Their proposed successors have also supported NATO’s expansion. Both King and Rounds voted in August 2022 to approve the accession of Finland and Sweden to the alliance, Senate records show. The Senate NATO Observer Group was established in 1997 to improve coordination between Congress, the US administration and NATO. It was reconstituted in 2018 and comprises seven Republican and seven Democratic senators, according to the joint statement. The group monitors defence spending, military capabilities and the admission of new members. NATO has expanded to 32 countries following the accession of North Macedonia in 2020, Finland in 2023 and Sweden in 2024. --IANS lkj/rs",
-          "sourceName": "Thehawk",
-          "url": "https://www.thehawk.in/news/world/america/us-senators-seek-sustained-support-for-ukraine",
-          "publishedAt": "2026-12-20T03:10:51.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "92150316bf23407b72aa0011454c9f02632a8753522fba8cd948eaab221269ff",
-          "title": "US senators seek sustained support for Ukraine",
-          "description": "US senators seek sustained support for Ukraine - Washington, Dec 20: Two senior US senators have urged Washington to continue providing military assistance to Ukraine, even as ... - Latest News. Find Breaking Headlines, Current and Latest international news at Lokmattimes.com",
-          "sourceName": "Lokmat Times",
-          "url": "https://www.lokmattimes.com/international/us-senators-seek-sustained-support-for-ukraine-a001-w02/",
-          "publishedAt": "2026-12-20T03:10:48.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "79aa993587d65fe0b297c26907c19f27ba039200c56a1abd0d6532c0c39b5d67",
-          "title": "US senators seek sustained support for Ukraine",
-          "description": "Two senior US senators have urged Washington to continue providing military assistance to Ukraine, even as European allies shoulder a greater share of the financial and military burden of supporting Kyiv against Russia. Democratic Senator Jeanne Shaheen of New Hampshire and Republican Senator Thom Tillis of North Carolina made the appeal on Saturday as they announced plans for a leadership change in the bipartisan Senate NATO Observer Group.\"Ukraine is the first line of defense for Europe and the transatlantic Alliance,\" the two senators said in a joint statement. While NATO and European allies provide the bulk of economic and military support for Ukraine, the United States must retain a central role in \"mobilizing and providing security assistance\", they said. The senators did not specify an amount or propose a fresh military assistance package. Shaheen, the ranking Democrat on the Senate Foreign Relations Committee, and Tillis are retiring at the end of the current Congress. Senate Majority Leader John Thune and Democratic Leader Chuck Schumer intend to appoint independent Senator Angus King of Maine and Republican Senator Mike Rounds of South Dakota to succeed them as co-chairs of the group, the statement said. Both King and Rounds are already members of the group. Shaheen and Tillis recommended them for the leadership positions in the next Congress. The outgoing co-chairs said adversaries were increasingly testing NATO's strength and resolve, making sustained congressional engagement with the alliance particularly important. Under the Prioritised Ukraine Requirements List, NATO's top military commander in Europe identifies equipment and ammunition that Washington can supply in greater quantities than European allies and Canada alone, according to the alliance. Individual countries or groups of countries finance the purchases. NATO coordinates deliveries to Ukraine.NATO Secretary General Mark Rutte told reporters on December 1 that supplies under the programme included air defence equipment, artillery and missiles.\"First of all, all the PAC-3s, which have been paid for by Allies through PURL, have been delivered to Ukraine,\" Rutte said, referring to advanced interceptors used in Patriot air defence systems. He also acknowledged limitations on available stockpiles and production capacity. At their Ankara summit earlier this year, NATO allies pledged to provide 70 billion euros in military equipment, assistance and training for Ukraine in 2026. They also committed to maintaining at least an equivalent level of assistance in 2027, according to NATO.Shaheen and Tillis have previously pressed for stronger American and European security guarantees for Ukraine. Their proposed successors have also supported NATO's expansion. Both King and Rounds voted in August 2022 to approve the accession of Finland and Sweden to the alliance, Senate records show. The Senate NATO Observer Group was established in 1997 to improve coordination between Congress, the US administration and NATO. It was reconstituted in 2018 and comprises seven Republican and seven Democratic senators, according to the joint statement. The group monitors defence spending, military capabilities and the admission of new members. NATO has expanded to 32 countries following the accession of North Macedonia in 2020, Finland in 2023 and Sweden in 2024.",
-          "sourceName": "Prokerala",
-          "url": "https://www.prokerala.com/news/articles/a1851220.html",
-          "publishedAt": "2026-12-20T03:10:02.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "dddeae2f25772359b6f6bc0c98c76cb823a8053af138739778ba3039e74a7a10",
-          "title": "US Senators Seek Sustained Support For Ukraine",
-          "description": "(MENAFN - IANS) Washington, Dec 20 (IANS) Two senior US senators have urged Washington to continue providing military assistance to Ukraine, even as European allies shoulder a greater share of the ...",
-          "sourceName": "Menafn",
-          "url": "https://menafn.com/1112142450/US-Senators-Seek-Sustained-Support-For-Ukraine",
-          "publishedAt": "2026-12-19T22:15:16.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "d9614436d34a78574e424871576914435637d3fce9cf42e280d16ff4179e34c8",
-          "title": "US senators seek sustained support for Ukraine",
-          "description": "Two US senators urged Washington to maintain military assistance for Ukraine while European allies take on more support, as Senate leaders plan new co-chairs for the bipartisan Senate NATO Observer Group",
-          "sourceName": "Telangana Today",
-          "url": "https://telanganatoday.com/us-senators-seek-sustained-support-for-ukraine",
-          "publishedAt": "2026-12-19T21:54:18.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "87434b8e0c4bbe3ac859e34152397607043963862419788d3e7c5733e994d8dd",
-          "title": "Senate Republicans Crush Left-Wing ABA Smear to Confirm Trump Judge James Sullivan 51-45 on Saturday Morning as Democrat Chris Van Hollen Stalls the Floor",
-          "description": "Photo: Former Texas Supreme Court Justice James P. Sullivan speaking at confirmation hearing on Capitol Hill. – By U.S. Senate Judiciary Committee, Public domain, via Wikimedia Commons By Bash Harvey CBNC News Picture a working family in Austin fighting Saturday morning holiday traffic while a guild of Washington lawyers tries to tell the United States […] The post Senate Republicans Crush Left-Wing ABA Smear to Confirm Trump Judge James Sullivan 51-45 on Saturday Morning as Democrat Chris Van Hollen Stalls the Floor appeared first on CBNC.",
-          "sourceName": "Cbnc",
-          "url": "https://cbnc.com/senate-confirms-trump-judge-james-sullivan-51-45-aba-smear-van-hollen/",
-          "publishedAt": "2026-12-19T20:06:56.000Z",
+          "id": "959dc0ec70349ad2263d2b26872abcb39d22cda155aa9297c0afe68e6a864174",
+          "title": "Senate punts defense bill, passes college sports measure as it wraps up work - Sun, 20 Dec 2026 PST",
+          "description": "The Republican-led Senate closed out the year early Sunday morning after grinding through a lengthy to-do list with the notable exception of an annual defense policy bill, which was punted to January, when Democrats will control the next Congress.",
+          "sourceName": "Spokesman",
+          "url": "http://www.spokesman.com/stories/2026/dec/20/senate-punts-defense-bill-passes-college-sports-me/",
+          "publishedAt": "2026-12-20T21:00:00.000Z",
           "sentiment": 0
         }
       ],
