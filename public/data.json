@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-22T03:48:34.329Z",
+  "lastUpdated": "2026-12-22T10:52:34.243Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.15,
+      "overallSentiment": 0.18333333333333332,
       "newsSentiment": 0,
-      "socialSentiment": 0.3,
+      "socialSentiment": 0.36666666666666664,
       "mentions": {
         "news": 8,
-        "social": 10,
+        "social": 9,
         "youtube": 0,
-        "total": 18
+        "total": 17
       },
       "news": [
         {
@@ -160,14 +160,6 @@
           "createdAt": "2026-12-21T14:21:27.482Z",
           "uri": "at://did:plc:3mgxc62epigq3zspgoegqfaj/app.bsky.feed.post/3n56qdgasok2p",
           "sentiment": 0.7
-        },
-        {
-          "id": "a10bad195185af208829e20ed3c1d1c80749366410e1d9fe849b5e3684bebadb",
-          "authorHandle": "spicybonuscontent.bsky.social",
-          "postText": "The poignancy of having your last vote be a turd! Oh, dear sweet pre-Vatican II Jesus, save us from the poignancy. \n\nAnyhoo the good news is that now Troy Jackson will get to vote on a much better NDAA and his vote will carry, so chin up, Sooz!",
-          "createdAt": "2026-12-21T03:51:40.590Z",
-          "uri": "at://did:plc:wfu3g33r6zyy334dm2w5naio/app.bsky.feed.post/3n55n5bufws2h",
-          "sentiment": -0.3
         }
       ],
       "youtube": [],
@@ -218,27 +210,18 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": -1,
+      "overallSentiment": null,
       "newsSentiment": null,
-      "socialSentiment": -1,
+      "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 1,
+        "social": 0,
         "youtube": 0,
-        "total": 1
+        "total": 0
       },
       "news": [],
-      "social": [
-        {
-          "id": "0a8fbdaf46214a376c6e042c71aa60869654ffa804b4395f7fddb7e03fe80a46",
-          "authorHandle": "siebzy.bsky.social",
-          "postText": "They hadn't in the recent past because both Paul LePage and Janet Mills are insanely bigoted against Native people so it was an act of protest.",
-          "createdAt": "2026-12-21T08:00:07.316Z",
-          "uri": "at://did:plc:pahkjlam3w4ztrossyfe5j6f/app.bsky.feed.post/3n562zjzkl22j",
-          "sentiment": -1
-        }
-      ],
+      "social": [],
       "youtube": []
     },
     {
@@ -278,15 +261,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.47222222222222215,
+      "overallSentiment": -0.4615384615384615,
       "newsSentiment": 0,
-      "socialSentiment": -0.4166666666666666,
+      "socialSentiment": -0.3846153846153845,
       "youtubeSentiment": -1,
       "mentions": {
         "news": 3,
-        "social": 12,
+        "social": 13,
         "youtube": 1,
-        "total": 16
+        "total": 17
       },
       "news": [
         {
@@ -318,6 +301,14 @@
         }
       ],
       "social": [
+        {
+          "id": "51a15ad6e0bb079f95be5113cd8b836aa6eb86025762b5dcdfe6a4f6b9d963b0",
+          "authorHandle": "dirleton.bsky.social",
+          "postText": "Glamis Castle, Angus (Scotland) reconstruction suggestion based on early drawing in the 1770s. King Malcom II died in 1034 at Glamis. (There may have been a wooden Hallhouse with palisade prior to stone building) #GlamisCastle",
+          "createdAt": "2026-12-22T06:55:02.702Z",
+          "uri": "at://did:plc:4rmxrxgnxzgqezienqgtegt7/app.bsky.feed.post/3n5ahu3qyw22y",
+          "sentiment": 0
+        },
         {
           "id": "f06569a16bcb5e450520a6d77faae0d5f952d0676009f5b9c67bd88246614269",
           "authorHandle": "spotandmae.bsky.social",
