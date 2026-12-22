@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-22T10:52:34.243Z",
+  "lastUpdated": "2026-12-22T17:54:34.376Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.18333333333333332,
+      "overallSentiment": 0.275,
       "newsSentiment": 0,
-      "socialSentiment": 0.36666666666666664,
+      "socialSentiment": 0.55,
       "mentions": {
         "news": 8,
-        "social": 9,
+        "social": 4,
         "youtube": 0,
-        "total": 17
+        "total": 12
       },
       "news": [
         {
@@ -90,6 +90,14 @@
       ],
       "social": [
         {
+          "id": "30ba27d667369b1757be87ab02d83c61ac20a61ce83fb9a6d20a6b2b13b38d41",
+          "authorHandle": "gracenhope.bsky.social",
+          "postText": "Im hoping in Maine, that Troy Jackson keeps staff of Susan Collins, she has amazing staff",
+          "createdAt": "2026-12-22T13:09:31.048Z",
+          "uri": "at://did:plc:5b2423cuyhs37k3vicdyzlk2/app.bsky.feed.post/3n5b4rpah422e",
+          "sentiment": 0.7
+        },
+        {
           "id": "f62f32f169dba1b840e7933d084c97d65938c8922624d5ef7547141a9a9704dc",
           "authorHandle": "mrliquid.bsky.social",
           "postText": "Craig Thomson\nRussell Northe\nAdem Somyurek \nAndrew Theophanus\nDaryl Maguire \nTroy Bell\nGordon Nuttall\nRex Jackson\nEddie Obeid\nIan MacDonald \nPaul Pisasale\nNeed more names?\nNow you do a list of jailed Green pollies....\nI'll wait.........",
@@ -112,54 +120,6 @@
           "createdAt": "2026-12-21T21:52:31.053Z",
           "uri": "at://did:plc:7cn2clrpszo6epmkvsf7jnbl/app.bsky.feed.post/3n57jjy3gb22g",
           "sentiment": 0.7
-        },
-        {
-          "id": "3d4f43988d44048bcffc765a6974fbd92cfe0352570e3096e4aaa6c658be3c32",
-          "authorHandle": "gdkalmbach.bsky.social",
-          "postText": "Why is Susan Collins on there? She carried so much water for him. Did Trump endorse Troy Jackson when I wasn't looking?",
-          "createdAt": "2026-12-21T17:22:03.483Z",
-          "uri": "at://did:plc:ktsupqy6ayyvrznqlnpoxaae/app.bsky.feed.post/3n572gebbwk2y",
-          "sentiment": -0.3
-        },
-        {
-          "id": "df6ed79fb998f041f4caf473ca37640fa414d901b12f51776fec464dd6fdd7f5",
-          "authorHandle": "louceenj.bsky.social",
-          "postText": "substack.com/@troyjackson...",
-          "createdAt": "2026-12-21T16:31:55.762Z",
-          "uri": "at://did:plc:daz6visg7rpjozoqbgy7xjxg/app.bsky.feed.post/3n56xmpuyds2m",
-          "sentiment": 0
-        },
-        {
-          "id": "361f151ccb9bb75be8a249b934c8a6d395c506ac26a110e368e4841ff42b13cf",
-          "authorHandle": "samlitzinger.bsky.social",
-          "postText": "WASHINGTON — U.S. Sen. Susan Collins cast her 10,193rd consecutive — and her final — vote Sunday...\n\nDemocrat Troy Jackson defeated her in the November election, and her term ends Jan. 3.\n\n- Portland Press Herald \n\nA deeply satisfying moment.",
-          "createdAt": "2026-12-21T15:37:37.459Z",
-          "uri": "at://did:plc:b2kdumfgkqzhj5bvtbcwihnx/app.bsky.feed.post/3n56ulmjgts2y",
-          "sentiment": 0.8
-        },
-        {
-          "id": "f5461384d12267bfb434b6e7965fc911413b9b811119fb6f126ed63d788333f0",
-          "authorHandle": "philco.bsky.social",
-          "postText": "Happy birthday basketball",
-          "createdAt": "2026-12-21T15:22:46.357Z",
-          "uri": "at://did:plc:agsxmicokb65pubftcgtv4kj/app.bsky.feed.post/3n56tr2pgtk2c",
-          "sentiment": 0
-        },
-        {
-          "id": "2630b2e2b040c98e4f66d308dbfd50ed6f6c60e5a094ce768c93b3e583d1e23f",
-          "authorHandle": "eileen.actor",
-          "postText": "Is it weird that Susan Collins is on here? He’s bragging that… she straight up lost to Troy Jackson?",
-          "createdAt": "2026-12-21T14:35:52.497Z",
-          "uri": "at://did:plc:fgu6fltgbrfq3feill27dtyj/app.bsky.feed.post/3n56r576xvc2e",
-          "sentiment": 0.6
-        },
-        {
-          "id": "4c150d330462f1b2181d974966ab4eef77a8ad03270c37842bcf21bf46e4d4b2",
-          "authorHandle": "beltrace.us",
-          "postText": "Troy Jackson outraised Susan Collins, $33.3M to $24.3M. Outside groups spent $38.2M against him and $12.4M against her. beltrace.us",
-          "createdAt": "2026-12-21T14:21:27.482Z",
-          "uri": "at://did:plc:3mgxc62epigq3zspgoegqfaj/app.bsky.feed.post/3n56qdgasok2p",
-          "sentiment": 0.7
         }
       ],
       "youtube": [],
@@ -168,15 +128,15 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0.16666666666666666,
+      "overallSentiment": 0,
       "newsSentiment": null,
-      "socialSentiment": 0.16666666666666666,
+      "socialSentiment": 0,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 3,
+        "social": 2,
         "youtube": 0,
-        "total": 3
+        "total": 2
       },
       "news": [],
       "social": [
@@ -195,14 +155,6 @@
           "createdAt": "2026-12-21T18:30:58.374Z",
           "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n576bmfuk32t",
           "sentiment": 0
-        },
-        {
-          "id": "b4ee8c17fa97b60c158c2c85cc166cb9f96b83536665e1b75072001296dbf74d",
-          "authorHandle": "mainemorningstar.com",
-          "postText": "Gov.-elect Hannah Pingree has vowed to sign the legislation as soon as it reaches her desk, and lawmakers are set to have a public hearing on the measure in the Appropriations and Financial Affairs Committee on Monday, well before their slated opening day on Jan. 6.",
-          "createdAt": "2026-12-21T12:46:39.631Z",
-          "uri": "at://did:plc:xioe5btxavtplvj5h7gpk2uv/app.bsky.feed.post/3n56kzx56ja2j",
-          "sentiment": 0.5
         }
       ],
       "youtube": []
@@ -227,15 +179,15 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.5,
+      "overallSentiment": 1,
       "newsSentiment": null,
-      "socialSentiment": 0.5,
+      "socialSentiment": 1,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 2,
+        "social": 1,
         "youtube": 0,
-        "total": 2
+        "total": 1
       },
       "news": [],
       "social": [
@@ -246,14 +198,6 @@
           "createdAt": "2026-12-21T23:24:52.734Z",
           "uri": "at://did:plc:nrxmomzg3tf3nakroiohcywb/app.bsky.feed.post/3n57op5244c2j",
           "sentiment": 1
-        },
-        {
-          "id": "4902fb15e34adb183c50a642f0e417a3ae4dcc89625c5372a15c24eba2817a86",
-          "authorHandle": "katey9.bsky.social",
-          "postText": "Democrats Vow to Shield Smithsonian From Any Trump Overhaul\n\nwww.propublica.org/article/smit...",
-          "createdAt": "2026-12-21T14:19:47.699Z",
-          "uri": "at://did:plc:x6gjn3tt2222ad4sximjudxk/app.bsky.feed.post/3n56qah3nek2q",
-          "sentiment": 0
         }
       ],
       "youtube": []
@@ -261,9 +205,9 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.4615384615384615,
+      "overallSentiment": -0.4230769230769231,
       "newsSentiment": 0,
-      "socialSentiment": -0.3846153846153845,
+      "socialSentiment": -0.2692307692307692,
       "youtubeSentiment": -1,
       "mentions": {
         "news": 3,
@@ -301,6 +245,46 @@
         }
       ],
       "social": [
+        {
+          "id": "2190ad4d77cfe6c9670299d8cd6e50070327ad393f7248f54fae3a0639c3a076",
+          "authorHandle": "legislens.bsky.social",
+          "postText": "🔔 New Bill Update\n\n📜 S.282: Katahdin Woods and Waters National Monument Access Act\n\n🗓️ Action Date: 2026-12-21\n\n📝 Action: Motion to reconsider laid on the table Agreed to without obj...\n\nSponsor: Sen. King, Angus S., Jr. [I-ME]\n\nRead more\n\n#Politics #Republicans #Democrats #News",
+          "createdAt": "2026-12-22T17:12:35.891955+00:00",
+          "uri": "at://did:plc:6p56eygw6gg5jt6cn7f7qxlw/app.bsky.feed.post/3n5bkeehe4d25",
+          "sentiment": 0
+        },
+        {
+          "id": "bdd9496fa9a1f76f02c47907f42156f057c42bac3569c136f3c5693456716398",
+          "authorHandle": "legislens.bsky.social",
+          "postText": "🔔 New Bill Update\n\n📜 S.282: Katahdin Woods and Waters National Monument Access Act\n\n🗓️ Action Date: 2026-12-21\n\n📝 Action: Motion to reconsider laid on the table Agreed to without obj...\n\nSponsor: Sen. King, Angus S., Jr. [I-ME]\n\nRead more\n\n#Politics #Republicans #Democrats #News",
+          "createdAt": "2026-12-22T17:02:37.176147+00:00",
+          "uri": "at://did:plc:6p56eygw6gg5jt6cn7f7qxlw/app.bsky.feed.post/3n5bjsjkke52n",
+          "sentiment": 0
+        },
+        {
+          "id": "2e23693eae79aacc7d44182a885849e034b4d2ea5b87cd520585f49f53004300",
+          "authorHandle": "theamericanroulette.com",
+          "postText": "一名年过90岁的选民接到红蓝卡资格核验通知后，得知最近能递交身份证明的办事处在另一个州。\n\n美国联邦参议员安格斯·金（Angus King）和约翰·柯蒂斯（John Curtis）12月16日致函联邦官员，援引报道说，约30万份核验通知已经寄出。两人担心社会保障局的资料没有及时更新，已入籍或拿到绿卡的人也可能因此失去联邦医疗保险。",
+          "createdAt": "2026-12-22T16:27:00.324663+00:00",
+          "uri": "at://did:plc:cpsqj6m3cihygp4yzlbhp5mp/app.bsky.feed.post/3n5bhstp2ny24",
+          "sentiment": 0.5
+        },
+        {
+          "id": "09a7a2338772eee2442c15b7a8b2a78d5b887c5398c9fc1e488d1977fb658122",
+          "authorHandle": "johnbrownell.bsky.social",
+          "postText": "NE also had 3 Democrats and Ind. Angus King who voted for the Republican's National Defense Authorization Act. The only other Dem was Fetterman.\n\nWhat was Jack Reed (D-RI) promised as ranking member of the Armed Services Committee that BOTH Rhode Island Dem Senators sided with the GOP?",
+          "createdAt": "2026-12-22T15:14:54.302Z",
+          "uri": "at://did:plc:4ymdr2ry2sm4723jcapw7qga/app.bsky.feed.post/3n5bdrvyv4c2l",
+          "sentiment": 0.5
+        },
+        {
+          "id": "0b64e4bf3bfa01612df2deeed5f6e956761d80930c03cf748346d6378aa729ff",
+          "authorHandle": "incumbent.vote",
+          "postText": "The Senate voted 98–1 on Dec. 17 to override the veto on H.R. 185 (roll 316): 45–0 Democrats (Chris Murphy NV), 51–1 Republicans (Tommy Tuberville nay), 2–0 Independents. https://www.incumbent.vote/bills/floor-senate-2026-00316",
+          "createdAt": "2026-12-22T15:08:46.402927Z",
+          "uri": "at://did:plc:epobtgmt7qzd5s2lhs232d2m/app.bsky.feed.post/3n5bdgyfnxp2g",
+          "sentiment": 0.5
+        },
         {
           "id": "51a15ad6e0bb079f95be5113cd8b836aa6eb86025762b5dcdfe6a4f6b9d963b0",
           "authorHandle": "dirleton.bsky.social",
@@ -364,46 +348,6 @@
           "createdAt": "2026-12-21T18:54:57.587Z",
           "uri": "at://did:plc:pp2y33525jf5xkyg4pfqkdvd/app.bsky.feed.post/3n577mi5hts2d",
           "sentiment": -1
-        },
-        {
-          "id": "f3b1590e48707984eb2f10a9896c12508d05d1c3a55b4c9e982b9c4ab0d100d3",
-          "authorHandle": "incumbent.vote",
-          "postText": "On Senate roll 340 (Floor watch vote), four Democrats voted to advance S. 4784: Fetterman, Reed, Shaheen and Whitehouse. Independent Angus King also voted to advance. Democrats were 4–41; cloture was rejected 56–42. https://www.incumbent.vote/bills/floor-senate-2026-00340",
-          "createdAt": "2026-12-21T15:13:27.393983Z",
-          "uri": "at://did:plc:epobtgmt7qzd5s2lhs232d2m/app.bsky.feed.post/3n56taguew32h",
-          "sentiment": -0.1
-        },
-        {
-          "id": "d5397fe633ff34b08a19aa3a882839e28483fa0cdfb2d864a3ec1915055b5a24",
-          "authorHandle": "peaceb2u.bsky.social",
-          "postText": "The bill also includes a provision directing the Inspector General at the DOD to investigate & report on contracts awarded to former DOGE employees who are competing for AI and cybersecurity government contracts. www.mainepublic.org/politics/202...",
-          "createdAt": "2026-12-21T13:54:14.516Z",
-          "uri": "at://did:plc:cja3yxk7xy36vvsr2wyrsezh/app.bsky.feed.post/3n56osqwnd22b",
-          "sentiment": 0
-        },
-        {
-          "id": "3f1ac8a149dcdefe85f3608df0ebb741570b328995642b524014dba7afae80ec",
-          "authorHandle": "manchester18.bsky.social",
-          "postText": "Go, Angus!\n\nPortland Press Herald\n\n\"Sen. Angus King, I-Maine, introduced a bill Thursday to hold artificial intelligence companies liable for hacks and cyberattacks supercharged by their products.\"",
-          "createdAt": "2026-12-21T13:44:00.365Z",
-          "uri": "at://did:plc:lhd7ffzgqgt7fn3jrqsiakhs/app.bsky.feed.post/3n56oahaaic2d",
-          "sentiment": 0.7
-        },
-        {
-          "id": "a033d55aeca05b4afd91d64825f61cb49704ef1fee2ea9caddad8381cdd614de",
-          "authorHandle": "iustitia100.latinsky.app",
-          "postText": "Four Democrats voted in favor of the GOP-backed NDAA — Sens. Jack Reed (R.I.), the Senate Armed Services Committee’s ranking member; Jeanne Shaheen (N.H.); John Fetterman (Pa.); and Sheldon Whitehouse (R.I.) — in addition to Sen. Angus King (I-Maine),\n\nBAAJA Whitehouse\n\nthehill.com/homenews/sen...",
-          "createdAt": "2026-12-21T13:32:17.320Z",
-          "uri": "at://did:plc:eyqgds6v7xlrwvn7alz2iflt/app.bsky.feed.post/3n56nlir23c2w",
-          "sentiment": 0.2
-        },
-        {
-          "id": "2ae5b0b16d6775544e50b39eb66f47d48ca7318fe0595b03cd2e6c81998848e7",
-          "authorHandle": "earthfriendtom.bsky.social",
-          "postText": "Independent Angus King from Maine voted to push through this horrible bill AND BAAJA. A total sellout \n#maine #mainepolitics",
-          "createdAt": "2026-12-21T13:05:16.576Z",
-          "uri": "at://did:plc:66hheyoernbumy327oqp4ub4/app.bsky.feed.post/3n56m373tc22b",
-          "sentiment": -0.8
         }
       ],
       "youtube": [
