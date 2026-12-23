@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-23T10:28:30.461Z",
+  "lastUpdated": "2026-12-23T17:31:21.295Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.175,
+      "overallSentiment": 0.1,
       "newsSentiment": 0,
-      "socialSentiment": 0.35,
+      "socialSentiment": 0.2,
       "mentions": {
         "news": 3,
-        "social": 2,
+        "social": 10,
         "youtube": 0,
-        "total": 5
+        "total": 13
       },
       "news": [
         {
@@ -45,20 +45,84 @@
       ],
       "social": [
         {
+          "id": "600aaf4e736bec7f2e03bf48cfc1db0ec9845fda676bcdbe3d2ff95be967038b",
+          "authorHandle": "elitegrifters.bsky.social",
+          "postText": "A super PAC affiliated with Chuck Schumer spent $46.5 million to help Abdul El-Sayed get elected.\n\nSuper PACs affiliated with him don't seem to have spent money on Haley Stevens. AIPAC's super PAC, United Democracy Project, did report spending $30.6 million on her.",
+          "createdAt": "2026-12-23T16:38:41.168Z",
+          "uri": "at://did:plc:6mgiqkco2khv7hzmf6hixvdy/app.bsky.feed.post/3n5dywnggos2f",
+          "sentiment": -1
+        },
+        {
+          "id": "3dc6c5793c52c2abd9ad722624deb027dec51452a4add230c51402e68dfd9f0f",
+          "authorHandle": "collinswatch.bsky.social",
+          "postText": "It should go without saying that, absent extraordinary circumstances (e.g. he selects nominees fed to him by Planned Parenthood etc?) Senate Democrats should not confirm any more Trump judicial nominees in 2027-8.\n\nHaven't seen e.g. Troy Jackson opine on this but would certainly like to! #MEpolitics",
+          "createdAt": "2026-12-23T16:35:14.792Z",
+          "uri": "at://did:plc:kvityvfmxlhrepqg5kugljtd/app.bsky.feed.post/3n5dyqimoek25",
+          "sentiment": 0
+        },
+        {
+          "id": "03f24852cc2a434ca6ff58bd21b29088d881522159934ca0a6810afdaa91e71a",
+          "authorHandle": "adamsessler.bsky.social",
+          "postText": "Anyone hear Troy Jackson on NPR this morning peddling M4A? Hoo-boy, he needs more time in the oven.\n\nAlso, the position/appeal of M4A advocates seems more about sticking it to insurance companies than providing healthcare.",
+          "createdAt": "2026-12-23T16:34:10.285Z",
+          "uri": "at://did:plc:thscywh67b2k77h3onjyib2g/app.bsky.feed.post/3n5dyol3qj22h",
+          "sentiment": -1
+        },
+        {
+          "id": "c5febe300f18b06a2e8a1ce1a75f0d7abba0a796bdcaf406242cc9bcdc1bfce1",
+          "authorHandle": "betsy-cazden.bsky.social",
+          "postText": "Troy Jackson served as a union leader and as President of the Maine State Senate, so he has a 20-year pragmatic track record of getting stuff done in the political arena. I expect him to partner with people like Sherrod Brown, Lisa Blunt Rochester, the Warnock-Ossoff team, and other workhorses.",
+          "createdAt": "2026-12-23T14:51:30.275Z",
+          "uri": "at://did:plc:26mvqmmodxg37uxp7uhpbn5m/app.bsky.feed.post/3n5dswyh5qk2f",
+          "sentiment": 1
+        },
+        {
+          "id": "5ef3f1c44260553513f2408ca90014043ed03a9762219d50dbf6dae0d82ca167",
+          "authorHandle": "thelibertypear.com",
+          "postText": "How many small businesses have never been started because someone couldn’t afford to lose the health insurance they get through their job??\n\nAn underrated argument for Medicare for All from Senator-elect Troy Jackson.\n\nGreat interview here! 🔥\n\n🍐 thelibertypear.com/2026/12/23/t...",
+          "createdAt": "2026-12-23T14:40:18.814Z",
+          "uri": "at://did:plc:atnbskbs2ceelndcdyst5plm/app.bsky.feed.post/3n5dscy3t3k22",
+          "sentiment": 1
+        },
+        {
+          "id": "78fc34d538c585518b03f30d445fbdb680eb2e1d108ee6ffb82eb35e850783bf",
+          "authorHandle": "daviddarmofal.bsky.social",
+          "postText": "There's nothing about being on the left that means one has to be a performative jerk like Abdul El-Sayed. Ted Kennedy was a Senator from the left & accomplished great things legislatively. Troy Jackson sounds more substantive here than El-Sayed.",
+          "createdAt": "2026-12-23T14:17:36.258Z",
+          "uri": "at://did:plc:zctue4vtjwztlygf2lu7ydtm/app.bsky.feed.post/3n5dr2enuzc2p",
+          "sentiment": 1
+        },
+        {
+          "id": "0b7ef6361b10703da9bbbd3af1d960b118a2ea937fac03204437e94af933afbc",
+          "authorHandle": "us-political-news.bsky.social",
+          "postText": "Troy Jackson on the ambitious agenda lawmakers are bringing to the new Congress",
+          "createdAt": "2026-12-23T14:02:42Z",
+          "uri": "at://did:plc:fck7wsgqbs6yrpaw6nirucek/app.bsky.feed.post/3n5dq7qq6kr2v",
+          "sentiment": 0
+        },
+        {
+          "id": "9e3cd53e1db7e5ae33a3e5d14be8db3277ad8d35c4452ed940f98a814fe8aa7a",
+          "authorHandle": "joelpatt.bsky.social",
+          "postText": "listening to Troy Jackson talking about the working class on NPR.\nThis is going to be a much better Senate next year.",
+          "createdAt": "2026-12-23T11:38:22.935Z",
+          "uri": "at://did:plc:lgcpk4tgmb4lpgoslpmmvzt7/app.bsky.feed.post/3n5di5nvlzk2c",
+          "sentiment": 1
+        },
+        {
+          "id": "d312f01fbde82e67afa57f05c0498551f97f9a2ab9dc8ee1eb3d7e0623a8229f",
+          "authorHandle": "the-shitshow-news.bsky.social",
+          "postText": "Troy Jackson on the ambitious agenda lawmakers are bringing to the new Congress #USPolitics #Elections #troyjackson #mainepolitics #progressiveagenda #newcongress #nprinterview",
+          "createdAt": "2026-12-23T10:42:04+00:00",
+          "uri": "at://did:plc:vwnw6itxzk3st4i3kyjj6y2t/app.bsky.feed.post/3n5deyyk7ar2l",
+          "sentiment": 0
+        },
+        {
           "id": "1c61138992844a88637b8473ee83939e8bed06a84686fee295215447adfa5809",
           "authorHandle": "samfisher90.bsky.social",
           "postText": "Troy Jackson on the ambitious agenda lawmakers are bringing to the new Congress",
           "createdAt": "2026-12-23T09:45:58Z",
           "uri": "at://did:plc:ddo2sqibuwq4kqufq37ktwxj/app.bsky.feed.post/3n5dbunzt6r2a",
           "sentiment": 0
-        },
-        {
-          "id": "30ba27d667369b1757be87ab02d83c61ac20a61ce83fb9a6d20a6b2b13b38d41",
-          "authorHandle": "gracenhope.bsky.social",
-          "postText": "Im hoping in Maine, that Troy Jackson keeps staff of Susan Collins, she has amazing staff",
-          "createdAt": "2026-12-22T13:09:31.048Z",
-          "uri": "at://did:plc:5b2423cuyhs37k3vicdyzlk2/app.bsky.feed.post/3n5b4rpah422e",
-          "sentiment": 0.7
         }
       ],
       "youtube": [],
@@ -220,15 +284,15 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.2,
+      "overallSentiment": 0.1,
       "newsSentiment": 0.2,
-      "socialSentiment": null,
+      "socialSentiment": 0,
       "youtubeSentiment": null,
       "mentions": {
         "news": 10,
-        "social": 1,
+        "social": 2,
         "youtube": 0,
-        "total": 11
+        "total": 12
       },
       "news": [
         {
@@ -324,6 +388,14 @@
       ],
       "social": [
         {
+          "id": "c013e1d915a1c55f0c496e4d76252c4aee33b963dc4334b04d1d3bd1c8f5b877",
+          "authorHandle": "leslieelman.bsky.social",
+          "postText": "Chellie Pingree (ME) and Melanie Stansbury (NM) are active here.",
+          "createdAt": "2026-12-23T14:24:22.054Z",
+          "uri": "at://did:plc:lnzror3vu64gofz6y2e3kj6e/app.bsky.feed.post/3n5drghnw3c2u",
+          "sentiment": 0
+        },
+        {
           "id": "a4b174ec335994f1185234debb27482fb68e6c463dbfb335be807fd179f8131d",
           "authorHandle": "radiolateral.bsky.social",
           "postText": "",
@@ -337,15 +409,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.2866666666666667,
+      "overallSentiment": -0.3142857142857143,
       "newsSentiment": 0,
-      "socialSentiment": 0.13999999999999999,
+      "socialSentiment": 0.05714285714285715,
       "youtubeSentiment": -1,
       "mentions": {
         "news": 11,
-        "social": 10,
+        "social": 7,
         "youtube": 1,
-        "total": 22
+        "total": 19
       },
       "news": [
         {
@@ -450,6 +522,22 @@
       ],
       "social": [
         {
+          "id": "b28315a1a3819e9303671a640d9bab28249562708da5490ebe3c8dc3d31eaaf6",
+          "authorHandle": "legislens.bsky.social",
+          "postText": "🔔 New Bill Update\n\n📜 S.282: Katahdin Woods and Waters National Monument Access Act\n\n🗓️ Action Date: 2026-12-22\n\n📝 Action: Senate agreed to the House amendment to S. 282, under the or...\n\nSponsor: Sen. King, Angus S., Jr. [I-ME]\n\nRead more\n\n#Politics #Republicans #Democrats #News",
+          "createdAt": "2026-12-23T17:02:23.100348+00:00",
+          "uri": "at://did:plc:6p56eygw6gg5jt6cn7f7qxlw/app.bsky.feed.post/3n5e2azmh3e2p",
+          "sentiment": -0.1
+        },
+        {
+          "id": "4288ceb0f71107c37de315c992d053fee031de64383287436fec2a229b1fe066",
+          "authorHandle": "xcised120.bsky.social",
+          "postText": "Zombie of the Year: Mitch McConnell newrepublic.com/article/2192... via @newrepublic.com\nThey say age is a #. Angus King, 82,is retiring but all there. McTortoise is the quintessential'stayed too long at the store to  being moved from place to place in a shopping cart like the vegetable he is. SOB!",
+          "createdAt": "2026-12-23T16:21:50.298Z",
+          "uri": "at://did:plc:ez5b4hqv6rwkmcyuwv47igrb/app.bsky.feed.post/3n5dxyjf6vs2c",
+          "sentiment": 0.6
+        },
+        {
           "id": "c01753b2edc4d9b2d34786a0de79b4b408ba2d61ae3192b31f2824b1a2947a74",
           "authorHandle": "popeshady.bsky.social",
           "postText": "On December 18, 2025 \n\nNays (43): 41 Senate Democrats and 2 Independents who caucus with Democrats (Angus King and Bernie Sanders) voted against confirmation.\n• Not Voting (4): 4 Senate Democrats (Cory Booker, Dick Durbin, Tina Smith, and Elizabeth Warren) did not cast a vote.",
@@ -488,46 +576,6 @@
           "createdAt": "2026-12-22T18:08:14.485Z",
           "uri": "at://did:plc:zqwhewokk5wk3edqew5u7tgl/app.bsky.feed.post/3n5bnhuepbc27",
           "sentiment": 1
-        },
-        {
-          "id": "2190ad4d77cfe6c9670299d8cd6e50070327ad393f7248f54fae3a0639c3a076",
-          "authorHandle": "legislens.bsky.social",
-          "postText": "🔔 New Bill Update\n\n📜 S.282: Katahdin Woods and Waters National Monument Access Act\n\n🗓️ Action Date: 2026-12-21\n\n📝 Action: Motion to reconsider laid on the table Agreed to without obj...\n\nSponsor: Sen. King, Angus S., Jr. [I-ME]\n\nRead more\n\n#Politics #Republicans #Democrats #News",
-          "createdAt": "2026-12-22T17:12:35.891955+00:00",
-          "uri": "at://did:plc:6p56eygw6gg5jt6cn7f7qxlw/app.bsky.feed.post/3n5bkeehe4d25",
-          "sentiment": 0
-        },
-        {
-          "id": "bdd9496fa9a1f76f02c47907f42156f057c42bac3569c136f3c5693456716398",
-          "authorHandle": "legislens.bsky.social",
-          "postText": "🔔 New Bill Update\n\n📜 S.282: Katahdin Woods and Waters National Monument Access Act\n\n🗓️ Action Date: 2026-12-21\n\n📝 Action: Motion to reconsider laid on the table Agreed to without obj...\n\nSponsor: Sen. King, Angus S., Jr. [I-ME]\n\nRead more\n\n#Politics #Republicans #Democrats #News",
-          "createdAt": "2026-12-22T17:02:37.176147+00:00",
-          "uri": "at://did:plc:6p56eygw6gg5jt6cn7f7qxlw/app.bsky.feed.post/3n5bjsjkke52n",
-          "sentiment": 0
-        },
-        {
-          "id": "2e23693eae79aacc7d44182a885849e034b4d2ea5b87cd520585f49f53004300",
-          "authorHandle": "theamericanroulette.com",
-          "postText": "一名年过90岁的选民接到红蓝卡资格核验通知后，得知最近能递交身份证明的办事处在另一个州。\n\n美国联邦参议员安格斯·金（Angus King）和约翰·柯蒂斯（John Curtis）12月16日致函联邦官员，援引报道说，约30万份核验通知已经寄出。两人担心社会保障局的资料没有及时更新，已入籍或拿到绿卡的人也可能因此失去联邦医疗保险。",
-          "createdAt": "2026-12-22T16:27:00.324663+00:00",
-          "uri": "at://did:plc:cpsqj6m3cihygp4yzlbhp5mp/app.bsky.feed.post/3n5bhstp2ny24",
-          "sentiment": 0.5
-        },
-        {
-          "id": "09a7a2338772eee2442c15b7a8b2a78d5b887c5398c9fc1e488d1977fb658122",
-          "authorHandle": "johnbrownell.bsky.social",
-          "postText": "NE also had 3 Democrats and Ind. Angus King who voted for the Republican's National Defense Authorization Act. The only other Dem was Fetterman.\n\nWhat was Jack Reed (D-RI) promised as ranking member of the Armed Services Committee that BOTH Rhode Island Dem Senators sided with the GOP?",
-          "createdAt": "2026-12-22T15:14:54.302Z",
-          "uri": "at://did:plc:4ymdr2ry2sm4723jcapw7qga/app.bsky.feed.post/3n5bdrvyv4c2l",
-          "sentiment": 0.5
-        },
-        {
-          "id": "0b64e4bf3bfa01612df2deeed5f6e956761d80930c03cf748346d6378aa729ff",
-          "authorHandle": "incumbent.vote",
-          "postText": "The Senate voted 98–1 on Dec. 17 to override the veto on H.R. 185 (roll 316): 45–0 Democrats (Chris Murphy NV), 51–1 Republicans (Tommy Tuberville nay), 2–0 Independents. https://www.incumbent.vote/bills/floor-senate-2026-00316",
-          "createdAt": "2026-12-22T15:08:46.402927Z",
-          "uri": "at://did:plc:epobtgmt7qzd5s2lhs232d2m/app.bsky.feed.post/3n5bdgyfnxp2g",
-          "sentiment": 0.5
         }
       ],
       "youtube": [
