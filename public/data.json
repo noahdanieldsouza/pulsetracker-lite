@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-22T22:52:56.415Z",
+  "lastUpdated": "2026-12-23T03:12:30.917Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.175,
+      "overallSentiment": 0.35,
       "newsSentiment": 0,
-      "socialSentiment": 0.35,
+      "socialSentiment": 0.7,
       "mentions": {
         "news": 3,
-        "social": 2,
+        "social": 1,
         "youtube": 0,
-        "total": 5
+        "total": 4
       },
       "news": [
         {
@@ -51,14 +51,6 @@
           "createdAt": "2026-12-22T13:09:31.048Z",
           "uri": "at://did:plc:5b2423cuyhs37k3vicdyzlk2/app.bsky.feed.post/3n5b4rpah422e",
           "sentiment": 0.7
-        },
-        {
-          "id": "f62f32f169dba1b840e7933d084c97d65938c8922624d5ef7547141a9a9704dc",
-          "authorHandle": "mrliquid.bsky.social",
-          "postText": "Craig Thomson\nRussell Northe\nAdem Somyurek \nAndrew Theophanus\nDaryl Maguire \nTroy Bell\nGordon Nuttall\nRex Jackson\nEddie Obeid\nIan MacDonald \nPaul Pisasale\nNeed more names?\nNow you do a list of jailed Green pollies....\nI'll wait.........",
-          "createdAt": "2026-12-22T01:49:10.361Z",
-          "uri": "at://did:plc:t7ghx4uflyjdl2vaqwrsvc7f/app.bsky.feed.post/3n57wr5lwxc2w",
-          "sentiment": 0
         }
       ],
       "youtube": [],
@@ -67,15 +59,15 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0.041666666666666664,
+      "overallSentiment": 0.08333333333333333,
       "newsSentiment": 0.08333333333333333,
-      "socialSentiment": 0,
+      "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
         "news": 12,
-        "social": 1,
+        "social": 0,
         "youtube": 0,
-        "total": 13
+        "total": 12
       },
       "news": [
         {
@@ -187,16 +179,7 @@
           "sentiment": 0.1
         }
       ],
-      "social": [
-        {
-          "id": "c6f80c42177683a5b9509de710a4dcae6b51286daa377a860ca70c7aaed80d43",
-          "authorHandle": "mainemorningstar.com",
-          "postText": "Gov.-elect Hannah Pingree has been steadily building out her proposed cabinet, so far exclusively with women to lead the executive branch departments.",
-          "createdAt": "2026-12-22T00:26:01.033Z",
-          "uri": "at://did:plc:xioe5btxavtplvj5h7gpk2uv/app.bsky.feed.post/3n57s4ish5c26",
-          "sentiment": 0
-        }
-      ],
+      "social": [],
       "youtube": []
     },
     {
@@ -229,9 +212,9 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.6,
+      "overallSentiment": 0.2,
       "newsSentiment": 0.2,
-      "socialSentiment": 1,
+      "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
         "news": 10,
@@ -333,12 +316,12 @@
       ],
       "social": [
         {
-          "id": "f4f34cd9120b7772d8612bb8bd87542865d82b408d224d5686e3a5586ed6185e",
-          "authorHandle": "kparent.bsky.social",
-          "postText": "I like Chellie Pingree, she got my vote",
-          "createdAt": "2026-12-21T23:24:52.734Z",
-          "uri": "at://did:plc:nrxmomzg3tf3nakroiohcywb/app.bsky.feed.post/3n57op5244c2j",
-          "sentiment": 1
+          "id": "a4b174ec335994f1185234debb27482fb68e6c463dbfb335be807fd179f8131d",
+          "authorHandle": "radiolateral.bsky.social",
+          "postText": "",
+          "createdAt": "2026-12-22T23:22:04+00:00",
+          "uri": "at://did:plc:gdtsu6gxeh57d2gbwecgl4ie/app.bsky.feed.post/3n5c6yzyoby2l",
+          "sentiment": null
         }
       ],
       "youtube": []
@@ -346,15 +329,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.3688888888888889,
+      "overallSentiment": -0.3212121212121212,
       "newsSentiment": 0,
-      "socialSentiment": -0.10666666666666667,
+      "socialSentiment": 0.036363636363636355,
       "youtubeSentiment": -1,
       "mentions": {
         "news": 11,
-        "social": 15,
+        "social": 11,
         "youtube": 1,
-        "total": 27
+        "total": 23
       },
       "news": [
         {
@@ -545,38 +528,6 @@
           "createdAt": "2026-12-22T03:43:56.687Z",
           "uri": "at://did:plc:zfzi7qwcqzvn6t4waxofnumz/app.bsky.feed.post/3n5a56evwos2f",
           "sentiment": -1
-        },
-        {
-          "id": "4bf0320dc8bd766401cc81fe386caac323aca9655ff667c523e119ed2362ebf8",
-          "authorHandle": "mixmask.bsky.social",
-          "postText": "I mean fuck Angus King, he’s terrible, he also voted to renew warrantless wiretapping this week, he voted for BAAJA -  I can’t believe we’re stuck with him for another 4 fucking years",
-          "createdAt": "2026-12-22T02:06:09.932Z",
-          "uri": "at://did:plc:tlx2zzmeglfkd3q4fen3gf3a/app.bsky.feed.post/3n57xpjx2kc2m",
-          "sentiment": -1
-        },
-        {
-          "id": "6ec558c3585c743c4c8cd2fdb96db42a2d0cd40b016235823be31ed5619ea6f4",
-          "authorHandle": "collinswatch.bsky.social",
-          "postText": "Angus King needs to stop voting to send this gang $$$ without extremely tight conditions and enforceable consequences.\n\nBut he did it again just yesterday -- one of a handful of non-GOP (along with Fetterman) to vote to send the Pentagon $1.15 trillion without meaningful constraints. #MEpolitics",
-          "createdAt": "2026-12-22T01:24:57.530Z",
-          "uri": "at://did:plc:kvityvfmxlhrepqg5kugljtd/app.bsky.feed.post/3n57vfu32ok2a",
-          "sentiment": -1
-        },
-        {
-          "id": "e6a4e3669e8a7f81f521c68a9e118631f05572f654efbc3bb046e65033be5a4c",
-          "authorHandle": "murshedz.bsky.social",
-          "postText": "It’s really amazing how #baaja supporting Democrats (like Slotkin) turn out to be 🗑️ Democrats in one issue after another. jonathancohn.medium.com/which-democr...",
-          "createdAt": "2026-12-22T01:11:16.006Z",
-          "uri": "at://did:plc:cf26plxwia7dxpm6plry3sj2/app.bsky.feed.post/3n57unem46c2p",
-          "sentiment": 0
-        },
-        {
-          "id": "e2316feb7b795a8f33c35f4bb86dd32539ba55c7330c58cf06277c98d89d2f31",
-          "authorHandle": "jimmcmurray.bsky.social",
-          "postText": "youtube.com/watch?v=keDo...",
-          "createdAt": "2026-12-21T23:33:49.093Z",
-          "uri": "at://did:plc:lsrsxaereisnquywmgbw3v7h/app.bsky.feed.post/3n57p74kl4s2f",
-          "sentiment": 0
         }
       ],
       "youtube": [
