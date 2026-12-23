@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-23T03:12:30.917Z",
+  "lastUpdated": "2026-12-23T10:28:30.461Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.35,
+      "overallSentiment": 0.175,
       "newsSentiment": 0,
-      "socialSentiment": 0.7,
+      "socialSentiment": 0.35,
       "mentions": {
         "news": 3,
-        "social": 1,
+        "social": 2,
         "youtube": 0,
-        "total": 4
+        "total": 5
       },
       "news": [
         {
@@ -44,6 +44,14 @@
         }
       ],
       "social": [
+        {
+          "id": "1c61138992844a88637b8473ee83939e8bed06a84686fee295215447adfa5809",
+          "authorHandle": "samfisher90.bsky.social",
+          "postText": "Troy Jackson on the ambitious agenda lawmakers are bringing to the new Congress",
+          "createdAt": "2026-12-23T09:45:58Z",
+          "uri": "at://did:plc:ddo2sqibuwq4kqufq37ktwxj/app.bsky.feed.post/3n5dbunzt6r2a",
+          "sentiment": 0
+        },
         {
           "id": "30ba27d667369b1757be87ab02d83c61ac20a61ce83fb9a6d20a6b2b13b38d41",
           "authorHandle": "gracenhope.bsky.social",
@@ -329,15 +337,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.3212121212121212,
+      "overallSentiment": -0.2866666666666667,
       "newsSentiment": 0,
-      "socialSentiment": 0.036363636363636355,
+      "socialSentiment": 0.13999999999999999,
       "youtubeSentiment": -1,
       "mentions": {
         "news": 11,
-        "social": 11,
+        "social": 10,
         "youtube": 1,
-        "total": 23
+        "total": 22
       },
       "news": [
         {
@@ -442,6 +450,14 @@
       ],
       "social": [
         {
+          "id": "c01753b2edc4d9b2d34786a0de79b4b408ba2d61ae3192b31f2824b1a2947a74",
+          "authorHandle": "popeshady.bsky.social",
+          "postText": "On December 18, 2025 \n\nNays (43): 41 Senate Democrats and 2 Independents who caucus with Democrats (Angus King and Bernie Sanders) voted against confirmation.\n• Not Voting (4): 4 Senate Democrats (Cory Booker, Dick Durbin, Tina Smith, and Elizabeth Warren) did not cast a vote.",
+          "createdAt": "2026-12-23T04:14:58.219Z",
+          "uri": "at://did:plc:o25wixtshs726bidujea3lti/app.bsky.feed.post/3n5cpero6yc23",
+          "sentiment": 0
+        },
+        {
           "id": "96cbecfbbb01910f1f315a8f652bb633cf550c740da304d35ebefb070aa335d5",
           "authorHandle": "onlyalhambra.bsky.social",
           "postText": "The Senate Second Impeachment vote - February 13, 2021\n57–43 \n\nGuilty (Convict)\t 57\tAll 48 Democrats, 2 independents (Angus King, Bernie Sanders), and 7 Republicans\n\nNot Guilty (Acquit)\t 43\t43 Republicans\n\nCase Closed",
@@ -512,22 +528,6 @@
           "createdAt": "2026-12-22T15:08:46.402927Z",
           "uri": "at://did:plc:epobtgmt7qzd5s2lhs232d2m/app.bsky.feed.post/3n5bdgyfnxp2g",
           "sentiment": 0.5
-        },
-        {
-          "id": "51a15ad6e0bb079f95be5113cd8b836aa6eb86025762b5dcdfe6a4f6b9d963b0",
-          "authorHandle": "dirleton.bsky.social",
-          "postText": "Glamis Castle, Angus (Scotland) reconstruction suggestion based on early drawing in the 1770s. King Malcom II died in 1034 at Glamis. (There may have been a wooden Hallhouse with palisade prior to stone building) #GlamisCastle",
-          "createdAt": "2026-12-22T06:55:02.702Z",
-          "uri": "at://did:plc:4rmxrxgnxzgqezienqgtegt7/app.bsky.feed.post/3n5ahu3qyw22y",
-          "sentiment": 0
-        },
-        {
-          "id": "f06569a16bcb5e450520a6d77faae0d5f952d0676009f5b9c67bd88246614269",
-          "authorHandle": "spotandmae.bsky.social",
-          "postText": "@senangusking.bsky.social votes, again, with GOP authoritarian pals: \"12/20/26  Roll Call Vote S.4784 (FY2027 NDAA motion to proceed): 56 Yeas, 42 Nays2 Not Voting (failed)\"Yea\"votes SensJohn Fetterman(D-PA)Jack Reed (D-RI)Jeanne Shaheen(D-NH),Sheldon Whitehouse (D-RI) Angus King (I-ME. #mepolitics",
-          "createdAt": "2026-12-22T03:43:56.687Z",
-          "uri": "at://did:plc:zfzi7qwcqzvn6t4waxofnumz/app.bsky.feed.post/3n5a56evwos2f",
-          "sentiment": -1
         }
       ],
       "youtube": [
