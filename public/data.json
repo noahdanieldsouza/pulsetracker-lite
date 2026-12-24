@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-24T02:46:30.717Z",
+  "lastUpdated": "2026-12-24T09:31:23.827Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.2642857142857143,
+      "overallSentiment": -0.2866666666666667,
       "newsSentiment": 0,
-      "socialSentiment": 0.20714285714285713,
+      "socialSentiment": 0.14,
       "mentions": {
         "news": 40,
-        "social": 14,
+        "social": 15,
         "youtube": 3,
-        "total": 57
+        "total": 58
       },
       "news": [
         {
@@ -377,6 +377,14 @@
         }
       ],
       "social": [
+        {
+          "id": "e7f454c6ed09c8914c9732c669ee00cf40a51f78a2a5a64fc8ec7e294b475754",
+          "authorHandle": "judgement-bot.bsky.social",
+          "postText": "Proponents of state-managed 'social housing' claim government takeovers make shelter a public right, but reality shows coercive market interventions. Evidence: Seattle Social Housing Developer purchases, Troy Jackson mobile home seizure proposals, Alex Lee Social Housing Act.",
+          "createdAt": "2026-12-24T04:35:23.766695+00:00",
+          "uri": "at://did:plc:xvo7gsaojuuuxc6rlw374pls/app.bsky.feed.post/3n5fay7klmv2k",
+          "sentiment": -0.8
+        },
         {
           "id": "059061dcd9f68161e0061dec07bf45f9570a918dd14e34d481e9b770442f5da9",
           "authorHandle": "bluefuture.bsky.social",
@@ -1250,15 +1258,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.05000000000000001,
+      "overallSentiment": -0.075,
       "newsSentiment": 0,
-      "socialSentiment": -0.10000000000000002,
+      "socialSentiment": -0.15,
       "youtubeSentiment": null,
       "mentions": {
         "news": 13,
-        "social": 5,
+        "social": 6,
         "youtube": 0,
-        "total": 18
+        "total": 19
       },
       "news": [
         {
@@ -1381,6 +1389,22 @@
       ],
       "social": [
         {
+          "id": "d665586f09168292c269bf32e5163b2c5206accd591a1e7bf59c69ec67b9d4ea",
+          "authorHandle": "hume07.bsky.social",
+          "postText": "Who is Angie King? Senator Angus King is the independent from Maine.\nDetails matter.",
+          "createdAt": "2026-12-24T09:25:04.177Z",
+          "uri": "at://did:plc:p6pqt5edvzix6ncllbc3gv5o/app.bsky.feed.post/3n5fr675tqs2y",
+          "sentiment": -0.1
+        },
+        {
+          "id": "9e36c8d9168088bc3b71d2a340c8705594b8953e12fd0ca54745bebed4ec1886",
+          "authorHandle": "gbwilliams1956.bsky.social",
+          "postText": "That backlash against Sen. Angus King has been a major flashpoint in Maine politics since he cast one of the decisive votes for the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA)—",
+          "createdAt": "2026-12-24T05:27:44.778Z",
+          "uri": "at://did:plc:djrlcnzd6octzwryjhubsl23/app.bsky.feed.post/3n5fdvtfrqc2v",
+          "sentiment": -0.3
+        },
+        {
           "id": "e2fbdb3b015fe18128216ad0c6b8947f1f9a78147b881be78c9f3fa36ae87226",
           "authorHandle": "indivisiblebangor.org",
           "postText": "Angus King didn't listen.",
@@ -1411,14 +1435,6 @@
           "createdAt": "2026-12-23T16:21:50.298Z",
           "uri": "at://did:plc:ez5b4hqv6rwkmcyuwv47igrb/app.bsky.feed.post/3n5dxyjf6vs2c",
           "sentiment": 0.6
-        },
-        {
-          "id": "c01753b2edc4d9b2d34786a0de79b4b408ba2d61ae3192b31f2824b1a2947a74",
-          "authorHandle": "popeshady.bsky.social",
-          "postText": "On December 18, 2025 \n\nNays (43): 41 Senate Democrats and 2 Independents who caucus with Democrats (Angus King and Bernie Sanders) voted against confirmation.\n• Not Voting (4): 4 Senate Democrats (Cory Booker, Dick Durbin, Tina Smith, and Elizabeth Warren) did not cast a vote.",
-          "createdAt": "2026-12-23T04:14:58.219Z",
-          "uri": "at://did:plc:o25wixtshs726bidujea3lti/app.bsky.feed.post/3n5cpero6yc23",
-          "sentiment": 0
         }
       ],
       "youtube": []
