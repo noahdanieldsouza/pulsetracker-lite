@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-23T22:12:03.993Z",
+  "lastUpdated": "2026-12-24T02:46:30.717Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.2564102564102564,
+      "overallSentiment": -0.2642857142857143,
       "newsSentiment": 0,
-      "socialSentiment": 0.23076923076923078,
+      "socialSentiment": 0.20714285714285713,
       "mentions": {
         "news": 40,
-        "social": 13,
+        "social": 14,
         "youtube": 3,
-        "total": 56
+        "total": 57
       },
       "news": [
         {
@@ -378,6 +378,14 @@
       ],
       "social": [
         {
+          "id": "059061dcd9f68161e0061dec07bf45f9570a918dd14e34d481e9b770442f5da9",
+          "authorHandle": "bluefuture.bsky.social",
+          "postText": "Troy Jackson did this in a 100-day campaign against a 30-year incumbent who survived multiple blue waves.",
+          "createdAt": "2026-12-24T00:51:47.676Z",
+          "uri": "at://did:plc:cm2bohdzh4gplehfykbaebvs/app.bsky.feed.post/3n5euifd4ss2o",
+          "sentiment": -0.1
+        },
+        {
           "id": "a7727ce0ec20ed21e01ecfe99a07cf9362205f015470d3c1e0e3339327f387f5",
           "authorHandle": "troyjackson207.bsky.social",
           "postText": "Listen here: www.npr.org/2026/12/23/n...",
@@ -525,9 +533,9 @@
       "youtubeSentiment": 0.3,
       "mentions": {
         "news": 47,
-        "social": 6,
+        "social": 7,
         "youtube": 2,
-        "total": 55
+        "total": 56
       },
       "news": [
         {
@@ -956,6 +964,14 @@
       ],
       "social": [
         {
+          "id": "ce39d349f2c0062f5f937f0264df49c9c17ec17f97e150260b8e665de7fc4048",
+          "authorHandle": "mainemorningstar.com",
+          "postText": "\nGov.-elect Hannah Pingree announced Wednesday that she will nominate Nancy McBrady to lead the Maine Department of Agriculture, Conservation and Forestry. McBrady is currently deputy commissioner at the department.\n\nmainemorningstar.com/2026/12/23/p...",
+          "createdAt": "2026-12-23T22:45:14.374Z",
+          "uri": "at://did:plc:xioe5btxavtplvj5h7gpk2uv/app.bsky.feed.post/3n5eng4zyah2e",
+          "sentiment": 0
+        },
+        {
           "id": "f0f45975641ddb432f6e89fc6ea6b01a99789aba6ead4d6734dc0e46567dd616",
           "authorHandle": "mainepublic.org",
           "postText": "The latest announcement covers the four natural resources agencies dealing with agriculture, the environment, marine resources and Maine's inland wildlife and fisheries.\n\nhttps://www.mainepublic.org/politics/2026-12-23/hannah-pingree-names-four-more-cabinet-members",
@@ -1062,9 +1078,9 @@
       "youtubeSentiment": null,
       "mentions": {
         "news": 15,
-        "social": 4,
+        "social": 3,
         "youtube": 0,
-        "total": 19
+        "total": 18
       },
       "news": [
         {
@@ -1227,14 +1243,6 @@
           "createdAt": "2026-12-23T14:24:22.054Z",
           "uri": "at://did:plc:lnzror3vu64gofz6y2e3kj6e/app.bsky.feed.post/3n5drghnw3c2u",
           "sentiment": 0
-        },
-        {
-          "id": "a4b174ec335994f1185234debb27482fb68e6c463dbfb335be807fd179f8131d",
-          "authorHandle": "radiolateral.bsky.social",
-          "postText": "",
-          "createdAt": "2026-12-22T23:22:04+00:00",
-          "uri": "at://did:plc:gdtsu6gxeh57d2gbwecgl4ie/app.bsky.feed.post/3n5c6yzyoby2l",
-          "sentiment": null
         }
       ],
       "youtube": []
