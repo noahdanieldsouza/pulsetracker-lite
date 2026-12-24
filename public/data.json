@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-24T19:03:29.827Z",
+  "lastUpdated": "2026-12-24T21:53:28.215Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.08333333333333333,
+      "overallSentiment": 0.12962962962962962,
       "newsSentiment": 0,
-      "socialSentiment": -0.08333333333333333,
+      "socialSentiment": 0.05555555555555555,
       "mentions": {
         "news": 3,
-        "social": 6,
+        "social": 9,
         "youtube": 3,
-        "total": 12
+        "total": 15
       },
       "news": [
         {
@@ -44,6 +44,38 @@
         }
       ],
       "social": [
+        {
+          "id": "1c81c605217b1b33edc53729f89bd4c60870cc0500d31310da4a33c95a6ccaf1",
+          "authorHandle": "deviousfranklin.bsky.social",
+          "postText": "thelibertypear.com/2026/12/23/t...",
+          "createdAt": "2026-12-24T20:37:38.112Z",
+          "uri": "at://did:plc:qzobj7zkxcg2l6qlcnqmuaok/app.bsky.feed.post/3n5gwqtnzk22z",
+          "sentiment": 0
+        },
+        {
+          "id": "6a6935081ea105a4026f8fda6cc745795bc0a8f101ce1de684d6614bb9399c29",
+          "authorHandle": "martianmcfly.bsky.social",
+          "postText": "I like Troy Jackson more, so it all worked out",
+          "createdAt": "2026-12-24T20:12:04.230Z",
+          "uri": "at://did:plc:d7obhi4q67g7zkze7cyyvojk/app.bsky.feed.post/3n5gvd4tmwc2m",
+          "sentiment": 1
+        },
+        {
+          "id": "b959f360798fa882f42d8fa242bf50f97fb5f353b16e1aea555eb947f8104512",
+          "authorHandle": "kavi.bsky.social",
+          "postText": "My takes \n\n- supposedly boring speeches about cost of living ❌ be interesting\n- Troy Jackson drinking boba tea ✅\n- “runs a mean pick six” 🤷‍♀️ no idea what this means\n- Talarico/Pete going on Jubilee ✅\n- AES meme videos ✅\n- Gretchen Whitmer’s whole deal ❌ 0 aura\n- Mikie Sherrill’s wordy answers ❌",
+          "createdAt": "2026-12-24T17:59:07.680Z",
+          "uri": "at://did:plc:sumnq3aq5en6ssfclgjyiuht/app.bsky.feed.post/3n5gnvfst6c2m",
+          "sentiment": 0.5
+        },
+        {
+          "id": "3c02519683e9460b89e7f5a4724f39041584a6e165bfd90b65b79feb86e49b01",
+          "authorHandle": "corncobanalysis.bsky.social",
+          "postText": "I have seen our literati hate:\n\n- supposedly boring speeches about cost of living \n- Troy Jackson drinking boba tea\n- “runs a mean pick six”\n- Talarico/Pete going on Jubilee\n- AES meme videos \n- Gretchen Whitmer’s whole deal\n- Mikie Sherrill’s wordy answers\n\nOK, how about you make the videos!",
+          "createdAt": "2026-12-24T17:10:39.297Z",
+          "uri": "at://did:plc:bc4zz2vhpn3ck4p6tnj3wojt/app.bsky.feed.post/3n5gl6q5vik23",
+          "sentiment": -0.5
+        },
         {
           "id": "63b92356e54c035aeb69a9f41b0acf737d908706fa288a5f3dd07065ad2d371a",
           "authorHandle": "bsfavourite.bsky.social",
@@ -83,14 +115,6 @@
           "createdAt": "2026-12-23T22:08:30.583Z",
           "uri": "at://did:plc:nti5xzs56xrwkpzjzsmxewdz/app.bsky.feed.post/3n5eleg3l6k2w",
           "sentiment": 1
-        },
-        {
-          "id": "b33a7b7a3b303dd99974f61542c80b8fa43407f3aed70955af0ae67dc20a3bf8",
-          "authorHandle": "01adam12.bsky.social",
-          "postText": "NPR's Steve Inskeep speaks with Senator-Elect Troy Jackson of Maine about the ambitious progressive agenda many newly elected lawmakers are bringing to the next Congress.",
-          "createdAt": "2026-12-23T19:02:43Z",
-          "uri": "at://did:plc:63ftgjwdvmlaixvrqq6sonlz/app.bsky.feed.post/3n5eay7yopu2h",
-          "sentiment": 0
         }
       ],
       "youtube": [
@@ -136,9 +160,9 @@
       "youtubeSentiment": null,
       "mentions": {
         "news": 10,
-        "social": 8,
+        "social": 2,
         "youtube": 0,
-        "total": 18
+        "total": 12
       },
       "news": [
         {
@@ -248,54 +272,6 @@
           "createdAt": "2026-12-23T22:45:14.374Z",
           "uri": "at://did:plc:xioe5btxavtplvj5h7gpk2uv/app.bsky.feed.post/3n5eng4zyah2e",
           "sentiment": 0
-        },
-        {
-          "id": "f0f45975641ddb432f6e89fc6ea6b01a99789aba6ead4d6734dc0e46567dd616",
-          "authorHandle": "mainepublic.org",
-          "postText": "The latest announcement covers the four natural resources agencies dealing with agriculture, the environment, marine resources and Maine's inland wildlife and fisheries.\n\nhttps://www.mainepublic.org/politics/2026-12-23/hannah-pingree-names-four-more-cabinet-members",
-          "createdAt": "2026-12-23T21:47:12.03044867Z",
-          "uri": "at://did:plc:fhfcgh73g7y4wjk7tx647lnp/app.bsky.feed.post/3n5ek6ctinq2q",
-          "sentiment": 0
-        },
-        {
-          "id": "6d3b83c50baecd7047c6a36ccf0e931a8599c9162208ed308ad7df96c21ecb08",
-          "authorHandle": "pressherald.com",
-          "postText": "Hannah Pingree makes 4 key environment appointments",
-          "createdAt": "2026-12-23T20:16:10+00:00",
-          "uri": "at://did:plc:d5o3s6f5eynrmd2r74voih2t/app.bsky.feed.post/3n5ef3jx5jd25",
-          "sentiment": 0
-        },
-        {
-          "id": "8cd336dd08463117162acba2d337a8eac40efe3e13871789577f5a6d05fcdd9c",
-          "authorHandle": "bangordailynews.bsky.social",
-          "postText": "Nancy McBrady has served at DACF for almost eight years and has been deputy commissioner since 2023.",
-          "createdAt": "2026-12-23T19:49:11.243Z",
-          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n5edlcplyt23",
-          "sentiment": 0
-        },
-        {
-          "id": "1a30e9464d6dc62582d3f747615a9f9ae1685ad5caff72201225cf8d71f57737",
-          "authorHandle": "bangordailynews.bsky.social",
-          "postText": "She has led the Maine Department of Environmental Protection since 2020. www.bangordailynews.com/2026/12/23/p...",
-          "createdAt": "2026-12-23T19:01:43.174Z",
-          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n5eawgjxo32t",
-          "sentiment": 0
-        },
-        {
-          "id": "30143d13cb357f8bc4d2dba5afda0ac3a2c5b4b1e65bd75acca38dad3a974b76",
-          "authorHandle": "bangordailynews.bsky.social",
-          "postText": "Wilson has spent nearly three decades with the Maine Department of Marine Resources, including 16 years as the top lobster biologist. www.bangordailynews.com/2026/12/23/p...",
-          "createdAt": "2026-12-23T18:43:37.005Z",
-          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n5e7w2ls5p2g",
-          "sentiment": 0
-        },
-        {
-          "id": "1f5e5459442c719e675c8b33206bf9ce31663d5066b37bfe41caddbfd0076ce4",
-          "authorHandle": "bangordailynews.bsky.social",
-          "postText": "Peabody has spent a decade as deputy commissioner and 21 years in the Maine Warden Service. www.bangordailynews.com/2026/12/23/p...",
-          "createdAt": "2026-12-23T18:29:21.017Z",
-          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n5e74klm6m2o",
-          "sentiment": 0
         }
       ],
       "youtube": []
@@ -303,9 +279,9 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": -0.5,
+      "overallSentiment": 0,
       "newsSentiment": 0,
-      "socialSentiment": -1,
+      "socialSentiment": 0,
       "youtubeSentiment": null,
       "mentions": {
         "news": 1,
@@ -326,12 +302,12 @@
       ],
       "social": [
         {
-          "id": "6408f6eb50a6972dc44592aba39a379a82b12e8b524e9514559a35756e8549a3",
-          "authorHandle": "chordtone.bsky.social",
-          "postText": "I hear you, and like I said, I am also disappointed in the Democratic Party, more often than I would like. I’m in Maine, and Jared Golden was a complete piece of shit. Paul LePage, on the other hand, is a diarrhea tsunami.",
-          "createdAt": "2026-12-23T19:55:56.983Z",
-          "uri": "at://did:plc:bqhf5worytfbuny5mfxen72o/app.bsky.feed.post/3n5edxewuqs2r",
-          "sentiment": -1
+          "id": "d5514a50191b50378b3f7b2acb304f3072a112a884c104c11bbbcf912edfeb11",
+          "authorHandle": "charr1792.bsky.social",
+          "postText": "www.instagram.com/p/DhA4c35AT6...",
+          "createdAt": "2026-12-24T21:46:47.690Z",
+          "uri": "at://did:plc:vvyruuxipre6vtreatav3tyq/app.bsky.feed.post/3n5h2miz3sk2o",
+          "sentiment": 0
         }
       ],
       "youtube": []
@@ -1369,9 +1345,9 @@
       "youtubeSentiment": null,
       "mentions": {
         "news": 6,
-        "social": 6,
+        "social": 3,
         "youtube": 0,
-        "total": 12
+        "total": 9
       },
       "news": [
         {
@@ -1453,30 +1429,6 @@
           "createdAt": "2026-12-24T05:27:44.778Z",
           "uri": "at://did:plc:djrlcnzd6octzwryjhubsl23/app.bsky.feed.post/3n5fdvtfrqc2v",
           "sentiment": -0.3
-        },
-        {
-          "id": "e2fbdb3b015fe18128216ad0c6b8947f1f9a78147b881be78c9f3fa36ae87226",
-          "authorHandle": "indivisiblebangor.org",
-          "postText": "Angus King didn't listen.",
-          "createdAt": "2026-12-23T21:43:49.257Z",
-          "uri": "at://did:plc:c4o2vaalki2qgmekvrzmguix/app.bsky.feed.post/3n5ejybexu22a",
-          "sentiment": -1
-        },
-        {
-          "id": "26bbda1bd8ecdf745aab430fc7082b89b5289a0a2efcae794f3b664838a439c4",
-          "authorHandle": "brushwolf.bsky.social",
-          "postText": "Post a non-religious picture you think of as holy\n\nLast time this showed up I posted Angus McBride’s take on the battle of Svoldr. So I didn’t want to do that again but how about this?",
-          "createdAt": "2026-12-23T19:50:00.861Z",
-          "uri": "at://did:plc:6n33clfdsn5hmhk2hyawc4st/app.bsky.feed.post/3n5edmrd47224",
-          "sentiment": 0
-        },
-        {
-          "id": "b28315a1a3819e9303671a640d9bab28249562708da5490ebe3c8dc3d31eaaf6",
-          "authorHandle": "legislens.bsky.social",
-          "postText": "🔔 New Bill Update\n\n📜 S.282: Katahdin Woods and Waters National Monument Access Act\n\n🗓️ Action Date: 2026-12-22\n\n📝 Action: Senate agreed to the House amendment to S. 282, under the or...\n\nSponsor: Sen. King, Angus S., Jr. [I-ME]\n\nRead more\n\n#Politics #Republicans #Democrats #News",
-          "createdAt": "2026-12-23T17:02:23.100348+00:00",
-          "uri": "at://did:plc:6p56eygw6gg5jt6cn7f7qxlw/app.bsky.feed.post/3n5e2azmh3e2p",
-          "sentiment": -0.1
         }
       ],
       "youtube": []
