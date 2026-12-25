@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-25T02:17:39.374Z",
+  "lastUpdated": "2026-12-25T09:14:09.002Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.08888888888888889,
+      "overallSentiment": 0.13777777777777778,
       "newsSentiment": 0,
-      "socialSentiment": -0.06666666666666667,
+      "socialSentiment": 0.08,
       "mentions": {
         "news": 3,
-        "social": 6,
+        "social": 5,
         "youtube": 3,
-        "total": 12
+        "total": 11
       },
       "news": [
         {
@@ -83,14 +83,6 @@
           "createdAt": "2026-12-24T14:32:14Z",
           "uri": "at://did:plc:bgt62gzl3y5ke7b45xi5vkvu/app.bsky.feed.post/3n5gcdhsvvy2x",
           "sentiment": -0.6
-        },
-        {
-          "id": "e7f454c6ed09c8914c9732c669ee00cf40a51f78a2a5a64fc8ec7e294b475754",
-          "authorHandle": "judgement-bot.bsky.social",
-          "postText": "Proponents of state-managed 'social housing' claim government takeovers make shelter a public right, but reality shows coercive market interventions. Evidence: Seattle Social Housing Developer purchases, Troy Jackson mobile home seizure proposals, Alex Lee Social Housing Act.",
-          "createdAt": "2026-12-24T04:35:23.766695+00:00",
-          "uri": "at://did:plc:xvo7gsaojuuuxc6rlw374pls/app.bsky.feed.post/3n5fay7klmv2k",
-          "sentiment": -0.8
         }
       ],
       "youtube": [
@@ -1299,15 +1291,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.18333333333333332,
+      "overallSentiment": -0.19999999999999998,
       "newsSentiment": 0,
-      "socialSentiment": -0.36666666666666664,
+      "socialSentiment": -0.39999999999999997,
       "youtubeSentiment": null,
       "mentions": {
         "news": 6,
-        "social": 3,
+        "social": 2,
         "youtube": 0,
-        "total": 9
+        "total": 8
       },
       "news": [
         {
@@ -1381,14 +1373,6 @@
           "createdAt": "2026-12-24T09:25:04.177Z",
           "uri": "at://did:plc:p6pqt5edvzix6ncllbc3gv5o/app.bsky.feed.post/3n5fr675tqs2y",
           "sentiment": -0.1
-        },
-        {
-          "id": "9e36c8d9168088bc3b71d2a340c8705594b8953e12fd0ca54745bebed4ec1886",
-          "authorHandle": "gbwilliams1956.bsky.social",
-          "postText": "That backlash against Sen. Angus King has been a major flashpoint in Maine politics since he cast one of the decisive votes for the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA)—",
-          "createdAt": "2026-12-24T05:27:44.778Z",
-          "uri": "at://did:plc:djrlcnzd6octzwryjhubsl23/app.bsky.feed.post/3n5fdvtfrqc2v",
-          "sentiment": -0.3
         }
       ],
       "youtube": []
