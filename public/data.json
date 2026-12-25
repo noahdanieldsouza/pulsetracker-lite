@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-24T21:53:28.215Z",
+  "lastUpdated": "2026-12-25T02:17:39.374Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.12962962962962962,
+      "overallSentiment": 0.08888888888888889,
       "newsSentiment": 0,
-      "socialSentiment": 0.05555555555555555,
+      "socialSentiment": -0.06666666666666667,
       "mentions": {
         "news": 3,
-        "social": 9,
+        "social": 6,
         "youtube": 3,
-        "total": 15
+        "total": 12
       },
       "news": [
         {
@@ -91,30 +91,6 @@
           "createdAt": "2026-12-24T04:35:23.766695+00:00",
           "uri": "at://did:plc:xvo7gsaojuuuxc6rlw374pls/app.bsky.feed.post/3n5fay7klmv2k",
           "sentiment": -0.8
-        },
-        {
-          "id": "059061dcd9f68161e0061dec07bf45f9570a918dd14e34d481e9b770442f5da9",
-          "authorHandle": "bluefuture.bsky.social",
-          "postText": "Troy Jackson did this in a 100-day campaign against a 30-year incumbent who survived multiple blue waves.",
-          "createdAt": "2026-12-24T00:51:47.676Z",
-          "uri": "at://did:plc:cm2bohdzh4gplehfykbaebvs/app.bsky.feed.post/3n5euifd4ss2o",
-          "sentiment": -0.1
-        },
-        {
-          "id": "a7727ce0ec20ed21e01ecfe99a07cf9362205f015470d3c1e0e3339327f387f5",
-          "authorHandle": "troyjackson207.bsky.social",
-          "postText": "Listen here: www.npr.org/2026/12/23/n...",
-          "createdAt": "2026-12-23T22:08:30.584Z",
-          "uri": "at://did:plc:nti5xzs56xrwkpzjzsmxewdz/app.bsky.feed.post/3n5elegrcik2w",
-          "sentiment": 0
-        },
-        {
-          "id": "6df699a3606b74a0aa2f228f76876162ec006f59a8cf21c2adb7d99456b0b75b",
-          "authorHandle": "troyjackson207.bsky.social",
-          "postText": "Working people aren’t asking for the moon. They want to be able to afford health care, put food on the table, and earn a decent living.\n\nI joined NPR’s Morning Edition to talk about the fights ahead in the Senate and why Washington needs to start delivering for working families.",
-          "createdAt": "2026-12-23T22:08:30.583Z",
-          "uri": "at://did:plc:nti5xzs56xrwkpzjzsmxewdz/app.bsky.feed.post/3n5eleg3l6k2w",
-          "sentiment": 1
         }
       ],
       "youtube": [
@@ -258,19 +234,19 @@
       ],
       "social": [
         {
+          "id": "e45785ead5b6517113313a1c170db1656ad5d8a32a597fa10db15dd6e711515e",
+          "authorHandle": "dc2daylight.bsky.social",
+          "postText": "www.mainepublic.org/politics/202...",
+          "createdAt": "2026-12-25T01:57:09.308Z",
+          "uri": "at://did:plc:rheeyyoqtdxr6dgokt2se7mm/app.bsky.feed.post/3n5him6qin22t",
+          "sentiment": 0
+        },
+        {
           "id": "cfea6d2b71b4db16ceaba1fa57b35e86d54a5b23598830084e35d66a70a99c67",
           "authorHandle": "margaretforsyth.bsky.social",
           "postText": "Unlocked article.\nwww.pressherald.com?p=7796777&uu...",
           "createdAt": "2026-12-24T13:11:40.862Z",
           "uri": "at://did:plc:qgimsdoqyxdklecbembcwvc5/app.bsky.feed.post/3n5g5tfxklk2s",
-          "sentiment": 0
-        },
-        {
-          "id": "ce39d349f2c0062f5f937f0264df49c9c17ec17f97e150260b8e665de7fc4048",
-          "authorHandle": "mainemorningstar.com",
-          "postText": "\nGov.-elect Hannah Pingree announced Wednesday that she will nominate Nancy McBrady to lead the Maine Department of Agriculture, Conservation and Forestry. McBrady is currently deputy commissioner at the department.\n\nmainemorningstar.com/2026/12/23/p...",
-          "createdAt": "2026-12-23T22:45:14.374Z",
-          "uri": "at://did:plc:xioe5btxavtplvj5h7gpk2uv/app.bsky.feed.post/3n5eng4zyah2e",
           "sentiment": 0
         }
       ],
@@ -315,15 +291,15 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.30137614678899083,
+      "overallSentiment": 0.25137614678899084,
       "newsSentiment": 0.002752293577981653,
-      "socialSentiment": 0.6,
+      "socialSentiment": 0.5,
       "youtubeSentiment": null,
       "mentions": {
         "news": 109,
-        "social": 3,
+        "social": 1,
         "youtube": 0,
-        "total": 112
+        "total": 110
       },
       "news": [
         {
@@ -1316,22 +1292,6 @@
           "createdAt": "2026-12-24T12:11:14.618Z",
           "uri": "at://did:plc:klpscxolozwe7ujgebhhj5dr/app.bsky.feed.post/3n5g2hdpkk32r",
           "sentiment": 0.5
-        },
-        {
-          "id": "2e622372b911dc9840f7018c117c6a6e89b88f59aeab44c51cbc64b1783653f7",
-          "authorHandle": "dailyletter.us",
-          "postText": "Merkley and Pingree Tell Burgum to Halt the Interior Overhaul Until Congress Rules\n\nhttps://dailyletter.us/story/merkley-pingree-tell-burgum-halt-interior-overhaul-until-congress-rules",
-          "createdAt": "2026-12-23T21:59:09.449Z",
-          "uri": "at://did:plc:27vlaqjvwd5cyz2xn7jw4jrn/app.bsky.feed.post/3n5ektpaowm22",
-          "sentiment": 0.6
-        },
-        {
-          "id": "93c36d3665b5b84adadde9764731b4ad6a6780834763ba093f878d2e6045d1c8",
-          "authorHandle": "commondreams.org",
-          "postText": "\"Firing Brouillette is a long-overdue first step. But justice for Johan Sebastián and his family is still a long way off,\" Congresswoman Chellie Pingree said of the former ICE agent who killed an immigrant in her Maine district this summer.",
-          "createdAt": "2026-12-23T21:55:28.954001Z",
-          "uri": "at://did:plc:tiriierad73thyvjczaphg6v/app.bsky.feed.post/3n5ekn6iliy2x",
-          "sentiment": 0.7
         }
       ],
       "youtube": []
