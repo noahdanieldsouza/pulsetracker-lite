@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-25T18:23:30.289Z",
+  "lastUpdated": "2026-12-25T18:54:43.587Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.19444444444444442,
+      "overallSentiment": 0.125,
       "newsSentiment": 0,
       "socialSentiment": 0.25,
       "mentions": {
         "news": 1,
         "social": 4,
-        "youtube": 3,
-        "total": 8
+        "youtube": 0,
+        "total": 5
       },
       "news": [
         {
@@ -59,39 +59,8 @@
           "sentiment": -0.5
         }
       ],
-      "youtube": [
-        {
-          "id": "20917d73ea8825ff1e0df74ce174b757d95454aafebe7f083524ff98f238b6d0",
-          "authorName": "@janetcole3971",
-          "commentText": "I was outraged that some considered it appropriate to criticize Troy&#39;s attire.  He stepped up to address Mainer&#39;s best interests and I appreciate him.  <br><br>The criticism is petty and the critics irrelevant.",
-          "publishedAt": "2026-12-24T17:04:27Z",
-          "videoId": "z2gqPpunYLc",
-          "videoTitle": "Clothes don’t make the person. What’s in your heart and mind does.",
-          "commentId": "UgwuJW_bT26uZ8RlD7J4AaABAg",
-          "sentiment": 1
-        },
-        {
-          "id": "dca52df177f781d495a3ad250e3f12e140dc8ef03d7abb952708a7eb9c2bd697",
-          "authorName": "@Burnjohn-p3r",
-          "commentText": "Should’ve been air craft Jackson 😃👌🏿❤️🙏",
-          "publishedAt": "2026-12-24T06:40:41Z",
-          "videoId": "jNTzWqo5tOE",
-          "videoTitle": "Troy &#39;Escalade&#39; Jackson&#39;s brilliant pass。#Basketball#NBA#Sports#ClassicMoves",
-          "commentId": "UgyDCba0IVloODLK2xV4AaABAg",
-          "sentiment": 1
-        },
-        {
-          "id": "f60e7dff611eff5306b54bfcdfd0678be2332a28b6871709c4db54ace249b26d",
-          "authorName": "@USGazette",
-          "commentText": "Read the full report and original source links: <a href=\"https://usgazette.org/reports/maine-entrance-audit-troy-jacksons-public-record-before-entering-the-u-s-senate/\">https://usgazette.org/reports/maine-entrance-audit-troy-jacksons-public-record-before-entering-the-u-s-senate/</a>",
-          "publishedAt": "2026-12-24T03:33:13Z",
-          "videoId": "mogtuPdaS08",
-          "videoTitle": "Maine Entrance Audit: Troy Jackson&#39;s Public Record Before Entering the U.S. Senate",
-          "commentId": "UgwL4FC3eDOrx1LG7x14AaABAg",
-          "sentiment": -1
-        }
-      ],
-      "youtubeSentiment": 0.3333333333333333
+      "youtube": [],
+      "youtubeSentiment": null
     },
     {
       "id": "hannah-pingree",
