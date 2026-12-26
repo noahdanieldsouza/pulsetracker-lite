@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T21:40:46.192Z",
+  "lastUpdated": "2026-12-26T01:51:34.937Z",
   "windowHours": 24,
   "politicians": [
     {
@@ -75,27 +75,18 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": 0,
+      "overallSentiment": null,
       "newsSentiment": null,
-      "socialSentiment": 0,
+      "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 1,
+        "social": 0,
         "youtube": 0,
-        "total": 1
+        "total": 0
       },
       "news": [],
-      "social": [
-        {
-          "id": "d5514a50191b50378b3f7b2acb304f3072a112a884c104c11bbbcf912edfeb11",
-          "authorHandle": "charr1792.bsky.social",
-          "postText": "www.instagram.com/p/DhA4c35AT6...",
-          "createdAt": "2026-12-24T21:46:47.690Z",
-          "uri": "at://did:plc:vvyruuxipre6vtreatav3tyq/app.bsky.feed.post/3n5h2miz3sk2o",
-          "sentiment": 0
-        }
-      ],
+      "social": [],
       "youtube": []
     },
     {
