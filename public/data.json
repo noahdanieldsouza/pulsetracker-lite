@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T01:51:34.937Z",
+  "lastUpdated": "2026-12-26T08:26:38.657Z",
   "windowHours": 24,
   "politicians": [
     {
@@ -49,27 +49,18 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0,
+      "overallSentiment": null,
       "newsSentiment": null,
-      "socialSentiment": 0,
+      "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 1,
+        "social": 0,
         "youtube": 0,
-        "total": 1
+        "total": 0
       },
       "news": [],
-      "social": [
-        {
-          "id": "e45785ead5b6517113313a1c170db1656ad5d8a32a597fa10db15dd6e711515e",
-          "authorHandle": "dc2daylight.bsky.social",
-          "postText": "www.mainepublic.org/politics/202...",
-          "createdAt": "2026-12-25T01:57:09.308Z",
-          "uri": "at://did:plc:rheeyyoqtdxr6dgokt2se7mm/app.bsky.feed.post/3n5him6qin22t",
-          "sentiment": 0
-        }
-      ],
+      "social": [],
       "youtube": []
     },
     {
