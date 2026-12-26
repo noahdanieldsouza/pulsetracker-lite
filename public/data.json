@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-26T17:47:42.462Z",
+  "lastUpdated": "2026-12-26T19:29:16.377Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.3,
+      "overallSentiment": -0.8,
       "newsSentiment": null,
-      "socialSentiment": -0.3,
+      "socialSentiment": -0.8,
       "mentions": {
         "news": 0,
         "social": 2,
@@ -17,20 +17,20 @@
       "news": [],
       "social": [
         {
+          "id": "deb20a97ef634e7696315ce3d672c55e13562778f8c8c24411082b41f664e95d",
+          "authorHandle": "dadsandpups.bsky.social",
+          "postText": "Jackson Howell love deepthroating Troy Tagger and looking up at his big furry pecs 🤤\n\n🎬 Full Vid Here ⬇️\n🍑 Jackson Howell justfor.fans/jacksonxhowe…\n🍆 Troy Tagger justfor.fans/TroyTagger?A…\n\n@jacksonhowell.bsky.social @troytagger.bsky.social\n\n#gaydaddy",
+          "createdAt": "2026-12-26T17:04:57.841Z",
+          "uri": "at://did:plc:5o4numqlpap4vuayte73knbm/app.bsky.feed.post/3n5llsfojfe23",
+          "sentiment": -1
+        },
+        {
           "id": "774840dd6aaf0782bcd8569ed0e9a5269c39b07f2de30a5e5d5db06d3602c4d4",
           "authorHandle": "politics.eventmonitor.social.ap.brid.gy",
           "postText": "**Developing: Troy Jackson: People Are Scared Into Wanting To Keep Private Insurance, Problem With Medicare Is 'Options And All This Crap'**\n\nOn Wednesday’s broadcast of NPR’s “Morning Edition,” Sen.-elect Troy Jackson (D-ME) responded to the prospect of […] \n\n[Original post on eventmonitor.social]",
           "createdAt": "2026-12-25T21:17:33.747Z",
           "uri": "at://did:plc:6spkwz4waye3q4jwdusscxs4/app.bsky.feed.post/3n5jjxden6wq2",
           "sentiment": -0.6
-        },
-        {
-          "id": "4bcdab2c94be4afc7d438dc8e451b3ab546a9441dbc8571f918a823dd672f664",
-          "authorHandle": "purpletonyc.bsky.social",
-          "postText": "www.npr.org/2026/12/23/n...",
-          "createdAt": "2026-12-25T17:40:35.731Z",
-          "uri": "at://did:plc:hz734gll5qjprx6ygagb427o/app.bsky.feed.post/3n5j5d6tgls2i",
-          "sentiment": 0
         }
       ],
       "youtube": [],
@@ -73,15 +73,15 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0,
+      "overallSentiment": 0.125,
       "newsSentiment": 0,
-      "socialSentiment": null,
+      "socialSentiment": 0.25,
       "youtubeSentiment": null,
       "mentions": {
         "news": 1,
-        "social": 0,
+        "social": 2,
         "youtube": 0,
-        "total": 1
+        "total": 3
       },
       "news": [
         {
@@ -94,7 +94,24 @@
           "sentiment": 0
         }
       ],
-      "social": [],
+      "social": [
+        {
+          "id": "726f7a9192ec5ebc42d943a3eaf65becaa0acf01925dd01083961cc9a00760d3",
+          "authorHandle": "leeday22.bsky.social",
+          "postText": " “The number one goal we’ll have is to get back to some sort of semblance of regular order,” she said, “and demand regular information, and have much more of a level of supervision about what’s going on [in the executive branch].” @pingree.house.gov",
+          "createdAt": "2026-12-26T15:49:18.910Z",
+          "uri": "at://did:plc:jn6byz35ssq3x7wvnxtyp4lz/app.bsky.feed.post/3n5lhl4rujc2x",
+          "sentiment": 0.3
+        },
+        {
+          "id": "aac7fa8eed53583699e543213b849d6839e432f0342e8e3262de6acb7792840b",
+          "authorHandle": "pingree.house.gov",
+          "postText": "For much of my time on the Appropriations Committee, both parties worked together. We tried to find common ground. But with Trump's vanity projects, Republicans have turned a blind eye.\n\nAs the top Democrat on the subcommittee that has jurisdiction over these projects, I promise that'll change—FAST.",
+          "createdAt": "2026-12-26T15:31:02.899Z",
+          "uri": "at://did:plc:dgpyzapw4a7zve5qy2qjqpfx/app.bsky.feed.post/3n5lgkhk6ds22",
+          "sentiment": 0.2
+        }
+      ],
       "youtube": []
     },
     {
