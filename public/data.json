@@ -1,21 +1,29 @@
 {
-  "lastUpdated": "2026-12-27T09:20:15.104Z",
+  "lastUpdated": "2026-12-27T16:26:03.406Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.39999999999999997,
+      "overallSentiment": -0.04999999999999999,
       "newsSentiment": null,
-      "socialSentiment": -0.39999999999999997,
+      "socialSentiment": -0.04999999999999999,
       "mentions": {
         "news": 0,
-        "social": 3,
+        "social": 4,
         "youtube": 0,
-        "total": 3
+        "total": 4
       },
       "news": [],
       "social": [
+        {
+          "id": "d1772e31e3d05f0ae45d7fc44fadfa63ba90603b1dded96ff77d5b008582061d",
+          "authorHandle": "officiallilsilver.bsky.social",
+          "postText": "INCREDIBLE: Democrats FLIP 9 SENATE SEATS ACROSS THE COUNTRY:\n\n✅ Troy Jackson in Maine!\n✅ Abdul El-Sayed in Michigan!\n✅ Sherrod Brown in Ohio!\n✅ Annie Andrews in South Carolina!",
+          "createdAt": "2026-12-27T09:37:08.844Z",
+          "uri": "at://did:plc:onosb7hressea4vw5yyiajsk/app.bsky.feed.post/3n5ndakmxjs2d",
+          "sentiment": 1
+        },
         {
           "id": "3c07543b4b4a125d4fbbd2e4184818fba5ca56d50d155f0c63f50890d1d7e36d",
           "authorHandle": "sweeneyanne.bsky.social",
@@ -81,15 +89,15 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.25,
+      "overallSentiment": 0.19999999999999998,
       "newsSentiment": 0,
-      "socialSentiment": 0.5,
+      "socialSentiment": 0.39999999999999997,
       "youtubeSentiment": null,
       "mentions": {
         "news": 1,
-        "social": 9,
+        "social": 8,
         "youtube": 0,
-        "total": 10
+        "total": 9
       },
       "news": [
         {
@@ -103,6 +111,14 @@
         }
       ],
       "social": [
+        {
+          "id": "7695840024aa9b97365a064de8e02720c98718c78bfdd2e9a8d768730f7d4489",
+          "authorHandle": "democracyeditor.bsky.social",
+          "postText": "\"A 71-year-old homesteader from a sparsely populated Maine island\" is the latest major media romanticization of a Maine politician, this time Rep. Chellie Pingree, who has an estimated net worth of $7.3 million and was once married to billionaire Donald Sussman www.bostonglobe.com/2026/12/26/n...",
+          "createdAt": "2026-12-27T16:07:56.564Z",
+          "uri": "at://did:plc:5xlqxbhsdtahxyggvguz4tiz/app.bsky.feed.post/3n5nz3e4ml22p",
+          "sentiment": -0.8
+        },
         {
           "id": "5b76b0bda194fe69aa91b0a695c040429ce781fb6420a18d2c1fe566f56809ee",
           "authorHandle": "thelibbojack.bsky.social",
@@ -158,22 +174,6 @@
           "createdAt": "2026-12-26T20:39:42.655Z",
           "uri": "at://did:plc:2xcnc2zu74q5xklj6wlau62p/app.bsky.feed.post/3n5lxsfealk2b",
           "sentiment": 0
-        },
-        {
-          "id": "726f7a9192ec5ebc42d943a3eaf65becaa0acf01925dd01083961cc9a00760d3",
-          "authorHandle": "leeday22.bsky.social",
-          "postText": " “The number one goal we’ll have is to get back to some sort of semblance of regular order,” she said, “and demand regular information, and have much more of a level of supervision about what’s going on [in the executive branch].” @pingree.house.gov",
-          "createdAt": "2026-12-26T15:49:18.910Z",
-          "uri": "at://did:plc:jn6byz35ssq3x7wvnxtyp4lz/app.bsky.feed.post/3n5lhl4rujc2x",
-          "sentiment": 0.3
-        },
-        {
-          "id": "aac7fa8eed53583699e543213b849d6839e432f0342e8e3262de6acb7792840b",
-          "authorHandle": "pingree.house.gov",
-          "postText": "For much of my time on the Appropriations Committee, both parties worked together. We tried to find common ground. But with Trump's vanity projects, Republicans have turned a blind eye.\n\nAs the top Democrat on the subcommittee that has jurisdiction over these projects, I promise that'll change—FAST.",
-          "createdAt": "2026-12-26T15:31:02.899Z",
-          "uri": "at://did:plc:dgpyzapw4a7zve5qy2qjqpfx/app.bsky.feed.post/3n5lgkhk6ds22",
-          "sentiment": 0.2
         }
       ],
       "youtube": []
