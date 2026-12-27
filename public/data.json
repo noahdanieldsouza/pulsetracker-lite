@@ -1,20 +1,30 @@
 {
-  "lastUpdated": "2026-12-27T16:26:03.406Z",
+  "lastUpdated": "2026-12-27T17:49:24.185Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.04999999999999999,
-      "newsSentiment": null,
+      "overallSentiment": 0.18575,
+      "newsSentiment": 0.4215,
       "socialSentiment": -0.04999999999999999,
       "mentions": {
-        "news": 0,
+        "news": 1,
         "social": 4,
         "youtube": 0,
-        "total": 4
+        "total": 5
       },
-      "news": [],
+      "news": [
+        {
+          "id": "824c7e95338382ec5722d0d0dcc474f87be2f633a38ce2a1dec6f7f5100a8160",
+          "title": "From Shop Floors to Statehouses, the Labor Movement Picked Up Steam in 2026",
+          "description": "The labor movement is gaining power. Could 2027 be a turning point?",
+          "sourceName": "Truthout",
+          "url": "https://truthout.org/articles/from-shop-floors-to-statehouses-the-labor-movement-picked-up-steam-in-2026/",
+          "publishedAt": "2026-12-26T22:37:18.000Z",
+          "sentiment": 0.4215
+        }
+      ],
       "social": [
         {
           "id": "d1772e31e3d05f0ae45d7fc44fadfa63ba90603b1dded96ff77d5b008582061d",
@@ -72,42 +82,79 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": null,
-      "newsSentiment": null,
+      "overallSentiment": 0,
+      "newsSentiment": 0,
       "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 0,
+        "news": 1,
         "social": 0,
         "youtube": 0,
-        "total": 0
+        "total": 1
       },
-      "news": [],
+      "news": [
+        {
+          "id": "21705365f4d9b5c6f663f8bd3a0adeafa66d416c2d0a6068b2bcab8862cb4d15",
+          "title": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
+          "description": "Lawmakers are sounding the alarm amid escalating threats from the Trump administration to launch a military intervention against Cuba. President Trump has repeatedly threatened to intervene in the country’s communist leadership, and his administration cut off the island’s fuel supply earlier this year. On Saturday morning, U.S. Ambassador to the United Nations Mike Waltz issued…",
+          "sourceName": "The Hill",
+          "url": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/",
+          "publishedAt": "2026-12-26T21:36:10.000Z",
+          "sentiment": 0
+        }
+      ],
       "social": [],
       "youtube": []
     },
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.19999999999999998,
-      "newsSentiment": 0,
+      "overallSentiment": 0.35,
+      "newsSentiment": 0.3,
       "socialSentiment": 0.39999999999999997,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 1,
+        "news": 4,
         "social": 8,
         "youtube": 0,
-        "total": 9
+        "total": 12
       },
       "news": [
         {
-          "id": "58cc56282213b792b3d667ecb10874e50efedb6c4d7c6e5652eb0debf1d1976d",
-          "title": "ICE Officer Linked to Fatal Maine Shooting Fired for Database Misuse—Not the Killing",
-          "description": "An ICE officer linked by multiple news organizations to the fatal shooting of Colombian delivery driver Durán Guerrero was fired for improperly using an official database, while investigations continue.",
-          "sourceName": "Latin Times",
-          "url": "https://www.latintimes.com/ice-officer-linked-colombian-driver-shooting-fired-database-use-603373",
-          "publishedAt": "2026-12-25T21:44:11.000Z",
-          "sentiment": 0
+          "id": "8c8d60638b76fd70976416d6dabc3779bcf667762b05dccca275970c4470ffd4",
+          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
+          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
+          "sourceName": "Theworldlink",
+          "url": "https://theworldlink.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_8bfb6673-89e3-5443-9d9e-09f06f978120.html",
+          "publishedAt": "2026-12-26T20:00:00.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "f3b90d723435b8dac2119bc7bea67c0f38b7ce184e3aab51ab6428eb96f31bbb",
+          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
+          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
+          "sourceName": "Thenewsguard",
+          "url": "https://www.thenewsguard.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_651e726d-f20b-40c3-a210-7c40f72c23e0.html",
+          "publishedAt": "2026-12-26T20:00:00.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "ffeb84d3b45c085189d79165de5ff731d833b51825519b03d2729273e64de096",
+          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
+          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
+          "sourceName": "Thesiuslawnews",
+          "url": "https://www.thesiuslawnews.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_178f821d-f8e2-5323-8c0a-7302b697f49f.html",
+          "publishedAt": "2026-12-26T20:00:00.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "0c6040b1fc0c6371d0896f99b7dde0471816a87696de3974d6e57084a3315f75",
+          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
+          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
+          "sourceName": "Curry Coastal Pilot",
+          "url": "https://www.currypilot.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_88223a43-55e7-5213-a278-d39e92b5aade.html",
+          "publishedAt": "2026-12-26T20:00:00.000Z",
+          "sentiment": 0.3
         }
       ],
       "social": [
@@ -186,28 +233,46 @@
       "socialSentiment": -0.16666666666666666,
       "youtubeSentiment": 1,
       "mentions": {
-        "news": 2,
+        "news": 4,
         "social": 3,
         "youtube": 1,
-        "total": 6
+        "total": 8
       },
       "news": [
         {
-          "id": "674923f25da8832b62f98a5498e0ce9bae37c384293568a3d37c70326406b680",
-          "title": "Congress approves $1.8B to improve national parks",
-          "description": "WASHINGTON — National parks, forests and other public lands would regain dedicated funding to tackle a growing backlog of repairs and maintenance under a bill recently passed by Congress. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year to […]",
-          "sourceName": "Altoona Mirror",
-          "url": "https://www.altoonamirror.com/sports/outdoors/2026/12/congress-approves-1-8b-to-improve-national-parks/",
-          "publishedAt": "2026-12-26T03:33:16.000Z",
+          "id": "24fb53883fd9fa95beb861a60d806216731a98f67f2e1124797c1eb273928b77",
+          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
+          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
+          "sourceName": "Theworldlink",
+          "url": "https://theworldlink.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_8bfb6673-89e3-5443-9d9e-09f06f978120.html",
+          "publishedAt": "2026-12-26T20:00:00.000Z",
           "sentiment": 0
         },
         {
-          "id": "1763698ec41557c3f162867e7d77441d9169ee104a3ff0eba1b5b58799b6c61d",
-          "title": "Cloudflare Reports 3,000 Percent Surge in Cyberattack Response Calls",
-          "description": "Internet infrastructure and cybersecurity company Cloudflare said its incident response team has experienced a 3,000 percent increase in calls for assistance since Dec. 1 amid a surge in cyberattacks involving artificial intelligence tools. Since early December, the company has observed several cyber threat actors using AI offensive tools to speed up hacking campaigns, Cloudflare said […] The post Cloudflare Reports 3,000 Percent Surge in Cyberattack Response Calls appeared first on Go to whatfinger.com .",
-          "sourceName": "Whatfinger News",
-          "url": "https://www.theepochtimes.com/us/cloudflare-reports-3000-percent-surge-in-cyberattack-response-calls-6141362/?src_cmp=whatfinger&src_src=partner",
-          "publishedAt": "2026-12-25T20:00:03.000Z",
+          "id": "6502a474bce72c44b9b6fda5ff4ae28878d307f0efef47784eda667744e8347c",
+          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
+          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
+          "sourceName": "Thenewsguard",
+          "url": "https://www.thenewsguard.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_651e726d-f20b-40c3-a210-7c40f72c23e0.html",
+          "publishedAt": "2026-12-26T20:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "0c15a61a4f8a5e11a7ee460c31852298f7e063e162c792c69252e38f27a8c43d",
+          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
+          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
+          "sourceName": "Thesiuslawnews",
+          "url": "https://www.thesiuslawnews.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_178f821d-f8e2-5323-8c0a-7302b697f49f.html",
+          "publishedAt": "2026-12-26T20:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "cf9bf74dd951b9ff76902e6a574d25be478c5370cb9270f0d76b965b9408e6f0",
+          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
+          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
+          "sourceName": "Curry Coastal Pilot",
+          "url": "https://www.currypilot.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_88223a43-55e7-5213-a278-d39e92b5aade.html",
+          "publishedAt": "2026-12-26T20:00:00.000Z",
           "sentiment": 0
         }
       ],
