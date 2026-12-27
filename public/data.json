@@ -1,21 +1,29 @@
 {
-  "lastUpdated": "2026-12-26T22:58:55.420Z",
+  "lastUpdated": "2026-12-27T02:27:25.368Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.09999999999999998,
+      "overallSentiment": -0.39999999999999997,
       "newsSentiment": null,
-      "socialSentiment": -0.09999999999999998,
+      "socialSentiment": -0.39999999999999997,
       "mentions": {
         "news": 0,
-        "social": 2,
+        "social": 3,
         "youtube": 0,
-        "total": 2
+        "total": 3
       },
       "news": [],
       "social": [
+        {
+          "id": "3c07543b4b4a125d4fbbd2e4184818fba5ca56d50d155f0c63f50890d1d7e36d",
+          "authorHandle": "sweeneyanne.bsky.social",
+          "postText": "Troy Jackson?  Nominee for what?  Pres?  😂😂😂",
+          "createdAt": "2026-12-27T01:56:36.117Z",
+          "uri": "at://did:plc:ylc7mt2jhnsqezo3m7u2jgcx/app.bsky.feed.post/3n5mjizz7hc2s",
+          "sentiment": -1
+        },
         {
           "id": "db9e51d73c8ed3dfa1131c43f68fcf0cc33a4084319b24a8cd4251f9a4d3f666",
           "authorHandle": "iowanighthawk.bsky.social",
@@ -73,15 +81,15 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.08333333333333333,
+      "overallSentiment": 0.25,
       "newsSentiment": 0,
-      "socialSentiment": 0.16666666666666666,
+      "socialSentiment": 0.5,
       "youtubeSentiment": null,
       "mentions": {
         "news": 1,
-        "social": 3,
+        "social": 9,
         "youtube": 0,
-        "total": 4
+        "total": 10
       },
       "news": [
         {
@@ -95,6 +103,54 @@
         }
       ],
       "social": [
+        {
+          "id": "5b76b0bda194fe69aa91b0a695c040429ce781fb6420a18d2c1fe566f56809ee",
+          "authorHandle": "thelibbojack.bsky.social",
+          "postText": "We’re happy to see lawmakers in Congress finally pushing back on the Trump administration’s plan to reorganize the National Park Service and three other Interior agencies. Sen. Jeff Merkley and Rep. Chellie Pingree, the top Democrats on the subcommittees that oversee Interior’s funding,",
+          "createdAt": "2026-12-27T02:20:51.107Z",
+          "uri": "at://did:plc:loioxuzamtqif6qemywpksmz/app.bsky.feed.post/3n5mkugtgqh2u",
+          "sentiment": 0.7
+        },
+        {
+          "id": "27164028c119b039479fa45ecf69b57ba0108a2497edc7770aafe1ebd39a56cd",
+          "authorHandle": "handle.invalid",
+          "postText": "We’re happy to see lawmakers in Congress finally pushing back on the Trump administration’s plan to reorganize the National Park Service and three other Interior agencies. Sen. Jeff Merkley and Rep. Chellie Pingree, the top ...",
+          "createdAt": "2026-12-27T01:43:06.746Z",
+          "uri": "at://did:plc:rswl63o7qgvtwidh472ovycv/app.bsky.feed.post/3n5miqwbaet2z",
+          "sentiment": 0.7
+        },
+        {
+          "id": "eab5f54d8eb071d8c5b458281b8f221d1d85dac1567eb4422c286dede27e86a5",
+          "authorHandle": "radiofreeameri.ca",
+          "postText": "We’re happy to see lawmakers in Congress finally pushing back on the Trump administration’s plan to reorganize the National Park Service and three other Interior agencies. Sen. Jeff Merkley and Rep. Chellie Pingree, the top ...",
+          "createdAt": "2026-12-27T01:43:06.607Z",
+          "uri": "at://did:plc:fkwl6tbnev3vdx63bippmscy/app.bsky.feed.post/3n5miqw3an32g",
+          "sentiment": 0.7
+        },
+        {
+          "id": "099465255173176968169c99c73b32f10b92933f6b6800b47d0536e73a021937",
+          "authorHandle": "altnps.bsky.social",
+          "postText": "Merkley and Pingree want Burgum to explain how he’ll protect those workers from layoffs, forced transfers, or having to move to keep their jobs. They’re also calling on Interior to consult with Tribal governments before moving ahead.",
+          "createdAt": "2026-12-27T01:07:15.011Z",
+          "uri": "at://did:plc:xgiwtxbtt6xc7low5vdz7dq4/app.bsky.feed.post/3n5mgqs3q5c2l",
+          "sentiment": 0.6
+        },
+        {
+          "id": "41158d5310974dc925529c597e51747f5db535912d83b1f248a0f13c75cad4b5",
+          "authorHandle": "altnps.bsky.social",
+          "postText": "We’re happy to see lawmakers in Congress finally pushing back on the Trump administration’s plan to reorganize the National Park Service and three other Interior agencies. Sen. Jeff Merkley and Rep. Chellie Pingree, the top Democrats on the subcommittees that oversee Interior’s funding,",
+          "createdAt": "2026-12-27T01:07:15.009Z",
+          "uri": "at://did:plc:xgiwtxbtt6xc7low5vdz7dq4/app.bsky.feed.post/3n5mgqs3chs2l",
+          "sentiment": 0.7
+        },
+        {
+          "id": "90492a0690b6aaf403d28facf508d425afbc08dab73c09a2637cefa2c863babb",
+          "authorHandle": "mapocoloco.bsky.social",
+          "postText": "A massive undertaking’: This Maine Democrat is following the money behind Trump’s pet projects\n www.bostonglobe.com/2026/12/26/n...",
+          "createdAt": "2026-12-26T23:40:06.797Z",
+          "uri": "at://did:plc:hyjajzh4ysdvdtob63pl56oa/app.bsky.feed.post/3n5mbuy2tr22f",
+          "sentiment": 0.6
+        },
         {
           "id": "bbc9ce7f9f0763ac8faa156df43927bfccab72f8162bf3b60c60105623e8b991",
           "authorHandle": "mrudden.bsky.social",
@@ -125,15 +181,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": 0.3333333333333333,
+      "overallSentiment": 0.2777777777777778,
       "newsSentiment": 0,
-      "socialSentiment": 0,
+      "socialSentiment": -0.16666666666666666,
       "youtubeSentiment": 1,
       "mentions": {
         "news": 2,
-        "social": 1,
+        "social": 3,
         "youtube": 1,
-        "total": 4
+        "total": 6
       },
       "news": [
         {
@@ -156,6 +212,22 @@
         }
       ],
       "social": [
+        {
+          "id": "d2b9318c58644634c87a28b9f92f7539970c484cfc42ac3758ff19e8509b3b62",
+          "authorHandle": "bassrck67.bsky.social",
+          "postText": "www.youtube.com/watch?v=eUzm...",
+          "createdAt": "2026-12-27T01:31:01.344Z",
+          "uri": "at://did:plc:h62wty2apyb4kkiyhdrgaf3m/app.bsky.feed.post/3n5mi3cdiss2d",
+          "sentiment": -0.2
+        },
+        {
+          "id": "05915fa8cc6937c5ce55f4ea5de4abee1adba9ddb0e73ec58b7b61c290dd32c1",
+          "authorHandle": "pr-gary.bsky.social",
+          "postText": "Not just Warren. A cadre of great interrogators many who Whisky Pete has made his enemy are likely gonna be on that committee.",
+          "createdAt": "2026-12-26T23:45:38.649Z",
+          "uri": "at://did:plc:3z3vbsxlbrc3tzlzcaul7k2z/app.bsky.feed.post/3n5mc6ukavs27",
+          "sentiment": -0.3
+        },
         {
           "id": "321a9b2edb79b392c8b91c2d391aca9e7c2e01eccbc8228825fc99763ecc7789",
           "authorHandle": "marymacdougall.bsky.social",
