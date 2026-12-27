@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-27T18:10:42.551Z",
+  "lastUpdated": "2026-12-27T20:55:18.084Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.18575,
+      "overallSentiment": 0.39825,
       "newsSentiment": 0.4215,
-      "socialSentiment": -0.04999999999999999,
+      "socialSentiment": 0.375,
       "mentions": {
         "news": 1,
         "social": 4,
@@ -26,6 +26,14 @@
         }
       ],
       "social": [
+        {
+          "id": "546e88dd7d23993d79eea8f6ed70d46f7079caf6762c01e18cd8ad988bddccaa",
+          "authorHandle": "ari-el222.bsky.social",
+          "postText": "this reminds me of how Troy Jackson was able to finally pierce through Susan Collins’s shtick. why settle for (road) SALT when you could be represented by someone who would advocate for that anyway and wouldn’t be mostly in lockstep with Trump?",
+          "createdAt": "2026-12-27T20:07:50.036Z",
+          "uri": "at://did:plc:c3u6inoasxg2p426eowbmpcd/app.bsky.feed.post/3n5ogicsljk2a",
+          "sentiment": 0.7
+        },
         {
           "id": "d1772e31e3d05f0ae45d7fc44fadfa63ba90603b1dded96ff77d5b008582061d",
           "authorHandle": "officiallilsilver.bsky.social",
@@ -49,14 +57,6 @@
           "createdAt": "2026-12-26T22:41:26.418Z",
           "uri": "at://did:plc:7m2ptlj2m7xggyrfixhee5qw/app.bsky.feed.post/3n5m6m2rgmk2p",
           "sentiment": 0.8
-        },
-        {
-          "id": "deb20a97ef634e7696315ce3d672c55e13562778f8c8c24411082b41f664e95d",
-          "authorHandle": "dadsandpups.bsky.social",
-          "postText": "Jackson Howell love deepthroating Troy Tagger and looking up at his big furry pecs 🤤\n\n🎬 Full Vid Here ⬇️\n🍑 Jackson Howell justfor.fans/jacksonxhowe…\n🍆 Troy Tagger justfor.fans/TroyTagger?A…\n\n@jacksonhowell.bsky.social @troytagger.bsky.social\n\n#gaydaddy",
-          "createdAt": "2026-12-26T17:04:57.841Z",
-          "uri": "at://did:plc:5o4numqlpap4vuayte73knbm/app.bsky.feed.post/3n5llsfojfe23",
-          "sentiment": -1
         }
       ],
       "youtube": [],
@@ -82,15 +82,15 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": 0,
+      "overallSentiment": -0.4,
       "newsSentiment": 0,
-      "socialSentiment": null,
+      "socialSentiment": -0.8,
       "youtubeSentiment": null,
       "mentions": {
         "news": 1,
-        "social": 0,
+        "social": 5,
         "youtube": 0,
-        "total": 1
+        "total": 6
       },
       "news": [
         {
@@ -103,21 +103,62 @@
           "sentiment": 0
         }
       ],
-      "social": [],
+      "social": [
+        {
+          "id": "ef942d7bfe1b9fc2829ce55d88c43dfd8991b359aad8164ed95bde9c573f9888",
+          "authorHandle": "american-news-day.bsky.social",
+          "postText": "Lone incoming GOP rep from Maine backs deporting Biden-era migrants — but draws line on legal workers\n\nhttps://fascinating.news/r/twwuwq4b",
+          "createdAt": "2026-12-27T19:34:02.728Z",
+          "uri": "at://did:plc:m5rp3imz6rydf5ev4qmkmlaw/app.bsky.feed.post/3n5oelvop4q26",
+          "sentiment": -1
+        },
+        {
+          "id": "c502b0e1c7d0a8559ed2bede2aff8f662fccf6fd230613c06b32e3d52b855c10",
+          "authorHandle": "hancockcountydems.bsky.social",
+          "postText": "Here we go! Paul LePage takes the #1 position among the 5 worst incoming House Republicans. \n\nOne term and we’re taking it back! \n\n#Oneanddone\n\nwww.dailykos.com/stories/2026...",
+          "createdAt": "2026-12-27T19:33:51.979Z",
+          "uri": "at://did:plc:7expgbr42k6s436jjvpmr7al/app.bsky.feed.post/3n5oell5xjs2u",
+          "sentiment": -1
+        },
+        {
+          "id": "2cd4c93084546ba245571bbe3bb0900956d78e00cc80da0f13c2e9775b1a3f9b",
+          "authorHandle": "foxnews.com.web.brid.gy",
+          "postText": "",
+          "createdAt": "2026-12-27T19:22:23.000Z",
+          "uri": "at://did:plc:6pwit4ctv4egvys3qyqmgbi6/app.bsky.feed.post/3n5oegxihnh22",
+          "sentiment": 0
+        },
+        {
+          "id": "912ef988b7b97881257d4dddfaf56a35603e915718204704d7d378f5749ec53c",
+          "authorHandle": "betsygarrold.bsky.social",
+          "postText": "1. Paul LePage of Maine\nThe former governor of Maine, LePage is—somehow—the only Republican to flip a Democratic-held House seat in the 2026 midterms. \n\nHe has a history of utterly contemptible conduct,",
+          "createdAt": "2026-12-27T17:59:12.662Z",
+          "uri": "at://did:plc:b5vy67g5wvajpwexmhtbmrhr/app.bsky.feed.post/3n5o7ccxcbc2p",
+          "sentiment": -1
+        },
+        {
+          "id": "c4c46fcbd98f002e630fec7f50456767fd761c0f3fb4dcf9be077821ea22a039",
+          "authorHandle": "betsygarrold.bsky.social",
+          "postText": "I can beat that...my new Representative...we fondly refer to him as LePuke...is #1.\n\"1. Paul LePage of Maine\nThe former governor of Maine, LePage is—somehow—the only Republican to flip a Democratic-held House seat in the 2026 midterms. \n\nHe has a history of utterly contemptible conduct\"",
+          "createdAt": "2026-12-27T17:55:55.605Z",
+          "uri": "at://did:plc:b5vy67g5wvajpwexmhtbmrhr/app.bsky.feed.post/3n5o74gza322p",
+          "sentiment": -1
+        }
+      ],
       "youtube": []
     },
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.35,
+      "overallSentiment": 0.42999999999999994,
       "newsSentiment": 0.3,
-      "socialSentiment": 0.39999999999999997,
+      "socialSentiment": 0.5599999999999999,
       "youtubeSentiment": null,
       "mentions": {
         "news": 4,
-        "social": 8,
+        "social": 10,
         "youtube": 0,
-        "total": 12
+        "total": 14
       },
       "news": [
         {
@@ -158,6 +199,30 @@
         }
       ],
       "social": [
+        {
+          "id": "911317a491661874d87f9f03e3d862ecfee7ff9ed1a5f52eb3324a9258476255",
+          "authorHandle": "kimiwei.bsky.social",
+          "postText": "Go Chellie Pingree @pingree.house.gov (D-ME)!",
+          "createdAt": "2026-12-27T20:33:23.426Z",
+          "uri": "at://did:plc:t23u5vjnouwufto4nlwtoeth/app.bsky.feed.post/3n5ohvz5wp22j",
+          "sentiment": 0.8
+        },
+        {
+          "id": "ec2cea0531612e76a4dbdf411520b52a729aed279f6c2d49d2a110352e4a4550",
+          "authorHandle": "lovexlove4real.bsky.social",
+          "postText": "Omgawdddd! She makin' us sooooooooo soo happy!!!!! Re. Chellie Pingree go On!!!! 💯",
+          "createdAt": "2026-12-27T18:12:28.567Z",
+          "uri": "at://did:plc:polg4ha76d7ooihwbmcddhmv/app.bsky.feed.post/3n5o7zzxzjk24",
+          "sentiment": 0.9
+        },
+        {
+          "id": "556a1dbbf94db95659263e28e26e922ee378ac2a1e1cb3e50c18c6a0e3ae60f4",
+          "authorHandle": "blueskyfanatic.bsky.social",
+          "postText": "You Go Girl!\n=========\n71-year-old Democrat from Maine, Congresswoman Chellie Pingree, told The Boston Globe that Trump’s building spree in DC is next on her list.\nIn January, as Chair of the House Interior Appropriations Subcommittee, she gets the power to follow every fucking dollar!\n------------",
+          "createdAt": "2026-12-27T17:14:32.723Z",
+          "uri": "at://did:plc:bbz3qqostqq5fimttuksyjlb/app.bsky.feed.post/3n5o4sh5tis2n",
+          "sentiment": 0.7
+        },
         {
           "id": "7695840024aa9b97365a064de8e02720c98718c78bfdd2e9a8d768730f7d4489",
           "authorHandle": "democracyeditor.bsky.social",
@@ -213,14 +278,6 @@
           "createdAt": "2026-12-26T23:40:06.797Z",
           "uri": "at://did:plc:hyjajzh4ysdvdtob63pl56oa/app.bsky.feed.post/3n5mbuy2tr22f",
           "sentiment": 0.6
-        },
-        {
-          "id": "bbc9ce7f9f0763ac8faa156df43927bfccab72f8162bf3b60c60105623e8b991",
-          "authorHandle": "mrudden.bsky.social",
-          "postText": "www.bostonglobe.com/2026/12/26/n...",
-          "createdAt": "2026-12-26T20:39:42.655Z",
-          "uri": "at://did:plc:2xcnc2zu74q5xklj6wlau62p/app.bsky.feed.post/3n5lxsfealk2b",
-          "sentiment": 0
         }
       ],
       "youtube": []
@@ -228,15 +285,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.08333333333333333,
+      "overallSentiment": -0.1875,
       "newsSentiment": 0,
-      "socialSentiment": -0.16666666666666666,
+      "socialSentiment": -0.375,
       "youtubeSentiment": null,
       "mentions": {
         "news": 4,
-        "social": 3,
+        "social": 4,
         "youtube": 0,
-        "total": 7
+        "total": 8
       },
       "news": [
         {
@@ -277,6 +334,14 @@
         }
       ],
       "social": [
+        {
+          "id": "9dcf3eb5c04cd10603cf21340430880b46625a76016294d79bae53e864395990",
+          "authorHandle": "zabroglexis.bsky.social",
+          "postText": "One party system. The Oligarchy Party.",
+          "createdAt": "2026-12-27T20:30:00.515Z",
+          "uri": "at://did:plc:yzpnuhaug4noo6llm24vplff/app.bsky.feed.post/3n5ohpxny4k23",
+          "sentiment": -1
+        },
         {
           "id": "d2b9318c58644634c87a28b9f92f7539970c484cfc42ac3758ff19e8509b3b62",
           "authorHandle": "bassrck67.bsky.social",
