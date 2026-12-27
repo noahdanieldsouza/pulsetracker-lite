@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T17:49:24.185Z",
+  "lastUpdated": "2026-12-27T18:10:42.551Z",
   "windowHours": 24,
   "politicians": [
     {
@@ -228,15 +228,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": 0.2777777777777778,
+      "overallSentiment": -0.08333333333333333,
       "newsSentiment": 0,
       "socialSentiment": -0.16666666666666666,
-      "youtubeSentiment": 1,
+      "youtubeSentiment": null,
       "mentions": {
         "news": 4,
         "social": 3,
-        "youtube": 1,
-        "total": 8
+        "youtube": 0,
+        "total": 7
       },
       "news": [
         {
@@ -302,18 +302,7 @@
           "sentiment": 0
         }
       ],
-      "youtube": [
-        {
-          "id": "a7baadcefbea4e38c91e5c43e02b7dbf7cc65be1796d758125a764c3890629ed",
-          "authorName": "@AnnaMochen",
-          "commentText": "Senator King well done 👍",
-          "publishedAt": "2026-12-26T00:55:35Z",
-          "videoId": "cFYI8wIoRqQ",
-          "videoTitle": "“How Did It Go From $10 Billion to $27 Billion?” — Angus King Presses VA Over Oracle Contract",
-          "commentId": "UgwNoPMBOKPggzcOMTN4AaABAg",
-          "sentiment": 1
-        }
-      ]
+      "youtube": []
     }
   ]
 }
