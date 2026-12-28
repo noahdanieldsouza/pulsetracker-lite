@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-28T07:36:11.510Z",
+  "lastUpdated": "2026-12-28T18:11:44.803Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.46075,
+      "overallSentiment": 0.3774166666666666,
       "newsSentiment": 0.4215,
-      "socialSentiment": 0.5,
+      "socialSentiment": 0.3333333333333333,
       "mentions": {
         "news": 1,
-        "social": 4,
+        "social": 3,
         "youtube": 0,
-        "total": 5
+        "total": 4
       },
       "news": [
         {
@@ -49,14 +49,6 @@
           "createdAt": "2026-12-27T20:07:50.036Z",
           "uri": "at://did:plc:c3u6inoasxg2p426eowbmpcd/app.bsky.feed.post/3n5ogicsljk2a",
           "sentiment": 0.7
-        },
-        {
-          "id": "d1772e31e3d05f0ae45d7fc44fadfa63ba90603b1dded96ff77d5b008582061d",
-          "authorHandle": "officiallilsilver.bsky.social",
-          "postText": "INCREDIBLE: Democrats FLIP 9 SENATE SEATS ACROSS THE COUNTRY:\n\n✅ Troy Jackson in Maine!\n✅ Abdul El-Sayed in Michigan!\n✅ Sherrod Brown in Ohio!\n✅ Annie Andrews in South Carolina!",
-          "createdAt": "2026-12-27T09:37:08.844Z",
-          "uri": "at://did:plc:onosb7hressea4vw5yyiajsk/app.bsky.feed.post/3n5ndakmxjs2d",
-          "sentiment": 1
         }
       ],
       "youtube": [],
@@ -82,9 +74,9 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": -0.3,
+      "overallSentiment": -0.25,
       "newsSentiment": 0,
-      "socialSentiment": -0.6,
+      "socialSentiment": -0.5,
       "youtubeSentiment": null,
       "mentions": {
         "news": 1,
@@ -104,6 +96,22 @@
         }
       ],
       "social": [
+        {
+          "id": "863608a343ecbcdeb1fa443f637d329b6ecc2356b78b27aee6e7ade79178533e",
+          "authorHandle": "scottcuddy.bsky.social",
+          "postText": "Paul LePage, my Rep for ME-CD 2, is utterly irrelevant. \nHe doesn't have the political skill to work across the aisle, and as an R in an overwhelmingly Democratic Congress, no one needs his vote on anything, so he has no leverage.\n\nwww.bangordailynews.com/2026/12/28/p...",
+          "createdAt": "2026-12-28T17:13:58.254Z",
+          "uri": "at://did:plc:y3vcp36iw4pn6vmvdqsbebu4/app.bsky.feed.post/3n5qnadqjic2m",
+          "sentiment": -1
+        },
+        {
+          "id": "b68da6e1ed89b2710b4868406988daaedf95551315208ea0e81fd042f2e455c2",
+          "authorHandle": "bangordailynews.bsky.social",
+          "postText": "“If it’s pro-Maine, I’m going to be all over it and fight,” Paul LePage said. www.bangordailynews.com/2026/12/28/p...",
+          "createdAt": "2026-12-28T12:17:01.972Z",
+          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n5q4nfobil23",
+          "sentiment": 0
+        },
         {
           "id": "2ade3d34f8a1bb58d71f6962ff49dcbc27cc27c6ea28f9c83bf23c614a570c70",
           "authorHandle": "fumikechu.bsky.social",
@@ -183,22 +191,6 @@
           "createdAt": "2026-12-27T19:22:23.000Z",
           "uri": "at://did:plc:6pwit4ctv4egvys3qyqmgbi6/app.bsky.feed.post/3n5oegxihnh22",
           "sentiment": 0
-        },
-        {
-          "id": "912ef988b7b97881257d4dddfaf56a35603e915718204704d7d378f5749ec53c",
-          "authorHandle": "betsygarrold.bsky.social",
-          "postText": "1. Paul LePage of Maine\nThe former governor of Maine, LePage is—somehow—the only Republican to flip a Democratic-held House seat in the 2026 midterms. \n\nHe has a history of utterly contemptible conduct,",
-          "createdAt": "2026-12-27T17:59:12.662Z",
-          "uri": "at://did:plc:b5vy67g5wvajpwexmhtbmrhr/app.bsky.feed.post/3n5o7ccxcbc2p",
-          "sentiment": -1
-        },
-        {
-          "id": "c4c46fcbd98f002e630fec7f50456767fd761c0f3fb4dcf9be077821ea22a039",
-          "authorHandle": "betsygarrold.bsky.social",
-          "postText": "I can beat that...my new Representative...we fondly refer to him as LePuke...is #1.\n\"1. Paul LePage of Maine\nThe former governor of Maine, LePage is—somehow—the only Republican to flip a Democratic-held House seat in the 2026 midterms. \n\nHe has a history of utterly contemptible conduct\"",
-          "createdAt": "2026-12-27T17:55:55.605Z",
-          "uri": "at://did:plc:b5vy67g5wvajpwexmhtbmrhr/app.bsky.feed.post/3n5o74gza322p",
-          "sentiment": -1
         }
       ],
       "youtube": []
@@ -206,15 +198,15 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.3666666666666667,
+      "overallSentiment": 0.42000000000000004,
       "newsSentiment": 0.3,
-      "socialSentiment": 0.4333333333333334,
+      "socialSentiment": 0.54,
       "youtubeSentiment": null,
       "mentions": {
         "news": 4,
-        "social": 6,
+        "social": 5,
         "youtube": 0,
-        "total": 10
+        "total": 9
       },
       "news": [
         {
@@ -256,6 +248,14 @@
       ],
       "social": [
         {
+          "id": "c0aa695dec9de8b68b645503fb6839d860beb91298e02c5224e6a4924ebd4f34",
+          "authorHandle": "radicalruss.com",
+          "postText": "FOUR. Rep. Chellie Pingree (D-ME1)\n\nbsky.app/profile/ping...",
+          "createdAt": "2026-12-28T16:43:00.806Z",
+          "uri": "at://did:plc:a4xtkf465xokefjsvlwtocd2/app.bsky.feed.post/3n5qliydqfk2l",
+          "sentiment": 0
+        },
+        {
           "id": "e571389fd218ef55906d9109c9eabe5e3953056caba9f1da32b5fd814f0d2ad7",
           "authorHandle": "justiceleague00.bsky.social",
           "postText": "Meet the Chair of the House Interior Appropriations Subcommittee in January..👉 Congresswoman Chellie Pingree is planning to hold a hearing on President Trump's spending of federal funds for his construction projects in Washington, D.C. www.newscentermaine.com/article/news...",
@@ -286,22 +286,6 @@
           "createdAt": "2026-12-27T18:12:28.567Z",
           "uri": "at://did:plc:polg4ha76d7ooihwbmcddhmv/app.bsky.feed.post/3n5o7zzxzjk24",
           "sentiment": 0.9
-        },
-        {
-          "id": "556a1dbbf94db95659263e28e26e922ee378ac2a1e1cb3e50c18c6a0e3ae60f4",
-          "authorHandle": "blueskyfanatic.bsky.social",
-          "postText": "You Go Girl!\n=========\n71-year-old Democrat from Maine, Congresswoman Chellie Pingree, told The Boston Globe that Trump’s building spree in DC is next on her list.\nIn January, as Chair of the House Interior Appropriations Subcommittee, she gets the power to follow every fucking dollar!\n------------",
-          "createdAt": "2026-12-27T17:14:32.723Z",
-          "uri": "at://did:plc:bbz3qqostqq5fimttuksyjlb/app.bsky.feed.post/3n5o4sh5tis2n",
-          "sentiment": 0.7
-        },
-        {
-          "id": "7695840024aa9b97365a064de8e02720c98718c78bfdd2e9a8d768730f7d4489",
-          "authorHandle": "democracyeditor.bsky.social",
-          "postText": "\"A 71-year-old homesteader from a sparsely populated Maine island\" is the latest major media romanticization of a Maine politician, this time Rep. Chellie Pingree, who has an estimated net worth of $7.3 million and was once married to billionaire Donald Sussman www.bostonglobe.com/2026/12/26/n...",
-          "createdAt": "2026-12-27T16:07:56.564Z",
-          "uri": "at://did:plc:5xlqxbhsdtahxyggvguz4tiz/app.bsky.feed.post/3n5nz3e4ml22p",
-          "sentiment": -0.8
         }
       ],
       "youtube": []
@@ -309,15 +293,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.13,
+      "overallSentiment": -0.044444444444444446,
       "newsSentiment": 0,
-      "socialSentiment": -0.26,
+      "socialSentiment": -0.08888888888888889,
       "youtubeSentiment": null,
       "mentions": {
         "news": 4,
-        "social": 5,
+        "social": 9,
         "youtube": 0,
-        "total": 9
+        "total": 13
       },
       "news": [
         {
@@ -358,6 +342,38 @@
         }
       ],
       "social": [
+        {
+          "id": "9e56584b69c0780da45a2917b50402f6749360c31bd29fbccbde02d9f5ad1ad7",
+          "authorHandle": "barbarianmom.bsky.social",
+          "postText": "The two independents are Bernie Sanders and Angus King. Trust me....they will vote to impeach.",
+          "createdAt": "2026-12-28T17:50:58.158Z",
+          "uri": "at://did:plc:756feyrtjuxvtan5mmwrpowl/app.bsky.feed.post/3n5qpcispg22x",
+          "sentiment": 0.7
+        },
+        {
+          "id": "1c650e043ec0b37081f2ba3196f37057407ffb2b228a33b49ecd86835c56ab1a",
+          "authorHandle": "bangordailynews.bsky.social",
+          "postText": "U.S. Sen. Angus King called the Trump administration's airstrikes a \"lawless attack\" against Cuba. www.bangordailynews.com/2026/12/28/p...",
+          "createdAt": "2026-12-28T16:11:57.086Z",
+          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n5qjrho7bi2w",
+          "sentiment": -0.8
+        },
+        {
+          "id": "a5653bf572f7786ca16e6e3ed72bce247537dab88c4f31e46b2146e606249f7b",
+          "authorHandle": "jk-myhumbleopinion.bsky.social",
+          "postText": "Trump Has Attacked Havana. Canada Must Speak Out.\nopen.substack.com/pub/charliea...",
+          "createdAt": "2026-12-28T13:28:49.307Z",
+          "uri": "at://did:plc:snqimgngx3lh2gtexujqb74v/app.bsky.feed.post/3n5qanqm7fs2o",
+          "sentiment": 0
+        },
+        {
+          "id": "0abd3e328f9bc9abe5ad332acaf9b928cc2ae485ed85e88c4a28f3dd0d14311d",
+          "authorHandle": "steveosullivan.bsky.social",
+          "postText": "9, when Independents (Bernie Sanders and Angus King) are added to 55 Dems. 9 cowardly Trump lickspittles, though.",
+          "createdAt": "2026-12-28T11:08:29.018Z",
+          "uri": "at://did:plc:r6slhezbhkcsx5m3gnzsp5ma/app.bsky.feed.post/3n5pyssfgv22e",
+          "sentiment": 0.6
+        },
         {
           "id": "f8374bbb5e706fd743a4a1cd0b06b095598f1dd324e7e9c42b14daf80d9af557",
           "authorHandle": "notbettygrable.bsky.social",
