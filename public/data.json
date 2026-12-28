@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-27T20:55:18.084Z",
+  "lastUpdated": "2026-12-28T00:49:48.051Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.39825,
+      "overallSentiment": 0.32741666666666663,
       "newsSentiment": 0.4215,
-      "socialSentiment": 0.375,
+      "socialSentiment": 0.2333333333333333,
       "mentions": {
         "news": 1,
-        "social": 4,
+        "social": 3,
         "youtube": 0,
-        "total": 5
+        "total": 4
       },
       "news": [
         {
@@ -49,14 +49,6 @@
           "createdAt": "2026-12-27T01:56:36.117Z",
           "uri": "at://did:plc:ylc7mt2jhnsqezo3m7u2jgcx/app.bsky.feed.post/3n5mjizz7hc2s",
           "sentiment": -1
-        },
-        {
-          "id": "db9e51d73c8ed3dfa1131c43f68fcf0cc33a4084319b24a8cd4251f9a4d3f666",
-          "authorHandle": "iowanighthawk.bsky.social",
-          "postText": "Troy Jackson will definitely be nominee! He beat a 30 year senator, people love him!",
-          "createdAt": "2026-12-26T22:41:26.418Z",
-          "uri": "at://did:plc:7m2ptlj2m7xggyrfixhee5qw/app.bsky.feed.post/3n5m6m2rgmk2p",
-          "sentiment": 0.8
         }
       ],
       "youtube": [],
@@ -82,15 +74,15 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": -0.4,
+      "overallSentiment": -0.3,
       "newsSentiment": 0,
-      "socialSentiment": -0.8,
+      "socialSentiment": -0.6,
       "youtubeSentiment": null,
       "mentions": {
         "news": 1,
-        "social": 5,
+        "social": 10,
         "youtube": 0,
-        "total": 6
+        "total": 11
       },
       "news": [
         {
@@ -104,6 +96,46 @@
         }
       ],
       "social": [
+        {
+          "id": "c4fde45bfdeae49582c884ef7c2a30363efeb8c274eb10bd8a111b32ab576fff",
+          "authorHandle": "bluevirginia.bsky.social",
+          "postText": "Reminder: Glenn Youngkin, who the \"mainstream\" media (Axios, WaPo, Time, etc.) kept telling us (falsely) was some sort of moderate, campaign for this far-right extremist/nutjob (Paul LePage; the #1 worst incoming House Republican) in the 2022 midterms... bluevirginia.us/2026/12/sund...",
+          "createdAt": "2026-12-28T00:38:40.668Z",
+          "uri": "at://did:plc:mlan7kocyn37uzb25btjt2cc/app.bsky.feed.post/3n5ovmmmiec2e",
+          "sentiment": -1
+        },
+        {
+          "id": "08e331141bed63acb51a43aa54a1ab55fbb8b9f943b5c261f251a4e5a960e367",
+          "authorHandle": "usnewstop.bsky.social",
+          "postText": "Maine Congressman-elect Paul LePage says people who came to the United States under the Biden administration should be sent home, but foreign workers with valid permits should be allowed to stay because Maine tourism depends on them.",
+          "createdAt": "2026-12-28T00:33:12.799Z",
+          "uri": "at://did:plc:72rkgrjbhe5tndev3kqjddwq/app.bsky.feed.post/3n5ovcv7t7s2n",
+          "sentiment": 0
+        },
+        {
+          "id": "990838b8cd3653f78bd93187526d69e86cc9d0cae5ca50cd723e78bae078ad16",
+          "authorHandle": "usnewstop.bsky.social",
+          "postText": "Paul LePage Backs Deporting Biden-Era Migrants but Wants Legal Workers to Stay in Maine\nContinue reading: www.usnewstop.com/2026/12/paul...",
+          "createdAt": "2026-12-28T00:33:12.798Z",
+          "uri": "at://did:plc:72rkgrjbhe5tndev3kqjddwq/app.bsky.feed.post/3n5ovctwntk2n",
+          "sentiment": 0
+        },
+        {
+          "id": "fbc76f5620fd00edb19fa5e7b36432878a495745f7d43d0eb045d85e6079e318",
+          "authorHandle": "jimlo-hi.bsky.social",
+          "postText": "Read \"Lone incoming GOP rep from Maine backs deporting Biden-era migrants — but draws line on legal workers\" on SmartNews: l.smartnews.com/p-99kRCVeE/M...",
+          "createdAt": "2026-12-27T23:36:17.483Z",
+          "uri": "at://did:plc:ecpaxm553okgh65ountlauen/app.bsky.feed.post/3n5os52tick2q",
+          "sentiment": 0
+        },
+        {
+          "id": "e7a17f95bcd99e836f181875dca9a27529ab46130ae9c58fec97bb6738406aaf",
+          "authorHandle": "lynn2929.bsky.social",
+          "postText": "Read \"Lone incoming GOP rep from Maine backs deporting Biden-era migrants — but draws line on legal workers\" on SmartNews: l.smartnews.com/p-99kRCVeE/9...\nLePage says immigrants are vital to Mains economy. News flash LePage immigrants are vital to America's economy not just Main",
+          "createdAt": "2026-12-27T23:34:25.536Z",
+          "uri": "at://did:plc:tt42ppp6sfvl6vnqru5sv3se/app.bsky.feed.post/3n5orzq36222s",
+          "sentiment": -1
+        },
         {
           "id": "ef942d7bfe1b9fc2829ce55d88c43dfd8991b359aad8164ed95bde9c573f9888",
           "authorHandle": "american-news-day.bsky.social",
@@ -150,15 +182,15 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.42999999999999994,
+      "overallSentiment": 0.4277777777777778,
       "newsSentiment": 0.3,
-      "socialSentiment": 0.5599999999999999,
+      "socialSentiment": 0.5555555555555556,
       "youtubeSentiment": null,
       "mentions": {
         "news": 4,
-        "social": 10,
+        "social": 9,
         "youtube": 0,
-        "total": 14
+        "total": 13
       },
       "news": [
         {
@@ -270,14 +302,6 @@
           "createdAt": "2026-12-27T01:07:15.009Z",
           "uri": "at://did:plc:xgiwtxbtt6xc7low5vdz7dq4/app.bsky.feed.post/3n5mgqs3chs2l",
           "sentiment": 0.7
-        },
-        {
-          "id": "90492a0690b6aaf403d28facf508d425afbc08dab73c09a2637cefa2c863babb",
-          "authorHandle": "mapocoloco.bsky.social",
-          "postText": "A massive undertaking’: This Maine Democrat is following the money behind Trump’s pet projects\n www.bostonglobe.com/2026/12/26/n...",
-          "createdAt": "2026-12-26T23:40:06.797Z",
-          "uri": "at://did:plc:hyjajzh4ysdvdtob63pl56oa/app.bsky.feed.post/3n5mbuy2tr22f",
-          "sentiment": 0.6
         }
       ],
       "youtube": []
@@ -285,15 +309,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.1875,
+      "overallSentiment": -0.12,
       "newsSentiment": 0,
-      "socialSentiment": -0.375,
+      "socialSentiment": -0.24,
       "youtubeSentiment": null,
       "mentions": {
         "news": 4,
-        "social": 4,
+        "social": 5,
         "youtube": 0,
-        "total": 8
+        "total": 9
       },
       "news": [
         {
@@ -335,6 +359,30 @@
       ],
       "social": [
         {
+          "id": "7a7e944c20808fbba5c21a4479679b0011f76cd71399e41944430f8ef8f2de2f",
+          "authorHandle": "catmcfeline.bsky.social",
+          "postText": "Angus King gotta go.",
+          "createdAt": "2026-12-27T21:53:41.358Z",
+          "uri": "at://did:plc:syp5sbeldusi3ugjcrqziee3/app.bsky.feed.post/3n5omflvlfc2x",
+          "sentiment": -1
+        },
+        {
+          "id": "3eba8d1a5bb27977d67c58f9a8f3e08a867e0a987b5f6782c874caf9faac20b6",
+          "authorHandle": "nlt71.bsky.social",
+          "postText": "Not every Senator has the skills to be a Senate leader. And as Sen Angus King said \"Why would you fire the manager when you just won the World Series?”",
+          "createdAt": "2026-12-27T21:43:04.452Z",
+          "uri": "at://did:plc:pnxgxx62qbjncwxphshonp63/app.bsky.feed.post/3n5olsmimxs2j",
+          "sentiment": 1
+        },
+        {
+          "id": "cdfef5c7cdf54df55995e5c127d4201628966a02af58471bc5efdfb07a771c38",
+          "authorHandle": "mc2020.bsky.social",
+          "postText": "Flipped it over, and damn if it wasn't the King of Hearts.  ❤️",
+          "createdAt": "2026-12-27T21:03:00.165Z",
+          "uri": "at://did:plc:vhosjas7dda2rz4hb4hzchy3/app.bsky.feed.post/3n5ojkxpv622x",
+          "sentiment": 0
+        },
+        {
           "id": "9dcf3eb5c04cd10603cf21340430880b46625a76016294d79bae53e864395990",
           "authorHandle": "zabroglexis.bsky.social",
           "postText": "One party system. The Oligarchy Party.",
@@ -349,22 +397,6 @@
           "createdAt": "2026-12-27T01:31:01.344Z",
           "uri": "at://did:plc:h62wty2apyb4kkiyhdrgaf3m/app.bsky.feed.post/3n5mi3cdiss2d",
           "sentiment": -0.2
-        },
-        {
-          "id": "05915fa8cc6937c5ce55f4ea5de4abee1adba9ddb0e73ec58b7b61c290dd32c1",
-          "authorHandle": "pr-gary.bsky.social",
-          "postText": "Not just Warren. A cadre of great interrogators many who Whisky Pete has made his enemy are likely gonna be on that committee.",
-          "createdAt": "2026-12-26T23:45:38.649Z",
-          "uri": "at://did:plc:3z3vbsxlbrc3tzlzcaul7k2z/app.bsky.feed.post/3n5mc6ukavs27",
-          "sentiment": -0.3
-        },
-        {
-          "id": "321a9b2edb79b392c8b91c2d391aca9e7c2e01eccbc8228825fc99763ecc7789",
-          "authorHandle": "marymacdougall.bsky.social",
-          "postText": "I had a foster who came to me named “Oswin.” The only historical reference to an Oswin I could find was an early-medieval king who was known for being tall. (Pup was under 10 lbs.) Oswin became Ozzie, and then when I adopted him, Angus, because he was mostly Cairn Terrier. He passed away in 2023.",
-          "createdAt": "2026-12-26T21:03:34.677Z",
-          "uri": "at://did:plc:2u2pm233grjynuf4je3s7khm/app.bsky.feed.post/3n5lz5324kc2p",
-          "sentiment": 0
         }
       ],
       "youtube": []
