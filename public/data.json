@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-28T18:11:44.803Z",
+  "lastUpdated": "2026-12-28T22:00:43.838Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.3774166666666666,
-      "newsSentiment": 0.4215,
+      "overallSentiment": 0.16666666666666666,
+      "newsSentiment": 0,
       "socialSentiment": 0.3333333333333333,
       "mentions": {
         "news": 1,
@@ -16,13 +16,13 @@
       },
       "news": [
         {
-          "id": "824c7e95338382ec5722d0d0dcc474f87be2f633a38ce2a1dec6f7f5100a8160",
-          "title": "From Shop Floors to Statehouses, the Labor Movement Picked Up Steam in 2026",
-          "description": "The labor movement is gaining power. Could 2027 be a turning point?",
-          "sourceName": "Truthout",
-          "url": "https://truthout.org/articles/from-shop-floors-to-statehouses-the-labor-movement-picked-up-steam-in-2026/",
-          "publishedAt": "2026-12-26T22:37:18.000Z",
-          "sentiment": 0.4215
+          "id": "789176854b597a302a1698d377df408cc7df6f357cd0ac9295ab1c034b91d951",
+          "title": "11 Events that Shaped State and Local Politics in 2026",
+          "description": "The blue wave washed across (almost) the whole country. But the results looked different from place to place.",
+          "sourceName": "Governing",
+          "url": "https://www.governing.com/politics/11-events-that-shaped-state-and-local-politics-in-2026",
+          "publishedAt": "2026-12-28T05:00:00.000Z",
+          "sentiment": 0
         }
       ],
       "social": [
@@ -57,17 +57,36 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": null,
-      "newsSentiment": null,
+      "overallSentiment": -0.1,
+      "newsSentiment": -0.1,
       "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 0,
+        "news": 2,
         "social": 0,
         "youtube": 0,
-        "total": 0
+        "total": 2
       },
-      "news": [],
+      "news": [
+        {
+          "id": "356b6783c0f8ddae0bd689dbdf1974db652355940d031e74122750eb04b44c8e",
+          "title": "As Jay Data Center Project Restarts, Maine Advisory Council Recommends 50 New Regulations",
+          "description": "A working group established by Gov. Janet Mills has settled on a list of 50 guardrails for developing large data centers that it plans to send to state lawmakers within the next month. The list includes requiring that data centers use 100% clean energy and benefit electric utility customers. The package of recommendations is “a […] The post As Jay Data Center Project Restarts, Maine Advisory Council Recommends 50 New Regulations appeared first on News Pub.",
+          "sourceName": "News Pub",
+          "url": "https://newspub.live/northeast/maine/as-jay-data-center-project-restarts-maine-advisory-council-recommends-50-new-regulations/",
+          "publishedAt": "2026-12-28T06:30:08.000Z",
+          "sentiment": -0.1
+        },
+        {
+          "id": "592bdd669f601216073e2e02acd037319f6a38fd4eda178d82bdaecb4e72c6ed",
+          "title": "As Jay Data Center Project Restarts, Maine Advisory Council Recommends 50 New Regulations",
+          "description": "A working group established by Gov. Janet Mills has settled on a list of 50 guardrails for developing large data centers that it plans to send to state lawmakers within the next month. The list includes requiring that data centers …",
+          "sourceName": "Insurance Journal",
+          "url": "https://www.insurancejournal.com/news/east/2026/12/28/897088.htm",
+          "publishedAt": "2026-12-28T06:00:28.000Z",
+          "sentiment": -0.1
+        }
+      ],
       "social": [],
       "youtube": []
     },
@@ -79,19 +98,37 @@
       "socialSentiment": -0.5,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 1,
+        "news": 3,
         "social": 12,
         "youtube": 0,
-        "total": 13
+        "total": 15
       },
       "news": [
         {
-          "id": "21705365f4d9b5c6f663f8bd3a0adeafa66d416c2d0a6068b2bcab8862cb4d15",
-          "title": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
-          "description": "Lawmakers are sounding the alarm amid escalating threats from the Trump administration to launch a military intervention against Cuba. President Trump has repeatedly threatened to intervene in the country’s communist leadership, and his administration cut off the island’s fuel supply earlier this year. On Saturday morning, U.S. Ambassador to the United Nations Mike Waltz issued…",
-          "sourceName": "The Hill",
-          "url": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/",
-          "publishedAt": "2026-12-26T21:36:10.000Z",
+          "id": "3fa23e7cd011ba7dece8bac5a2a4d526e4c91689fc824f59cf50b4297e83496d",
+          "title": "Here are five House freshmen you should watch in the 120th Congress",
+          "description": "The largest class in 78 years features a variety of newcomers eager to affect change",
+          "sourceName": "Roll Call",
+          "url": "https://rollcall.com/2026/12/28/here-are-five-house-freshmen-you-should-watch-in-the-120th-congress",
+          "publishedAt": "2026-12-28T06:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a6963e7a25c7d738e83e55ef6928538f32522ebd4c4bdb9cfa0b178fa69a4d3a",
+          "title": "Christmas Day travelers stranded hundreds of miles from destination after airport curfew derails flight",
+          "description": "A Christmas Day Jetstar flight carrying 180 people was diverted hundreds of miles after the crew narrowly missed Sydney Airport's overnight curfew.",
+          "sourceName": "Headtopics",
+          "url": "https://us.headtopics.com/news/christmas-day-travelers-stranded-hundreds-of-miles-from-91079624",
+          "publishedAt": "2026-12-28T00:09:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ff7e011b15c5c37e69c82a415d6779fb818b16c4e353bb1c7dcb90f7926103c7",
+          "title": "Here are 5 House freshmen you should watch in the 120th Congress",
+          "description": "WASHINGTON — The 120th Congress will feature dozens of new faces to Washington. Less than a week before they take their oaths, 115 moderates, progressives and a few conservatives will make up the largest House freshman class since 1949. The ...",
+          "sourceName": "Arcamax",
+          "url": "https://www.arcamax.com/politicalnews/s-4374339",
+          "publishedAt": "2026-12-28T00:00:00.000Z",
           "sentiment": 0
         }
       ],
@@ -198,54 +235,17 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.42000000000000004,
-      "newsSentiment": 0.3,
+      "overallSentiment": 0.54,
+      "newsSentiment": null,
       "socialSentiment": 0.54,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 4,
+        "news": 0,
         "social": 5,
         "youtube": 0,
-        "total": 9
+        "total": 5
       },
-      "news": [
-        {
-          "id": "8c8d60638b76fd70976416d6dabc3779bcf667762b05dccca275970c4470ffd4",
-          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
-          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
-          "sourceName": "Theworldlink",
-          "url": "https://theworldlink.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_8bfb6673-89e3-5443-9d9e-09f06f978120.html",
-          "publishedAt": "2026-12-26T20:00:00.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "f3b90d723435b8dac2119bc7bea67c0f38b7ce184e3aab51ab6428eb96f31bbb",
-          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
-          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
-          "sourceName": "Thenewsguard",
-          "url": "https://www.thenewsguard.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_651e726d-f20b-40c3-a210-7c40f72c23e0.html",
-          "publishedAt": "2026-12-26T20:00:00.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "ffeb84d3b45c085189d79165de5ff731d833b51825519b03d2729273e64de096",
-          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
-          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
-          "sourceName": "Thesiuslawnews",
-          "url": "https://www.thesiuslawnews.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_178f821d-f8e2-5323-8c0a-7302b697f49f.html",
-          "publishedAt": "2026-12-26T20:00:00.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "0c6040b1fc0c6371d0896f99b7dde0471816a87696de3974d6e57084a3315f75",
-          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
-          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
-          "sourceName": "Curry Coastal Pilot",
-          "url": "https://www.currypilot.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_88223a43-55e7-5213-a278-d39e92b5aade.html",
-          "publishedAt": "2026-12-26T20:00:00.000Z",
-          "sentiment": 0.3
-        }
-      ],
+      "news": [],
       "social": [
         {
           "id": "c0aa695dec9de8b68b645503fb6839d860beb91298e02c5224e6a4924ebd4f34",
@@ -293,52 +293,25 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.044444444444444446,
-      "newsSentiment": 0,
+      "overallSentiment": -0.09444444444444444,
+      "newsSentiment": -0.1,
       "socialSentiment": -0.08888888888888889,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 4,
+        "news": 1,
         "social": 9,
         "youtube": 0,
-        "total": 13
+        "total": 10
       },
       "news": [
         {
-          "id": "24fb53883fd9fa95beb861a60d806216731a98f67f2e1124797c1eb273928b77",
-          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
-          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
-          "sourceName": "Theworldlink",
-          "url": "https://theworldlink.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_8bfb6673-89e3-5443-9d9e-09f06f978120.html",
-          "publishedAt": "2026-12-26T20:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "6502a474bce72c44b9b6fda5ff4ae28878d307f0efef47784eda667744e8347c",
-          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
-          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
-          "sourceName": "Thenewsguard",
-          "url": "https://www.thenewsguard.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_651e726d-f20b-40c3-a210-7c40f72c23e0.html",
-          "publishedAt": "2026-12-26T20:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "0c15a61a4f8a5e11a7ee460c31852298f7e063e162c792c69252e38f27a8c43d",
-          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
-          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
-          "sourceName": "Thesiuslawnews",
-          "url": "https://www.thesiuslawnews.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_178f821d-f8e2-5323-8c0a-7302b697f49f.html",
-          "publishedAt": "2026-12-26T20:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "cf9bf74dd951b9ff76902e6a574d25be478c5370cb9270f0d76b965b9408e6f0",
-          "title": "Lawmakers join effort to reject Trump administration’s attack on coastal states",
-          "description": "Oregon Senators Ron Wyden and Jeff Merkley are joining 55 other members of Congress in rejecting the what they describe as the Trump administration’s \"unwarranted and baseless efforts\" to strip California of its ability to manage its own coastline.",
-          "sourceName": "Curry Coastal Pilot",
-          "url": "https://www.currypilot.com/news/lawmakers-join-effort-to-reject-trump-administration-s-attack-on-coastal-states/article_88223a43-55e7-5213-a278-d39e92b5aade.html",
-          "publishedAt": "2026-12-26T20:00:00.000Z",
-          "sentiment": 0
+          "id": "f5072ac3aaa68c3d56be3fbd2401bf898f05e1ca8fc3706da784a64d22c4ae74",
+          "title": "Public Comments Urge USDA to Require Organic Standards in Child Nutrition Program",
+          "description": "(NaturalNews) Public comments submitted to the U.S. Department of Agriculture are urging the Food and Nutrition Administration (FNA) to require organic food wheneve...",
+          "sourceName": "Naturalnews",
+          "url": "https://www.naturalnews.com/2026-12-28-usda-urged-to-require-organic-standards-child-nutrition.html",
+          "publishedAt": "2026-12-28T06:00:00.000Z",
+          "sentiment": -0.1
         }
       ],
       "social": [
