@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-29T02:00:01.613Z",
+  "lastUpdated": "2026-12-29T09:24:36.777Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.15625,
+      "overallSentiment": 0.1500375,
       "newsSentiment": 0,
-      "socialSentiment": 0.3125,
+      "socialSentiment": 0.300075,
       "mentions": {
         "news": 1,
-        "social": 8,
+        "social": 9,
         "youtube": 0,
-        "total": 9
+        "total": 10
       },
       "news": [
         {
@@ -26,6 +26,14 @@
         }
       ],
       "social": [
+        {
+          "id": "b64d795783ff383127499ecb4d69fb1599fef5a15edb18df3f5bf3c74f46cb58",
+          "authorHandle": "digitalwarrior.bsky.social",
+          "postText": "10/ To be fair, researchers counted fewer of these fakes than in 2024. But small can still hurt. One day in late October, fewer than 7,000 people on X were talking about Troy Jackson, the Democrat in Maine's Senate race. A quarter of them were talking about Russia's story.",
+          "createdAt": "2026-12-29T04:27:07.505Z",
+          "uri": "at://did:plc:lh52slyfeysqwlq3v6ngoelz/app.bsky.feed.post/3n5rsu3z7cc2f",
+          "sentiment": -0.5994
+        },
         {
           "id": "db978d013547a89f2d5798bbd91304abd7f6676e924b12eb6ff63a43dc040180",
           "authorHandle": "braxtonjeffries.bsky.social",
@@ -83,12 +91,12 @@
           "sentiment": 1
         },
         {
-          "id": "428dde98da36fdc1d6515906e7326484b73047fa23ceef4910ce34cb35f9cd05",
-          "authorHandle": "henrythedog.bsky.social",
-          "postText": "in fact the woman who I remember most clearly refused to take a bunch of Troy Jackson signs to hold on the overpass because \"we decided to not endorse any particular candidate we're a movement its not about candidates and parties\" 🙄",
-          "createdAt": "2026-12-28T05:10:49.576Z",
-          "uri": "at://did:plc:2urhomgq5ryteqi6eignthhw/app.bsky.feed.post/3n5petbbqkt2c",
-          "sentiment": -0.5
+          "id": "45b512f2e6909b2beae7804ea189936c9b182a598aac55a9b42dcdb515ae9344",
+          "authorHandle": "prospect.org.web.brid.gy",
+          "postText": "",
+          "createdAt": "2026-12-28T10:15:00.000Z",
+          "uri": "at://did:plc:rzseozdx6tr7pm2unraf2wnu/app.bsky.feed.post/3n5rnn6d6va42",
+          "sentiment": null
         }
       ],
       "youtube": [],
@@ -139,9 +147,9 @@
       "youtubeSentiment": null,
       "mentions": {
         "news": 3,
-        "social": 5,
+        "social": 3,
         "youtube": 0,
-        "total": 8
+        "total": 6
       },
       "news": [
         {
@@ -196,22 +204,6 @@
           "createdAt": "2026-12-28T12:17:01.972Z",
           "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n5q4nfobil23",
           "sentiment": 0
-        },
-        {
-          "id": "2ade3d34f8a1bb58d71f6962ff49dcbc27cc27c6ea28f9c83bf23c614a570c70",
-          "authorHandle": "fumikechu.bsky.social",
-          "postText": "",
-          "createdAt": "2026-12-28T04:49:32.185Z",
-          "uri": "at://did:plc:cvusdxdgswdpmsrahznehe55/app.bsky.feed.post/3n5pdn6udgk25",
-          "sentiment": null
-        },
-        {
-          "id": "8806f7c27850359ba3b8f9fa5d6039ea85fa9a2175aa4b64bb2cf0bc17c2646e",
-          "authorHandle": "fumikechu.bsky.social",
-          "postText": "",
-          "createdAt": "2026-12-28T04:49:19.154Z",
-          "uri": "at://did:plc:cvusdxdgswdpmsrahznehe55/app.bsky.feed.post/3n5pdmsgrqs25",
-          "sentiment": null
         }
       ],
       "youtube": []
@@ -219,15 +211,15 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.25999999999999995,
+      "overallSentiment": 0.09999999999999999,
       "newsSentiment": null,
-      "socialSentiment": 0.25999999999999995,
+      "socialSentiment": 0.09999999999999999,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 5,
+        "social": 3,
         "youtube": 0,
-        "total": 5
+        "total": 3
       },
       "news": [],
       "social": [
@@ -254,22 +246,6 @@
           "createdAt": "2026-12-28T16:43:00.806Z",
           "uri": "at://did:plc:a4xtkf465xokefjsvlwtocd2/app.bsky.feed.post/3n5qliydqfk2l",
           "sentiment": 0
-        },
-        {
-          "id": "e571389fd218ef55906d9109c9eabe5e3953056caba9f1da32b5fd814f0d2ad7",
-          "authorHandle": "justiceleague00.bsky.social",
-          "postText": "Meet the Chair of the House Interior Appropriations Subcommittee in January..👉 Congresswoman Chellie Pingree is planning to hold a hearing on President Trump's spending of federal funds for his construction projects in Washington, D.C. www.newscentermaine.com/article/news...",
-          "createdAt": "2026-12-28T04:09:01.500Z",
-          "uri": "at://did:plc:mrc4wfizghf6xmgshehmwb2s/app.bsky.feed.post/3n5pbeqron22m",
-          "sentiment": 0.3
-        },
-        {
-          "id": "5bedd270b3261268183c5f2a228912ff55ac162e82f5b05ef0ec85bbbc3391d8",
-          "authorHandle": "leeheffer.bsky.social",
-          "postText": "What the hell does her age have to do with anything? She is a seasoned politician who has done much for Maine. Chellie Pingree",
-          "createdAt": "2026-12-28T03:33:38.078Z",
-          "uri": "at://did:plc:j6e6m4eapv46gbgoz465zvb4/app.bsky.feed.post/3n5p7fhpzcs2h",
-          "sentiment": 0.7
         }
       ],
       "youtube": []
@@ -277,15 +253,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.25,
+      "overallSentiment": -0.25555555555555554,
       "newsSentiment": -0.1,
-      "socialSentiment": -0.39999999999999997,
+      "socialSentiment": -0.4111111111111111,
       "youtubeSentiment": null,
       "mentions": {
         "news": 1,
-        "social": 10,
+        "social": 9,
         "youtube": 0,
-        "total": 11
+        "total": 10
       },
       "news": [
         {
@@ -370,14 +346,6 @@
           "createdAt": "2026-12-28T11:08:29.018Z",
           "uri": "at://did:plc:r6slhezbhkcsx5m3gnzsp5ma/app.bsky.feed.post/3n5pyssfgv22e",
           "sentiment": 0.6
-        },
-        {
-          "id": "f8374bbb5e706fd743a4a1cd0b06b095598f1dd324e7e9c42b14daf80d9af557",
-          "authorHandle": "notbettygrable.bsky.social",
-          "postText": "Our King can't start wars in our name against the will of parliament.\n\nI'm a bit strapped for time so send further remarks directly to Angus Reid, OK?\n\nwww.angusreid.com/contact-us/",
-          "createdAt": "2026-12-28T03:31:18.203Z",
-          "uri": "at://did:plc:6bh5bpmea3gzvgp4uc4bsrif/app.bsky.feed.post/3n5p7bcddns2a",
-          "sentiment": -0.3
         }
       ],
       "youtube": []
