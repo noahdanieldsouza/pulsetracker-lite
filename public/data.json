@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-29T09:24:36.777Z",
+  "lastUpdated": "2026-12-29T17:29:24.136Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.1500375,
+      "overallSentiment": 0.1167,
       "newsSentiment": 0,
-      "socialSentiment": 0.300075,
+      "socialSentiment": 0.2334,
       "mentions": {
         "news": 1,
         "social": 9,
@@ -26,6 +26,14 @@
         }
       ],
       "social": [
+        {
+          "id": "9c0038febbb7de03c3857511902545d481cd577b4d4dfcb6ad889e4bc476b833",
+          "authorHandle": "bangordailynews.bsky.social",
+          "postText": "But he won't inherit outgoing U.S. Sen. Susan Collins' perch on the Appropriations Committee. www.bangordailynews.com/2026/12/29/p...",
+          "createdAt": "2026-12-29T17:12:07.208Z",
+          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n5t5lxwn5v2t",
+          "sentiment": -0.3
+        },
         {
           "id": "b64d795783ff383127499ecb4d69fb1599fef5a15edb18df3f5bf3c74f46cb58",
           "authorHandle": "digitalwarrior.bsky.social",
@@ -89,14 +97,6 @@
           "createdAt": "2026-12-28T18:13:05.210Z",
           "uri": "at://did:plc:ftcgt7icscsracnx4k6r6ggu/app.bsky.feed.post/3n5qqk2ghk62o",
           "sentiment": 1
-        },
-        {
-          "id": "45b512f2e6909b2beae7804ea189936c9b182a598aac55a9b42dcdb515ae9344",
-          "authorHandle": "prospect.org.web.brid.gy",
-          "postText": "",
-          "createdAt": "2026-12-28T10:15:00.000Z",
-          "uri": "at://did:plc:rzseozdx6tr7pm2unraf2wnu/app.bsky.feed.post/3n5rnn6d6va42",
-          "sentiment": null
         }
       ],
       "youtube": [],
@@ -141,15 +141,15 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": -0.22560000000000002,
+      "overallSentiment": -0.1768,
       "newsSentiment": 0,
-      "socialSentiment": -0.45120000000000005,
+      "socialSentiment": -0.3536,
       "youtubeSentiment": null,
       "mentions": {
         "news": 3,
-        "social": 3,
+        "social": 1,
         "youtube": 0,
-        "total": 6
+        "total": 4
       },
       "news": [
         {
@@ -188,22 +188,6 @@
           "createdAt": "2026-12-29T01:32:03.200Z",
           "uri": "at://did:plc:hg2ze5ko6li6rj6v2aw6szr5/app.bsky.feed.post/3n5rj2yaq222y",
           "sentiment": -0.3536
-        },
-        {
-          "id": "863608a343ecbcdeb1fa443f637d329b6ecc2356b78b27aee6e7ade79178533e",
-          "authorHandle": "scottcuddy.bsky.social",
-          "postText": "Paul LePage, my Rep for ME-CD 2, is utterly irrelevant. \nHe doesn't have the political skill to work across the aisle, and as an R in an overwhelmingly Democratic Congress, no one needs his vote on anything, so he has no leverage.\n\nwww.bangordailynews.com/2026/12/28/p...",
-          "createdAt": "2026-12-28T17:13:58.254Z",
-          "uri": "at://did:plc:y3vcp36iw4pn6vmvdqsbebu4/app.bsky.feed.post/3n5qnadqjic2m",
-          "sentiment": -1
-        },
-        {
-          "id": "b68da6e1ed89b2710b4868406988daaedf95551315208ea0e81fd042f2e455c2",
-          "authorHandle": "bangordailynews.bsky.social",
-          "postText": "“If it’s pro-Maine, I’m going to be all over it and fight,” Paul LePage said. www.bangordailynews.com/2026/12/28/p...",
-          "createdAt": "2026-12-28T12:17:01.972Z",
-          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n5q4nfobil23",
-          "sentiment": 0
         }
       ],
       "youtube": []
@@ -211,15 +195,15 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.09999999999999999,
+      "overallSentiment": 0.15,
       "newsSentiment": null,
-      "socialSentiment": 0.09999999999999999,
+      "socialSentiment": 0.15,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 3,
+        "social": 2,
         "youtube": 0,
-        "total": 3
+        "total": 2
       },
       "news": [],
       "social": [
@@ -238,14 +222,6 @@
           "createdAt": "2026-12-28T18:45:50.349668+00:00",
           "uri": "at://did:plc:dtg2oeh4jj3lmbcxyxl6nm34/app.bsky.feed.post/3n5qsemlgga2y",
           "sentiment": 0.3
-        },
-        {
-          "id": "c0aa695dec9de8b68b645503fb6839d860beb91298e02c5224e6a4924ebd4f34",
-          "authorHandle": "radicalruss.com",
-          "postText": "FOUR. Rep. Chellie Pingree (D-ME1)\n\nbsky.app/profile/ping...",
-          "createdAt": "2026-12-28T16:43:00.806Z",
-          "uri": "at://did:plc:a4xtkf465xokefjsvlwtocd2/app.bsky.feed.post/3n5qliydqfk2l",
-          "sentiment": 0
         }
       ],
       "youtube": []
@@ -253,15 +229,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.25555555555555554,
+      "overallSentiment": -0.26875,
       "newsSentiment": -0.1,
-      "socialSentiment": -0.4111111111111111,
+      "socialSentiment": -0.4375,
       "youtubeSentiment": null,
       "mentions": {
         "news": 1,
-        "social": 9,
+        "social": 8,
         "youtube": 0,
-        "total": 10
+        "total": 9
       },
       "news": [
         {
@@ -275,6 +251,22 @@
         }
       ],
       "social": [
+        {
+          "id": "64469c8886dd12a180a605acf58e739cdc5783c4c30025af0b1843d0dcdaa576",
+          "authorHandle": "sg1954.bsky.social",
+          "postText": "2. In the Senate, December 20: Jack Reed and Sheldon Whitehouse (D-R.I.), John Fetterman (D-Pa.), Jeanne Shaheen (D-N.H.) and Angus King (I-Maine) voted to move ahead on a $1.15 trillion defense bill, without the Iran war limits their party was holding out for. It fell four votes short.",
+          "createdAt": "2026-12-29T15:15:31.158Z",
+          "uri": "at://did:plc:klpscxolozwe7ujgebhhj5dr/app.bsky.feed.post/3n5sx3hefoc2y",
+          "sentiment": 0
+        },
+        {
+          "id": "4cc0ac40f5cc6f754d11628caf4d04b9293b10c568eedb0d2c8f4c4df8641809",
+          "authorHandle": "lifeinwisconsin.bsky.social",
+          "postText": "Not 56 D Senators. 54. 2 independents. Bernie Sanders and Angus King. \n\nKing voted to convict Trump previously; he probably would again. \n\nBut the idea that he would automatically also do so with Vance? Dubious.",
+          "createdAt": "2026-12-29T10:57:08.374Z",
+          "uri": "at://did:plc:3x3l6f7e3e5qyfx6ew3b2m36/app.bsky.feed.post/3n5singqikc2r",
+          "sentiment": 0
+        },
         {
           "id": "8684dee6e8f1cf9bbe9e80a8fa0535cb68a200c926128d20684f99ce3427bee8",
           "authorHandle": "flatline42.bsky.social",
@@ -322,30 +314,6 @@
           "createdAt": "2026-12-28T17:50:58.158Z",
           "uri": "at://did:plc:756feyrtjuxvtan5mmwrpowl/app.bsky.feed.post/3n5qpcispg22x",
           "sentiment": 0.7
-        },
-        {
-          "id": "1c650e043ec0b37081f2ba3196f37057407ffb2b228a33b49ecd86835c56ab1a",
-          "authorHandle": "bangordailynews.bsky.social",
-          "postText": "U.S. Sen. Angus King called the Trump administration's airstrikes a \"lawless attack\" against Cuba. www.bangordailynews.com/2026/12/28/p...",
-          "createdAt": "2026-12-28T16:11:57.086Z",
-          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n5qjrho7bi2w",
-          "sentiment": -0.8
-        },
-        {
-          "id": "a5653bf572f7786ca16e6e3ed72bce247537dab88c4f31e46b2146e606249f7b",
-          "authorHandle": "jk-myhumbleopinion.bsky.social",
-          "postText": "Trump Has Attacked Havana. Canada Must Speak Out.\nopen.substack.com/pub/charliea...",
-          "createdAt": "2026-12-28T13:28:49.307Z",
-          "uri": "at://did:plc:snqimgngx3lh2gtexujqb74v/app.bsky.feed.post/3n5qanqm7fs2o",
-          "sentiment": 0
-        },
-        {
-          "id": "0abd3e328f9bc9abe5ad332acaf9b928cc2ae485ed85e88c4a28f3dd0d14311d",
-          "authorHandle": "steveosullivan.bsky.social",
-          "postText": "9, when Independents (Bernie Sanders and Angus King) are added to 55 Dems. 9 cowardly Trump lickspittles, though.",
-          "createdAt": "2026-12-28T11:08:29.018Z",
-          "uri": "at://did:plc:r6slhezbhkcsx5m3gnzsp5ma/app.bsky.feed.post/3n5pyssfgv22e",
-          "sentiment": 0.6
         }
       ],
       "youtube": []
