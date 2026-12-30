@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-30T19:48:14.555Z",
+  "lastUpdated": "2026-12-30T23:39:05.537Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.05317460317460318,
+      "overallSentiment": -0.08095238095238096,
       "newsSentiment": 0.007142857142857137,
-      "socialSentiment": 0.08333333333333333,
+      "socialSentiment": 0,
       "mentions": {
         "news": 14,
-        "social": 24,
+        "social": 20,
         "youtube": 4,
-        "total": 42
+        "total": 38
       },
       "news": [
         {
@@ -144,6 +144,102 @@
       ],
       "social": [
         {
+          "id": "8a63bfb466622d6e4707ab43edd3da1d8dd81975781bbbe8f11e188aa4e68db9",
+          "authorHandle": "johns61.bsky.social",
+          "postText": "open.substack.com/pub/cmarmita...",
+          "createdAt": "2026-12-30T23:25:53.808Z",
+          "uri": "at://did:plc:vqudqgornsa777z6fwyonwja/app.bsky.feed.post/3n5wcxagoos26",
+          "sentiment": -1
+        },
+        {
+          "id": "5a3a7b0d9bb1722c1a0650fceac531849b8377aa6549b3ffb2fc6063f37519bd",
+          "authorHandle": "christopherarmitage.com",
+          "postText": "Everything You (Probably) Didn’t Know About Troy Jackson, the Logger Who Unseated Susan Collins\n\nhttps://newsletter.theexistentialistrepublic.com/p/troy-jackson-everything-you-didnt-know",
+          "createdAt": "2026-12-30T23:07:54.140651Z",
+          "uri": "at://did:plc:ldihi6lzyab5t5skehazwuoi/app.bsky.feed.post/3n5wbx2zgi42m",
+          "sentiment": 0
+        },
+        {
+          "id": "f3151776aae0e7e6042275bc6dc16bf7ee42e5fd0fafd317c77b0f3d8495d493",
+          "authorHandle": "fdm2.bsky.social",
+          "postText": "Likewise, there’s no indication that Troy Jackson requested Foreign Affairs, and he received three out of his four top committee requests, including two Class A committees.\n\nGrossly, Khanna’s statement seemingly implies that, despite any record to the contrary, if a senator does not demand the",
+          "createdAt": "2026-12-30T23:04:01.582Z",
+          "uri": "at://did:plc:s437beknmp65bo5jblizzoy6/app.bsky.feed.post/3n5wbq5toc32p",
+          "sentiment": 0
+        },
+        {
+          "id": "c7a4b9d53bdc92082d9aaf3ace2222f5abe94945edee884d41aac5e82c7668f5",
+          "authorHandle": "terpsichorecmlos.bsky.social",
+          "postText": "open.substack.com/pub/cmarmita...",
+          "createdAt": "2026-12-30T23:02:31.621Z",
+          "uri": "at://did:plc:zngkeuqz6d6qsc65kfsmxqlt/app.bsky.feed.post/3n5wbnh7egc2y",
+          "sentiment": -1
+        },
+        {
+          "id": "d2aa4705f8e68bd19cb8f286f62792e3eaa95a0a5f4b88f7eea727a33c4a369b",
+          "authorHandle": "hawknrollsongbird.bsky.social",
+          "postText": "The Existentialist Republic by Christopher Armitage TAKE ACTION!\n\nEverything You (Probably) Didn’t Know About Troy Jackson, the Logger Who Unseated Susan Collins\nopen.substack.com/pub/cmarmita...",
+          "createdAt": "2026-12-30T22:45:50.992Z",
+          "uri": "at://did:plc:5o2acmsdiufwhubmd34kwyii/app.bsky.feed.post/3n5wapmwlo22d",
+          "sentiment": 0
+        },
+        {
+          "id": "3d267ef1d81da91055eb729c589649cd9677176c8dab5daef8464fc68ff4ef85",
+          "authorHandle": "periwinklerose.bsky.social",
+          "postText": "Imitation of Life \n\nstarring Lana Turner, Sandra Dee, Juanita Moore, Troy Donahue, Mahalia Jackson (first time I saw her sing) and Robert Alda (Alan Alda’s DAD!😳)",
+          "createdAt": "2026-12-30T21:47:35.754Z",
+          "uri": "at://did:plc:fnylupnjo7xp4gkrmxdbznab/app.bsky.feed.post/3n5w5hhmhb22u",
+          "sentiment": -1
+        },
+        {
+          "id": "3f9a759805ae4348bdb0b4342a7a5368b3859435c3ddb1205394a61f994f8f87",
+          "authorHandle": "ptcontagion.bsky.social",
+          "postText": "None of the incoming Senators who called out the genocide in Gaza…\n\nAbdul El Sayed…Peggy Flanagan…Troy Jackson…Were appointed to Foreign Affairs…Armed Services…Intelligence Committees…\n\nYou want to stop the wars in Iran, Cuba, Gaza, Yemen?!…\nCall & tell them!…Put anti-war voices on these committees.",
+          "createdAt": "2026-12-30T20:28:56.852Z",
+          "uri": "at://did:plc:zrp6vyq3stfe5zow5rxanrmw/app.bsky.feed.post/3n5vz2td3hc2e",
+          "sentiment": 0
+        },
+        {
+          "id": "353b7fa6f63355f6b0674eb55dc5eecc8f7ad482fc110f9f0ee4734c48e94bfe",
+          "authorHandle": "libraonfire.bsky.social",
+          "postText": ".\n\nNone of the incoming Senators who called out the genocide in Gaza \n\nAbdul ElSayed , Peggy Lanagan, or Troy Jackson were appointed to the Foreign Affairs, Armed Services or Intelligence Committees.\nServing on House Armed Services Committee\n\nPut real anti-war voices on these committees.\n\n.",
+          "createdAt": "2026-12-30T20:25:23.232Z",
+          "uri": "at://did:plc:vyddatz54lnkex3w7kamvb5n/app.bsky.feed.post/3n5vyuhlrc22c",
+          "sentiment": 0
+        },
+        {
+          "id": "db7747a961b755c22368f638310723f7508b5a6e6fed7682969d4cd1b35f8d19",
+          "authorHandle": "dyerfineart.com",
+          "postText": "fuck schumer and jefferies both\n@rokhanna.bsky.social \nThey are republican lite leaders\n\n\"None of the incoming Senators who called out the genocide in Gaza (Abdul El-Sayed, Peggy Flanagan, or Troy Jackson) were appointed to the Foreign Affairs, Armed Services or Intelligence Committees.",
+          "createdAt": "2026-12-30T20:19:39.735Z",
+          "uri": "at://did:plc:akfgnn6xwkfkj2hgqm74k5h3/app.bsky.feed.post/3n5vyk7zfqk2e",
+          "sentiment": 0
+        },
+        {
+          "id": "a3d43415be754a681b31a3ec41bcb6205f1cb2b289bb5445ec18337cb35a0905",
+          "authorHandle": "buttahflyk.bsky.social",
+          "postText": "Per @rokhanna.bsky.social:\n\"You want to stop the wars in Iran, Cuba, Gaza, Yemen? Put real anti-war voices on these committees.\"",
+          "createdAt": "2026-12-30T19:23:30.173Z",
+          "uri": "at://did:plc:2wckn7xka2wgv5lbm2f3w67z/app.bsky.feed.post/3n5vvfskhvk2e",
+          "sentiment": 0
+        },
+        {
+          "id": "d3b59ab35e6afc023cc24914c4b9147dc10db35962722791f9aa2d78ab421218",
+          "authorHandle": "kimtothej.bsky.social",
+          "postText": "Troy Jackson \nRoy Cooper",
+          "createdAt": "2026-12-30T18:44:42.230Z",
+          "uri": "at://did:plc:3uobajf3cy3uqh43n55zsoiu/app.bsky.feed.post/3n5vtaggzbk2z",
+          "sentiment": 0
+        },
+        {
+          "id": "eb3a934754912f716bf4b85e3b33e4b6fbab99caf63bcc109c011ec463dc12ba",
+          "authorHandle": "elitegrifters.bsky.social",
+          "postText": "Abdul El-Sayed is only reported to have requested to be on one of those committees. Peggy Flanagan and Troy Jackson don't seem to have been reported to have requested any of those committees.\n\nShould they have been put on committees they didn't want to be on?",
+          "createdAt": "2026-12-30T18:22:42.060Z",
+          "uri": "at://did:plc:6mgiqkco2khv7hzmf6hixvdy/app.bsky.feed.post/3n5vrz3glrs2e",
+          "sentiment": 0
+        },
+        {
           "id": "98ffc39c49edf556960aac8c1cd518ffc15fe4f919d058ba6d8f3acd6a8d7d50",
           "authorHandle": "rokhanna.bsky.social",
           "postText": "None of the incoming Senators who called out the genocide in Gaza (Abdul El-Sayed, Peggy Flanagan, or Troy Jackson) were appointed to the Foreign Affairs, Armed Services or Intelligence Committees.",
@@ -206,134 +302,6 @@
           "createdAt": "2026-12-30T00:00:57.971Z",
           "uri": "at://did:plc:ahoqpi2dwsq7s7iddowxdzwh/app.bsky.feed.post/3n5tugznwds2v",
           "sentiment": 0
-        },
-        {
-          "id": "1a68787788d20a79cfb9c74f881f17f9d33e8de1a496bc0579705c3eba0d1b9f",
-          "authorHandle": "commerce.senate.gov",
-          "postText": "Welcome Senator-Elect Troy Jackson to the Commerce Committee!",
-          "createdAt": "2026-12-29T23:20:47.811Z",
-          "uri": "at://did:plc:t4c5rtvmoxneuvwo5wzpcus5/app.bsky.feed.post/3n5ts7okb622o",
-          "sentiment": 1
-        },
-        {
-          "id": "cbf97fe1f130b74453ecfa6c99930d6d2aedc1c4468797b2b0e56b3f189ec603",
-          "authorHandle": "pinetreeactivism.org",
-          "postText": "Read the thread. @pierceah66.bsky.social mentions Maine Senator-elect Troy Jackson as a good example.\n\nThere's a lot more to the process and choices than one might imagine. AOC has mentioned this a bunch in talking about her freshman experiences.\n\n#MEpolitics",
-          "createdAt": "2026-12-29T23:13:48.149Z",
-          "uri": "at://did:plc:dw4dtjqgp77v7wabugthvy2c/app.bsky.feed.post/3n5trsowmcc2g",
-          "sentiment": 0
-        },
-        {
-          "id": "2232e48b3e0fe898e01b71537a4e2cae2a875b1f91247be2bfe7c8210df949a9",
-          "authorHandle": "tuckerinmaine.bsky.social",
-          "postText": "Looks like I was wrong. They will both be there if this list is correct.\n\nVA Committee\nRichard Blumenthal – chair\nPatty Murray\nBernie Sanders (I-Vermont)\nMazie Hirono\nMaggie Hassan\nAngus King (I-Maine)\nTammy Duckworth \nRuben Gallego \nElissa Slotkin \nChris Pappas\nTroy Jackson (Maine)",
-          "createdAt": "2026-12-29T22:05:03.668Z",
-          "uri": "at://did:plc:5yst2fnopfji75glotsxoniy/app.bsky.feed.post/3n5tnxrjgt22g",
-          "sentiment": 0
-        },
-        {
-          "id": "83f99db95eff941c6899cbbe9765d6e41b44cec04cacd5808504b62dfa484fd7",
-          "authorHandle": "pierceah66.bsky.social",
-          "postText": "An example of how this might play out is:\n\nTroy Jackson publicly wanted Appropriations. He didn’t get it. He instead got multiple committees, but among those he got EPW & Commerce. EPW will have jurisdiction re roads & bridges he’d want $ for anyway, & Commerce will help the lobstermen & fisheries.",
-          "createdAt": "2026-12-29T21:45:59.437Z",
-          "uri": "at://did:plc:ktc7mkfqnint7hmviye6wizr/app.bsky.feed.post/3n5tmvocbqd2m",
-          "sentiment": 0
-        },
-        {
-          "id": "3d24f06c52f661ed2c11efc94108778a3872e6234f61eaa4ea7e94caa4cfa545",
-          "authorHandle": "jasonswritings.bsky.social",
-          "postText": "They ruined it and I agree but I'm happy that Troy Jackson won in the end. Second best possible outcome. I'm totally good with it though.",
-          "createdAt": "2026-12-29T21:39:19.793Z",
-          "uri": "at://did:plc:st75mstqwygzrd6723rac5xe/app.bsky.feed.post/3n5tmjr63g227",
-          "sentiment": 1
-        },
-        {
-          "id": "e0eacf523705bd66cef09d7efca67028f40801f9198686e4bf043b63346e7a94",
-          "authorHandle": "leftistjew.bsky.social",
-          "postText": "This is why we need far more “regular people” and not nepotism over and over again via political family dynasties \n\nWe need far more waitresses and bartenders and laborers in Congress \n\nI’m excited for Troy Jackson and AOC to get to it in 2027",
-          "createdAt": "2026-12-29T21:08:13.057Z",
-          "uri": "at://did:plc:z4mb76yc4f4tkdqqpbe5iigm/app.bsky.feed.post/3n5tks4vt222q",
-          "sentiment": 1
-        },
-        {
-          "id": "4ce816d488e6a5b162b1e361595ac54ddde49fd3ea62357a688618971593266a",
-          "authorHandle": "lmariev.bsky.social",
-          "postText": "Troy Jackson announced on Tuesday that he will serve on four Senate committees. \n\nHe is set to serve on the committees for Banking, Housing, and Urban Affairs; Commerce, Science, and Transportation; Environment and Public Works; and Veterans’ Affairs. \n\nshare.google/EhjXB3N40VhT...",
-          "createdAt": "2026-12-29T20:33:59.542Z",
-          "uri": "at://did:plc:dys5x2lmkoat7zs3wzh7bzly/app.bsky.feed.post/3n5tiuwjkbk2v",
-          "sentiment": 0
-        },
-        {
-          "id": "91a7bd9817ddfb69c3b6f0b29adf6a3c43ef0dd93ecb58d9c681abb245ad0db6",
-          "authorHandle": "hccmal.bsky.social",
-          "postText": "U.S. Sen.-elect Troy Jackson will serve on five committees: banking, housing and urban affairs; environment and public works; commerce, science and transportation; veterans’ affairs; and Congress’ Joint Economic Committee, he announced Tuesday.",
-          "createdAt": "2026-12-29T20:12:45.066Z",
-          "uri": "at://did:plc:ydzttq5bh33v6mco6jhxzv4o/app.bsky.feed.post/3n5thox3msk2z",
-          "sentiment": 0
-        },
-        {
-          "id": "0f68ccb38b5b9a9f6068dde6ba3996008f1043da2d7000bc9f622526d49e7b02",
-          "authorHandle": "hccmal.bsky.social",
-          "postText": "For the first time in more than 15 years, Maine will not have a senator on the Appropriations Committee.",
-          "createdAt": "2026-12-29T20:12:20.590Z",
-          "uri": "at://did:plc:ydzttq5bh33v6mco6jhxzv4o/app.bsky.feed.post/3n5tho7qohk2z",
-          "sentiment": 0
-        },
-        {
-          "id": "c917216e878adae080a40109f88ab597eb1daa57b7bb94fd8d05771dfc6c9341",
-          "authorHandle": "theworldeternal.bsky.social",
-          "postText": "Troy Jackson not on HELP is complete bullshit. Schumer nerfing him so hard",
-          "createdAt": "2026-12-29T19:28:38.173Z",
-          "uri": "at://did:plc:iq7p6evwy5aqfkwsoagvsj3b/app.bsky.feed.post/3n5tfa2sybc2l",
-          "sentiment": -1
-        },
-        {
-          "id": "dc64314220cf968c50a4e1c4f486b369c4a750cfe3ac24692c5ee0513d8c6f5c",
-          "authorHandle": "sammyb1996.bsky.social",
-          "postText": "Adam Hamilton (KS): Agriculture, Foreign Relations, Intelligence, Budget\n\n- Troy Jackson (ME): Banking, Commerce, EPW, Joint Economic, Veterans’ Affairs\n\n- Scott Colom (MS): Agriculture, Appropriations, HSGAC, Small Business\n\n- Annie Andrews (SC): Commerce, Energy, HELP, Rules, Small Business",
-          "createdAt": "2026-12-29T19:02:46.059Z",
-          "uri": "at://did:plc:eivx24av6t57wrdyhv637wg4/app.bsky.feed.post/3n5tdrsm32k27",
-          "sentiment": 0
-        },
-        {
-          "id": "f989c851571ee2f994bf795895d4496bfb6942e2a9d42cc64a5c0eab7ddf7074",
-          "authorHandle": "whatissomerville.bsky.social",
-          "postText": "There's something broken in the dem communication class that I think is really evident in the Troy Jackson boba ad. It should never have been an idea that made it beyond the 'floating ideas' stage. Taking a step back, I'm sure that even his staffers responsible would agree if given another chance.",
-          "createdAt": "2026-12-29T18:46:51.956Z",
-          "uri": "at://did:plc:jebns37nnxqiqdj4nequar5r/app.bsky.feed.post/3n5tcvewpzx2r",
-          "sentiment": -1
-        },
-        {
-          "id": "2e84c3b17f31d7997e8659347a57e289bbd4d2ba69322b9b03910b5fad6c8f32",
-          "authorHandle": "whatissomerville.bsky.social",
-          "postText": "At least if working well is narrowly defined as engagement.\n\nBut in the context of the Maine senate race, in the context of who Troy Jackson is/was as a person, and other tangible, somewhat self-evident ways, it was a bad ad. Really stupid.\n\nAnd what we all had a laugh about was that it was OBVIOUS.",
-          "createdAt": "2026-12-29T18:46:51.955Z",
-          "uri": "at://did:plc:jebns37nnxqiqdj4nequar5r/app.bsky.feed.post/3n5tcvewpzw2r",
-          "sentiment": -1
-        },
-        {
-          "id": "59ee120d8661b530b43e62d40266bfd83248c5716901bce5cfa6670ae253c64b",
-          "authorHandle": "whatissomerville.bsky.social",
-          "postText": "In my circles, a lot of ex-coworkers and peers had a good chuckle at the Troy Jackson boba tea ad of this last election cycle. If you haven't seen it, check it out!\n\nIt's an obviously BAD communication product, but it might be something that his consultants' experience tells them WILL work well.",
-          "createdAt": "2026-12-29T18:46:51.954Z",
-          "uri": "at://did:plc:jebns37nnxqiqdj4nequar5r/app.bsky.feed.post/3n5tcvewpzv2r",
-          "sentiment": 0
-        },
-        {
-          "id": "4539bf52de3a54faee9b7128f52431a1f3c5f635e9f3ae7e2565299cbc4264bb",
-          "authorHandle": "rsouissivibes.bsky.social",
-          "postText": "El Sayed under performed almost every other Senate candidate who won with the exception I think of Troy Jackson, even Angie Nixon performed better than him and she lost.",
-          "createdAt": "2026-12-29T18:38:49.372Z",
-          "uri": "at://did:plc:gwgfvifpqb3xwwvhu5xmz7ji/app.bsky.feed.post/3n5tcgyhwec2o",
-          "sentiment": -1
-        },
-        {
-          "id": "a37b43af6e11af934e74ff5879d8bba8cc78e9d8914e5d4670a79fd26eae36a2",
-          "authorHandle": "scrimmins.bsky.social",
-          "postText": "Heads up Maine.\n#MePolitics\n\nU.S. Sen.-elect Troy Jackson will serve on four committees: banking, housing and urban affairs; \nenvironment and public works; commerce, science and transportation; \nand \nveterans’ affairs, \n\nhe announced Tuesday.",
-          "createdAt": "2026-12-29T18:14:57.032Z",
-          "uri": "at://did:plc:qzz33oljgvgvkw7cgdwmdxd4/app.bsky.feed.post/3n5tb4cidu22m",
-          "sentiment": 0
         }
       ],
       "youtube": [
@@ -383,15 +351,15 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": -0.012500000000000011,
+      "overallSentiment": -0.1,
       "newsSentiment": -0.375,
-      "socialSentiment": 0.35,
+      "socialSentiment": 0.175,
       "youtubeSentiment": null,
       "mentions": {
         "news": 4,
-        "social": 2,
+        "social": 4,
         "youtube": 0,
-        "total": 6
+        "total": 8
       },
       "news": [
         {
@@ -432,6 +400,22 @@
         }
       ],
       "social": [
+        {
+          "id": "6ee170712f6e69f91358ad611060fbfbc2a8cc2937e7ed9922d97112b56af0e2",
+          "authorHandle": "dinfontay.com",
+          "postText": "\"If Kleban is confirmed by the Maine Senate, managing the Department of Economic and Community Development would be his first job in government.\"",
+          "createdAt": "2026-12-30T21:06:39.709Z",
+          "uri": "at://did:plc:7keeiuhmqfxim42c6tibwvzw/app.bsky.feed.post/3n5w36bdsv22n",
+          "sentiment": -0.1
+        },
+        {
+          "id": "bc16851b01251e925ebb3a2a2ccf462ad733e8603043a5e931514f55c6f422cc",
+          "authorHandle": "pressherald.com",
+          "postText": "Maine Beer Co. founder tapped to lead economic development agency",
+          "createdAt": "2026-12-30T18:50:42+00:00",
+          "uri": "at://did:plc:d5o3s6f5eynrmd2r74voih2t/app.bsky.feed.post/3n5vtl6me4p26",
+          "sentiment": 0.1
+        },
         {
           "id": "6504f4505a2f37c03512c82b83de415b5592670845239eb20ecbd7960f32211d",
           "authorHandle": "bangordailynews.bsky.social",
@@ -481,18 +465,26 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": 0.6,
+      "overallSentiment": 0.3,
       "newsSentiment": null,
-      "socialSentiment": 0.6,
+      "socialSentiment": 0.3,
       "youtubeSentiment": null,
       "mentions": {
         "news": 0,
-        "social": 1,
+        "social": 2,
         "youtube": 0,
-        "total": 1
+        "total": 2
       },
       "news": [],
       "social": [
+        {
+          "id": "340beb2b51a9718059479a21a27a6ae99347115d6418181167f13d213898454d",
+          "authorHandle": "siriusxmprog.bsky.social",
+          "postText": "‼️On Today's @msignorile.bsky.social Show‼️\n\nRet. US Army Maj. Gen. Randy Manner\n@jonathanlarsen.bsky.social of  The F***ing News\nUS Rep. Chellie Pingree (D-ME 1) @pingree.house.gov \n\n🔊Listen Here: Signorile.com\n\n📞Join the Conversation: (866) 997-4748",
+          "createdAt": "2026-12-30T20:22:25.266Z",
+          "uri": "at://did:plc:bu7hm2jtwz33j764pubmvdcd/app.bsky.feed.post/3n5vyp5uv7c2q",
+          "sentiment": 0
+        },
         {
           "id": "d7199adfcb0965e1cfa00f16862836af647fc6de020800a54d08e3f9ec52638d",
           "authorHandle": "iwillsurvive6.bsky.social",
@@ -507,15 +499,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.31346153846153846,
+      "overallSentiment": -0.26896551724137935,
       "newsSentiment": 0,
-      "socialSentiment": -0.6269230769230769,
+      "socialSentiment": -0.5379310344827587,
       "youtubeSentiment": null,
       "mentions": {
         "news": 3,
-        "social": 26,
+        "social": 29,
         "youtube": 0,
-        "total": 29
+        "total": 32
       },
       "news": [
         {
@@ -547,6 +539,54 @@
         }
       ],
       "social": [
+        {
+          "id": "f1fe915a1b4012192da9010ddbb474ccb1d627b3e1c4ea5cac39a0788baf4a92",
+          "authorHandle": "smlong.bsky.social",
+          "postText": "As a Masshole living in Maine, this  internal kerfuffle is nothing. Try being a constituent of Susan Collins and Angus King. A bad democrat is a million times better than an average Republican. Where is the line between Healy and Romney/Weld?",
+          "createdAt": "2026-12-30T22:38:21.515Z",
+          "uri": "at://did:plc:we6sqd62gnmgdvsrnj7ibtnh/app.bsky.feed.post/3n5wacabob22e",
+          "sentiment": 0.7
+        },
+        {
+          "id": "b3867c94c1b5a74b8e7207cafa85515f7398ecef737847d6c3bf60b8af449ec3",
+          "authorHandle": "pierceah66.bsky.social",
+          "postText": "The 15 Democrats who will be on Senate Armed Services are:\n\nJack Reed (Chair)\nKirsten Gillibrand\nRichard Blumenthal\nMazie Hirono\nTim Kaine\nAngus King\nElizabeth Warren\nTammy Duckworth\nJacky Rosen\nMark Kelly\nElissa Slotkin\nAngela Alsobrooks\nRoy Cooper\nJames Talarico\nKelly Morrison",
+          "createdAt": "2026-12-30T22:02:31.400Z",
+          "uri": "at://did:plc:ktc7mkfqnint7hmviye6wizr/app.bsky.feed.post/3n5w6c5rsas2f",
+          "sentiment": 0
+        },
+        {
+          "id": "525107995dae152098de88957144d070421483c4ead8dbc8c0e994ac33b85ff5",
+          "authorHandle": "xicanodekcenmke.bsky.social",
+          "postText": "Most unmistakable: The Edge. I saw many people in the comments mention Santana, and I agree he's unmistakable. Other unique - unmistakable - sounds: Stanley Jordan, Angus Young, Vernon Reid, Jimi, Ernie Isley, David Gilmour, BB King, Randy Rhoads, Sister Rosetta Tharpe, and Robert Johnson.",
+          "createdAt": "2026-12-30T21:47:19.116Z",
+          "uri": "at://did:plc:zfehiklyypsf4s6j73ncvwdq/app.bsky.feed.post/3n5w5gxqmbs2v",
+          "sentiment": 0
+        },
+        {
+          "id": "ed20c71d1665b5055d0d1f7204270bae1c3bc8993470bd7e83435341d2804086",
+          "authorHandle": "dragonfliezzz.bsky.social",
+          "postText": "youtu.be/18Xl-0TcgrM?...",
+          "createdAt": "2026-12-30T20:14:18.781Z",
+          "uri": "at://did:plc:njvplj332axf3i6kwdct24wm/app.bsky.feed.post/3n5vyanwcf22g",
+          "sentiment": 0
+        },
+        {
+          "id": "8e71334533566138a8d41e5f1c0ab5e436d5b58c892e50d0e76c5b8d6a24e9cd",
+          "authorHandle": "leilaknight.bsky.social",
+          "postText": "LOL - TREASON KING NAILED BY THE COURT- cowboys guy with the big mouth who wants to separate (Alberta)is the thiefs in chief himself!!  @mark-carney.bsky.social @noofieninja.bsky.social @canada-dry.bsky.social @teamcanadaforever.bsky.social @resist-fascism-ca.bsky.social\nyoutube.com/watch?v=18Xl...",
+          "createdAt": "2026-12-30T19:47:33.384Z",
+          "uri": "at://did:plc:jwhawyjxfpq3zcuucydeghc4/app.bsky.feed.post/3n5vwqsvksk2b",
+          "sentiment": 0
+        },
+        {
+          "id": "d2d9bdbfe21cb19b961fcd4beff6e239d5d0cb78a92f8302d7eaf88381eef081",
+          "authorHandle": "forest797.bsky.social",
+          "postText": "youtu.be/18Xl-0TcgrM",
+          "createdAt": "2026-12-30T19:22:55.793Z",
+          "uri": "at://did:plc:kzqh7rcfky4kmr4c63yougt5/app.bsky.feed.post/3n5vverqxw22w",
+          "sentiment": 0
+        },
         {
           "id": "3e1710cc6aa5d076e9998d9834b9e0c64730b6a1e7181913b2d3e74180322d6c",
           "authorHandle": "1whiteraven06.bsky.social",
@@ -730,30 +770,6 @@
           "createdAt": "2026-12-29T23:57:26.548Z",
           "uri": "at://did:plc:u33bctctk5x4gp66gbvozp65/app.bsky.feed.post/3n5tuapzsl22c",
           "sentiment": -0.3
-        },
-        {
-          "id": "77be08886df1bf33288226dd53e37a40a990eef994d8d797c0166c1624bf1db2",
-          "authorHandle": "chrissysea.bsky.social",
-          "postText": "Democrats who voted for Schumer:\nT.Baldwin\nA. Alsobrooks\nR. Blumenthal\nC. C. Masto\nK. Gillibrand\nR. Gallego\nM. Hirono\nMark Kelly\nJ. Rosen\nB. Schatz\nT. Kaine\nS. Colom\nA. Andrews\nAngus King (independent)\nMark Warner (backed him publicly before the vote)\nJack Reed (backed him publicly before the vote)",
-          "createdAt": "2026-12-29T22:20:54.047Z",
-          "uri": "at://did:plc:m7sa6jbzph2ln7a23ncy5g7f/app.bsky.feed.post/3n5tou3upcs2j",
-          "sentiment": 0
-        },
-        {
-          "id": "f871eb123ee2615c34bba4901dcbfe0d100ccc4e5c1e68a62704e5171e7f9540",
-          "authorHandle": "chrissysea.bsky.social",
-          "postText": "Democrats who voted for Schumer:\nT.Baldwin\nA. Alsobrooks\nR. Blumenthal\nC. C. Masto\nK. Gillibrand\nR. Gallego\nM. Hirono\nMark Kelly\nJ. Rosen\nB. Schatz\nT. Kaine\nS. Colom\nA. Andrews\nAngus King (independent)\nMark Warner (backed him publicly before the vote)\nJack Reed (backed him publicly before the vote)",
-          "createdAt": "2026-12-29T22:20:28.366Z",
-          "uri": "at://did:plc:m7sa6jbzph2ln7a23ncy5g7f/app.bsky.feed.post/3n5totdey7k2j",
-          "sentiment": 0
-        },
-        {
-          "id": "3d5f640fc055ec8b9899f42c18cfba09d0572c168222b56fde892e07e37fe407",
-          "authorHandle": "tuckerinmaine.bsky.social",
-          "postText": "Looks like I was wrong. They will both be there if this list is correct.\n\nVA Committee\nRichard Blumenthal – chair\nPatty Murray\nBernie Sanders (I-Vermont)\nMazie Hirono\nMaggie Hassan\nAngus King (I-Maine)\nTammy Duckworth \nRuben Gallego \nElissa Slotkin \nChris Pappas\nTroy Jackson (Maine)",
-          "createdAt": "2026-12-29T22:05:03.668Z",
-          "uri": "at://did:plc:5yst2fnopfji75glotsxoniy/app.bsky.feed.post/3n5tnxrjgt22g",
-          "sentiment": 0
         }
       ],
       "youtube": []
