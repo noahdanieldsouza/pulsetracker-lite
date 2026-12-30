@@ -1,20 +1,147 @@
 {
-  "lastUpdated": "2026-12-30T18:09:13.479Z",
+  "lastUpdated": "2026-12-30T19:06:13.452Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.4583333333333333,
-      "newsSentiment": null,
+      "overallSentiment": -0.30317460317460315,
+      "newsSentiment": 0.007142857142857137,
       "socialSentiment": 0.08333333333333333,
       "mentions": {
-        "news": 0,
+        "news": 14,
         "social": 24,
         "youtube": 3,
-        "total": 27
+        "total": 41
       },
-      "news": [],
+      "news": [
+        {
+          "id": "9a6df6739a5d76f2a41b232815693263e7a3583d29b7d4c1f8ea1041e0ccd8a6",
+          "title": "News of the Weird—December 30, 2026",
+          "description": null,
+          "sourceName": "Salt Lake City Weekly",
+          "url": "https://www.cityweekly.net/news/news-of-the-weirddecember-30-2026-7991320a",
+          "publishedAt": "2026-12-30T07:00:00.000Z",
+          "sentiment": -0.1
+        },
+        {
+          "id": "d3939ca04f3fbfc72c1506bf2c61475e88a20ef02e95110763b8cd627f415fd6",
+          "title": "Members Officially Named to What’s Expected to be A Much More Aggressive Senate Banking Committee",
+          "description": "WASHINGTON — As expected, Sen. Elizabeth Warren (D-MA) will lead a reshaped Senate Banking, Housing and Urban Affairs Committee when Democrats take control of the chamber Jan. 3, with a […] The post Members Officially Named to What’s Expected to be A Much More Aggressive Senate Banking Committee appeared first on Credit Union Daily.",
+          "sourceName": "The Cu Daily",
+          "url": "https://thecudaily.com/members-officially-named-to-whats-expected-to-be-a-much-more-aggressive-senate-banking-committee/",
+          "publishedAt": "2026-12-30T01:15:52.000Z",
+          "sentiment": -0.1
+        },
+        {
+          "id": "fbfc2e717f87c1adb98bc0e1257d0be09c113a7d30f662fd6d58a73f84357549",
+          "title": "Bangor protesters tell US to ‘keep out of Cuba’ after Havana airstrikes",
+          "description": "\"We have 800 military bases all over the world with weapons that point at countries. They don't attack us, and we shouldn't attack Cuba under that logic.\"",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/12/29/bangor/bangor-culture/bangor-protest-us-attack-on-cuba/",
+          "publishedAt": "2026-12-30T01:00:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1dc90c4dc8245dd4d81946ad2158553ef0b84ebbc645c5ee3fa2342ea75d63ae",
+          "title": "Newly elected U.S. Senator Troy Jackson finds out which congressional committees he will be a part of",
+          "description": null,
+          "sourceName": "Newsbreak",
+          "url": "https://www.newsbreak.com/news-center-maine-524552/5098120852213-newly-elected-u-s-senator-troy-jackson-finds-out-which-congressional-committees-he-will-be-a-part-of",
+          "publishedAt": "2026-12-30T00:00:00.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "3bf4619d3f985d9bfb5ee226700da18654f13e19cbd10cc891193b116c744568",
+          "title": "Trump uses Cuba's proximity to oil shipping as justification",
+          "description": "{beacon} Energy & Environment Energy & Environment The Big Story Experts skepitcal as WH points to Cuba's oil proximity The Trump administration has pointed to Cuba’s position in a key shipping lane for U.S. oil and gas as part of the reasoning for its recent attack on the island nation, but it has not...",
+          "sourceName": "The Hill",
+          "url": "https://thehill.com/newsletters/energy-environment/6306984-trump-uses-cubas-proximity-to-oil-shipping-as-justification/",
+          "publishedAt": "2026-12-29T22:55:23.000Z",
+          "sentiment": -0.1
+        },
+        {
+          "id": "02c9c7b0d8ee8cf9ffd8f02669ba198324cbf9cbe12210c9b2356ec144c34b6d",
+          "title": "Fresh group of Dems to sit on Senate Banking Committee",
+          "description": "{beacon} Business & Economy Business & Economy The Big Story Fresh group of Dems to sit on Senate Banking Committee New blood is coming to the Senate Banking Committee, as six freshman Democrats will sit on the panel next Congress. © AP Photo/Julia Demaree Nikhinson Sens.-elect Chris Pappas (D-N.H.), James Talarico (D-Texas), Abdul El-Sayed...",
+          "sourceName": "The Hill",
+          "url": "https://thehill.com/newsletters/business-economy/6306951-fresh-group-of-dems-to-sit-on-senate-banking-committee/",
+          "publishedAt": "2026-12-29T22:41:19.000Z",
+          "sentiment": -0.1
+        },
+        {
+          "id": "1436fe9bdac99ef9474d1b3eafb7ee4e928c60212ac8593cf81250d4ab421462",
+          "title": "Which committee assignments did new Senate Democrats land?",
+          "description": "Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) unveiled his caucus’s committee assignments for the 120th Congress, handing some incoming freshmen favorable placements as Democrats prepare to take sizable majorities in both chambers on Jan. 3. Sen. Sherrod Brown (Ohio) was the only incoming Democrat chosen to chair a committee, though his status as a freshman…",
+          "sourceName": "The Hill",
+          "url": "https://thehill.com/the-120/6306695-schumer-unveils-senate-committee-assignments/",
+          "publishedAt": "2026-12-29T21:52:00.000Z",
+          "sentiment": -0.1
+        },
+        {
+          "id": "a7a232f709f1b3e1ab588808335bdac2e9bca7a5f003b2510c525916cb8af107",
+          "title": "Sen.-Elect Jackson announces Senate committee assignments",
+          "description": "U.S. Senator-elect Troy Jackson announced Tuesday the Senate committees he will be serving on in the 120th Congress.",
+          "sourceName": "Wabi",
+          "url": "https://www.wabi.tv/2026/12/29/sen-elect-jackson-announces-senate-committee-assignments/",
+          "publishedAt": "2026-12-29T20:00:34.000Z",
+          "sentiment": 0.2
+        },
+        {
+          "id": "dd40421af673214fec2666ea759106da639470b992a6d41defaf69ee7717602d",
+          "title": "Where new Senate Democrats will have the most power",
+          "description": "Panels with perennial prominence can offer freshmen members notable sway over more high-profile policies and investigations.",
+          "sourceName": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/news/senate/4846956/where-new-senate-democrats-will-have-most-power/",
+          "publishedAt": "2026-12-29T20:00:06.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "034d6f43c00d3732dd948b41ec51116fd08a3bc831a5e4c7c14d42078db031da",
+          "title": "Sherrod Brown, former Banking chair, to return to panel",
+          "description": "Sen. Sherrod Brown (D-Ohio) will once again sit on the Senate Banking Committee, after chairing the panel for the final four years of his first stint in the upper chamber. Brown will be one of 13 Democratic senators on the Banking panel in the 120th Congress, Senate Democratic Leader Chuck Schumer (N.Y.) announced Tuesday. Progressive...",
+          "sourceName": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6306417-brown-joins-senate-banking-committee/",
+          "publishedAt": "2026-12-29T19:39:24.000Z",
+          "sentiment": 0.1
+        },
+        {
+          "id": "ae96eada2be6c7cfa90845fa8a968d1441f4cf03e517646625784f0165afa804",
+          "title": "Maine's Troy Jackson to serve on 4 Senate committees during 120th Congress",
+          "description": "U.S. Sen.-elect Troy Jackson announced Tuesday that he will serve on four Senate committees during the 120th Congress.",
+          "sourceName": "Wmtw",
+          "url": "https://www.wmtw.com/article/troy-jackson-committee-assignments-maine-senator/74812249",
+          "publishedAt": "2026-12-29T19:24:00.000Z",
+          "sentiment": 0.3
+        },
+        {
+          "id": "979bfd85ceb3f48326313fefc54b6d13a8ee97c1a4cca91a5418cf987a38fd5b",
+          "title": "Susan Collins’ archives to be housed at Colby College in Waterville",
+          "description": "The collection includes papers, files and other memorabilia from the longtime Republican senator.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/29/susan-collins-archives-to-be-housed-at-colby-college-in-waterville/",
+          "publishedAt": "2026-12-29T19:18:17.000Z",
+          "sentiment": -0.1
+        },
+        {
+          "id": "ab068afb5ae60d7790c5fa2bc11422cb7bdcff8ed2a3f1fb3907ca52dc3d61c1",
+          "title": "Susan Collins’ archives to be housed at Colby College in Waterville",
+          "description": "The collection includes papers, files and other memorabilia from the longtime Republican senator.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/29/susan-collins-archives-to-be-housed-at-colby-college-in-waterville/",
+          "publishedAt": "2026-12-29T19:18:17.000Z",
+          "sentiment": -0.1
+        },
+        {
+          "id": "5601c34dc9b2096abb5d4f90146de89ecd1e3e6776f6748d136a918b4de99190",
+          "title": "Susan Collins’ archives to be housed at Colby College in Waterville",
+          "description": "The collection includes papers, files and other memorabilia from the longtime Republican senator.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/29/susan-collins-archives-to-be-housed-at-colby-college-in-waterville/",
+          "publishedAt": "2026-12-29T19:18:17.000Z",
+          "sentiment": -0.1
+        }
+      ],
       "social": [
         {
           "id": "98ffc39c49edf556960aac8c1cd518ffc15fe4f919d058ba6d8f3acd6a8d7d50",
@@ -246,17 +373,54 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": 0.35,
-      "newsSentiment": null,
+      "overallSentiment": -0.012500000000000011,
+      "newsSentiment": -0.375,
       "socialSentiment": 0.35,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 0,
+        "news": 4,
         "social": 2,
         "youtube": 0,
-        "total": 2
+        "total": 6
       },
-      "news": [],
+      "news": [
+        {
+          "id": "cf6a98608cd8501dc5735f8b53876e6772616ed2c16e6167c4d2f86e29c0094d",
+          "title": "Maine veterans to see biggest benefit in property tax changes",
+          "description": "The definition of a veteran under the new program now includes veterans who served outside federally recognized war periods and those under 62.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/29/veterans-to-see-biggest-benefit-from-changes-to-maines-property-tax-exemptions/",
+          "publishedAt": "2026-12-29T19:47:49.000Z",
+          "sentiment": -0.5
+        },
+        {
+          "id": "82620f49d914ab5dc661955a786370e16b9a8781d14a6d2c4286a7f2586bd453",
+          "title": "Maine veterans to see biggest benefit in property tax changes",
+          "description": "The definition of a veteran under the new program now includes veterans who served outside federally recognized war periods and those under 62.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2026/12/29/veterans-to-see-biggest-benefit-from-changes-to-maines-property-tax-exemptions/",
+          "publishedAt": "2026-12-29T19:47:49.000Z",
+          "sentiment": -0.5
+        },
+        {
+          "id": "8a16ec0c458692e77c58d8f3ab48ce067f61ebf05ab038f614f8912ffc005efb",
+          "title": "Maine veterans to see biggest benefit in property tax changes",
+          "description": "The definition of a veteran under the new program now includes veterans who served outside federally recognized war periods and those under 62.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2026/12/29/veterans-to-see-biggest-benefit-from-changes-to-maines-property-tax-exemptions/",
+          "publishedAt": "2026-12-29T19:47:49.000Z",
+          "sentiment": -0.5
+        },
+        {
+          "id": "a7f5eb9ca4209782dd7ea49c12fa6e18e3c572c33d2a6d862a182c64e69df28c",
+          "title": "Maine's Troy Jackson to serve on 4 Senate committees during 120th Congress",
+          "description": "U.S. Sen.-elect Troy Jackson announced Tuesday that he will serve on four Senate committees during the 120th Congress.",
+          "sourceName": "Wmtw",
+          "url": "https://www.wmtw.com/article/troy-jackson-committee-assignments-maine-senator/74812249",
+          "publishedAt": "2026-12-29T19:24:00.000Z",
+          "sentiment": 0
+        }
+      ],
       "social": [
         {
           "id": "6504f4505a2f37c03512c82b83de415b5592670845239eb20ecbd7960f32211d",
@@ -280,44 +444,44 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": null,
-      "newsSentiment": null,
+      "overallSentiment": 0,
+      "newsSentiment": 0,
       "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 0,
+        "news": 1,
         "social": 0,
         "youtube": 0,
-        "total": 0
+        "total": 1
       },
-      "news": [],
+      "news": [
+        {
+          "id": "9aee6424bb2f7b13ea93ffda8ada40a6317459f4419962175ce267ab239be9dd",
+          "title": "Alan P. LePage",
+          "description": "Alan P. LePage BARRE — Alan Paul LePage, 74, of Barre Vermont passed away peacefully in the company of his family on the night of December 23, 2026. Alan was a farmer, forager, philosopher, radical thinker, and a local legend…",
+          "sourceName": "Times Argus",
+          "url": "https://www.timesargus.com/obituaries/alan-p-lepage/article_a344aced-a50b-5821-aaa1-dac9f9572de2.html",
+          "publishedAt": "2026-12-30T05:00:00.000Z",
+          "sentiment": 0
+        }
+      ],
       "social": [],
       "youtube": []
     },
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": -0.16666666666666666,
-      "newsSentiment": -0.1,
+      "overallSentiment": -0.2,
+      "newsSentiment": null,
       "socialSentiment": 0.6,
       "youtubeSentiment": -1,
       "mentions": {
-        "news": 1,
+        "news": 0,
         "social": 1,
         "youtube": 1,
-        "total": 3
+        "total": 2
       },
-      "news": [
-        {
-          "id": "c9ea030d97dda99eae06304c0830fda6c5635a75a384df6497abc275aa99b8c1",
-          "title": "Democrats lay groundwork for investigating Trump from every angle…",
-          "description": "Democrats are gearing up for a series of investigations into President Trump’s second term in office, probing everything from his business dealings to his plans for monuments — including those to himself — and pledging to forge ahead on the Epstein files. In the minority, Democrats have fired off request after request that have largely…",
-          "sourceName": "Revolver News",
-          "url": "https://revolver.news/2026/12/democrats-lay-groundwork-for-investigating-trump-from-every-angle/",
-          "publishedAt": "2026-12-28T23:36:21.000Z",
-          "sentiment": -0.1
-        }
-      ],
+      "news": [],
       "social": [
         {
           "id": "d7199adfcb0965e1cfa00f16862836af647fc6de020800a54d08e3f9ec52638d",
@@ -349,19 +513,37 @@
       "socialSentiment": -0.6269230769230769,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 1,
+        "news": 3,
         "social": 26,
         "youtube": 0,
-        "total": 27
+        "total": 29
       },
       "news": [
         {
-          "id": "459749a2cda6348e460296b88801a39558cc40a3d4861d6b55b21287bdce51dc",
-          "title": "Congress passes bipartisan America the Beautiful Act, delivering $3.6 billion to fix parks and public lands",
-          "description": "TOPEKA — On Dec. 17, Congress overwhelmingly approved a historic investment for national parks and public lands. The America the Beautiful Act (H.R. 6703) invests $3.6 billion over two years of nontaxpayer dollars that will help our national parks and other public lands remain safe and accessible for the hundreds of millions of annual visitors who come to enjoy their recreational, ecological, and historical value and for the gateway communities that rely on that visitation. The bill passed in the U.S. House of Representatives on the 16th by a vote of 408 to 15 and passed in the U.S. Senate by unanimous consent the following day.",
-          "sourceName": "Great Bend Tribune",
-          "url": "https://www.gbtribune.com/news/local-news/congress-passes-bipartisan-america-the-beautiful-act-delivering-36-billion-to-fix-parks-and-public-lands/",
-          "publishedAt": "2026-12-28T19:52:27.000Z",
+          "id": "01bf6d1f91b3b8a208b09f51c80aea294471248aff2ea52f0a8b87a41b01a638",
+          "title": "Schumer Unveils Democratic Committee Assignments for New Senate Majority",
+          "description": "Sen. Chuck Schumer (D-N.Y.) speaks to reporters in Washington on Jan. 5, 2026. (Madalina Kilroy/The Epoch Times)",
+          "sourceName": "The Epoch Times",
+          "url": "https://www.theepochtimes.com/us/schumer-unveils-democratic-committee-assignments-for-new-senate-majority-6142712",
+          "publishedAt": "2026-12-30T03:44:04.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "5f03939375d9cc08abe3ddb99cc94319d1eb6be92e6621f049b2beb9d3186a94",
+          "title": "Schumer Unveils Democratic Committee Assignments for New Senate Majority",
+          "description": "The Senate Democratic leader announced committee assignments for the next Congress on Tuesday, as incoming chairs plan to pursue Medicare for All, overhaul the judicial confirmation process, and intensify oversight of the Trump administration. “On January 3rd, the gavels change hands, the Senate changes direction, and Democrats get to work,” Sen. Chuck Schumer (D-N.Y.) said […] The post Schumer Unveils Democratic Committee Assignments for New Senate Majority appeared first on Go to whatfinger.com .",
+          "sourceName": "Whatfinger News",
+          "url": "https://www.theepochtimes.com/us/schumer-unveils-democratic-committee-assignments-for-new-senate-majority-6142712/?src_cmp=whatfinger&src_src=partner",
+          "publishedAt": "2026-12-30T03:44:04.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "c8624b454cb4a81ebdf73da55c5978921bf9219819614378103bfe6f7e856f51",
+          "title": "Trump uses Cuba's proximity to oil shipping as justification",
+          "description": "{beacon} Energy & Environment Energy & Environment The Big Story Experts skepitcal as WH points to Cuba's oil proximity The Trump administration has pointed to Cuba’s position in a key shipping lane for U.S. oil and gas as part of the reasoning for its recent attack on the island nation, but it has not...",
+          "sourceName": "The Hill",
+          "url": "https://thehill.com/newsletters/energy-environment/6306984-trump-uses-cubas-proximity-to-oil-shipping-as-justification/",
+          "publishedAt": "2026-12-29T22:55:23.000Z",
           "sentiment": 0
         }
       ],
