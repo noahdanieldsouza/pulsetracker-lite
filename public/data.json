@@ -1,145 +1,73 @@
 {
-  "lastUpdated": "2026-12-31T12:01:56.487Z",
+  "lastUpdated": "2026-12-31T19:34:01.457Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.037619047619047614,
-      "newsSentiment": 0.007142857142857137,
+      "overallSentiment": -0.04,
+      "newsSentiment": 0,
       "socialSentiment": 0.13,
       "mentions": {
-        "news": 14,
+        "news": 6,
         "social": 30,
         "youtube": 4,
-        "total": 48
+        "total": 40
       },
       "news": [
         {
-          "id": "9a6df6739a5d76f2a41b232815693263e7a3583d29b7d4c1f8ea1041e0ccd8a6",
-          "title": "News of the Weird—December 30, 2026",
-          "description": null,
-          "sourceName": "Salt Lake City Weekly",
-          "url": "https://www.cityweekly.net/news/news-of-the-weirddecember-30-2026-7991320a",
-          "publishedAt": "2026-12-30T07:00:00.000Z",
-          "sentiment": -0.1
+          "id": "bf6b68574eb969848044e925dd0e2c4103ceb46b02314865dac36f9dbdcd8915",
+          "title": "'Family chat' led Collins through bumpy Appropriations tenure",
+          "description": "Outgoing senator won praise for cooperative demeanor",
+          "sourceName": "Roll Call",
+          "url": "https://rollcall.com/2026/12/31/family-chat-led-collins-through-bumpy-appropriations-tenure",
+          "publishedAt": "2026-12-31T06:30:00.000Z",
+          "sentiment": 0
         },
         {
-          "id": "d3939ca04f3fbfc72c1506bf2c61475e88a20ef02e95110763b8cd627f415fd6",
-          "title": "Members Officially Named to What’s Expected to be A Much More Aggressive Senate Banking Committee",
-          "description": "WASHINGTON — As expected, Sen. Elizabeth Warren (D-MA) will lead a reshaped Senate Banking, Housing and Urban Affairs Committee when Democrats take control of the chamber Jan. 3, with a […] The post Members Officially Named to What’s Expected to be A Much More Aggressive Senate Banking Committee appeared first on Credit Union Daily.",
-          "sourceName": "The Cu Daily",
-          "url": "https://thecudaily.com/members-officially-named-to-whats-expected-to-be-a-much-more-aggressive-senate-banking-committee/",
-          "publishedAt": "2026-12-30T01:15:52.000Z",
-          "sentiment": -0.1
-        },
-        {
-          "id": "fbfc2e717f87c1adb98bc0e1257d0be09c113a7d30f662fd6d58a73f84357549",
-          "title": "Bangor protesters tell US to ‘keep out of Cuba’ after Havana airstrikes",
-          "description": "\"We have 800 military bases all over the world with weapons that point at countries. They don't attack us, and we shouldn't attack Cuba under that logic.\"",
+          "id": "fc044ccd8cd4b7b4303aadeba9ec05111a1b1c996ddaca262ed44d51126b30dd",
+          "title": "The phone call that sent 750 boxes of Susan Collins’ records to Colby College",
+          "description": "“I said, ‘I’ve got to take this,’ and I walked out of my office,” Colby College President David Greene said.",
           "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/29/bangor/bangor-culture/bangor-protest-us-attack-on-cuba/",
-          "publishedAt": "2026-12-30T01:00:00.000Z",
+          "url": "https://www.bangordailynews.com/2026/12/31/politics/washington/phone-call-susan-collins-records-to-colby-college-joam40zk0w/",
+          "publishedAt": "2026-12-31T06:00:00.000Z",
           "sentiment": 0
         },
         {
-          "id": "1dc90c4dc8245dd4d81946ad2158553ef0b84ebbc645c5ee3fa2342ea75d63ae",
-          "title": "Newly elected U.S. Senator Troy Jackson finds out which congressional committees he will be a part of",
-          "description": null,
-          "sourceName": "Newsbreak",
-          "url": "https://www.newsbreak.com/news-center-maine-524552/5098120852213-newly-elected-u-s-senator-troy-jackson-finds-out-which-congressional-committees-he-will-be-a-part-of",
-          "publishedAt": "2026-12-30T00:00:00.000Z",
-          "sentiment": 0.3
-        },
-        {
-          "id": "3bf4619d3f985d9bfb5ee226700da18654f13e19cbd10cc891193b116c744568",
-          "title": "Trump uses Cuba's proximity to oil shipping as justification",
-          "description": "{beacon} Energy & Environment Energy & Environment The Big Story Experts skepitcal as WH points to Cuba's oil proximity The Trump administration has pointed to Cuba’s position in a key shipping lane for U.S. oil and gas as part of the reasoning for its recent attack on the island nation, but it has not...",
-          "sourceName": "The Hill",
-          "url": "https://thehill.com/newsletters/energy-environment/6306984-trump-uses-cubas-proximity-to-oil-shipping-as-justification/",
-          "publishedAt": "2026-12-29T22:55:23.000Z",
-          "sentiment": -0.1
-        },
-        {
-          "id": "02c9c7b0d8ee8cf9ffd8f02669ba198324cbf9cbe12210c9b2356ec144c34b6d",
-          "title": "Fresh group of Dems to sit on Senate Banking Committee",
-          "description": "{beacon} Business & Economy Business & Economy The Big Story Fresh group of Dems to sit on Senate Banking Committee New blood is coming to the Senate Banking Committee, as six freshman Democrats will sit on the panel next Congress. © AP Photo/Julia Demaree Nikhinson Sens.-elect Chris Pappas (D-N.H.), James Talarico (D-Texas), Abdul El-Sayed...",
-          "sourceName": "The Hill",
-          "url": "https://thehill.com/newsletters/business-economy/6306951-fresh-group-of-dems-to-sit-on-senate-banking-committee/",
-          "publishedAt": "2026-12-29T22:41:19.000Z",
-          "sentiment": -0.1
-        },
-        {
-          "id": "1436fe9bdac99ef9474d1b3eafb7ee4e928c60212ac8593cf81250d4ab421462",
-          "title": "Which committee assignments did new Senate Democrats land?",
-          "description": "Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) unveiled his caucus’s committee assignments for the 120th Congress, handing some incoming freshmen favorable placements as Democrats prepare to take sizable majorities in both chambers on Jan. 3. Sen. Sherrod Brown (Ohio) was the only incoming Democrat chosen to chair a committee, though his status as a freshman…",
-          "sourceName": "The Hill",
-          "url": "https://thehill.com/the-120/6306695-schumer-unveils-senate-committee-assignments/",
-          "publishedAt": "2026-12-29T21:52:00.000Z",
-          "sentiment": -0.1
-        },
-        {
-          "id": "a7a232f709f1b3e1ab588808335bdac2e9bca7a5f003b2510c525916cb8af107",
-          "title": "Sen.-Elect Jackson announces Senate committee assignments",
-          "description": "U.S. Senator-elect Troy Jackson announced Tuesday the Senate committees he will be serving on in the 120th Congress.",
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/29/sen-elect-jackson-announces-senate-committee-assignments/",
-          "publishedAt": "2026-12-29T20:00:34.000Z",
-          "sentiment": 0.2
-        },
-        {
-          "id": "dd40421af673214fec2666ea759106da639470b992a6d41defaf69ee7717602d",
-          "title": "Where new Senate Democrats will have the most power",
-          "description": "Panels with perennial prominence can offer freshmen members notable sway over more high-profile policies and investigations.",
-          "sourceName": "Washington Examiner",
-          "url": "https://www.washingtonexaminer.com/news/senate/4846956/where-new-senate-democrats-will-have-most-power/",
-          "publishedAt": "2026-12-29T20:00:06.000Z",
+          "id": "ab308c8360857819b3ef4e5ba711ebc9a96bc592ff41e2fd9c485189f427d125",
+          "title": "Pro-Israel Democrat John Fetterman Lands Senate Foreign Relations Committee Seat, Drawing Progressive Backlash",
+          "description": "US Sen. John Fetterman (D-PA), one of the Senate’s most vocal supporters of the US-Israel alliance, has secured a seat...",
+          "sourceName": "The Algemeiner",
+          "url": "https://www.algemeiner.com/2026/12/30/pro-israel-democrat-john-fetterman-lands-senate-foreign-relations-committee-seat-drawing-progressive-backlash/",
+          "publishedAt": "2026-12-31T01:55:47.000Z",
           "sentiment": 0
         },
         {
-          "id": "034d6f43c00d3732dd948b41ec51116fd08a3bc831a5e4c7c14d42078db031da",
-          "title": "Sherrod Brown, former Banking chair, to return to panel",
-          "description": "Sen. Sherrod Brown (D-Ohio) will once again sit on the Senate Banking Committee, after chairing the panel for the final four years of his first stint in the upper chamber. Brown will be one of 13 Democratic senators on the Banking panel in the 120th Congress, Senate Democratic Leader Chuck Schumer (N.Y.) announced Tuesday. Progressive...",
-          "sourceName": "The Hill",
-          "url": "https://thehill.com/homenews/senate/6306417-brown-joins-senate-banking-committee/",
-          "publishedAt": "2026-12-29T19:39:24.000Z",
-          "sentiment": 0.1
+          "id": "caa76c4d296724d43723cb6b138f3cf98d1de7a18fb09b463021356760e4f9a0",
+          "title": "In snub, Schumer excludes El-Sayed from Senate Foreign Relations Committee",
+          "description": "All four Democratic senators who called the war in Gaza a genocide were left out of the committee. -- The post In snub, Schumer excludes El-Sayed from Senate Foreign Relations Committee appeared first on Jewish Telegraphic Agency.",
+          "sourceName": "Jewish Telegraphic Agency",
+          "url": "https://www.jta.org/2026/12/30/politics/in-snub-schumer-excludes-el-sayed-from-senate-foreign-relations-committee",
+          "publishedAt": "2026-12-31T00:05:08.000Z",
+          "sentiment": 0
         },
         {
-          "id": "ae96eada2be6c7cfa90845fa8a968d1441f4cf03e517646625784f0165afa804",
-          "title": "Maine's Troy Jackson to serve on 4 Senate committees during 120th Congress",
-          "description": "U.S. Sen.-elect Troy Jackson announced Tuesday that he will serve on four Senate committees during the 120th Congress.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/troy-jackson-committee-assignments-maine-senator/74812249",
-          "publishedAt": "2026-12-29T19:24:00.000Z",
-          "sentiment": 0.3
+          "id": "a921a5acb9157b64290b2abf2a1b2b8f49ac005475a8680157086ff8f27f6327",
+          "title": "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role",
+          "description": "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role Submitted by Yasmine El-Sabawi on Wed, 12/30/2026 - 17:32 Who decides which senators get on which committees, and why is this important? Senate Majority Leader Chuck Schumer, right, D-NY, and Senator John Fetterman (D-PA) walk to a luncheon after meeting in Schumer's office at the US Capitol in Washington, DC, on 18 April 2023 (Mandel Ngan/AFP) Off Pennsylvania Democratic Senator and staunch Israel backer John Fetterman has nabbed a coveted spot on the Senate Foreign Relations Committee this week, as the party prepares to take over Congress on 3 January after its landslide win in the midterm elections. Fetterman is the most vocal supporter of President Donald Trump's war on Iran among his colleagues, and earlier this year indicated he would leave the party altogether if a pro-Israel figure did not become the Senate's majority leader. Chuck Schumer retained that role after a secret ballot earlier this month and announced the committee assignments for all 100 members of the upper chamber in a statement released on Tuesday. The move was surprising in that Fetterman has long been out of step on foreign policy towards the Middle East with not only his party, but its voters as well. A Palestinian American is already waiting in the wings to replace Fetterman in 2028. \"Senate Democrats should press Schumer to reverse this move while they still can,\" Dylan Williams, vice president for government affairs at the Center for International Policy, wrote on X on Wednesday. \"This seat should not go to someone with a record of voting against their entire caucus on these issues. Giving Fetterman veto power over the new majority’s foreign policy agenda is utter malfeasance.\" Assuming Republicans will add 10 senators to the dozen Democrats named to Foreign Relations, a Fetterman vote siding with the opposing party could deadlock the committee. \"From our most seasoned legislators to our extraordinary class of incoming senators, every member of this caucus has an important role to play,\" Schumer wrote. \"I’m particularly eager to see our incoming senators, who have each received critical assignments, take on their new roles to deliver for their states and shape our democratic agenda. Americans gave us a majority. Now it’s our job to give them results.\" The Senate Foreign Relations Committee is one of 16 standing committees in the Senate, along with four other joint committees that have less authority but are composed of Democrats and Republicans working together. Committees conduct oversight of specific subject matters, allow lawmakers to develop expertise in these areas, and recommend a legislative course of action to the Senate. They range from agriculture to banking to the judiciary, as well as the powerful appropriations committee, which decides where the US government can spend its money. A similar process and structure can be found in the House of Representatives. Among the most vital and sensitive committees is the one that oversees US intelligence. Many will have heard Trump and Secretary of State Marco Rubio this week refer to the \"Gang of Eight\" in Congress, after the US bombed Cuba on Monday. That group includes not only the top Democrat and Republican from the House and Senate, but also the top Democrat and Republican from each of the House and Senate intelligence committees, who are authorised to receive classified briefings from the executive branch and spy agencies. 'Stacked with hawks' \"Trump and his administration have led us down a corrupt and chaotic path over two years. Together, we’ll work to put us on the right one - advance American interests, strengthen our alliances, and tackle the foreign policy challenges ahead,\" Delaware centrist Democrat Chris Coons, who is the incoming chair of the Senate Foreign Relations Committee, wrote on X on Tuesday. The responses to his post were littered with condemnations for bringing Fetterman on board. Schumer says new Israeli government can 'readjust' Democratic and American attitudes to Israel Read More » The former director of the Middle East division at Human Rights Watch, Sarah Leah Whitson, responded: \"You’ve sabotaged us w @SenFettermanPA.\" But Fetterman wasn't the only new name on the team. Georgia's Raphael Warnock, a Baptist minister who preached about the plight of Palestinians living under Israeli occupation before his 2021 election, effectively nipped the issue in the bud. He will now join the Senate Foreign Relations Committee. He is joined by Arizona's Ruben Gallego and New Jersey's Andy Kim, both of whom have grown increasingly critical of Israel's conduct in Gaza and the occupied West Bank, and voted to block some weapons shipments to Israel earlier this year. Among the freshmen, Kansas's incoming Senator Adam Hamilton - a pastor who has longstanding connections to Palestinian Christians - also secured a spot on Foreign Relations, as did Chris Pappas of New Hampshire, who has indicated he may be willing to block further weapons sales to Israel if that prolongs Trump's war on Iran. Maryland's Chris Van Hollen and Oregon's Jeff Merkley, both of whom have adopted relatively progressive positions on Palestinian rights, are staying on the committee, as are Connecticut's Chris Murphy, a leading anti-war voice in the Senate; Virginia's Tim Kaine, who has championed the transfer of \"defensive weapons\" only to Israel; and New Jersey's Cory Booker, a longtime fervent supporter of Israel. Coons has already requested that Rubio appear before the committee on 27 January to testify on the attack on Cuba. Congress was not consulted prior to the attack, with only top leaders alerted. \"None of the incoming Senators who called out the genocide in Gaza... were appointed to the Foreign Affairs, Armed Services or Intelligence Committees,\" Progressive California Congressman Ro Khanna wrote on X, naming Michigan's Abdul el-Sayed, Minnesota's Peggy Flanagan, and Maine's Troy Jackson. \"Serving on House Armed Services Committee for 10 years, I can tell you these committees are stacked with hawks,\" he added. \"I am often the only NO vote on the bloated Pentagon budget... You want to stop the wars in Iran, Cuba, Gaza, Yemen? Put real anti-war voices on these committees.\" For his part, Sayed did receive the committee assignments that he asked for and that are priorities for his constituents, he said in a post on his social media accounts. As a former health commissioner focused on affordability, he will be on the Health, Banking, Commerce, and Small Business Committees. Key posts for progressives Some newly elected progressives did make it onto key posts that can impact how foreign affairs and immigration policy can play out, and though they may not refer to Israel's war on Gaza as a genocide, they have been more critical of Israel than the vast majority of Senate veterans. Adam Hamilton is joining the Intelligence Committee. Texas's James Talarico, also a preacher, will serve on the Armed Services and Homeland Security Committees and has promised strict oversight and prompt investigations. Flanagan and Ohio's Josh Turek will both be on the Judiciary Committee, which decides which presidential appointees become judges. Throughout Trump's second term so far, federal judges have proven to be the final safeguards against likely executive overreach. Abdul El-Sayed's victory proves supporting Palestine is no electoral liability While the majority leader certainly gets influential sway on committee assignments, it's important to note that Schumer doesn't make decisions alone. The Democratic Steering Committee, chaired by Massachusetts Senator Elizabeth Warren as of earlier this month, makes recommendations to fill committee slots based on individual requests from senators as well as their seniority in the chamber. She cannot recommend two senators from the same state for appointment to the same committee unless a waiver is granted. Most committees carry more prestige and influence than the rest, such as Appropriations, Intelligence, Judiciary, and Foreign Relations, among others. They are referred to as Class A committees, and they can be more difficult to access for new faces on Capitol Hill. Senators are not allowed to be on more than two \"A\" committees or one \"B\" committee (banking, ageing, veterans, among others), but can serve on unlimited joint committees. According to the Congressional Research Service, the size and ratio of majority to minority [Republican] Party members on each committee are negotiated by party leaders following an election and before the start of a new Congress. Once the lists are drawn up, the Democratic caucus must vote to approve them before they go to the Senate floor, where all 100 members vote on a formal resolution. US Politics Washington News Post Date Override 0 Update Date Mon, 05/04/2020 - 21:19 Update Date Override",
+          "sourceName": "Middleeasteye Net",
+          "url": "https://www.middleeasteye.net/news/us-senate-staunch-pro-israel-anti-iran-hawk-john-fetterman-lands-critical-foreign-policy-role",
+          "publishedAt": "2026-12-30T21:45:46.000Z",
+          "sentiment": 0
         },
         {
-          "id": "979bfd85ceb3f48326313fefc54b6d13a8ee97c1a4cca91a5418cf987a38fd5b",
-          "title": "Susan Collins’ archives to be housed at Colby College in Waterville",
-          "description": "The collection includes papers, files and other memorabilia from the longtime Republican senator.",
-          "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/29/susan-collins-archives-to-be-housed-at-colby-college-in-waterville/",
-          "publishedAt": "2026-12-29T19:18:17.000Z",
-          "sentiment": -0.1
-        },
-        {
-          "id": "ab068afb5ae60d7790c5fa2bc11422cb7bdcff8ed2a3f1fb3907ca52dc3d61c1",
-          "title": "Susan Collins’ archives to be housed at Colby College in Waterville",
-          "description": "The collection includes papers, files and other memorabilia from the longtime Republican senator.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/29/susan-collins-archives-to-be-housed-at-colby-college-in-waterville/",
-          "publishedAt": "2026-12-29T19:18:17.000Z",
-          "sentiment": -0.1
-        },
-        {
-          "id": "5601c34dc9b2096abb5d4f90146de89ecd1e3e6776f6748d136a918b4de99190",
-          "title": "Susan Collins’ archives to be housed at Colby College in Waterville",
-          "description": "The collection includes papers, files and other memorabilia from the longtime Republican senator.",
-          "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/29/susan-collins-archives-to-be-housed-at-colby-college-in-waterville/",
-          "publishedAt": "2026-12-29T19:18:17.000Z",
-          "sentiment": -0.1
+          "id": "a645f0bf15d4efaf58e285b4067ad00b53392fe67150b20a19076bed9588e217",
+          "title": "Ro Khanna Wants His Gaza Chorus on Key Panels",
+          "description": "It didn’t take Rep. Ro Khanna (D-Calif.) long to fire off a complaint about the new Senate committee seats. Sen....",
+          "sourceName": "Pjmedia.com",
+          "url": "https://pjmedia.com/david-manney/2026/12/30/ro-khanna-wants-his-gaza-chorus-on-key-panels-where-does-america-rank-n4960941",
+          "publishedAt": "2026-12-30T20:43:00.000Z",
+          "sentiment": 0
         }
       ],
       "social": [
@@ -431,51 +359,87 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": -0.017500000000000016,
-      "newsSentiment": -0.375,
+      "overallSentiment": 0.345,
+      "newsSentiment": 0.35,
       "socialSentiment": 0.33999999999999997,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 4,
+        "news": 8,
         "social": 5,
         "youtube": 0,
-        "total": 9
+        "total": 13
       },
       "news": [
         {
-          "id": "cf6a98608cd8501dc5735f8b53876e6772616ed2c16e6167c4d2f86e29c0094d",
-          "title": "Maine veterans to see biggest benefit in property tax changes",
-          "description": "The definition of a veteran under the new program now includes veterans who served outside federally recognized war periods and those under 62.",
-          "sourceName": "Central Maine News",
-          "url": "https://www.centralmaine.com/2026/12/29/veterans-to-see-biggest-benefit-from-changes-to-maines-property-tax-exemptions/",
-          "publishedAt": "2026-12-29T19:47:49.000Z",
-          "sentiment": -0.5
+          "id": "de950d8d8e7164e41e701930176230dd53592c598e6493a09e78ff9e0e796ddb",
+          "title": "Maine Gov.-Elect Pingree to Nominate Former Majority Leader Herbig as Financial Regulator",
+          "description": "Maine Governor-elect Hannah Pingree announced she will nominate Erin Herbig, Belfast City Manager and former Majority Leader of the Maine House of Representatives, to serve as Commissioner of the Department of Professional and Financial Regulation (DPFR). DPFR regulates state-chartered financial …",
+          "sourceName": "Insurance Journal",
+          "url": "https://www.insurancejournal.com/news/east/2026/12/31/897589.htm",
+          "publishedAt": "2026-12-31T06:00:07.000Z",
+          "sentiment": 0.7
         },
         {
-          "id": "82620f49d914ab5dc661955a786370e16b9a8781d14a6d2c4286a7f2586bd453",
-          "title": "Maine veterans to see biggest benefit in property tax changes",
-          "description": "The definition of a veteran under the new program now includes veterans who served outside federally recognized war periods and those under 62.",
+          "id": "3a8bccd2a1b8c7d38eec530841cda86564ed22bfa9a3a222a7cf0c6286d90122",
+          "title": "Developer, town officials make case for bringing data center to Jay",
+          "description": "After being put on hold in June, the proposed $550 million data center is moving forward in the town of Jay.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/news/local/developer-town-officials-make-case-for-bringing-data-center-to-jay",
+          "publishedAt": "2026-12-31T02:44:53.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "5492a8e5a374f15f5073a4873e0641fbf7e2f1801fbc5d173be75e6a069b50b1",
+          "title": "Governor-Elect Hannah Pingree nominates Dan Kleban for cabinet position",
+          "description": "Governor-Elect Hannah Pingree will be sworn in next week, and her cabinet is taking shape.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/newsletter-daily/governor-elect-hannah-pingree-nominates-dan-kleban-for-cabinet-position",
+          "publishedAt": "2026-12-31T02:00:31.000Z",
+          "sentiment": 0.7
+        },
+        {
+          "id": "83f9e413c466154956073ea44e6b98fb846e387444e0e2ad6c84381f7c3b34df",
+          "title": "Governor-Elect Hannah Pingree nominates Dan Kleban for cabinet position",
+          "description": null,
+          "sourceName": "Newsbreak",
+          "url": "https://www.newsbreak.com/news/5099979398032-governor-elect-hannah-pingree-nominates-dan-kleban-for-cabinet-position",
+          "publishedAt": "2026-12-31T00:00:00.000Z",
+          "sentiment": 0.7
+        },
+        {
+          "id": "f6b16edf64f273a62fb50d9933d0a5d08e2c1f92398b6399d345828eee81dae9",
+          "title": "Brewery co-founder Dan Kleban nominated to head state economic development agency",
+          "description": "Kleban started Maine Beer Company with his brother nearly 20 years ago. If confirmed by the state Senate, Kleban would serve as commissioner of the Maine Department of Economic and Community Development.",
+          "sourceName": "Maine Public",
+          "url": "https://www.mainepublic.org/politics/2026-12-30/brewery-co-founder-dan-kleban-nominated-to-head-state-economic-development-agency",
+          "publishedAt": "2026-12-30T22:38:23.000Z",
+          "sentiment": 0.7
+        },
+        {
+          "id": "195de5dc9032aa57bde29f27312d64fcbfe6ce75c9cb74b4b4aa28cb7452180d",
+          "title": "3 takeaways from Maine lawmakers’ emergency heating aid work session",
+          "description": "Republicans, who while in the minority can prevent the bill from taking effect immediately, have called for spending cuts and funding changes to Gov. Janet Mills' proposal.",
           "sourceName": "Lewiston Sun Journal",
-          "url": "https://www.sunjournal.com/2026/12/29/veterans-to-see-biggest-benefit-from-changes-to-maines-property-tax-exemptions/",
-          "publishedAt": "2026-12-29T19:47:49.000Z",
-          "sentiment": -0.5
+          "url": "https://www.sunjournal.com/2026/12/30/3-takeaways-from-maine-lawmakers-emergency-heating-aid-work-session/",
+          "publishedAt": "2026-12-30T22:19:59.000Z",
+          "sentiment": 0
         },
         {
-          "id": "8a16ec0c458692e77c58d8f3ab48ce067f61ebf05ab038f614f8912ffc005efb",
-          "title": "Maine veterans to see biggest benefit in property tax changes",
-          "description": "The definition of a veteran under the new program now includes veterans who served outside federally recognized war periods and those under 62.",
+          "id": "f7bb4a6462c37d4e4fb8263b82366eb6b197f3d156ca9e56197122802ae9a849",
+          "title": "3 takeaways from Maine lawmakers’ emergency heating aid work session",
+          "description": "Republicans, who while in the minority can prevent the bill from taking effect immediately, have called for spending cuts and funding changes to Gov. Janet Mills' proposal.",
           "sourceName": "The Portland Press Herald",
-          "url": "https://www.pressherald.com/2026/12/29/veterans-to-see-biggest-benefit-from-changes-to-maines-property-tax-exemptions/",
-          "publishedAt": "2026-12-29T19:47:49.000Z",
-          "sentiment": -0.5
+          "url": "https://www.pressherald.com/2026/12/30/3-takeaways-from-maine-lawmakers-emergency-heating-aid-work-session/",
+          "publishedAt": "2026-12-30T22:19:59.000Z",
+          "sentiment": 0
         },
         {
-          "id": "a7f5eb9ca4209782dd7ea49c12fa6e18e3c572c33d2a6d862a182c64e69df28c",
-          "title": "Maine's Troy Jackson to serve on 4 Senate committees during 120th Congress",
-          "description": "U.S. Sen.-elect Troy Jackson announced Tuesday that he will serve on four Senate committees during the 120th Congress.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/troy-jackson-committee-assignments-maine-senator/74812249",
-          "publishedAt": "2026-12-29T19:24:00.000Z",
+          "id": "86b1e60a2359eaa56521a273b485d2c5579020eb612b0d229a1a1ca4fada8a19",
+          "title": "3 takeaways from Maine lawmakers’ emergency heating aid work session",
+          "description": "Republicans, who while in the minority can prevent the bill from taking effect immediately, have called for spending cuts and funding changes to Gov. Janet Mills' proposal.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2026/12/30/3-takeaways-from-maine-lawmakers-emergency-heating-aid-work-session/",
+          "publishedAt": "2026-12-30T22:19:59.000Z",
           "sentiment": 0
         }
       ],
@@ -526,25 +490,34 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": 0,
-      "newsSentiment": 0,
+      "overallSentiment": -0.6499999999999999,
+      "newsSentiment": -0.6499999999999999,
       "socialSentiment": null,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 1,
+        "news": 2,
         "social": 0,
         "youtube": 0,
-        "total": 1
+        "total": 2
       },
       "news": [
         {
-          "id": "9aee6424bb2f7b13ea93ffda8ada40a6317459f4419962175ce267ab239be9dd",
-          "title": "Alan P. LePage",
-          "description": "Alan P. LePage BARRE — Alan Paul LePage, 74, of Barre Vermont passed away peacefully in the company of his family on the night of December 23, 2026. Alan was a farmer, forager, philosopher, radical thinker, and a local legend…",
-          "sourceName": "Times Argus",
-          "url": "https://www.timesargus.com/obituaries/alan-p-lepage/article_a344aced-a50b-5821-aaa1-dac9f9572de2.html",
-          "publishedAt": "2026-12-30T05:00:00.000Z",
-          "sentiment": 0
+          "id": "1fe2cb61ab12df87d306bb7327e4bb8ff7f8161d6f362eab4a122c6af0be6f5c",
+          "title": "Letter: Paul LePage needs to set aside combative style to serve Maine",
+          "description": "\"Washington is already plagued by performative outrage and obstructionism; it doesn’t need another voice focused on picking fights rather than solving problems.\"",
+          "sourceName": "Bangor Daily News",
+          "url": "https://www.bangordailynews.com/2026/12/31/opinion/letters/letter-paul-lepage-needs-to-set-aside-combative-style-to-serve-maine-joam40zk0w/",
+          "publishedAt": "2026-12-31T06:00:00.000Z",
+          "sentiment": -0.7
+        },
+        {
+          "id": "fed32a2d9ebcb4d2b189c7628e154222f65051c1306b2b28489f7403ec5210bf",
+          "title": "Letter: Paul LePage needs to set aside combative style to serve Maine",
+          "description": null,
+          "sourceName": "Newsbreak",
+          "url": "https://www.newsbreak.com/bangor-daily-news-1696700/5100244251529-letter-paul-lepage-needs-to-set-aside-combative-style-to-serve-maine",
+          "publishedAt": "2026-12-31T00:00:00.000Z",
+          "sentiment": -0.6
         }
       ],
       "social": [],
@@ -595,42 +568,33 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.29516129032258065,
-      "newsSentiment": 0,
+      "overallSentiment": -0.34516129032258064,
+      "newsSentiment": -0.1,
       "socialSentiment": -0.5903225806451613,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 3,
+        "news": 2,
         "social": 31,
         "youtube": 0,
-        "total": 34
+        "total": 33
       },
       "news": [
         {
-          "id": "01bf6d1f91b3b8a208b09f51c80aea294471248aff2ea52f0a8b87a41b01a638",
-          "title": "Schumer Unveils Democratic Committee Assignments for New Senate Majority",
-          "description": "Sen. Chuck Schumer (D-N.Y.) speaks to reporters in Washington on Jan. 5, 2026. (Madalina Kilroy/The Epoch Times)",
-          "sourceName": "The Epoch Times",
-          "url": "https://www.theepochtimes.com/us/schumer-unveils-democratic-committee-assignments-for-new-senate-majority-6142712",
-          "publishedAt": "2026-12-30T03:44:04.000Z",
-          "sentiment": 0
+          "id": "a72f807109bccea0ab92a219c5ad3f2217f2746603dbe9085ac3962ede6247ab",
+          "title": "'Family chat' led Collins through bumpy Appropriations tenure",
+          "description": "Outgoing senator won praise for cooperative demeanor",
+          "sourceName": "Roll Call",
+          "url": "https://rollcall.com/2026/12/31/family-chat-led-collins-through-bumpy-appropriations-tenure",
+          "publishedAt": "2026-12-31T06:30:00.000Z",
+          "sentiment": -0.2
         },
         {
-          "id": "5f03939375d9cc08abe3ddb99cc94319d1eb6be92e6621f049b2beb9d3186a94",
-          "title": "Schumer Unveils Democratic Committee Assignments for New Senate Majority",
-          "description": "The Senate Democratic leader announced committee assignments for the next Congress on Tuesday, as incoming chairs plan to pursue Medicare for All, overhaul the judicial confirmation process, and intensify oversight of the Trump administration. “On January 3rd, the gavels change hands, the Senate changes direction, and Democrats get to work,” Sen. Chuck Schumer (D-N.Y.) said […] The post Schumer Unveils Democratic Committee Assignments for New Senate Majority appeared first on Go to whatfinger.com .",
-          "sourceName": "Whatfinger News",
-          "url": "https://www.theepochtimes.com/us/schumer-unveils-democratic-committee-assignments-for-new-senate-majority-6142712/?src_cmp=whatfinger&src_src=partner",
-          "publishedAt": "2026-12-30T03:44:04.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "c8624b454cb4a81ebdf73da55c5978921bf9219819614378103bfe6f7e856f51",
-          "title": "Trump uses Cuba's proximity to oil shipping as justification",
-          "description": "{beacon} Energy & Environment Energy & Environment The Big Story Experts skepitcal as WH points to Cuba's oil proximity The Trump administration has pointed to Cuba’s position in a key shipping lane for U.S. oil and gas as part of the reasoning for its recent attack on the island nation, but it has not...",
-          "sourceName": "The Hill",
-          "url": "https://thehill.com/newsletters/energy-environment/6306984-trump-uses-cubas-proximity-to-oil-shipping-as-justification/",
-          "publishedAt": "2026-12-29T22:55:23.000Z",
+          "id": "407de67dcf19dafb09251873f44ac72af7f6e041f6735583ef068430ef43c836",
+          "title": "Ro Khanna Wants His Gaza Chorus on Key Panels",
+          "description": "It didn’t take Rep. Ro Khanna (D-Calif.) long to fire off a complaint about the new Senate committee seats. Sen....",
+          "sourceName": "Pjmedia.com",
+          "url": "https://pjmedia.com/david-manney/2026/12/30/ro-khanna-wants-his-gaza-chorus-on-key-panels-where-does-america-rank-n4960941",
+          "publishedAt": "2026-12-30T20:43:00.000Z",
           "sentiment": 0
         }
       ],
