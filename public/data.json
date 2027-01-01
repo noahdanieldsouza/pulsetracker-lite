@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2027-01-01T19:29:42.977Z",
+  "lastUpdated": "2027-01-01T20:13:28.993Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": -0.2669172932330827,
+      "overallSentiment": 0.09962406015037592,
       "newsSentiment": -0.04285714285714286,
       "socialSentiment": 0.2421052631578947,
       "mentions": {
         "news": 14,
         "social": 19,
-        "youtube": 1,
-        "total": 34
+        "youtube": 0,
+        "total": 33
       },
       "news": [
         {
@@ -296,32 +296,21 @@
           "sentiment": 0.5
         }
       ],
-      "youtube": [
-        {
-          "id": "757a7e470a13a70c64390e5e61af1b108cf4544229092f72189f525793b32868",
-          "authorName": "@brokenbarbellgym426",
-          "commentText": "OLD TROY BOY IS NOT GOING TO DO ANYTHING FOR MAINE. MAYBE HIS RELITIVES OR ILLIGAL IMMIGRANTS, BUT THATS IT THE WORKING CLASS WILL BE TAXED TO HELL.",
-          "publishedAt": "2026-12-30T21:21:31Z",
-          "videoId": "hQ9QZmtW3lY",
-          "videoTitle": "Newly elected U.S. Senator Troy Jackson finds out which congressional committees he will be a part o",
-          "commentId": "Ugz1V_lQGlXTzhxC-Yp4AaABAg",
-          "sentiment": -1
-        }
-      ],
-      "youtubeSentiment": -1
+      "youtube": [],
+      "youtubeSentiment": null
     },
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": -0.3333333333333333,
+      "overallSentiment": -0.4222222222222222,
       "newsSentiment": 0,
       "socialSentiment": -0.6666666666666666,
-      "youtubeSentiment": null,
+      "youtubeSentiment": -0.6,
       "mentions": {
         "news": 5,
         "social": 3,
-        "youtube": 0,
-        "total": 8
+        "youtube": 1,
+        "total": 9
       },
       "news": [
         {
@@ -396,7 +385,18 @@
           "sentiment": -1
         }
       ],
-      "youtube": []
+      "youtube": [
+        {
+          "id": "cc5e3b7029f66d91363192992d48f3f1e754cfaa38bbc43fbf9ce635f75b614d",
+          "authorName": "@wwildman6800",
+          "commentText": "Not really a fan of sons and daughters of politicians. I have a hard believing someone that grew up with the opportunity Hannah had really understands and wants to help the working class. Hope she proves me wrong.",
+          "publishedAt": "2027-01-01T19:55:38Z",
+          "videoId": "m4Hh1LPz9xA",
+          "videoTitle": "FULL INTERVIEW: Gov.-elect Hannah Pingree on her plans for Maine&#39;s future",
+          "commentId": "UgzspG7KReyLWRvMBit4AaABAg",
+          "sentiment": -0.6
+        }
+      ]
     },
     {
       "id": "paul-lepage",
