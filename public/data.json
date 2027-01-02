@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2027-01-02T10:04:46.050Z",
+  "lastUpdated": "2027-01-02T16:53:45.418Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.198015873015873,
+      "overallSentiment": 0.19732142857142856,
       "newsSentiment": -0.04285714285714286,
-      "socialSentiment": 0.4388888888888889,
+      "socialSentiment": 0.4375,
       "mentions": {
         "news": 14,
-        "social": 18,
+        "social": 16,
         "youtube": 0,
-        "total": 32
+        "total": 30
       },
       "news": [
         {
@@ -144,6 +144,14 @@
       ],
       "social": [
         {
+          "id": "972cc40094fe2ddc18b7a66497241cd4f02803869723c080489f4206787d26f1",
+          "authorHandle": "bangordailynews.bsky.social",
+          "postText": "Collins leaves office Sunday after 30 years. How history compares her with Margaret Chase Smith and other Maine titans may turn on a question that ran through her loss to Democrat Troy Jackson: whether she was a participant in the polarization of American politics or a victim of it.",
+          "createdAt": "2027-01-02T13:04:36.448Z",
+          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n64rn34j4w2r",
+          "sentiment": -0.2
+        },
+        {
           "id": "96337680fba3da89afe555902acf381d596f56a529926e8b709259e5fb5c970b",
           "authorHandle": "andromeda60.bsky.social",
           "postText": "Thank you for making this happen. Thank you Troy Jackson for being willing to be our new Senator!! We know you have your work cut out for you, but that will be no problem for someone who's life has been about that!",
@@ -262,30 +270,6 @@
           "createdAt": "2027-01-01T18:09:07.311Z",
           "uri": "at://did:plc:kb723pr2gmkn2vi3nw6we66w/app.bsky.feed.post/3n62s6ndwhk2m",
           "sentiment": 0.3
-        },
-        {
-          "id": "16c2b3f0eebaa055a60a93dee5e724d31d917b875549a97c1f884f30ce23c2c2",
-          "authorHandle": "drwh0.bsky.social",
-          "postText": "Um. Let’s not forget @troyjackson207.bsky.social up heah in Maine, wearing his cat dad cap for his acceptance speech. https://www.pbs.org/newshour/politics/watch-democrat-troy-jackson-speaks-after-maine-sen-susan-collins-concedes \n\nhttps://www.roguelifemaine.com/products/maine-cat-flag-twill-dad-cap",
-          "createdAt": "2027-01-01T16:42:51.621Z",
-          "uri": "at://did:plc:q4d656rlaj5ynbzmqcvnwrhj/app.bsky.feed.post/3n62nefghn6w4",
-          "sentiment": 0.8
-        },
-        {
-          "id": "fbf367a37ecc04b0cc2d55e9f5e6c4ea085efb675b888d545f580a301fa1bb6a",
-          "authorHandle": "bangordailynews.bsky.social",
-          "postText": "Here are the Bangor Daily News photos that defined 2026.",
-          "createdAt": "2027-01-01T15:30:20.779Z",
-          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n62jcrmgtj2o",
-          "sentiment": -0.1
-        },
-        {
-          "id": "b15a4c4e4585332978c16bf9e514178f3e11a2b7e4e31645fca445131fe0fa53",
-          "authorHandle": "bangordailynews.bsky.social",
-          "postText": "It will be the first time in 30 years that Maine sends a new senator and a new House member to Washington together.",
-          "createdAt": "2027-01-01T13:45:04.194Z",
-          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n62dgiyjbk2g",
-          "sentiment": 0
         }
       ],
       "youtube": [],
@@ -294,15 +278,15 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": -0.15,
+      "overallSentiment": -0.18333333333333332,
       "newsSentiment": 0,
-      "socialSentiment": 0.15,
+      "socialSentiment": 0.049999999999999996,
       "youtubeSentiment": -0.6,
       "mentions": {
         "news": 5,
-        "social": 2,
+        "social": 4,
         "youtube": 1,
-        "total": 8
+        "total": 10
       },
       "news": [
         {
@@ -353,6 +337,22 @@
       ],
       "social": [
         {
+          "id": "320f2165887b8fc1765b033712960e5c9b69880c3a3331e217a2dfa75a3cf20e",
+          "authorHandle": "bangordailynews.bsky.social",
+          "postText": "Joining would put Mills at odds with Gov.-elect Hannah Pingree, a fellow Democrat who takes office Wednesday.",
+          "createdAt": "2027-01-02T15:45:49.819Z",
+          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n652neh7iy2g",
+          "sentiment": -0.1
+        },
+        {
+          "id": "4b273092fb14267763e8fe29cb310af116745a4e20ea1d76ae6c4ab6a37795c1",
+          "authorHandle": "pressherald.com",
+          "postText": "Can Gov.-elect Hannah Pingree build a love of reading in Maine’s schools? | Opinion",
+          "createdAt": "2027-01-02T11:02:23+00:00",
+          "uri": "at://did:plc:d5o3s6f5eynrmd2r74voih2t/app.bsky.feed.post/3n64ksjcxwx2b",
+          "sentiment": 0
+        },
+        {
           "id": "e33daaf70f07c120efa6dcc6e79f78298488dac91b05f900d0d4c9d833c22a66",
           "authorHandle": "romansmith.bsky.social",
           "postText": "On This Day (Jan 1) in 2027 (7/12)\n====================\nFemale Govs, p1\n New\n - MI Jan 1: Jocelyn Benson (D)\n - NM Jan 1: Deb Haaland (D)\n - MN Jan 4: Amy Klobuchar (D)\n - RI Jan 5: Helena Foulkes (D)\n - ME Jan 6: Hannah Pingree (D)\n - KS Jan 11: Cindy Holscher (D)\n - OH Jan 11: Amy Acton (D)",
@@ -385,9 +385,9 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": -0.07500000000000001,
+      "overallSentiment": -0.025,
       "newsSentiment": -0.05,
-      "socialSentiment": -0.1,
+      "socialSentiment": 0,
       "youtubeSentiment": null,
       "mentions": {
         "news": 4,
@@ -435,12 +435,12 @@
       ],
       "social": [
         {
-          "id": "ebcad342116bc3c22142a54949a8480f2cf98faafc94b2b3c5786dfe914a3c4a",
-          "authorHandle": "bangordailynews.bsky.social",
-          "postText": "It will be the first time in 30 years that Maine sends a new senator and a new House member to Washington together.",
-          "createdAt": "2027-01-01T13:45:04.194Z",
-          "uri": "at://did:plc:u2iiont4xl7izbwj6pzdqkob/app.bsky.feed.post/3n62dgiyjbk2g",
-          "sentiment": -0.1
+          "id": "412ab801e28d8f423df50d00b7e7f32ca180d0d10ff0ec80646035073b05a6c0",
+          "authorHandle": "politicianpages.bsky.social",
+          "postText": "The 5 States With Only 1 Incoming House Rep.\n(who is also Republican)\n\n🔺 Alabama: Jerry Carl - District 1\n\n🔺 Maine: Paul LePage - District 2 (FLIP)\n\n🔺 South Dakota: Marty Jackley - At-Large\n\n🔺 Washington: Amanda McKinney - District 4\n\n🔺 Wyoming: Chuck Gray - At-Large",
+          "createdAt": "2027-01-02T15:51:02.367Z",
+          "uri": "at://did:plc:liw2vbaorbnuvg2nu7wbefzx/app.bsky.feed.post/3n652wnoeqk22",
+          "sentiment": 0
         }
       ],
       "youtube": []
@@ -553,15 +553,15 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": -0.004545454545454547,
+      "overallSentiment": 0.04444444444444444,
       "newsSentiment": 0.19999999999999998,
-      "socialSentiment": -0.20909090909090908,
+      "socialSentiment": -0.1111111111111111,
       "youtubeSentiment": null,
       "mentions": {
         "news": 3,
-        "social": 11,
+        "social": 9,
         "youtube": 0,
-        "total": 14
+        "total": 12
       },
       "news": [
         {
@@ -593,6 +593,22 @@
         }
       ],
       "social": [
+        {
+          "id": "4d81549588f96661672fb502c812d6d906e212f3dfe03bc96b171edd077e945f",
+          "authorHandle": "leandino.bsky.social",
+          "postText": "That has to be in a recent time frame.  Someone should break out the total AIPAC money Schumer has received since first running for Congress through now.  And do the same for Angus King and every other Senator who voted for him to be Majority Leader last month.",
+          "createdAt": "2027-01-02T13:32:55.093Z",
+          "uri": "at://did:plc:euh2zaofpqzbmrdoy7tem46k/app.bsky.feed.post/3n64t7ocpt22e",
+          "sentiment": -0.3
+        },
+        {
+          "id": "eff7bcc6c18e0c2ef01fb5f360ff7c13148d497174b464ec9b6e1368dc359d55",
+          "authorHandle": "epyhia.bsky.social",
+          "postText": "Senator King Proposes Strict Liability for AI Developers in Critical Infrastructure Cyberattacks",
+          "createdAt": "2027-01-02T13:12:23.146934Z",
+          "uri": "at://did:plc:lfudvwo5v7pnigewz5wuyqgx/app.bsky.feed.post/3n64s2xntqz2u",
+          "sentiment": 0.6
+        },
         {
           "id": "1deda72bcb72c1a1c7f13bfa3efb7238bc67ea97b637152794270114f22ace8a",
           "authorHandle": "dirleton.bsky.social",
@@ -647,38 +663,6 @@
           "postText": "youtu.be/18Xl-0TcgrM?...",
           "createdAt": "2027-01-01T17:42:17.315Z",
           "uri": "at://did:plc:o5ziv3z3drxvqgvm37szp5al/app.bsky.feed.post/3n62qonwunk2i",
-          "sentiment": 0
-        },
-        {
-          "id": "e76f4889afa0d4a8b1002da59e2c5be329b13f7be9b7422a8a5b8d187f0d9578",
-          "authorHandle": "zedneverzee.bsky.social",
-          "postText": "youtu.be/18Xl-0TcgrM?...\nI read all about these creatures that call themselves separatists.\nThey're thieves\nand their preferred targets are indigenous rights\nand the\nwealth of the elderly.\nHe's stolen MILLIONS from his clients.\nHe tried to steal Alberta.",
-          "createdAt": "2027-01-01T16:13:36.060Z",
-          "uri": "at://did:plc:yzwcy4qhqhb5tudlt7dznlc5/app.bsky.feed.post/3n62lq36zlk2d",
-          "sentiment": -1
-        },
-        {
-          "id": "837a88c596aef715b0e34cd20d8025d2fdcd0ab51f8d58f502df045dec1b9fc2",
-          "authorHandle": "anitafellows4.bsky.social",
-          "postText": "Catherine Cortez Masto (NV)\n•  John Fetterman (PA)\n•  Ruben Gallego (AZ)\n•  Kirsten Gillibrand (NY)\n•  Mazie Hirono (HI)\n•  Mark Kelly (AZ)\n•  Angus King (ME)\n•  Jack Reed (RI)\n•  Jacky Rosen (NV)\n•  Brian Schatz (HI)\n•  Mark Warner (VA)\n•  Sheldon Whitehouse (RI)",
-          "createdAt": "2027-01-01T13:42:21.220Z",
-          "uri": "at://did:plc:7c3fh7fygw66ryoozm5x6ceh/app.bsky.feed.post/3n62dbmyff227",
-          "sentiment": 0
-        },
-        {
-          "id": "bf394b700985ebaccc5376e073bd9f881d5c988c2b96a80ded7799aa3ee86601",
-          "authorHandle": "gordkerr33.bsky.social",
-          "postText": "youtube.com/watch?v=18Xl...",
-          "createdAt": "2027-01-01T13:16:28.261Z",
-          "uri": "at://did:plc:762u7wyi7nmyfc7ci74xufyh/app.bsky.feed.post/3n62btdqboc2x",
-          "sentiment": 0
-        },
-        {
-          "id": "f1129c2e22f0ed251956facc54c1dcaa4f4f32ce5e0c9d3a6675bda0a7d08264",
-          "authorHandle": "digitalwarrior.bsky.social",
-          "postText": "3/ The outgoing Senate passed BAAJA 62-33 on Nov. 19. Fourteen Democrats and independent Angus King backed it, including Chuck Schumer, Amy Klobuchar and Gary Peters.\n\nKlobuchar and Peters were already headed out of the Senate.\n\nwww.dailypress.senate.gov/thursday-nov...",
-          "createdAt": "2027-01-01T11:14:09.026Z",
-          "uri": "at://did:plc:lh52slyfeysqwlq3v6ngoelz/app.bsky.feed.post/3n622ymixpk26",
           "sentiment": 0
         }
       ],
