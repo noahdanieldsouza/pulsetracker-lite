@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T17:55:57.365Z",
+  "lastUpdated": "2027-01-02T18:38:40.269Z",
   "windowHours": 24,
   "politicians": [
     {
@@ -170,15 +170,15 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": -0.3261904761904762,
+      "overallSentiment": -0.18928571428571428,
       "newsSentiment": -0.42857142857142855,
       "socialSentiment": 0.049999999999999996,
-      "youtubeSentiment": -0.6,
+      "youtubeSentiment": null,
       "mentions": {
         "news": 7,
         "social": 4,
-        "youtube": 1,
-        "total": 12
+        "youtube": 0,
+        "total": 11
       },
       "news": [
         {
@@ -279,18 +279,7 @@
           "sentiment": 0.3
         }
       ],
-      "youtube": [
-        {
-          "id": "cc5e3b7029f66d91363192992d48f3f1e754cfaa38bbc43fbf9ce635f75b614d",
-          "authorName": "@wwildman6800",
-          "commentText": "Not really a fan of sons and daughters of politicians. I have a hard believing someone that grew up with the opportunity Hannah had really understands and wants to help the working class. Hope she proves me wrong.",
-          "publishedAt": "2027-01-01T19:55:38Z",
-          "videoId": "m4Hh1LPz9xA",
-          "videoTitle": "FULL INTERVIEW: Gov.-elect Hannah Pingree on her plans for Maine&#39;s future",
-          "commentId": "UgzspG7KReyLWRvMBit4AaABAg",
-          "sentiment": -0.6
-        }
-      ]
+      "youtube": []
     },
     {
       "id": "paul-lepage",
