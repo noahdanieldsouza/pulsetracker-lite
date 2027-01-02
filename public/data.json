@@ -1,145 +1,37 @@
 {
-  "lastUpdated": "2027-01-02T16:53:45.418Z",
+  "lastUpdated": "2027-01-02T17:55:57.365Z",
   "windowHours": 24,
   "politicians": [
     {
       "id": "troy-jackson",
       "name": "Troy Jackson",
-      "overallSentiment": 0.19732142857142856,
-      "newsSentiment": -0.04285714285714286,
+      "overallSentiment": 0.46875,
+      "newsSentiment": 0.5,
       "socialSentiment": 0.4375,
       "mentions": {
-        "news": 14,
+        "news": 2,
         "social": 16,
         "youtube": 0,
-        "total": 30
+        "total": 18
       },
       "news": [
         {
-          "id": "9cbd9caafd668aec9d2ed223aeff368418db83fb325f1c70a07678a30722852c",
-          "title": "How Troy Jackson and Paul LePage are bringing a bit of Maine to swearing-in day",
-          "description": "It will be the first time in 30 years that Maine sends a new senator and a new House member to Washington together.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2027/01/01/politics/washington/troy-jackson-paul-lepage-swearing-in-day-joam40zk0w/",
-          "publishedAt": "2027-01-01T06:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "5289ab2a63055ded9afb06a1ff5905655699df82701496902362a12465fdd197",
-          "title": "The notable Mainers we lost in 2026",
-          "description": "A hot dog purveyor turned judge, members of a celibate Christian sect, a mustard heiress, a civil rights leader and first responders are among those we lost in 2026.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2027/01/01/state/state-culture/maine-notable-deaths-2026-obituaries-joam40zk0w/",
-          "publishedAt": "2027-01-01T06:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "00cdfada261d4906f57587ba6e505697c063a620c3c40fddca1b1b6e77d6171a",
-          "title": "BDN’s 2026 photos of the year",
-          "description": "Here are the Bangor Daily News photos that defined 2026.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2027/01/01/state/state-culture/maine-bdn-photos-highlights-2026-joam40zk0w/",
-          "publishedAt": "2027-01-01T06:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "546ddb289498fcbfd692314cee2a8272de9cf3c95a95acfa24cd3d3f4453c6cc",
-          "title": "How Troy Jackson and Paul LePage are bringing a bit of Maine to swearing-in day",
-          "description": null,
-          "sourceName": "Newsbreak",
-          "url": "https://www.newsbreak.com/bangor-daily-news-1696700/5102011830975-how-troy-jackson-and-paul-lepage-are-bringing-a-bit-of-maine-to-swearing-in-day",
-          "publishedAt": "2027-01-01T00:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "f5d240eb4d23e0eb5c806e30df6a3f7cbb4159b4bb635c0f23f4916fe29f486c",
-          "title": "A look back inside 3 rooms that highlighted the unusual nature of Maine’s 2026 Senate race",
-          "description": "“I think it’s pretty safe to say that we’ve never seen anything like this before in Maine politics,” said Mark Brewer, chair of the University of Maine political science department.",
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/31/look-back-inside-3-rooms-that-highlighted-unusual-nature-maines-2026-senate-race/",
-          "publishedAt": "2026-12-31T23:12:41.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "0267b5cd7ac3ad064f579415054d42c6aa97e30177f4e8c6a443158ae2fa1238",
-          "title": "Jackson’s absence from Appropriations Committee raises concerns for BIW money",
-          "description": "Sen.-elect Troy Jackson, D-Maine, announced this week the committees he will serve on when he takes office, but his being left off the Appropriations Committee has raised concerns for some.",
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/31/jacksons-absence-appropriations-committee-raises-concerns-biw-money/",
-          "publishedAt": "2026-12-31T22:34:44.000Z",
-          "sentiment": -0.6
-        },
-        {
-          "id": "be8b3f8132c008be9cbb2b515b9742a8d75907a740561fbc72c91e582463cf64",
-          "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
-          "description": "The president had initially threatened raising the tariff to 50%, sparking fear in the auto industry.",
-          "sourceName": "Nbc Chicago",
-          "url": "https://www.nbcchicago.com/news/national-international/trump-35-tariff-canadian-cars-auto-parts/4034758/",
-          "publishedAt": "2026-12-31T22:14:14.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "656628cc929c9db22f54a2519a9f2fbaeb57fbfd72c75fb8237c27ded1256f4c",
-          "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
-          "description": "The president had initially threatened raising the tariff to 50%, sparking fear in the auto industry.",
-          "sourceName": "Nbc Los Angeles",
-          "url": "https://www.nbclosangeles.com/news/national-international/trump-35-tariff-canadian-cars-auto-parts/3988067/",
-          "publishedAt": "2026-12-31T22:14:14.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "4c0db73c07d922f4c141f2cab0738436e2956ffa424457bbfe892755d10bda1a",
-          "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
-          "description": "The president had initially threatened raising the tariff to 50%, sparking fear in the auto industry.",
-          "sourceName": "Nbc Connecticut",
-          "url": "https://www.nbcconnecticut.com/news/national-international/trump-35-tariff-canadian-cars-auto-parts/3810107/",
-          "publishedAt": "2026-12-31T22:14:14.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "2683812820f7674f5de7b5276c1c527865cc94b924ee7ad00a87f0196303c46d",
-          "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
-          "description": "The president had initially threatened raising the tariff to 50%, sparking fear in the auto industry.",
-          "sourceName": "Nbc 6 South Florida",
-          "url": "https://www.nbcmiami.com/news/national-international/trump-35-tariff-canadian-cars-auto-parts/3906147/",
-          "publishedAt": "2026-12-31T22:14:14.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "332841c68b60856820e830f2388fe81261a78e1741e2985384e826f62f5a8af9",
-          "title": "Mississippi's Scott Colom Breaks Barrier With Senate Appropriations Committee Seat",
-          "description": "Mississippi Sen.-elect Scott Colom will be the first Black Democrat on the Senate Appropriations Committee, joining three other panels in January.",
-          "sourceName": "Hoodline",
-          "url": "https://hoodline.com/2026/12/mississippi-s-scott-colom-breaks-barrier-with-senate-appropriations-committee-seat/",
-          "publishedAt": "2026-12-31T21:37:29.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "7c8423db11c8aa552b7f55bb1fb1d654efc42d72e72984a854c437f6928cda86",
-          "title": "Looking back at Maine's top news stories of the year in 2026",
-          "description": "The year 2026 was a year of stories that hit hard, sparked debate and, in some cases, kept making news long after the first report.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/maine-2026-top-news-stories-of-the-year/74824238",
-          "publishedAt": "2026-12-31T20:59:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "f6cef0ce9b845148690079bd536862388fe5490790b8b99be41570cfe0ad320e",
-          "title": "El-Sayed, Talarico and other new Dems will serve on these key committees",
-          "description": "With Democrats set to take control of Congress next week, here are the key committees where soon-to-be senators will serve.",
+          "id": "ec5882fcf9a8fbde6175b01dc0a880761ffecfa66f44ae0828c6ea11993b2302",
+          "title": "Old war, new Congress: Trump, Israel strike Iran again, as Democrats take charge",
+          "description": "President Donald Trump launched new strikes against Iran, less than two days before a new Democratic-led Congress is set to take office.",
           "sourceName": "Usa Today",
-          "url": "https://www.usatoday.com/story/news/politics/2026/12/31/senate-democrats-assignments-el-sayed-talarico-congress/93439153007/",
-          "publishedAt": "2026-12-31T20:49:05.000Z",
+          "url": "https://www.usatoday.com/story/news/world/2027/01/01/trump-iran-war-democrats-congress/93451678007/",
+          "publishedAt": "2027-01-02T03:36:25.000Z",
           "sentiment": 0
         },
         {
-          "id": "db37a834fada7c6224859a554c40586309cc59efd5acb92f0e4d91a3508d6876",
-          "title": "Looking back at Maine's top political stories of the year in 2026",
-          "description": "The political stories that dominated the news cycle included election coverage, immigration issues, the state budget and Maine continuing to clash with the Trump administration.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/maine-2026-top-political-stories-of-the-year/74824211",
-          "publishedAt": "2026-12-31T20:01:00.000Z",
-          "sentiment": 0
+          "id": "5be18a0aac7745eea15e0af9ca1e4955621466427604258a8235e63b05daa4a0",
+          "title": "No One Should Have to Choose Between Work or Care. We Need Paid Leave.",
+          "description": "The FAMILY Act and the Healthy Families Act would ensure paid family and medical leave and sick days for all workers.",
+          "sourceName": "Truthout",
+          "url": "https://truthout.org/articles/no-one-should-have-to-choose-between-work-or-care-we-need-paid-leave/",
+          "publishedAt": "2027-01-01T17:59:11.000Z",
+          "sentiment": 1
         }
       ],
       "social": [
@@ -278,61 +170,79 @@
     {
       "id": "hannah-pingree",
       "name": "Hannah Pingree",
-      "overallSentiment": -0.18333333333333332,
-      "newsSentiment": 0,
+      "overallSentiment": -0.3261904761904762,
+      "newsSentiment": -0.42857142857142855,
       "socialSentiment": 0.049999999999999996,
       "youtubeSentiment": -0.6,
       "mentions": {
-        "news": 5,
+        "news": 7,
         "social": 4,
         "youtube": 1,
-        "total": 10
+        "total": 12
       },
       "news": [
         {
-          "id": "e725d3306b842b5c0d4dec85f60496f53c4f064009ccf9155a17059d193ada0d",
-          "title": "Gov.-elect Hannah Pingree continues building list of cabinet nominees",
+          "id": "f01a595162cb690dc540bba9dab835503a9bd1258f51df4ccf7526cdb6927aef",
+          "title": "Pingree adds more cabinet nominations to her list",
+          "description": "Governor-Elect Hannah Pingree added more picks to her cabinet Thursday and Friday.",
+          "sourceName": "Wmtw",
+          "url": "https://www.wmtw.com/article/pingree-adds-more-cabinet-nominations-to-her-list/74828722",
+          "publishedAt": "2027-01-02T03:42:00.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "4db9da92def292a4d9ceb746be90b5a30f7d41e706c11cc79995fc6871142c33",
+          "title": "Newly elected Governor Hannah Pingree announces the appointment of another official to her administration",
           "description": null,
           "sourceName": "Newsbreak",
-          "url": "https://www.newsbreak.com/news/5101910240135-gov-elect-hannah-pingree-continues-building-list-of-cabinet-nominees",
-          "publishedAt": "2027-01-01T00:00:00.000Z",
+          "url": "https://www.newsbreak.com/news-center-maine-524552/5103391218933-newly-elected-governor-hannah-pingree-announces-the-appointment-of-another-official-to-her-administration",
+          "publishedAt": "2027-01-02T00:00:00.000Z",
           "sentiment": 0
         },
         {
-          "id": "70fb1de44c6c04f204ea21a54c19a4a81c20b470a42b858f563862eb7436872a",
-          "title": "Pingree selects lawyer and Portland City Councilor Ben Grant for labor post",
-          "description": "Grant has practiced labor and employment law for years and is also a former chairman of the Maine Democratic Party.",
-          "sourceName": "Maine Public",
-          "url": "https://www.mainepublic.org/business-and-economy/2026-12-31/pingree-selects-lawyer-and-portland-city-councilor-ben-grant-for-labor-post",
-          "publishedAt": "2026-12-31T22:37:50.000Z",
+          "id": "e4896f0499d12f682c3f158d2467ef6c26b231fff4ba1a55ac5f32a30900ee04",
+          "title": "Maine Legislature submits 55 bills in first month as deficit looms",
+          "description": "Maine lawmakers filed 55 bills in under a month, focusing on heating aid, rent caps for some veterans, and healthcare affordability. With a $700M deficit and a Democratic supermajority, hard choices loom.",
+          "sourceName": "Wgme Television",
+          "url": "https://wgme.com/newsletter-daily/maine-legislature-submits-55-bills-in-first-month-as-deficit-looms",
+          "publishedAt": "2027-01-01T22:31:41.000Z",
           "sentiment": 0
         },
         {
-          "id": "d49560ed4c11c30166a2ee216304603c2bf71144b28342aed6e0943f9269065c",
-          "title": "Hannah Pingree nominates labor attorney Ben Grant to lead Maine Department of Labor",
-          "description": "Ben Grant is a labor attorney and Portland City Councilor.",
+          "id": "2f1236d493a69d48841df6cd64cc3b7154256c285f612de73930b037eedb399e",
+          "title": "Michael Stoddard nominated to lead Maine Department of Energy Resources",
+          "description": "Michael Stoddard has been the executive director of the Efficiency Maine Trust since 2010.",
           "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/31/hannah-pingree-nominates-labor-attorney-ben-grant-lead-maine-department-labor/",
-          "publishedAt": "2026-12-31T21:43:10.000Z",
+          "url": "https://www.wabi.tv/2027/01/01/michael-stoddard-nominated-lead-maine-department-energy-resources/",
+          "publishedAt": "2027-01-01T21:14:38.000Z",
           "sentiment": 0
         },
         {
-          "id": "b4643a45e7eb1b29c4bbca4c56b6d7cd8ab02785c27bc90548ebc8466d024cb9",
-          "title": "Looking back at Maine's top news stories of the year in 2026",
-          "description": "The year 2026 was a year of stories that hit hard, sparked debate and, in some cases, kept making news long after the first report.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/maine-2026-top-news-stories-of-the-year/74824238",
-          "publishedAt": "2026-12-31T20:59:00.000Z",
-          "sentiment": 0
+          "id": "738cef58151ef24d47d6ac00756f5cf2bc1a054f3cecc586b09fae8a97a00150",
+          "title": "Mills seemingly opts out of federal school voucher program",
+          "description": "Maine's governor was the last in the country to make a decision about the national voucher program that launched Friday.",
+          "sourceName": "Central Maine News",
+          "url": "https://www.centralmaine.com/2027/01/01/mills-seemingly-opts-out-of-federal-school-voucher-program/",
+          "publishedAt": "2027-01-01T18:28:21.000Z",
+          "sentiment": -1
         },
         {
-          "id": "6cdb266e98d8cf5050621b4de8c8619f78b6e0df5391d046818f5f4a59fc4921",
-          "title": "Looking back at Maine's top political stories of the year in 2026",
-          "description": "The political stories that dominated the news cycle included election coverage, immigration issues, the state budget and Maine continuing to clash with the Trump administration.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/maine-2026-top-political-stories-of-the-year/74824211",
-          "publishedAt": "2026-12-31T20:01:00.000Z",
-          "sentiment": 0
+          "id": "0d95993c640247efce8fa84b0a915842b510e3745b1417e6fc2af25e5df16a4f",
+          "title": "Mills seemingly opts out of federal school voucher program",
+          "description": "Maine's governor was the last in the country to make a decision about the national voucher program that launched Friday.",
+          "sourceName": "The Portland Press Herald",
+          "url": "https://www.pressherald.com/2027/01/01/mills-seemingly-opts-out-of-federal-school-voucher-program/",
+          "publishedAt": "2027-01-01T18:28:21.000Z",
+          "sentiment": -1
+        },
+        {
+          "id": "9b51505b75d260c8e3f8a701ad3074804eae0035a291392969a429f691caa22a",
+          "title": "Mills seemingly opts out of federal school voucher program",
+          "description": "Maine's governor was the last in the country to make a decision about the national voucher program that launched Friday.",
+          "sourceName": "Lewiston Sun Journal",
+          "url": "https://www.sunjournal.com/2027/01/01/mills-seemingly-opts-out-of-federal-school-voucher-program/",
+          "publishedAt": "2027-01-01T18:28:21.000Z",
+          "sentiment": -1
         }
       ],
       "social": [
@@ -385,54 +295,17 @@
     {
       "id": "paul-lepage",
       "name": "Paul LePage",
-      "overallSentiment": -0.025,
-      "newsSentiment": -0.05,
+      "overallSentiment": 0,
+      "newsSentiment": null,
       "socialSentiment": 0,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 4,
+        "news": 0,
         "social": 1,
         "youtube": 0,
-        "total": 5
+        "total": 1
       },
-      "news": [
-        {
-          "id": "24b1c63f9b08392886cb32085398d0b549aef0b16276cce652bd7ce27a959d10",
-          "title": "How Troy Jackson and Paul LePage are bringing a bit of Maine to swearing-in day",
-          "description": "It will be the first time in 30 years that Maine sends a new senator and a new House member to Washington together.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2027/01/01/politics/washington/troy-jackson-paul-lepage-swearing-in-day-joam40zk0w/",
-          "publishedAt": "2027-01-01T06:00:00.000Z",
-          "sentiment": -0.1
-        },
-        {
-          "id": "34bb20afc3d2132e9f2fa4e1c589ec220ba05769cd795a8f10874cd0f7bd1a96",
-          "title": "How Troy Jackson and Paul LePage are bringing a bit of Maine to swearing-in day",
-          "description": null,
-          "sourceName": "Newsbreak",
-          "url": "https://www.newsbreak.com/bangor-daily-news-1696700/5102011830975-how-troy-jackson-and-paul-lepage-are-bringing-a-bit-of-maine-to-swearing-in-day",
-          "publishedAt": "2027-01-01T00:00:00.000Z",
-          "sentiment": -0.1
-        },
-        {
-          "id": "15b5e924c4689be9cc2ea79770edd41bd8bfc8aec80411b357da7f253bad1dfb",
-          "title": "Donald Trump signs bill to expand North Woods national monument access",
-          "description": "U.S. Sen. Angus King, who introduced the bill, and conservationists described the effort as an uphill battle.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/31/politics/washington/donald-trump-signs-bill-expand-maine-north-woods-national-monument-access/",
-          "publishedAt": "2026-12-31T21:02:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "7c3a63634e435ad4f568959924a0c08a92f31169731373b87fa594b9f7302719",
-          "title": "Looking back at Maine's top political stories of the year in 2026",
-          "description": "The political stories that dominated the news cycle included election coverage, immigration issues, the state budget and Maine continuing to clash with the Trump administration.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/maine-2026-top-political-stories-of-the-year/74824211",
-          "publishedAt": "2026-12-31T20:01:00.000Z",
-          "sentiment": 0
-        }
-      ],
+      "news": [],
       "social": [
         {
           "id": "412ab801e28d8f423df50d00b7e7f32ca180d0d10ff0ec80646035073b05a6c0",
@@ -448,72 +321,17 @@
     {
       "id": "chellie-pingree",
       "name": "Chellie Pingree",
-      "overallSentiment": -0.16249999999999998,
-      "newsSentiment": 0,
+      "overallSentiment": -0.32499999999999996,
+      "newsSentiment": null,
       "socialSentiment": -0.32499999999999996,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 6,
+        "news": 0,
         "social": 4,
         "youtube": 0,
-        "total": 10
+        "total": 4
       },
-      "news": [
-        {
-          "id": "1a674ee87df1aa134d25015b44d5e9aad89f1cc690f303d868d5d57d7ae5f1a0",
-          "title": "How Troy Jackson and Paul LePage are bringing a bit of Maine to swearing-in day",
-          "description": "It will be the first time in 30 years that Maine sends a new senator and a new House member to Washington together.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2027/01/01/politics/washington/troy-jackson-paul-lepage-swearing-in-day-joam40zk0w/",
-          "publishedAt": "2027-01-01T06:00:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "5b6f117ff61f974fcd619471d7adeaf012fe86a34af993813fd86ae548de7221",
-          "title": "‘We will hold people accountable’: This N.H. Democrat is poised to lead investigations into ICE",
-          "description": "Senator Maggie Hassan keeps a low profile, but come Jan. 3, she will be at the center of a political maelstrom as chair of the Senate Homeland Security and Governmental Affairs Committee.",
-          "sourceName": "The Boston Globe",
-          "url": "https://www.bostonglobe.com/2027/01/01/nation/ice-investigations-maggie-hassan/",
-          "publishedAt": "2027-01-01T05:01:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "3545b8d5ea01308a79e8a2571be5ab343e2d968f3ffd293d59318a40c07514e9",
-          "title": "New law could make Katahdin Woods and Waters National Monument more accessible",
-          "description": "The law would allow the National Park Service to work with landowners in nearby communities.",
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/31/new-law-could-make-katahdin-woods-waters-national-monument-more-accessible/",
-          "publishedAt": "2026-12-31T22:55:38.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "4f70e2e3c1a7486a30de944b0e78c72bc92ae94aed2fac9bb34ad9c992770020",
-          "title": "Congress clears way for new southern entrance to Katahdin Woods and Waters National Monument",
-          "description": "A law signed by President Donald Trump on Wednesday would allow the National Park Service to secure public access on existing roads from the Millinocket area.",
-          "sourceName": "Maine Public",
-          "url": "https://www.mainepublic.org/environment-and-outdoors/2026-12-31/congress-clears-way-for-new-southern-entrance-to-katahdin-woods-and-waters-national-monument",
-          "publishedAt": "2026-12-31T21:30:09.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "86d4c9c3affb67d69924bc584ca2b768ee19fd20f5a149e813338e65a70c9092",
-          "title": "Donald Trump signs bill to expand North Woods national monument access",
-          "description": "U.S. Sen. Angus King, who introduced the bill, and conservationists described the effort as an uphill battle.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/31/politics/washington/donald-trump-signs-bill-expand-maine-north-woods-national-monument-access/",
-          "publishedAt": "2026-12-31T21:02:00.000Z",
-          "sentiment": 0
-        },
-        {
-          "id": "6dff3f4f1b3cf5910f9966deb07731cdb27674c480e6f5066fc7ebd193e1a1ee",
-          "title": "Looking back at Maine's top political stories of the year in 2026",
-          "description": "The political stories that dominated the news cycle included election coverage, immigration issues, the state budget and Maine continuing to clash with the Trump administration.",
-          "sourceName": "Wmtw",
-          "url": "https://www.wmtw.com/article/maine-2026-top-political-stories-of-the-year/74824211",
-          "publishedAt": "2026-12-31T20:01:00.000Z",
-          "sentiment": 0
-        }
-      ],
+      "news": [],
       "social": [
         {
           "id": "9008459bc1a256edc0fa65bc7d13b12923080a41de3f668a247495db87ea0e6c",
@@ -553,43 +371,610 @@
     {
       "id": "angus-king",
       "name": "Angus King",
-      "overallSentiment": 0.04444444444444444,
-      "newsSentiment": 0.19999999999999998,
+      "overallSentiment": -0.05555555555555555,
+      "newsSentiment": 0,
       "socialSentiment": -0.1111111111111111,
       "youtubeSentiment": null,
       "mentions": {
-        "news": 3,
+        "news": 66,
         "social": 9,
         "youtube": 0,
-        "total": 12
+        "total": 75
       },
       "news": [
         {
-          "id": "70797283b8ea1805b4a0d2e5ff7643561598f3b80064a083d1fec155455420b2",
-          "title": "How Troy Jackson and Paul LePage are bringing a bit of Maine to swearing-in day",
-          "description": "It will be the first time in 30 years that Maine sends a new senator and a new House member to Washington together.",
-          "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2027/01/01/politics/washington/troy-jackson-paul-lepage-swearing-in-day-joam40zk0w/",
-          "publishedAt": "2027-01-01T06:00:00.000Z",
+          "id": "958eb6db9d33a3e8776b079c8627a71de98b995f757f76dad883ba7762bcc8d0",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "By MATTHEW DALY and COLLIN BINKLEY WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per...",
+          "sourceName": "Wxxv Channel 25",
+          "url": "https://www.wxxv25.com/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-02T01:00:55.000Z",
           "sentiment": 0
         },
         {
-          "id": "c387d72a2d5db7006f4e134f83cef6809e93807522be6ff85be24eab27abc252",
-          "title": "New law could make Katahdin Woods and Waters National Monument more accessible",
-          "description": "The law would allow the National Park Service to work with landowners in nearby communities.",
-          "sourceName": "Wabi",
-          "url": "https://www.wabi.tv/2026/12/31/new-law-could-make-katahdin-woods-waters-national-monument-more-accessible/",
-          "publishedAt": "2026-12-31T22:55:38.000Z",
+          "id": "8ce8692767dbf047d777580bd182ee9b880d2b6ed3b8a74c1213e2669f6f2b38",
+          "title": "America the Beautiful Act renews park repair fund, with first project lists due in February",
+          "description": "The America the Beautiful Act renews a federal fund for overdue repairs at national parks, forests and other public lands, allowing up to $1.8 billion a year in fiscal 2027 and 2028. President Donald Trump signed the measure Dec. 26, and the White House announced it Friday, The Associated Press reported. The first lists of […] The post America the Beautiful Act renews park repair fund, with first project lists due in February appeared first on FINCHANNEL.",
+          "sourceName": "Finchannel",
+          "url": "https://finchannel.com/america-the-beautiful-act-renews-park-repair-fund-with-first-project-lists-due-in-february/146624/americas/america/2027/01/",
+          "publishedAt": "2027-01-02T00:17:20.000Z",
           "sentiment": 0
         },
         {
-          "id": "a5c1b77cded3df240ce0ff88c7215a00011177bfc8f712a12ff3422b8e1a26c0",
-          "title": "Donald Trump signs bill to expand North Woods national monument access",
-          "description": "U.S. Sen. Angus King, who introduced the bill, and conservationists described the effort as an uphill battle.",
+          "id": "781ea12f008b8c0d21085c6b7157a283f1113f1f3216e368564e04a0f77bfbbe",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands.",
+          "sourceName": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/facilities-construction/2027/01/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T23:00:22.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "44db29613f7d503b3cd97b9e2c8b57ed4360aafe1b36e3843e6cb2f413d94ff3",
+          "title": "US national parks get a $1.8 billion boost with bill signed by Trump",
+          "description": "About 1,500 projects nationwide remain unfinished, including some at the nation’s most iconic parks",
+          "sourceName": "The Independent",
+          "url": "https://www.independent.co.uk/travel/news-and-advice/national-parks-trump-bill-yosemite-yellowstone-b3111193.html",
+          "publishedAt": "2027-01-01T22:20:46.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "e3107766d9dc7dbf258a4b9eb896762b19431bf12a0634c343d18f11e0e4edad",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "About 1,500 projects nationwide are left undone, including work to fix roads, trails and water systems at such iconic parks as Yellowstone, Yosemite and the Grand Canyon.",
+          "sourceName": "Pbs",
+          "url": "https://www.pbs.org/newshour/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests",
+          "publishedAt": "2027-01-01T20:38:24.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "715ed9b3f0884c30a7088fac66540545ce5c4f94265411ddfd416992dd9e622f",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act. It will ensure $1.8 billion per year to address a growing backlog that has reached $24 billion for upkeep at the national parks alone. Money under the previous law lapsed in 2025. The Congressional Research Service says about 1,500 projects nationwide include work to fix roads, trails and water systems at such iconic parks as Yellowstone, Yosemite and the Grand Canyon. The post Trump signs a bill to tackle the repair backlog at national parks and forests appeared first on WHEC.com.",
+          "sourceName": "Whec News10nbc",
+          "url": "https://www.whec.com/ap-top-news/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T20:21:04.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "350e171e6feb99870b95fac8a68bdb391d735944ce6492e2c0c7cfb0b06aced0",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act. It will ensure $1.8 billion per year to address a growing backlog that has reached $24 billion for upkeep at the national parks alone. Money under the previous law lapsed in 2025. The Congressional Research Service says about 1,500 projects nationwide include work to fix roads, trails and water systems at such iconic parks as Yellowstone, Yosemite and the Grand Canyon.",
+          "sourceName": "Mymotherlode.com - The Mother Lode's Local News, S",
+          "url": "https://mymotherlode.com/news/national/11426639/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests.html",
+          "publishedAt": "2027-01-01T19:28:36.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "97325867f67bab666fd2fbd27cfeaa13a1b299103f72195a7bad6b1ae81474b2",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "About 1,500 projects nationwide are left undone, including work to fix roads, trails and water systems at such iconic parks as Yellowstone, Yosemite and the Grand Canyon, according to a recent report by the Congressional Research Service.",
+          "sourceName": "Los Angeles Times",
+          "url": "https://www.latimes.com/world-nation/story/2027-01-01/trump-signs-bill-to-tackle-repair-backlog-at-national-parks-forests",
+          "publishedAt": "2027-01-01T18:54:18.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b1913c9c470d176f64e2fa502badf53604d8bafacbf1af7fdc9adbd03a70f9cf",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "About 1,500 projects nationwide are left undone, including work to fix roads, trails, and water systems.",
+          "sourceName": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2027/01/01/nation/trump-national-parks-forests-bill/",
+          "publishedAt": "2027-01-01T18:27:45.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a2b4d6488221dc488ee6ea23fec0a6a448c536a74ee074dc633decb46cd97f5f",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands",
+          "sourceName": "Wdbo",
+          "url": "https://www.wdbo.com/news/politics/trump-signs-bill/STTCHEYCA4YWDMGWQOWRP3V3DU/",
+          "publishedAt": "2027-01-01T18:24:49.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b1f46be78690e2751cf55af6ea768da04c905c44893836108b663ea1da667f6c",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "Information about Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "sourceName": "Wral Television",
+          "url": "https://www.wral.com/news/ap/1d16b-trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:23:17.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "fbb357f213e32e239e52c0c86556ccea54626d72af93fd96d9d3e95397af485f",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a",
+          "sourceName": "Wbal Broadcasting",
+          "url": "https://www.wbal.com/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests",
+          "publishedAt": "2027-01-01T18:21:02.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d368d7592529ad1d64df0d5b2bf73815c118251e21a8e94c1cae2f73f033dcc1",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands.",
+          "sourceName": "Local 10 News",
+          "url": "https://www.local10.com/news/politics/2027/01/01/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:20:13.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1c5e1ec655786f01f08d39df143c834bc1db07a95ee078c613a5cd47c52138a1",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a...",
+          "sourceName": "Chroniclesf",
+          "url": "https://www.sfchronicle.com/news/article/trump-signs-a-bill-to-tackle-the-repair-backlog-22605957.php",
+          "publishedAt": "2027-01-01T18:19:56.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "0e2091a46e12cd87e355e775175758b3ccd037bb11aac58f2027dd3e935d258b",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a...",
+          "sourceName": "Thehour",
+          "url": "https://www.thehour.com/news/article/trump-signs-a-bill-to-tackle-the-repair-backlog-22605957.php",
+          "publishedAt": "2027-01-01T18:19:56.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "759b108963b07bbdb17ba08d792a6747e91779766b78e484fb8118e0fab369a3",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a...",
+          "sourceName": "Plainview Daily Herald",
+          "url": "https://www.myplainview.com/news/article/trump-signs-a-bill-to-tackle-the-repair-backlog-22605957.php",
+          "publishedAt": "2027-01-01T18:19:56.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "1059467573b8b365b530afa9573737215f52b70d588d0fdc52660734694bd4d6",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a...",
+          "sourceName": "News Times",
+          "url": "https://www.newstimes.com/news/article/trump-signs-a-bill-to-tackle-the-repair-backlog-22605957.php",
+          "publishedAt": "2027-01-01T18:19:56.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "52a6e41201826c62efea44050323fc79f3d07af8cd3a4b3834e723809a8088fc",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year...",
+          "sourceName": "Wtop News",
+          "url": "https://wtop.com/national/2027/01/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:19:56.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "86423cd43c35a75827a2f85315161dfd7c7acd0a94870330678393883bfe9ddc",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands.",
+          "sourceName": "The Seattle Times",
+          "url": "https://www.seattletimes.com/nation-world/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:19:19.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "6489a24071ce2b36d7048e8c954db0025f069ee7330d1439d97bf1ebd7cc8c52",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year […]",
+          "sourceName": "Infonews.ca",
+          "url": "https://infonews.ca/news/8022147/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:19:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "4943799afd98e68cdc1c73e8f5d7b72aed647ed0284040de6de48d0e8ac831ba",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands.",
+          "sourceName": "Winnipeg Free Press",
+          "url": "https://www.winnipegfreepress.com/arts-and-life/life/greenpage/2027/01/01/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests",
+          "publishedAt": "2027-01-01T18:19:09.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "db1234e2f839be9b51431d321aecda36d6f2b81144625652d5e84867aef8f64a",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great…",
+          "sourceName": "Killeen Daily Herald",
+          "url": "https://kdhnews.com/news/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/article_e362b8f7-5602-552f-8018-fe091829594b.html",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "deeac3329d8426a1ca104c756464ef4c3b26a33b8b0161b2a7fdb3d3b8ad860c",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great…",
+          "sourceName": "Dnronline",
+          "url": "https://www.dnronline.com/associated_press/national/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/article_f7593fa8-6609-5a9c-89e1-f659f7d6f333.html",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a05649f523ae239b2de91ced1be1bf7b90cbf5f7056feeee17662100d1cb6e40",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year [...]",
+          "sourceName": "Eight News Now",
+          "url": "https://www.8newsnow.com/news/national-news/ap-trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "2ab00e0cf3b71973be28a9be6833b8333974f155f590b7c089fe8f0107c64d55",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great…",
+          "sourceName": "Beloit Daily News",
+          "url": "https://www.beloitdailynews.com/news/national-news/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/article_ce35b23b-1193-5c2b-9385-57c2a469a93f.html",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d2ebdf64d3156f9355b4a92f59e12310be92d78b2618f7a8ad054ad10c791e26",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great…",
+          "sourceName": "Mankato Free Press",
+          "url": "https://www.mankatofreepress.com/news/state_national_news/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/article_08de4e92-bcaf-5679-a094-23acecaf8be9.html",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d698521367836bed9de0bf01fba99850318b45f8905f1ed69f86484f536c5dcf",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great…",
+          "sourceName": "Rutland Herald",
+          "url": "https://www.rutlandherald.com/ap/national/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/article_4c210cc5-4334-5d4a-a853-385d766bbbfd.html",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "34e9080a8e1236f5b36d001e1f0bce73b7a92da5f948eb60ea66aa47f811981b",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great…",
+          "sourceName": "Wink News",
+          "url": "https://www.winknews.com/news/international/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/article_b465d861-fef2-5c8a-8dcf-d3706d00ef4d.html",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "cddd1f9d1a7193fab618bbe85573497759c84766914ed0c95f8a5c8b1ce03e69",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year [...]",
+          "sourceName": "Knwa Fox24",
+          "url": "https://www.nwahomepage.com/news/national/ap-trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "f3cbc768744de53e6abd4488c8ea255212f72fed54a4f855c666177d66ad785b",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great…",
+          "sourceName": "Yakima Herald-republic",
+          "url": "https://www.yakimaherald.com/news/nation_and_world/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/article_834952f8-c851-5ad7-b874-9c7d9395880f.html",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "f1c9d6c62ef63b57fdf62782be532fd71385bd5e363b594fc6d0a8008be7ee4e",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year [...]",
+          "sourceName": "Wi Proud",
+          "url": "https://www.wiproud.com/news/national/ap-trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "3ed02ef3c5b15daa869d45159f1374c66b52b2ad12a471991c10c39cf2591a10",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year [...]",
+          "sourceName": "Wsav-tv",
+          "url": "https://www.wsav.com/news/national-news/ap-trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "913f12145633fe5b140d28266b560fbb4daff18324a9818326dcdf1d4b895953",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great…",
+          "sourceName": "Dailyadvance",
+          "url": "https://www.dailyadvance.com/news/national/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/article_f9fc71b1-76c6-52f2-a8b2-9ed89ba4c37c.html",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d99b5929d80ae296aacfce2c0ed743c1c10149543d303a4f5061e6e84558c1a8",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a...",
+          "sourceName": "Laredo Morning Times Online",
+          "url": "https://www.lmtonline.com/news/article/trump-signs-a-bill-to-tackle-the-repair-backlog-22605957.php",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "3bd19ad7b4b2f854aafe866c604b784fc3e9121ca3ebdb55bdacd9507e62cf9a",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year [...]",
+          "sourceName": "Rochester First",
+          "url": "https://www.rochesterfirst.com/news/national/ap-trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "341e461999532ed92fa5d5a28ff53e68b54e54f898bd437a54b0efb8158fe3fe",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands",
+          "sourceName": "The Independent",
+          "url": "https://www.independent.co.uk/news/donald-trump-america-doug-burgum-west-palm-beach-steve-daines-b3111149.html",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "567d7eee975146a3cec95f7eb2d6307510a0455c6fa1d16ee26442e37e79bf69",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great…",
+          "sourceName": "Gazette Xtra",
+          "url": "https://www.gazettextra.com/news/nation_world/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/article_dd04bd75-3db0-5b80-83d9-9682b6d24a7a.html",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b46d408386f08e477c2faba7b206d29f2b99511c9ec0fce0d141b9aad28fc8d9",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a...",
+          "sourceName": "Times Union",
+          "url": "https://www.timesunion.com/news/article/trump-signs-a-bill-to-tackle-the-repair-backlog-22605957.php",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "e8f8eef1bb0384ffac86dfe02cd0d6d27205a1b7aa21d5fcc2aee1a74b091bab",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a...",
+          "sourceName": "Midland Reporter-telegram",
+          "url": "https://www.mrt.com/news/article/trump-signs-a-bill-to-tackle-the-repair-backlog-22605957.php",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "196dc2ed5faf6d6dc6e7c6d894496e7ac036a2c9ca55d83767fd0a315eae2faf",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a...",
+          "sourceName": "Big Rapids News",
+          "url": "https://www.bigrapidsnews.com/news/article/trump-signs-a-bill-to-tackle-the-repair-backlog-22605957.php",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d866bac41979d426d87904022127aeb4fbf9aba177dcd0b90af8e136effa946f",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year [...]",
+          "sourceName": "Cbs 42",
+          "url": "https://www.alabamas42.com/news/national/ap-trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "a95fa780452c6344d4f3628aaa321ec76e7495c6e403f5b750f54bbbb8579e72",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great…",
+          "sourceName": "Idahostatejournal",
+          "url": "https://www.idahostatejournal.com/news/national/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/article_b629c9c0-719b-5413-a308-a3de18f2182b.html",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "99aa5552799c33d4b4a90ec58e1f846047919a2cd6e0d56a2cb748907f5564a6",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year [...]",
+          "sourceName": "Wivb",
+          "url": "https://www.wivb.com/news/u-s-headlines/ap-trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "c9709ef836b4fb813ad9c36a7aea852b127348bdfc84f360d34e7f6a4e0a9672",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year [...]",
+          "sourceName": "Wntz-tv Fox 48 | Cenlanow.com",
+          "url": "https://www.cenlanow.com/news/national/ap-trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "7032a9762687808d227dafcd2363d78786397d6d2c0b07afb48eb281d2e19692",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a...",
+          "sourceName": "Alton Telegraph",
+          "url": "https://www.thetelegraph.com/news/article/trump-signs-a-bill-to-tackle-the-repair-backlog-22605957.php",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "11ade26096575909185672c6265c01f7a7552c260635f2b327cacfa04ed8470d",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a...",
+          "sourceName": "Beaumont Enterprise",
+          "url": "https://www.beaumontenterprise.com/news/article/trump-signs-a-bill-to-tackle-the-repair-backlog-22605957.php",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "ee0da15699c65cac7efce1307fc10c845603f1cb3bd0f18d9909463b33845d34",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a...",
+          "sourceName": "Ct Insider",
+          "url": "https://www.ctinsider.com/news/article/trump-signs-a-bill-to-tackle-the-repair-backlog-22605957.php",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "47dfdf629efe9fc92ec4062c6f669e45bd717c22eff71a8071497b81e8c6ff15",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": null,
+          "sourceName": "Daily American Republic",
+          "url": "https://www.darnews.com/world/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests-1d1ace25",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "064afb511a6e6023352f0f0e3fb247d13dc44738da0921e686c06458aa206e45",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year [...]",
+          "sourceName": "Kxan",
+          "url": "https://www.kxan.com/news/national-news/ap-trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d4b62ec03a51d2bfabca7751846be81482a591c21d7ac4b9067776223019dbad",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year [...]",
+          "sourceName": "Fox16",
+          "url": "https://www.fox16.com/news/national/ap-trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "60d78a32e41e0fa106f9429d789e8102bec80522f51c4104750217ddb95a1b56",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year [...]",
+          "sourceName": "Wpri News",
+          "url": "https://www.wpri.com/news/us-and-world/ap-trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "6538ced4a64d9639a235a9d720918c7be8e9e71d93aee6e1d71d7b1afd25a99d",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great…",
+          "sourceName": "Times Argus",
+          "url": "https://www.timesargus.com/news/national/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/article_782cee66-889e-5954-bd99-6ae9d4024c67.html",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "d94dcff4e729d44ca1c919f31a55aabae728d7102ed39796e7b7bfbbce790a5d",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "Trump signs a bill to tackle the repair backlog at national parks and forests The Associated Press . 23 Saat Önce Trump signs a bill to tackle the repair backlo",
+          "sourceName": "Bundle",
+          "url": "https://www.bundle.app/en/breaking-news/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests-D7AB18FB-1EF0-59D6-B62C-1A36B151F62B",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "34e30abc7fba520de88e1cd41491e9a2af2db327de0fe3b0f902e1df6e015882",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great…",
+          "sourceName": "Nvdaily",
+          "url": "https://www.nvdaily.com/associated_press_national/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/article_bcb5341d-92ff-5732-aec3-0976e93e80a1.html",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "4b18230c59415c8cde9df521c3dc71baf1438ce11abb1b7e4e65ce9deed7b03b",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year [...]",
+          "sourceName": "Wcbd-tv News Channel 2",
+          "url": "https://www.counton2.com/news/national-news/ap-trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "b82c2a76d244b2e4d3ece2aa5baa830b5c4136b2981794d730232d766a98a5fd",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great…",
+          "sourceName": "Wboc",
+          "url": "https://www.wboc.com/news/national/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/article_38815e4b-7dc3-5e25-aab4-d8ca2de055e2.html",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "0262f4b93921ce2c81e9ddb667bd6bb25a08d76f80be022e87fd559021cccb66",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands. The America the Beautiful Act reauthorizes a",
+          "sourceName": "The Daily Independent At Yourvalley.net",
+          "url": "https://www.yourvalley.net/stories/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests,754182",
+          "publishedAt": "2027-01-01T18:18:20.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "7b1e10b3923de1f142346248cc8b42ab0c28730e78a8e92171cd1c68342d1673",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands.",
+          "sourceName": "Wkmg",
+          "url": "https://www.clickorlando.com/news/politics/2027/01/01/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:19.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "7b7fe369d7b68c8472be44cac8c656d0cf30774c8efb5c00453a501a1c88f1f7",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands.",
+          "sourceName": "Clickondetroit",
+          "url": "https://www.clickondetroit.com/news/politics/2027/01/01/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:19.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "9c588d0cc0685b7e7416e4e7560ca4bbbd4bf22dd8511dbe3af1778adb7b457f",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands.",
+          "sourceName": "Wsls",
+          "url": "https://www.wsls.com/news/politics/2027/01/01/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:19.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "50a545b4bc82c24824706ff63af55ae75f453be9ef6f04addab0454339515a3f",
+          "title": "Trump Signs a Bill to Tackle the Repair Backlog at National Parks and Forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands",
+          "sourceName": "Usnews",
+          "url": "https://www.usnews.com/news/best-states/florida/articles/2027-01-01/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests",
+          "publishedAt": "2027-01-01T18:18:19.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "4f98e46d95322f6e518b91ec205ad432b7f7544d39f19fdc9a9c1e4c9781e52b",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year […]",
           "sourceName": "Bangor Daily News",
-          "url": "https://www.bangordailynews.com/2026/12/31/politics/washington/donald-trump-signs-bill-expand-maine-north-woods-national-monument-access/",
-          "publishedAt": "2026-12-31T21:02:00.000Z",
-          "sentiment": 0.6
+          "url": "https://www.bangordailynews.com/2027/01/01/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:19.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "0b6f16b0546a4d0e6a19c2715a295cacb36ded282f05c8be123a82733f4b5fc7",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year […]",
+          "sourceName": "Tri-city Record Nm",
+          "url": "https://www.tricityrecordnm.com/articles/associated-press-new-mexico/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:19.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "4b8b53c4f911a858a5a1876f0cffa2ee31a6097e65ee37066316911fa9002fe9",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year […] The post Trump signs a bill to tackle the repair backlog at national parks and forests appeared first on Go to whatfinger.com .",
+          "sourceName": "Whatfinger News",
+          "url": "https://mynorthwest.com/national/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/4317813",
+          "publishedAt": "2027-01-01T18:18:19.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "4778448cb3e96c51a194366ee02298170ead717b772df0a986c551eb59b919ba",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "President Donald Trump has signed a bill to ensure billions of dollars in funding to repair and maintain national parks, forests and other public lands.",
+          "sourceName": "News4jax",
+          "url": "https://www.news4jax.com/news/politics/2027/01/01/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+          "publishedAt": "2027-01-01T18:18:19.000Z",
+          "sentiment": 0
+        },
+        {
+          "id": "9e2b15f00780ed6813c1a3ced11f754377cf28774a8bf259908a4ae601a42120",
+          "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+          "description": "WEST PALM BEACH, Fla. (AP) — President Donald Trump has signed a bill to steer billions of dollars toward repairs and maintenance at national parks, forests and other public lands. The America the Beautiful Act reauthorizes a fund that was created by the 2020 Great American Outdoors Act and will ensure $1.8 billion per year […]",
+          "sourceName": "Ktar News 92.3",
+          "url": "https://ktar.com/national-news/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests",
+          "publishedAt": "2027-01-01T18:18:19.000Z",
+          "sentiment": 0
         }
       ],
       "social": [
